@@ -259,3 +259,16 @@ def test_committed_replay_fixture_integrity_and_unsaturated_headroom() -> None:
     for tr in data["replay_traces"] + data["shuffled_control_traces"]:
         assert_neutral_telemetry(tr)
 
+
+def test_s8_attribution_suites_disjoint_and_exact() -> None:
+    """Verify Sprint 8 parallel attribution suites are deterministic, exact, and disjoint across VAL/SEALED."""
+    from comp_sprint12_discovery.s12_sprint8_attribution import build_s8_attribution_suites
+    s1, m1 = build_s8_attribution_suites()
+    s2, m2 = build_s8_attribution_suites()
+    assert m1 == m2
+    assert len(s1["VAL"]) == 20 and len(s1["SEALED_TEST"]) == 40
+    val_shas = {t.sha256 for t in s1["VAL"]}
+    sealed_shas = {t.sha256 for t in s1["SEALED_TEST"]}
+    assert len(val_shas & sealed_shas) == 0
+
+
