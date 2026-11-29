@@ -38,6 +38,8 @@ def check_manifests() -> None:
     from comp_sprint10_alphatensor.s10_benchmarks import build_s10_benchmarks, s10_manifest_sha256
     from comp_sprint11_audit.phase_b_attribution import build_s11_attribution_suite, s11_attr_manifest_sha256
     from comp_sprint12_discovery.s12_benchmarks import build_s12_benchmarks
+    from comp_sprint13_structure.s13_phase_poly_benchmarks import build_s13_phase_poly_suites
+    from comp_sprint13_structure.s13_tensor_benchmarks import build_s13_tensor_suites
 
     def _s12_hash(suites_and_manifests):
         import hashlib, json
@@ -60,6 +62,8 @@ def check_manifests() -> None:
         ("S10 AlphaTensor", build_s10_benchmarks, s10_manifest_sha256),
         ("S11 Attribution", lambda: {"attr": build_s11_attribution_suite()}, lambda d: s11_attr_manifest_sha256(d["attr"])),
         ("S12 Discovery", lambda: build_s12_benchmarks()[0], lambda _: _s12_hash(build_s12_benchmarks())),
+        ("S13 PhasePoly", lambda: build_s13_phase_poly_suites()[0], lambda _: _s12_hash(build_s13_phase_poly_suites())),
+        ("S13 Tensor", lambda: build_s13_tensor_suites()[0], lambda _: _s12_hash(build_s13_tensor_suites())),
     ]
     for label, builder, hasher in checks:
         s1 = builder()
@@ -89,6 +93,7 @@ def check_pytest() -> None:
         "comp_sprint10_alphatensor/tests",
         "comp_sprint11_audit/tests",
         "comp_sprint12_discovery/tests",
+        "comp_sprint13_structure/tests",
     ):
         if (ROOT / opt).exists():
             test_dirs.append(opt)
