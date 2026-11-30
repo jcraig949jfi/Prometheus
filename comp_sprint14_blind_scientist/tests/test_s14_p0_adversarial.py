@@ -136,3 +136,26 @@ def test_p0_s14_benchmarks_disjoint_neutral_traces_and_pos_ctrl_sensitivity() ->
             red_tot += rn["meta"]["plugin_telemetry"]["hook_accepted_reductions"]
             assert rn["meta"]["plugin_telemetry"]["hook_rejected_invalid"] == 0
     assert red_tot > 0 and on_tot < off_tot, f"Expected S13_HYP08 positive control ON ({on_tot}) < OFF ({off_tot})!"
+
+
+def test_p0_prompts_are_strictly_blinded_zero_arm_label_leakage() -> None:
+    """P0 BLINDING GATE: Model-facing prompts MUST NEVER contain arm labels (`SHUFFLED`, `BLIND_SCIENTIST`, `UNGUIDED`, `CONTROL`)."""
+    from comp_sprint14_blind_scientist.s14_blind_scientist_orchestrator import (
+        S14_ARMS,
+        _build_compile_plugin_prompt,
+        _build_conjecture_prompt,
+        _build_unguided_plugin_prompt,
+        _opaque_episode_tag,
+    )
+    forbidden_tokens = ("SHUFFLED", "BLIND_SCIENTIST", "UNGUIDED", "CONTROL", "tr_shuf_")
+    fake_sel = [{"claim": {"claim_id": "SHUFFLED_TRACE_CTRL_EP01_r1_h1", "statement": "x", "quantifier": "forall_modes", "precondition": "True", "assertion": "rank >= 1"}, "verifier_receipt": {"witnesses_checked": 20, "falsifiability_rate": 0.5}}]
+    for arm in S14_ARMS:
+        tag = _opaque_episode_tag(arm, 1)
+        for p in (
+            _build_conjecture_prompt('[{"trace_id":"tr_1234567890abcdef"}]', tag),
+            _build_compile_plugin_prompt(fake_sel, tag),
+            _build_unguided_plugin_prompt(tag, 1),
+        ):
+            for tok in forbidden_tokens:
+                assert tok not in p, f"Blinding leak: {tok!r} found in prompt for {arm}!"
+

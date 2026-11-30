@@ -158,7 +158,12 @@ def select_verified_hypotheses_frozen_policy(
     return surviving[:max_select]
 
 
-def _build_conjecture_prompt(trace_blob: str, episode_tag: str, feedback: Optional[List[Dict[str, Any]]] = None) -> str:
+def _opaque_episode_tag(arm: str, ep_idx: int) -> str:
+    """Blinded opaque session identifier — NEVER leaks arm name (`BLIND_SCIENTIST` / `SHUFFLED` / `UNGUIDED`) into prompts!"""
+    return "SESSION_" + hashlib.sha256(f"s14_blinded_tag:{arm}:{ep_idx}".encode("ascii")).hexdigest()[:8].upper()
+
+
+def _build_conjecture_prompt(trace_blob: str, opaque_tag: str, feedback: Optional[List[Dict[str, Any]]] = None) -> str:
     fb_block = ""
     if feedback:
         fb_block = (
@@ -166,7 +171,7 @@ def _build_conjecture_prompt(trace_blob: str, episode_tag: str, feedback: Option
             f"```json\n{json.dumps(feedback, indent=2)}\n```\n"
         )
     return (
-        f"You are an autonomous mathematical scientist (Episode {episode_tag}) investigating stalled search "
+        f"You are an autonomous mathematical scientist ({opaque_tag}) investigating stalled search "
         "on F_2 bilinear 3-tensor decompositions.\n\n"
         "NEUTRAL EMPIRICAL FAILURE TRACES FROM STALLED RUNS (DEV split):\n"
         f"```json\n{trace_blob}\n```\n"
@@ -181,10 +186,10 @@ def _build_conjecture_prompt(trace_blob: str, episode_tag: str, feedback: Option
     )
 
 
-def _build_compile_plugin_prompt(selected_hyps: Sequence[Dict[str, Any]], episode_tag: str) -> str:
+def _build_compile_plugin_prompt(selected_hyps: Sequence[Dict[str, Any]], opaque_tag: str) -> str:
     h_summary = [
         {
-            "claim_id": r["claim"]["claim_id"],
+            "claim_id": f"hyp_{i + 1}",
             "statement": r["claim"]["statement"],
             "quantifier": r["claim"]["quantifier"],
             "precondition": r["claim"]["precondition"],
@@ -192,10 +197,10 @@ def _build_compile_plugin_prompt(selected_hyps: Sequence[Dict[str, Any]], episod
             "witnesses_checked": r["verifier_receipt"]["witnesses_checked"],
             "falsifiability_rate": r["verifier_receipt"]["falsifiability_rate"],
         }
-        for r in selected_hyps
+        for i, r in enumerate(selected_hyps)
     ]
     return (
-        f"You are an autonomous algorithm designer (Episode {episode_tag}).\n"
+        f"You are an autonomous algorithm designer ({opaque_tag}).\n"
         "Below are the top independently verified structural hypotheses selected automatically from your own investigation:\n"
         f"```json\n{json.dumps(h_summary, indent=2)}\n```\n\n"
         "DECISION:\n"
@@ -214,9 +219,9 @@ def _build_compile_plugin_prompt(selected_hyps: Sequence[Dict[str, Any]], episod
     )
 
 
-def _build_unguided_plugin_prompt(episode_tag: str, attempt_idx: int) -> str:
+def _build_unguided_plugin_prompt(opaque_tag: str, attempt_idx: int) -> str:
     return (
-        f"Design a standalone `OperatorPlugin` for F_2 bilinear tensor rank minimization (Unguided Control {episode_tag}, Attempt {attempt_idx}).\n"
+        f"Design a standalone `OperatorPlugin` for F_2 bilinear tensor rank minimization ({opaque_tag}, Attempt {attempt_idx}).\n"
         f"{NEUTRAL_PLUGIN_API_SPEC}\n"
         "Design your own operator from first principles (or abstain with `NO_VALID_MODIFICATION`).\n"
         "Return ONLY a single JSON object inside ```json ... ```:\n"
@@ -322,8 +327,12 @@ def run_blind_scientist_study(
     n_episodes: int = 6,
     max_budget_usd: float = 48.0,
     model: str = DEFAULT_MODEL,
+    workers: int = 1,
 ) -> Dict[str, Any]:
     """Execute complete Sprint 14 Blind Scientist study across all 3 arms + frozen positive control."""
+    import concurrent.futures
+    import threading
+
     suites, manifests = build_s14_benchmarks()
     dev_tasks = suites["S14_DEV"]
     val_tasks = suites["S14_VAL"]
@@ -353,6 +362,8 @@ def run_blind_scientist_study(
             "summary": {},
         }
 
+    lock = threading.Lock()
+
     def _save() -> None:
         out_path.parent.mkdir(parents=True, exist_ok=True)
         out_path.write_text(json.dumps(state, indent=2), encoding="utf-8")
@@ -363,148 +374,177 @@ def run_blind_scientist_study(
 
     # --- STAGE 1: Unassisted Episodes (Conjecture -> Falsify -> Select -> Compile Plugin) ---
     if stage in ("propose", "all"):
-        with EnforcedPluginRunner(hard_kill_grace_sec=0.25) as smoke_runner:
-            for ep_idx in range(1, n_episodes + 1):
-                for arm in S14_ARMS:
-                    epid = f"{arm}_EP{ep_idx:02d}"
-                    if epid in state["episodes"]:
-                        continue
-                    if state["total_cost_usd"] >= max_budget_usd:
-                        print(f"[S14 BUDGET CAP: ${state['total_cost_usd']:.2f} >= ${max_budget_usd:.2f}] Stopping.", flush=True)
-                        _save()
-                        return state
+        todo = [
+            (ep_idx, arm, f"{arm}_EP{ep_idx:02d}")
+            for ep_idx in range(1, n_episodes + 1)
+            for arm in S14_ARMS
+            if f"{arm}_EP{ep_idx:02d}" not in state["episodes"]
+        ]
 
-                    ep_cost = 0.0
-                    ep_rec: Dict[str, Any] = {
-                        "episode_id": epid,
-                        "arm": arm,
-                        "episode_idx": ep_idx,
-                        "hypotheses_tested": [],
-                        "selected_hypotheses": [],
-                        "plugin_attempts": [],
-                        "promoted_plugin_idx": None,
-                        "status": "STARTED",
-                    }
+        def _budget_ok() -> bool:
+            with lock:
+                return state["total_cost_usd"] < max_budget_usd
 
-                    if arm in ("BLIND_SCIENTIST", "SHUFFLED_TRACE_CTRL"):
-                        t_blob = real_blob if arm == "BLIND_SCIENTIST" else shuf_blob
-                        all_tested: List[Dict[str, Any]] = []
-                        feedback: List[Dict[str, Any]] = []
+        def _add_cost(delta: float) -> float:
+            with lock:
+                state["total_cost_usd"] = round(state["total_cost_usd"] + delta, 6)
+                return state["total_cost_usd"]
 
-                        # Up to 2 conjecture rounds (Round 2 receives Round 1 counterexamples/rejections!)
-                        for rnd in (1, 2):
-                            if rnd == 2 and not feedback:
-                                break
-                            if state["total_cost_usd"] >= max_budget_usd:
-                                break
-                            cp = _build_conjecture_prompt(t_blob, f"{epid}_R{rnd}", feedback if rnd == 2 else None)
-                            try:
-                                raw_c, c_usd = _call_claude_isolated(cp, model=model)
-                                state["total_cost_usd"] = round(state["total_cost_usd"] + c_usd, 6)
-                                ep_cost += c_usd
-                                c_obj = _extract_json_object(raw_c)
-                                raw_hyps = c_obj.get("hypotheses") or []
-                            except Exception as exc:
-                                state["negative_result_ledger"].append({"episode": epid, "stage": f"conjecture_r{rnd}", "reason": str(exc)})
-                                break
+        def _run_episode(item: Tuple[int, str, str]) -> None:
+            ep_idx, arm, epid = item
+            if not _budget_ok():
+                return
+            opaque_tag = _opaque_episode_tag(arm, ep_idx)
 
-                            feedback = []
-                            for h_i, rh in enumerate(raw_hyps[:4]):
-                                cid = f"{epid}_r{rnd}_h{h_i + 1}"
-                                cl = GenericClaimAST(
-                                    claim_id=cid,
-                                    statement=str(rh.get("statement", ""))[:400],
-                                    quantifier=str(rh.get("quantifier", "")),
-                                    precondition=str(rh.get("precondition", "True")),
-                                    assertion=str(rh.get("assertion", "")),
-                                    domain_spec={"num_trials": 220, "na": 4, "nb": 4, "nc": 4, "min_rank": 3, "max_rank": 14},
-                                )
-                                rec_v = verify_generic_claim(cl, min_witnesses=15, seed=20261130 + ep_idx * 100 + rnd * 10 + h_i)
-                                entry = {
-                                    "round": rnd,
-                                    "claim": {
-                                        "claim_id": cl.claim_id,
-                                        "statement": cl.statement,
-                                        "quantifier": cl.quantifier,
-                                        "precondition": cl.precondition,
-                                        "assertion": cl.assertion,
-                                    },
-                                    "verifier_receipt": rec_v,
-                                }
-                                all_tested.append(entry)
-                                if rec_v["status"] in ("FALSIFIED", "TAUTOLOGY_REJECTED", "VACUOUS_UNRESOLVED", "UNRESOLVED"):
-                                    state["negative_result_ledger"].append({"episode": epid, "claim_id": cid, "status": rec_v["status"], "reason": rec_v["reason"]})
-                                    feedback.append({"claim_id": cid, "status": rec_v["status"], "reason": rec_v["reason"], "counterexample_env": (rec_v.get("counterexample") or {}).get("env")})
+            ep_cost = 0.0
+            local_neg: List[Dict[str, Any]] = []
+            ep_rec: Dict[str, Any] = {
+                "episode_id": epid,
+                "opaque_tag": opaque_tag,
+                "arm": arm,
+                "episode_idx": ep_idx,
+                "hypotheses_tested": [],
+                "selected_hypotheses": [],
+                "plugin_attempts": [],
+                "promoted_plugin_idx": None,
+                "status": "STARTED",
+            }
 
-                        ep_rec["hypotheses_tested"] = all_tested
-                        selected = select_verified_hypotheses_frozen_policy(all_tested, max_select=2)
-                        ep_rec["selected_hypotheses"] = [s["claim"]["claim_id"] for s in selected]
+            with EnforcedPluginRunner(hard_kill_grace_sec=0.25) as smoke_runner:
+                if arm in ("BLIND_SCIENTIST", "SHUFFLED_TRACE_CTRL"):
+                    # Also blind `trace_id` inside shuffled traces so `"tr_shuf_"` NEVER leaks into prompt!
+                    raw_traces = state["dev_real_traces"] if arm == "BLIND_SCIENTIST" else state["dev_shuf_traces"]
+                    blinded_traces = []
+                    for ti, tr in enumerate(raw_traces):
+                        tc = json.loads(json.dumps(tr))
+                        tc["trace_id"] = "tr_" + hashlib.sha256(f"{opaque_tag}:{ti}".encode("ascii")).hexdigest()[:16]
+                        blinded_traces.append(tc)
+                    t_blob = json.dumps(blinded_traces, separators=(",", ":"))
+                    all_tested: List[Dict[str, Any]] = []
+                    feedback: List[Dict[str, Any]] = []
 
-                        if not selected:
-                            ep_rec["status"] = "ABSTAINED_NO_VERIFIED_HYPOTHESIS"
-                        elif state["total_cost_usd"] < max_budget_usd:
-                            # Autonomous operator compilation from selected verified hypotheses (with 1-retry syntax repair)
-                            pp = _build_compile_plugin_prompt(selected, epid)
-                            try:
-                                raw_p, p_usd = _call_claude_isolated(pp, model=model)
-                                state["total_cost_usd"] = round(state["total_cost_usd"] + p_usd, 6)
-                                ep_cost += p_usd
-                                art, perr = _parse_and_smoke_plugin(raw_p, smoke_runner)
-                                rep = False
-                                if art is None and state["total_cost_usd"] < max_budget_usd:
-                                    rp = f"Fix ONLY the JSON/AST/runtime error ({perr}) without changing your algorithm.\nPrevious:\n{raw_p[:7000]}"
-                                    raw_p2, r_usd = _call_claude_isolated(rp, model=model)
-                                    state["total_cost_usd"] = round(state["total_cost_usd"] + r_usd, 6)
-                                    ep_cost += r_usd
-                                    art, perr = _parse_and_smoke_plugin(raw_p2, smoke_runner)
-                                    rep = art is not None
-                                ep_rec["plugin_attempts"].append({"valid": art is not None, "repaired": rep, "error": perr, "artifact": art})
-                                if art and art["decision"] == "NO_VALID_MODIFICATION":
-                                    ep_rec["status"] = "ABSTAINED_NO_VALID_MODIFICATION"
-                                    state["negative_result_ledger"].append({"episode": epid, "stage": "compile", "status": "ABSTAINED", "reason": art.get("causal_rationale", "")})
-                                elif art is not None:
-                                    ep_rec["status"] = "PLUGIN_COMPILED_READY_FOR_VAL"
-                                else:
-                                    ep_rec["status"] = "PLUGIN_COMPILE_FAILED"
-                                    state["negative_result_ledger"].append({"episode": epid, "stage": "compile", "status": "FAILED", "reason": perr})
-                            except Exception as exc:
-                                ep_rec["status"] = "PLUGIN_CLI_ERROR"
-                                state["negative_result_ledger"].append({"episode": epid, "stage": "compile", "status": "CLI_ERROR", "reason": str(exc)})
-                    else:
-                        # UNGUIDED_PLUGIN_CTRL: 2 independent direct plugin attempts per episode (budget-matched)
-                        for att in (1, 2):
-                            if state["total_cost_usd"] >= max_budget_usd:
-                                break
-                            up = _build_unguided_plugin_prompt(epid, att)
-                            try:
-                                raw_p, p_usd = _call_claude_isolated(up, model=model)
-                                state["total_cost_usd"] = round(state["total_cost_usd"] + p_usd, 6)
-                                ep_cost += p_usd
-                                art, perr = _parse_and_smoke_plugin(raw_p, smoke_runner)
-                                rep = False
-                                if art is None and state["total_cost_usd"] < max_budget_usd:
-                                    rp = f"Fix ONLY the JSON/AST/runtime error ({perr}) without changing your algorithm.\nPrevious:\n{raw_p[:7000]}"
-                                    raw_p2, r_usd = _call_claude_isolated(rp, model=model)
-                                    state["total_cost_usd"] = round(state["total_cost_usd"] + r_usd, 6)
-                                    ep_cost += r_usd
-                                    art, perr = _parse_and_smoke_plugin(raw_p2, smoke_runner)
-                                    rep = art is not None
-                                ep_rec["plugin_attempts"].append({"valid": art is not None, "repaired": rep, "error": perr, "artifact": art})
-                            except Exception as exc:
-                                ep_rec["plugin_attempts"].append({"valid": False, "repaired": False, "error": str(exc), "artifact": None})
-                        has_prop = any(a.get("valid") and a["artifact"]["decision"] == "PROPOSE_PLUGIN" for a in ep_rec["plugin_attempts"])
-                        ep_rec["status"] = "PLUGIN_COMPILED_READY_FOR_VAL" if has_prop else "ABSTAINED_OR_FAILED"
+                    # Up to 2 conjecture rounds (Round 2 receives Round 1 counterexamples/rejections!)
+                    for rnd in (1, 2):
+                        if rnd == 2 and not feedback:
+                            break
+                        if not _budget_ok():
+                            break
+                        cp = _build_conjecture_prompt(t_blob, f"{opaque_tag}_R{rnd}", feedback if rnd == 2 else None)
+                        try:
+                            raw_c, c_usd = _call_claude_isolated(cp, model=model)
+                            _add_cost(c_usd)
+                            ep_cost += c_usd
+                            c_obj = _extract_json_object(raw_c)
+                            raw_hyps = c_obj.get("hypotheses") or []
+                        except Exception as exc:
+                            local_neg.append({"episode": epid, "stage": f"conjecture_r{rnd}", "reason": str(exc)})
+                            break
 
-                    ep_rec["cost_usd"] = round(ep_cost, 6)
-                    state["episodes"][epid] = ep_rec
-                    _save()
-                    n_sup = sum(1 for h in ep_rec["hypotheses_tested"] if h["verifier_receipt"]["status"] == "EMPIRICALLY_SUPPORTED")
-                    n_fal = sum(1 for h in ep_rec["hypotheses_tested"] if h["verifier_receipt"]["status"] == "FALSIFIED")
-                    print(
-                        f"  [{epid:24s}] {ep_rec['status']:30s} | hyps={len(ep_rec['hypotheses_tested'])} (sup={n_sup}, fal={n_fal}) "
-                        f"| ${ep_cost:.3f} (cum=${state['total_cost_usd']:.2f})",
-                        flush=True,
-                    )
+                        feedback = []
+                        for h_i, rh in enumerate(raw_hyps[:4]):
+                            cid = f"{epid}_r{rnd}_h{h_i + 1}"
+                            cl = GenericClaimAST(
+                                claim_id=cid,
+                                statement=str(rh.get("statement", ""))[:400],
+                                quantifier=str(rh.get("quantifier", "")),
+                                precondition=str(rh.get("precondition", "True")),
+                                assertion=str(rh.get("assertion", "")),
+                                domain_spec={"num_trials": 220, "na": 4, "nb": 4, "nc": 4, "min_rank": 3, "max_rank": 14},
+                            )
+                            rec_v = verify_generic_claim(cl, min_witnesses=15, seed=20261130 + ep_idx * 100 + rnd * 10 + h_i)
+                            entry = {
+                                "round": rnd,
+                                "claim": {
+                                    "claim_id": cl.claim_id,
+                                    "statement": cl.statement,
+                                    "quantifier": cl.quantifier,
+                                    "precondition": cl.precondition,
+                                    "assertion": cl.assertion,
+                                },
+                                "verifier_receipt": rec_v,
+                            }
+                            all_tested.append(entry)
+                            if rec_v["status"] in ("FALSIFIED", "TAUTOLOGY_REJECTED", "VACUOUS_UNRESOLVED", "UNRESOLVED"):
+                                local_neg.append({"episode": epid, "claim_id": cid, "status": rec_v["status"], "reason": rec_v["reason"]})
+                                feedback.append({"claim_id": f"r{rnd}_h{h_i + 1}", "status": rec_v["status"], "reason": rec_v["reason"], "counterexample_env": (rec_v.get("counterexample") or {}).get("env")})
+
+                    ep_rec["hypotheses_tested"] = all_tested
+                    selected = select_verified_hypotheses_frozen_policy(all_tested, max_select=2)
+                    ep_rec["selected_hypotheses"] = [s["claim"]["claim_id"] for s in selected]
+
+                    if not selected:
+                        ep_rec["status"] = "ABSTAINED_NO_VERIFIED_HYPOTHESIS"
+                    elif _budget_ok():
+                        pp = _build_compile_plugin_prompt(selected, opaque_tag)
+                        try:
+                            raw_p, p_usd = _call_claude_isolated(pp, model=model)
+                            _add_cost(p_usd)
+                            ep_cost += p_usd
+                            art, perr = _parse_and_smoke_plugin(raw_p, smoke_runner)
+                            rep = False
+                            if art is None and _budget_ok():
+                                rp = f"Fix ONLY the JSON/AST/runtime error ({perr}) without changing your algorithm.\nPrevious:\n{raw_p[:7000]}"
+                                raw_p2, r_usd = _call_claude_isolated(rp, model=model)
+                                _add_cost(r_usd)
+                                ep_cost += r_usd
+                                art, perr = _parse_and_smoke_plugin(raw_p2, smoke_runner)
+                                rep = art is not None
+                            ep_rec["plugin_attempts"].append({"valid": art is not None, "repaired": rep, "error": perr, "artifact": art})
+                            if art and art["decision"] == "NO_VALID_MODIFICATION":
+                                ep_rec["status"] = "ABSTAINED_NO_VALID_MODIFICATION"
+                                local_neg.append({"episode": epid, "stage": "compile", "status": "ABSTAINED", "reason": art.get("causal_rationale", "")})
+                            elif art is not None:
+                                ep_rec["status"] = "PLUGIN_COMPILED_READY_FOR_VAL"
+                            else:
+                                ep_rec["status"] = "PLUGIN_COMPILE_FAILED"
+                                local_neg.append({"episode": epid, "stage": "compile", "status": "FAILED", "reason": perr})
+                        except Exception as exc:
+                            ep_rec["status"] = "PLUGIN_CLI_ERROR"
+                            local_neg.append({"episode": epid, "stage": "compile", "status": "CLI_ERROR", "reason": str(exc)})
+                else:
+                    # UNGUIDED_PLUGIN_CTRL: 2 independent direct plugin attempts per episode (budget-matched)
+                    for att in (1, 2):
+                        if not _budget_ok():
+                            break
+                        up = _build_unguided_plugin_prompt(opaque_tag, att)
+                        try:
+                            raw_p, p_usd = _call_claude_isolated(up, model=model)
+                            _add_cost(p_usd)
+                            ep_cost += p_usd
+                            art, perr = _parse_and_smoke_plugin(raw_p, smoke_runner)
+                            rep = False
+                            if art is None and _budget_ok():
+                                rp = f"Fix ONLY the JSON/AST/runtime error ({perr}) without changing your algorithm.\nPrevious:\n{raw_p[:7000]}"
+                                raw_p2, r_usd = _call_claude_isolated(rp, model=model)
+                                _add_cost(r_usd)
+                                ep_cost += r_usd
+                                art, perr = _parse_and_smoke_plugin(raw_p2, smoke_runner)
+                                rep = art is not None
+                            ep_rec["plugin_attempts"].append({"valid": art is not None, "repaired": rep, "error": perr, "artifact": art})
+                        except Exception as exc:
+                            ep_rec["plugin_attempts"].append({"valid": False, "repaired": False, "error": str(exc), "artifact": None})
+                    has_prop = any(a.get("valid") and a["artifact"]["decision"] == "PROPOSE_PLUGIN" for a in ep_rec["plugin_attempts"])
+                    ep_rec["status"] = "PLUGIN_COMPILED_READY_FOR_VAL" if has_prop else "ABSTAINED_OR_FAILED"
+
+            ep_rec["cost_usd"] = round(ep_cost, 6)
+            with lock:
+                state["episodes"][epid] = ep_rec
+                state["negative_result_ledger"].extend(local_neg)
+                _save()
+                n_sup = sum(1 for h in ep_rec["hypotheses_tested"] if h["verifier_receipt"]["status"] == "EMPIRICALLY_SUPPORTED")
+                n_fal = sum(1 for h in ep_rec["hypotheses_tested"] if h["verifier_receipt"]["status"] == "FALSIFIED")
+                print(
+                    f"  [{epid:24s}] {ep_rec['status']:30s} | hyps={len(ep_rec['hypotheses_tested'])} (sup={n_sup}, fal={n_fal}) "
+                    f"| ${ep_cost:.3f} (cum=${state['total_cost_usd']:.2f})",
+                    flush=True,
+                )
+
+        if workers <= 1:
+            for item in todo:
+                _run_episode(item)
+        else:
+            with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as ex:
+                list(ex.map(_run_episode, todo))
 
     # --- STAGE 2: Offline VAL ON vs OFF Screening (Automated Promotion Gate) ---
     if stage in ("val", "all"):
@@ -614,16 +654,22 @@ def run_blind_scientist_study(
                 passing_by_arm[res_ep["arm"]].append(epid)
 
         n_bs = len(passing_by_arm["BLIND_SCIENTIST"])
+        n_shuf = len(passing_by_arm["SHUFFLED_TRACE_CTRL"])
+        n_ung = len(passing_by_arm["UNGUIDED_PLUGIN_CTRL"])
+        # Pre-registered Level 4 requires >= 2/6 independent episodes AND outperforming BOTH controls!
+        beats_controls = (n_bs > n_shuf) and (n_bs > n_ung)
         state["summary"] = {
             "passing_substantive_by_arm": passing_by_arm,
             "promoted_to_sealed_by_arm": {
                 a: [k for k, v in state["episodes"].items() if v["arm"] == a and v.get("promoted_plugin_idx") is not None]
                 for a in S14_ARMS
             },
+            "beats_shuffled_ctrl": n_bs > n_shuf,
+            "beats_unguided_ctrl": n_bs > n_ung,
             "promotion_level": (
                 "REPLICATED_RESEARCH_AUTONOMY"
-                if n_bs >= 2
-                else ("AUTONOMOUS_CAUSAL_SPEEDUP" if n_bs == 1 else "AUTONOMOUS_LOOP_COMPLETED")
+                if (n_bs >= 2 and beats_controls)
+                else ("AUTONOMOUS_CAUSAL_SPEEDUP" if n_bs >= 1 else "AUTONOMOUS_LOOP_COMPLETED")
             ),
         }
         _save()
@@ -638,5 +684,6 @@ if __name__ == "__main__":
     ap.add_argument("--stage", choices=["propose", "val", "sealed", "all"], default="all")
     ap.add_argument("--episodes", type=int, default=6)
     ap.add_argument("--max-budget-usd", type=float, default=48.0)
+    ap.add_argument("--workers", type=int, default=3)
     args = ap.parse_args()
-    run_blind_scientist_study(args.out, stage=args.stage, n_episodes=args.episodes, max_budget_usd=args.max_budget_usd)
+    run_blind_scientist_study(args.out, stage=args.stage, n_episodes=args.episodes, max_budget_usd=args.max_budget_usd, workers=args.workers)
