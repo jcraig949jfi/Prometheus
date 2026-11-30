@@ -344,20 +344,40 @@ def run_p4_hidden_world_study(
     val_tasks = suites["S15_HW_VAL"]
     test_tasks = suites["S15_HW_TEST"]
 
+    dev_real_all, dev_shuf_all, hold_real_all = collect_hw_step_datasets(dev_tasks[:10], val_tasks[:10], regime_id=regime_id, seeds=(0, 1))
+    # Matched shuffled validation split so HW_SHUFFLED receives ZERO oracle feedback from the true world!
+    import random as _rnd
+    _rng_hs = _rnd.Random(20261130 ^ 0xCAFE)
+    _h_out = [(r["bounced"], r["op_cost"]) for r in hold_real_all]
+    _rng_hs.shuffle(_h_out)
+    hold_shuf_all = [
+        {"task_id": r["task_id"], "seed": r["seed"], "features": dict(r["features"]), "bounced": b, "op_cost": c}
+        for r, (b, c) in zip(hold_real_all, _h_out)
+    ]
+
+    def _balanced_hw_sample(rows: Sequence[Dict[str, Any]], n_each: int = 45, s_seed: int = 17) -> List[Dict[str, Any]]:
+        rr = _rnd.Random(s_seed)
+        pos = [r for r in rows if int(r["bounced"]) == 1]
+        neg = [r for r in rows if int(r["bounced"]) == 0]
+        rr.shuffle(pos)
+        rr.shuffle(neg)
+        picked = pos[:n_each] + neg[:n_each]
+        rr.shuffle(picked)
+        return picked
+
     if out_path.exists():
         state = json.loads(out_path.read_text(encoding="utf-8"))
     else:
-        dev_real, dev_shuf, hold_real = collect_hw_step_datasets(dev_tasks[:6], val_tasks[:8], regime_id=regime_id, seeds=(0, 1))
         state = {
             "track": "P4_HIDDEN_WORLD",
             "regime_id": regime_id,
             "model": model,
             "hw_solver_sha256": HIDDEN_WORLD_SOLVER_SHA256,
             "manifests": {k: manifests[k] for k in ("S15_HW_DEV", "S15_HW_VAL", "S15_HW_TEST")},
-            "dev_real_n": len(dev_real),
-            "hold_real_n": len(hold_real),
-            "dev_real_sample": dev_real[:90],
-            "dev_shuf_sample": dev_shuf[:90],
+            "dev_real_n": len(dev_real_all),
+            "hold_real_n": len(hold_real_all),
+            "dev_real_sample": _balanced_hw_sample(dev_real_all, n_each=45, s_seed=101),
+            "dev_shuf_sample": _balanced_hw_sample(dev_shuf_all, n_each=45, s_seed=202),
             "total_cost_usd": 0.0,
             "episodes": {},
             "test_off_baseline": None,
@@ -366,8 +386,6 @@ def run_p4_hidden_world_study(
             "negative_result_ledger": [],
             "summary": {},
         }
-        # Keep full dev/hold arrays in memory for verification
-    dev_real_all, dev_shuf_all, hold_real_all = collect_hw_step_datasets(dev_tasks[:6], val_tasks[:8], regime_id=regime_id, seeds=(0, 1))
 
     lock = threading.Lock()
 
@@ -416,8 +434,7 @@ def run_p4_hidden_world_study(
             if arm in ("HW_REAL", "HW_SHUFFLED"):
                 sample_rows = state["dev_real_sample"] if arm == "HW_REAL" else state["dev_shuf_sample"]
                 dev_for_verif = dev_real_all if arm == "HW_REAL" else dev_shuf_all
-                # Shuffled arm's held-out check ALSO sees shuffled outcomes? NO! Real world adjudication ALWAYS tests
-                # predictive validity on the TRUE held-out environment `hold_real_all`!
+                hold_for_verif = hold_real_all if arm == "HW_REAL" else hold_shuf_all
                 all_tested: List[Dict[str, Any]] = []
                 feedback: List[Dict[str, Any]] = []
                 for rnd in (1, 2):
@@ -450,15 +467,31 @@ def run_p4_hidden_world_study(
                         vr = verify_empirical_prediction_claim(
                             cl,
                             dev_for_verif,
-                            hold_real_all,
+                            hold_for_verif,
                             allowed_vars=HW_STEP_VARS,
                             label_key="bounced",
-                            min_bacc=0.60,
-                            min_lift=0.05,
+                            min_bacc=0.70,
+                            min_lift=0.15,
                             use_stratum_control=False,
                             seed=20261130 + ep_idx * 100 + rnd * 10 + hi,
                         )
-                        entry = {"round": rnd, "claim": {"claim_id": cid, "statement": cl.statement, "precondition": cl.precondition, "assertion": cl.assertion}, "verifier_receipt": vr}
+                        true_eval = vr if arm == "HW_REAL" else verify_empirical_prediction_claim(
+                            cl,
+                            dev_real_all,
+                            hold_real_all,
+                            allowed_vars=HW_STEP_VARS,
+                            label_key="bounced",
+                            min_bacc=0.70,
+                            min_lift=0.15,
+                            use_stratum_control=False,
+                            seed=20261130 + ep_idx * 100 + rnd * 10 + hi,
+                        )
+                        entry = {
+                            "round": rnd,
+                            "claim": {"claim_id": cid, "statement": cl.statement, "precondition": cl.precondition, "assertion": cl.assertion},
+                            "verifier_receipt": vr,
+                            "true_world_eval": true_eval,
+                        }
                         all_tested.append(entry)
                         if not vr["passes_trace_discovery_gate"]:
                             local_neg.append({"episode": epid, "claim_id": cid, "classification": vr["classification"], "reason": vr["reason"]})
@@ -671,13 +704,20 @@ def run_p3_factorial_study(
 
     dev_real = collect_saturated_trajectories(dev_tasks[:10], time_limit_sec=0.25, seeds=(0, 1))
     hold_real = collect_saturated_trajectories(val_tasks[:10], time_limit_sec=0.25, seeds=(0, 1))
-    dev_shuf = make_stratified_shuffled_trajectories(dev_real)
+    dev_shuf = make_stratified_shuffled_trajectories(dev_real, seed=20261130)
+    hold_shuf = make_stratified_shuffled_trajectories(hold_real, seed=20261131)
 
-    # Balanced 80-row sample (40 stalled, 40 productive) for model inspection
-    def _balanced_sample(recs: Sequence[Dict[str, Any]]) -> List[Dict[str, Any]]:
-        s1 = [r for r in recs if r["stalled_next_100"] == 1][:40]
-        s0 = [r for r in recs if r["stalled_next_100"] == 0][:40]
-        return s1 + s0
+    # Balanced 80-row sample (40 stalled, 40 productive) uniformly sampled across all DEV tasks
+    import random as _rnd_p3
+    def _balanced_sample(recs: Sequence[Dict[str, Any]], s_seed: int) -> List[Dict[str, Any]]:
+        rr = _rnd_p3.Random(s_seed)
+        s1 = [r for r in recs if r["stalled_next_100"] == 1]
+        s0 = [r for r in recs if r["stalled_next_100"] == 0]
+        rr.shuffle(s1)
+        rr.shuffle(s0)
+        out = s1[:40] + s0[:40]
+        rr.shuffle(out)
+        return out
 
     if out_path.exists():
         state = json.loads(out_path.read_text(encoding="utf-8"))
@@ -703,8 +743,8 @@ def run_p3_factorial_study(
         out_path.write_text(json.dumps(state, indent=2), encoding="utf-8")
 
     _save()
-    real_sample = _balanced_sample(dev_real)
-    shuf_sample = _balanced_sample(dev_shuf)
+    real_sample = _balanced_sample(dev_real, 303)
+    shuf_sample = _balanced_sample(dev_shuf, 404)
 
     if stage in ("propose", "all"):
         todo = [
@@ -780,10 +820,22 @@ def run_p3_factorial_study(
                     )
                     if ckind == "structural" and dsl_mode == "LEGACY":
                         vr = verify_structural_epistemic_claim(cl, n_admissible=120, seed=20261130 + ep_idx * 50 + hi)
+                        true_eval = vr
                     else:
                         vr = verify_empirical_prediction_claim(
                             cl,
                             dev_real if ev_mode != "SHUF" else dev_shuf,
+                            hold_real if ev_mode != "SHUF" else hold_shuf,
+                            allowed_vars=RAW_TRAJ_VARS,
+                            label_key="stalled_next_100",
+                            min_bacc=0.55,
+                            min_lift=0.02,
+                            use_stratum_control=True,
+                            seed=20261130 + ep_idx * 50 + hi,
+                        )
+                        true_eval = vr if ev_mode != "SHUF" else verify_empirical_prediction_claim(
+                            cl,
+                            dev_real,
                             hold_real,
                             allowed_vars=RAW_TRAJ_VARS,
                             label_key="stalled_next_100",
@@ -792,7 +844,12 @@ def run_p3_factorial_study(
                             use_stratum_control=True,
                             seed=20261130 + ep_idx * 50 + hi,
                         )
-                    entry = {"round": rnd, "claim": {"claim_id": cid, "claim_kind": ckind, "statement": cl.statement, "precondition": cl.precondition, "assertion": cl.assertion}, "verifier_receipt": vr}
+                    entry = {
+                        "round": rnd,
+                        "claim": {"claim_id": cid, "claim_kind": ckind, "statement": cl.statement, "precondition": cl.precondition, "assertion": cl.assertion},
+                        "verifier_receipt": vr,
+                        "true_world_eval": true_eval,
+                    }
                     all_tested.append(entry)
                     if not vr["passes_trace_discovery_gate"]:
                         local_neg.append({"episode": epid, "claim_id": cid, "classification": vr["classification"], "reason": vr["reason"]})
@@ -841,6 +898,83 @@ def run_p3_factorial_study(
         else:
             with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as ex:
                 list(ex.map(_run_ep, todo))
+
+    def _eval_sat_split(
+        runner: EnforcedSaturatedRunner,
+        tasks: Sequence[S12BenchmarkTask],
+        *,
+        inject: bool,
+        src: Optional[str],
+        tlim: float,
+    ) -> Dict[str, Any]:
+        per_task: Dict[str, int] = {}
+        hk = errs = rej = red = esc = 0
+        for t in tasks:
+            rs = []
+            for sd in (0, 1, 2):
+                r = runner.run_task(t.tensor, inject_operator=inject, plugin_source=src, time_limit_sec=tlim, seed=sd)
+                rs.append(int(r["rank"]))
+                hk += int(bool(r["hard_killed"]))
+                errs += int(bool(r["error"]))
+                pt = (r.get("meta") or {}).get("plugin_telemetry") or {}
+                rej += int(pt.get("hook_rejected_invalid", 0))
+                red += int(pt.get("hook_accepted_reductions", 0))
+                esc += int(pt.get("hook_accepted_escapes", 0))
+            per_task[t.task_id] = int(statistics.median(rs))
+        return {
+            "total_rank": sum(per_task.values()),
+            "per_task": per_task,
+            "hard_kills": hk,
+            "errors": errs,
+            "hook_rejected_invalid": rej,
+            "hook_accepted_reductions": red,
+            "hook_accepted_escapes": esc,
+        }
+
+    if stage in ("val", "all"):
+        compiled_eps = [k for k, v in sorted(state["episodes"].items()) if v.get("status") == "PLUGIN_COMPILED_READY_FOR_VAL"]
+        if compiled_eps or state["val_off_baseline"] is None:
+            with EnforcedSaturatedRunner(hard_kill_grace_sec=0.25) as runner:
+                if state["val_off_baseline"] is None:
+                    state["val_off_baseline"] = _eval_sat_split(runner, val_tasks, inject=False, src=None, tlim=0.25)
+                    _save()
+                off_v = state["val_off_baseline"]
+                tids_v = [t.task_id for t in val_tasks]
+                for epid in compiled_eps:
+                    ep = state["episodes"][epid]
+                    if "val_results" in ep:
+                        continue
+                    att = ep["plugin_attempts"][0]
+                    ev = _eval_sat_split(runner, val_tasks, inject=True, src=att["artifact"]["plugin_source"], tlim=0.25)
+                    w = paired_wilcoxon_stats([ev["per_task"][tid] - off_v["per_task"][tid] for tid in tids_v])
+                    ok = w["sum_delta"] < 0 and w["p_two"] < 0.05 and ev["hook_rejected_invalid"] == 0
+                    ep["val_results"] = {"eval": ev, "on_vs_off": w, "passes_val_gate": ok}
+                    ep["promoted_plugin_idx"] = 0 if ok else None
+                    ep["status"] = "PROMOTED_TO_SEALED" if ok else "REJECTED_AT_VAL_GATE"
+                    _save()
+
+    if stage in ("sealed", "all"):
+        prom_eps = [k for k, v in sorted(state["episodes"].items()) if v.get("promoted_plugin_idx") is not None]
+        if prom_eps:
+            with EnforcedSaturatedRunner(hard_kill_grace_sec=0.25) as runner:
+                for sp_name, ts in (("SEALED_ID", id_tasks), ("SEALED_OOD", ood_tasks)):
+                    if sp_name not in state["sealed_off_baselines"]:
+                        state["sealed_off_baselines"][sp_name] = _eval_sat_split(runner, ts, inject=False, src=None, tlim=0.50)
+                        _save()
+                for epid in prom_eps:
+                    if epid in state["sealed_episode_results"]:
+                        continue
+                    ep = state["episodes"][epid]
+                    src = ep["plugin_attempts"][ep["promoted_plugin_idx"]]["artifact"]["plugin_source"]
+                    res_ep: Dict[str, Any] = {"arm": ep["arm"], "operator_name": ep["plugin_attempts"][0]["artifact"].get("operator_name")}
+                    for sp_name, ts in (("SEALED_ID", id_tasks), ("SEALED_OOD", ood_tasks)):
+                        ev = _eval_sat_split(runner, ts, inject=True, src=src, tlim=0.50)
+                        off_b = state["sealed_off_baselines"][sp_name]
+                        w = paired_wilcoxon_stats([ev["per_task"][t.task_id] - off_b["per_task"][t.task_id] for t in ts])
+                        pct = round(-100.0 * w["sum_delta"] / max(1, off_b["total_rank"]), 2)
+                        res_ep[sp_name] = {"eval": ev, "on_vs_off": w, "pct_reduction": pct}
+                    state["sealed_episode_results"][epid] = res_ep
+                    _save()
 
     return state
 
