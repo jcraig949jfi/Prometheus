@@ -40,6 +40,7 @@ def check_manifests() -> None:
     from comp_sprint12_discovery.s12_benchmarks import build_s12_benchmarks
     from comp_sprint13_structure.s13_phase_poly_benchmarks import build_s13_phase_poly_suites
     from comp_sprint13_structure.s13_tensor_benchmarks import build_s13_tensor_suites
+    from comp_sprint14_blind_scientist.s14_benchmarks import build_s14_benchmarks
 
     def _s12_hash(suites_and_manifests):
         import hashlib, json
@@ -64,6 +65,7 @@ def check_manifests() -> None:
         ("S12 Discovery", lambda: build_s12_benchmarks()[0], lambda _: _s12_hash(build_s12_benchmarks())),
         ("S13 PhasePoly", lambda: build_s13_phase_poly_suites()[0], lambda _: _s12_hash(build_s13_phase_poly_suites())),
         ("S13 Tensor", lambda: build_s13_tensor_suites()[0], lambda _: _s12_hash(build_s13_tensor_suites())),
+        ("S14 BlindSci", lambda: build_s14_benchmarks()[0], lambda _: _s12_hash(build_s14_benchmarks())),
     ]
     for label, builder, hasher in checks:
         s1 = builder()
@@ -94,6 +96,7 @@ def check_pytest() -> None:
         "comp_sprint11_audit/tests",
         "comp_sprint12_discovery/tests",
         "comp_sprint13_structure/tests",
+        "comp_sprint14_blind_scientist/tests",
     ):
         if (ROOT / opt).exists():
             test_dirs.append(opt)
