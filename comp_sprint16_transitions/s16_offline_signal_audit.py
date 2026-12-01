@@ -364,75 +364,93 @@ def compute_bounded_escape_distance(
     terms: Sequence[Tuple[int, int, int]],
     *,
     max_depth: int = 2,
-    max_nodes_depth2: int = 120,
-) -> int:
-    """Exact bounded BFS escape distance `d_escape(s) = min{|pi| : R(pi(s)) < R(s)}` over legal flips.
+    max_nodes_depth2: int = 250,
+) -> Dict[str, Any]:
+    """P0A Fix D: Exact three-way bounded BFS escape distance `d_escape(s) = min{|pi| : R(pi(s)) < R(s)}`.
 
-    Returns `1`, `2`, or `max_depth + 1` (meaning no exact flip escape within `max_depth` steps).
+    Strictly distinguishes:
+      - `ESCAPE_WITNESSED`: valid rank-reducing escape path found at `distance in {1, 2}`.
+      - `NO_ESCAPE_WITHIN_DEPTH`: entire bounded depth-`max_depth` neighborhood exhaustively searched.
+      - `SEARCH_CENSORED`: depth-1 expansion hit `max_nodes_depth2` cap before exhaustive completion.
     """
     st0 = IncrementalFlipState(terms)
     r0 = len(st0.terms)
     flips1 = _all_legal_flips(st0)
     if not flips1:
-        return max_depth + 1
+        return {"status": "NO_ESCAPE_WITHIN_DEPTH", "distance": None, "nodes_expanded": 0, "capped": False}
 
     depth1_states: List[IncrementalFlipState] = []
     seen = {canonical_state_hash(st0.terms)}
+    capped = False
 
     for cand in flips1:
         c1 = st0.clone()
         apply_flip_candidate(c1, cand)
         if len(c1.terms) < r0:
-            return 1
-        if max_depth >= 2 and len(depth1_states) < max_nodes_depth2:
+            return {"status": "ESCAPE_WITNESSED", "distance": 1, "nodes_expanded": len(depth1_states), "capped": False}
+        if max_depth >= 2:
             h = canonical_state_hash(c1.terms)
             if h not in seen:
                 seen.add(h)
-                depth1_states.append(c1)
+                if len(depth1_states) < max_nodes_depth2:
+                    depth1_states.append(c1)
+                else:
+                    capped = True
 
     if max_depth < 2:
-        return max_depth + 1
+        return {"status": "NO_ESCAPE_WITHIN_DEPTH", "distance": None, "nodes_expanded": 0, "capped": False}
 
-    for c1 in depth1_states:
+    for idx_n, c1 in enumerate(depth1_states):
         for cand2 in _all_legal_flips(c1):
             c2 = c1.clone()
             apply_flip_candidate(c2, cand2)
             if len(c2.terms) < r0:
-                return 2
+                return {"status": "ESCAPE_WITNESSED", "distance": 2, "nodes_expanded": idx_n + 1, "capped": capped}
 
-    return max_depth + 1
+    return {
+        "status": "SEARCH_CENSORED" if capped else "NO_ESCAPE_WITHIN_DEPTH",
+        "distance": None,
+        "nodes_expanded": len(depth1_states),
+        "capped": capped,
+    }
 
 
 def audit_small_domain_escape_distance(
     small_tasks: Sequence[S12BenchmarkTask],
     *,
     states_per_task: int = 6,
+    max_nodes_depth2: int = 250,
     seed: int = 20261130,
 ) -> Dict[str, Any]:
-    """Sample RREF-compressed states on `S16_SMALL_EXACT` and measure exact bounded `d_escape(s)` (`<= 2` vs `> 2`)."""
+    """Sample RREF-compressed states on `S16_SMALL_EXACT` with exact three-way reachability reporting."""
     rng = random.Random(seed)
-    counts = {1: 0, 2: 0, 3: 0}
+    status_counts = {"ESCAPE_WITNESSED_D1": 0, "ESCAPE_WITNESSED_D2": 0, "NO_ESCAPE_WITHIN_DEPTH": 0, "SEARCH_CENSORED": 0}
     records: List[Dict[str, Any]] = []
 
     for t in small_tasks:
         ten = t.tensor
         st = IncrementalFlipState(rref_fixpoint_compress(ten.init_terms, rng))
         for k in range(states_per_task):
-            # Walk a few random flips to collect diverse RREF-compressed states above witness UB
             for _ in range(15 if k > 0 else 0):
                 st.sample_and_flip(rng)
             comp = rref_fixpoint_compress(st.terms, rng)
             if not verify_bilinear_decomp(ten, comp) or len(comp) < 3:
                 continue
-            d_esc = compute_bounded_escape_distance(comp, max_depth=2, max_nodes_depth2=100)
-            counts[d_esc] += 1
+            res = compute_bounded_escape_distance(comp, max_depth=2, max_nodes_depth2=max_nodes_depth2)
+            if res["status"] == "ESCAPE_WITNESSED":
+                status_counts[f"ESCAPE_WITNESSED_D{res['distance']}"] += 1
+            else:
+                status_counts[res["status"]] += 1
+            # Exclude SEARCH_CENSORED from exact binary reachability audit!
+            if res["status"] == "SEARCH_CENSORED":
+                continue
             st_c = IncrementalFlipState(comp)
             flips = _all_legal_flips(st_c)
             records.append({
                 "task_id": t.task_id,
                 "branch_group_id": t.task_id,
-                "d_escape_le2": 1 if d_esc <= 2 else 0,
-                "d_escape": d_esc,
+                "d_escape_le2": 1 if res["status"] == "ESCAPE_WITNESSED" else 0,
+                "d_escape_status": res["status"],
                 "features": {
                     "na": ten.na,
                     "nb": ten.nb,
@@ -447,7 +465,6 @@ def audit_small_domain_escape_distance(
                 },
             })
 
-    # Split by task_id (first half train, second half hold) and check predictiveness of intrinsic reachability `d_escape <= 2`!
     tids = sorted({r["task_id"] for r in records})
     mid = len(tids) // 2
     dev_tids = set(tids[:mid])
@@ -457,9 +474,12 @@ def audit_small_domain_escape_distance(
     cvars = frozenset({"na", "nb", "nc", "rank"})
     audit = run_offline_discoverability_audit(dev_r, hold_r, move_vars=mvars, control_vars=cvars, label_key="d_escape_le2") if (dev_r and hold_r) else {}
 
+    tot_checked = sum(status_counts.values())
     return {
-        "n_states_checked": len(records),
-        "d_escape_counts": {"d_eq_1": counts[1], "d_eq_2": counts[2], "d_gt_2_desert": counts[3]},
-        "pct_reachable_le2": round(100.0 * (counts[1] + counts[2]) / max(1, len(records)), 2),
-        "heldout_reachability_audit": audit,
+        "n_states_checked": tot_checked,
+        "status_counts": status_counts,
+        "pct_escape_witnessed_le2": round(100.0 * (status_counts["ESCAPE_WITNESSED_D1"] + status_counts["ESCAPE_WITNESSED_D2"]) / max(1, tot_checked), 2),
+        "pct_proven_desert_within_d2": round(100.0 * status_counts["NO_ESCAPE_WITHIN_DEPTH"] / max(1, tot_checked), 2),
+        "pct_search_censored": round(100.0 * status_counts["SEARCH_CENSORED"] / max(1, tot_checked), 2),
+        "heldout_reachability_audit_uncensored": audit,
     }
