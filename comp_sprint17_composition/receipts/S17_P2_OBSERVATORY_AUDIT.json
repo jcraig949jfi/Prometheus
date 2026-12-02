@@ -1,0 +1,663 @@
+{
+  "stage": "SPRINT17_P2_RESIDUAL_INTERVENTION_OBSERVATORY",
+  "paid_llm_spend_usd": 0.0,
+  "harness_seal_sha256": "1cbae601ae3a0f3edbb083501661ba6e9f0eddc237f270445d4f9a671a9cc457",
+  "s17_dev_manifest": "c0a8fe9593774332b20246c35717063eef5b4dddf41e7ee6cd733aa57dac79e7",
+  "s17_val_manifest": "2cb3af30f659ffdb69fdc65c97abcac14a8df4fd4c33e92ddb6eeb9ab4b26724",
+  "confirm_splits_untouched": [
+    "S17_CONFIRM_ID",
+    "S17_CONFIRM_OOD"
+  ],
+  "hook_audits": {
+    "tie_break": {
+      "hook": "tie_break",
+      "is_grouped_choice": true,
+      "n_dev": 612,
+      "n_val": 806,
+      "dev_dataset_sha256": "f44804046cfbff4733b158d9",
+      "val_dataset_sha256": "0755654f762347d9f2b89dae",
+      "val_positive_rate": 0.3201,
+      "val_mean_incremental_gain": -0.0005,
+      "l2_top_weights": [
+        [
+          "flip_count",
+          -0.387
+        ],
+        [
+          "make_cnt",
+          0.1134
+        ],
+        [
+          "second_sat_cnt",
+          0.1031
+        ],
+        [
+          "break_cnt",
+          0.098
+        ],
+        [
+          "cur_unsat_occ",
+          0.0865
+        ],
+        [
+          "cur_sat_occ",
+          -0.0652
+        ]
+      ],
+      "symbolic_tree_rule": "IF neg_occ >= 8.0: (IF w_make >= 3.0 -> 0.750 ELSE 0.365) ELSE: (IF flip_count >= 22.0 -> 0.140 ELSE 0.320)",
+      "l2_val_eval": {
+        "n_records": 806,
+        "n_tasks": 30,
+        "pos_rate": 0.3201,
+        "auc": 0.5551,
+        "auc_ci95": [
+          0.51,
+          0.6021
+        ],
+        "bacc": 0.538,
+        "bacc_ci95": [
+          0.4971,
+          0.5802
+        ],
+        "within_group_pairwise_acc": 0.5323,
+        "within_group_pw_ci95": [
+          0.4746,
+          0.5904
+        ],
+        "informative_counterfactual_pairs": 325
+      },
+      "tree_val_eval": {
+        "n_records": 806,
+        "n_tasks": 30,
+        "pos_rate": 0.3201,
+        "auc": 0.5154,
+        "auc_ci95": [
+          0.4776,
+          0.5581
+        ],
+        "bacc": 0.5071,
+        "bacc_ci95": [
+          0.4795,
+          0.5381
+        ],
+        "within_group_pairwise_acc": 0.5077,
+        "within_group_pw_ci95": [
+          0.469,
+          0.5457
+        ],
+        "informative_counterfactual_pairs": 325
+      },
+      "shuffled_control_val_eval": {
+        "n_records": 806,
+        "n_tasks": 30,
+        "pos_rate": 0.3201,
+        "auc": 0.5163,
+        "auc_ci95": [
+          0.4646,
+          0.5593
+        ],
+        "bacc": 0.5038,
+        "bacc_ci95": [
+          0.456,
+          0.5471
+        ],
+        "within_group_pairwise_acc": 0.4615,
+        "within_group_pw_ci95": [
+          0.404,
+          0.5117
+        ],
+        "informative_counterfactual_pairs": 325
+      },
+      "primary_metric_name": "within_group_pairwise_acc",
+      "primary_metric": 0.5323,
+      "primary_ci95": [
+        0.4746,
+        0.5904
+      ],
+      "shuffled_metric": 0.4615,
+      "economic_gate_verdict": "HOLD_NO_SIGNAL"
+    },
+    "exploration_schedule": {
+      "hook": "exploration_schedule",
+      "is_grouped_choice": false,
+      "n_dev": 206,
+      "n_val": 273,
+      "dev_dataset_sha256": "fe09bf8fa256c4733bfa251d",
+      "val_dataset_sha256": "961cc236f74ab5e91f72f68f",
+      "val_positive_rate": 0.1099,
+      "val_mean_incremental_gain": -1.0119,
+      "l2_top_weights": [
+        [
+          "clause_w",
+          0.2553
+        ],
+        [
+          "steps_since_bump",
+          -0.2418
+        ],
+        [
+          "min_break",
+          -0.1975
+        ],
+        [
+          "step",
+          -0.153
+        ],
+        [
+          "steps_since_restart",
+          -0.153
+        ],
+        [
+          "avg_cand_flips",
+          -0.1525
+        ]
+      ],
+      "symbolic_tree_rule": "IF steps_since_bump >= 248.0: (IF best_unsat >= 2.0 -> 0.130 ELSE 0.024) ELSE: (IF step >= 166.0 -> 0.136 ELSE 0.348)",
+      "l2_val_eval": {
+        "n_records": 273,
+        "n_tasks": 30,
+        "pos_rate": 0.1099,
+        "auc": 0.5182,
+        "auc_ci95": [
+          0.3799,
+          0.6559
+        ],
+        "bacc": 0.5383,
+        "bacc_ci95": [
+          0.4324,
+          0.6461
+        ],
+        "within_group_pairwise_acc": 0.5,
+        "within_group_pw_ci95": [
+          0.5,
+          0.5
+        ],
+        "informative_counterfactual_pairs": 0
+      },
+      "tree_val_eval": {
+        "n_records": 273,
+        "n_tasks": 30,
+        "pos_rate": 0.1099,
+        "auc": 0.5182,
+        "auc_ci95": [
+          0.3844,
+          0.6707
+        ],
+        "bacc": 0.4619,
+        "bacc_ci95": [
+          0.4051,
+          0.5248
+        ],
+        "within_group_pairwise_acc": 0.5,
+        "within_group_pw_ci95": [
+          0.5,
+          0.5
+        ],
+        "informative_counterfactual_pairs": 0
+      },
+      "shuffled_control_val_eval": {
+        "n_records": 273,
+        "n_tasks": 30,
+        "pos_rate": 0.1099,
+        "auc": 0.5719,
+        "auc_ci95": [
+          0.4595,
+          0.6743
+        ],
+        "bacc": 0.5008,
+        "bacc_ci95": [
+          0.4267,
+          0.5891
+        ],
+        "within_group_pairwise_acc": 0.5,
+        "within_group_pw_ci95": [
+          0.5,
+          0.5
+        ],
+        "informative_counterfactual_pairs": 0
+      },
+      "primary_metric_name": "auc",
+      "primary_metric": 0.5182,
+      "primary_ci95": [
+        0.3799,
+        0.6559
+      ],
+      "shuffled_metric": 0.5719,
+      "economic_gate_verdict": "HOLD_NO_SIGNAL"
+    },
+    "clause_weight_pure_ab": {
+      "hook": "clause_weight_pure_ab",
+      "is_grouped_choice": false,
+      "n_dev": 165,
+      "n_val": 220,
+      "dev_dataset_sha256": "003ee8f7e2fa1ece5f9a5358",
+      "val_dataset_sha256": "c938e9bb230708ef15605213",
+      "val_positive_rate": 0.0,
+      "val_mean_incremental_gain": 0.0,
+      "l2_top_weights": [
+        [
+          "avg_cand_flips",
+          -0.0
+        ],
+        [
+          "best_unsat",
+          -0.0
+        ],
+        [
+          "clause_w",
+          0.0
+        ],
+        [
+          "max_clause_w",
+          0.0
+        ],
+        [
+          "min_break",
+          0.0
+        ],
+        [
+          "n_vars",
+          -0.0
+        ]
+      ],
+      "symbolic_tree_rule": "constant(0.5)",
+      "l2_val_eval": {
+        "n_records": 220,
+        "n_tasks": 30,
+        "pos_rate": 0.0,
+        "auc": 0.5,
+        "auc_ci95": [
+          0.5,
+          0.5
+        ],
+        "bacc": 0.5,
+        "bacc_ci95": [
+          0.5,
+          0.5
+        ],
+        "within_group_pairwise_acc": 0.5,
+        "within_group_pw_ci95": [
+          0.5,
+          0.5
+        ],
+        "informative_counterfactual_pairs": 0
+      },
+      "tree_val_eval": {
+        "n_records": 220,
+        "n_tasks": 30,
+        "pos_rate": 0.0,
+        "auc": 0.5,
+        "auc_ci95": [
+          0.5,
+          0.5
+        ],
+        "bacc": 0.5,
+        "bacc_ci95": [
+          0.5,
+          0.5
+        ],
+        "within_group_pairwise_acc": 0.5,
+        "within_group_pw_ci95": [
+          0.5,
+          0.5
+        ],
+        "informative_counterfactual_pairs": 0
+      },
+      "shuffled_control_val_eval": {
+        "n_records": 220,
+        "n_tasks": 30,
+        "pos_rate": 0.0,
+        "auc": 0.5,
+        "auc_ci95": [
+          0.5,
+          0.5
+        ],
+        "bacc": 0.5,
+        "bacc_ci95": [
+          0.5,
+          0.5
+        ],
+        "within_group_pairwise_acc": 0.5,
+        "within_group_pw_ci95": [
+          0.5,
+          0.5
+        ],
+        "informative_counterfactual_pairs": 0
+      },
+      "primary_metric_name": "auc",
+      "primary_metric": 0.5,
+      "primary_ci95": [
+        0.5,
+        0.5
+      ],
+      "shuffled_metric": 0.5,
+      "economic_gate_verdict": "HOLD_NO_SIGNAL"
+    },
+    "clause_weight_epistatic": {
+      "hook": "clause_weight_epistatic",
+      "is_grouped_choice": false,
+      "n_dev": 165,
+      "n_val": 220,
+      "dev_dataset_sha256": "a389e18a9361c3ebaa3b8a18",
+      "val_dataset_sha256": "5c2ac3d09ff312dfff86ac57",
+      "val_positive_rate": 0.2682,
+      "val_mean_incremental_gain": -0.0295,
+      "l2_top_weights": [
+        [
+          "min_break",
+          -0.1751
+        ],
+        [
+          "stag_steps",
+          -0.1641
+        ],
+        [
+          "avg_cand_flips",
+          0.1438
+        ],
+        [
+          "max_clause_w",
+          -0.1255
+        ],
+        [
+          "weight_bumps",
+          -0.1255
+        ],
+        [
+          "clause_w",
+          -0.1229
+        ]
+      ],
+      "symbolic_tree_rule": "IF step >= 366.0: (IF avg_cand_flips >= 6.333333333333333 -> 0.300 ELSE 0.170) ELSE: (IF stag_steps >= 52.0 -> 0.277 ELSE 0.552)",
+      "l2_val_eval": {
+        "n_records": 220,
+        "n_tasks": 30,
+        "pos_rate": 0.2682,
+        "auc": 0.5482,
+        "auc_ci95": [
+          0.4691,
+          0.6206
+        ],
+        "bacc": 0.5157,
+        "bacc_ci95": [
+          0.4443,
+          0.5875
+        ],
+        "within_group_pairwise_acc": 0.5,
+        "within_group_pw_ci95": [
+          0.5,
+          0.5
+        ],
+        "informative_counterfactual_pairs": 0
+      },
+      "tree_val_eval": {
+        "n_records": 220,
+        "n_tasks": 30,
+        "pos_rate": 0.2682,
+        "auc": 0.5234,
+        "auc_ci95": [
+          0.4317,
+          0.6125
+        ],
+        "bacc": 0.5151,
+        "bacc_ci95": [
+          0.4424,
+          0.587
+        ],
+        "within_group_pairwise_acc": 0.5,
+        "within_group_pw_ci95": [
+          0.5,
+          0.5
+        ],
+        "informative_counterfactual_pairs": 0
+      },
+      "shuffled_control_val_eval": {
+        "n_records": 220,
+        "n_tasks": 30,
+        "pos_rate": 0.2682,
+        "auc": 0.4686,
+        "auc_ci95": [
+          0.3631,
+          0.5656
+        ],
+        "bacc": 0.4578,
+        "bacc_ci95": [
+          0.3553,
+          0.5555
+        ],
+        "within_group_pairwise_acc": 0.5,
+        "within_group_pw_ci95": [
+          0.5,
+          0.5
+        ],
+        "informative_counterfactual_pairs": 0
+      },
+      "primary_metric_name": "auc",
+      "primary_metric": 0.5482,
+      "primary_ci95": [
+        0.4691,
+        0.6206
+      ],
+      "shuffled_metric": 0.4686,
+      "economic_gate_verdict": "HOLD_NO_SIGNAL"
+    },
+    "restart_policy": {
+      "hook": "restart_policy",
+      "is_grouped_choice": false,
+      "n_dev": 130,
+      "n_val": 223,
+      "dev_dataset_sha256": "925a7cbacae1183427430e34",
+      "val_dataset_sha256": "d570253f6fdc4e9bc6772edf",
+      "val_positive_rate": 0.2825,
+      "val_mean_incremental_gain": -0.1861,
+      "l2_top_weights": [
+        [
+          "unsat_gap",
+          0.207
+        ],
+        [
+          "unsat_count",
+          0.1862
+        ],
+        [
+          "weight_bumps",
+          -0.1407
+        ],
+        [
+          "step",
+          -0.1021
+        ],
+        [
+          "steps_since_restart",
+          -0.1021
+        ],
+        [
+          "n_clauses",
+          -0.0958
+        ]
+      ],
+      "symbolic_tree_rule": "IF unsat_count >= 5.0: (IF stag_steps >= 98.0 -> 0.160 ELSE 0.293) ELSE: (IF avg_cand_flips >= 19.333333333333332 -> 0.086 ELSE 0.189)",
+      "l2_val_eval": {
+        "n_records": 223,
+        "n_tasks": 29,
+        "pos_rate": 0.2825,
+        "auc": 0.5531,
+        "auc_ci95": [
+          0.4468,
+          0.6766
+        ],
+        "bacc": 0.5503,
+        "bacc_ci95": [
+          0.4698,
+          0.6427
+        ],
+        "within_group_pairwise_acc": 0.5,
+        "within_group_pw_ci95": [
+          0.5,
+          0.5
+        ],
+        "informative_counterfactual_pairs": 0
+      },
+      "tree_val_eval": {
+        "n_records": 223,
+        "n_tasks": 29,
+        "pos_rate": 0.2825,
+        "auc": 0.5602,
+        "auc_ci95": [
+          0.4846,
+          0.6221
+        ],
+        "bacc": 0.5316,
+        "bacc_ci95": [
+          0.4824,
+          0.5774
+        ],
+        "within_group_pairwise_acc": 0.5,
+        "within_group_pw_ci95": [
+          0.5,
+          0.5
+        ],
+        "informative_counterfactual_pairs": 0
+      },
+      "shuffled_control_val_eval": {
+        "n_records": 223,
+        "n_tasks": 29,
+        "pos_rate": 0.2825,
+        "auc": 0.444,
+        "auc_ci95": [
+          0.361,
+          0.5386
+        ],
+        "bacc": 0.4619,
+        "bacc_ci95": [
+          0.386,
+          0.5309
+        ],
+        "within_group_pairwise_acc": 0.5,
+        "within_group_pw_ci95": [
+          0.5,
+          0.5
+        ],
+        "informative_counterfactual_pairs": 0
+      },
+      "primary_metric_name": "auc",
+      "primary_metric": 0.5602,
+      "primary_ci95": [
+        0.4846,
+        0.6221
+      ],
+      "shuffled_metric": 0.444,
+      "economic_gate_verdict": "HOLD_NO_SIGNAL"
+    },
+    "multi_step_escape": {
+      "hook": "multi_step_escape",
+      "is_grouped_choice": true,
+      "n_dev": 867,
+      "n_val": 1158,
+      "dev_dataset_sha256": "311e3b54aeceaf03b8519010",
+      "val_dataset_sha256": "fc5c485a2b35216646440cc3",
+      "val_positive_rate": 0.3187,
+      "val_mean_incremental_gain": -0.0,
+      "l2_top_weights": [
+        [
+          "flip_count",
+          -0.2138
+        ],
+        [
+          "w_make",
+          0.0826
+        ],
+        [
+          "make_cnt",
+          0.0776
+        ],
+        [
+          "cur_unsat_occ",
+          0.074
+        ],
+        [
+          "clause_weight_gain",
+          0.0398
+        ],
+        [
+          "break_cnt",
+          0.0342
+        ]
+      ],
+      "symbolic_tree_rule": "IF flip_count >= 7.0: (IF flip_count >= 13.0 -> 0.182 ELSE 0.306) ELSE: (IF neg_occ >= 6.0 -> 0.347 ELSE 0.277)",
+      "l2_val_eval": {
+        "n_records": 1158,
+        "n_tasks": 30,
+        "pos_rate": 0.3187,
+        "auc": 0.5165,
+        "auc_ci95": [
+          0.4774,
+          0.55
+        ],
+        "bacc": 0.4955,
+        "bacc_ci95": [
+          0.4616,
+          0.532
+        ],
+        "within_group_pairwise_acc": 0.5289,
+        "within_group_pw_ci95": [
+          0.4821,
+          0.5776
+        ],
+        "informative_counterfactual_pairs": 692
+      },
+      "tree_val_eval": {
+        "n_records": 1158,
+        "n_tasks": 30,
+        "pos_rate": 0.3187,
+        "auc": 0.5087,
+        "auc_ci95": [
+          0.4685,
+          0.5458
+        ],
+        "bacc": 0.4987,
+        "bacc_ci95": [
+          0.4607,
+          0.5354
+        ],
+        "within_group_pairwise_acc": 0.4949,
+        "within_group_pw_ci95": [
+          0.461,
+          0.5305
+        ],
+        "informative_counterfactual_pairs": 692
+      },
+      "shuffled_control_val_eval": {
+        "n_records": 1158,
+        "n_tasks": 30,
+        "pos_rate": 0.3187,
+        "auc": 0.4843,
+        "auc_ci95": [
+          0.4428,
+          0.5289
+        ],
+        "bacc": 0.4935,
+        "bacc_ci95": [
+          0.4557,
+          0.5264
+        ],
+        "within_group_pairwise_acc": 0.4624,
+        "within_group_pw_ci95": [
+          0.418,
+          0.5081
+        ],
+        "informative_counterfactual_pairs": 692
+      },
+      "primary_metric_name": "within_group_pairwise_acc",
+      "primary_metric": 0.5289,
+      "primary_ci95": [
+        0.4821,
+        0.5776
+      ],
+      "shuffled_metric": 0.4624,
+      "economic_gate_verdict": "HOLD_NO_SIGNAL"
+    }
+  },
+  "elapsed_wall_sec": 22.121,
+  "elapsed_cpu_sec": 22.047
+}

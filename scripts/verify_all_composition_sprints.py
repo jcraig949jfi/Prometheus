@@ -44,6 +44,7 @@ def check_manifests() -> None:
     from comp_sprint15_causality.s15_benchmarks import build_s15_benchmarks
     from comp_sprint16_transitions.s16_benchmarks import build_s16_benchmarks
     from comp_sprint16_transitions.s16_sat_observatory import build_s16_sat_suites
+    from comp_sprint17_composition.s17_benchmarks import build_s17_sat_suites
 
     def _s12_hash(suites_and_manifests):
         import hashlib, json
@@ -72,6 +73,7 @@ def check_manifests() -> None:
         ("S15 Causality", lambda: build_s15_benchmarks()[0], lambda _: _s12_hash(build_s15_benchmarks())),
         ("S16 Transitions", lambda: build_s16_benchmarks()[0], lambda _: _s12_hash(build_s16_benchmarks())),
         ("S16 SAT Pilot", lambda: build_s16_sat_suites()[0], lambda _: _s12_hash(build_s16_sat_suites())),
+        ("S17 SAT Fresh", lambda: build_s17_sat_suites()[0], lambda _: _s12_hash(build_s17_sat_suites())),
     ]
     for label, builder, hasher in checks:
         s1 = builder()
@@ -105,6 +107,7 @@ def check_pytest() -> None:
         "comp_sprint14_blind_scientist/tests",
         "comp_sprint15_causality/tests",
         "comp_sprint16_transitions/tests",
+        "comp_sprint17_composition/tests",
     ):
         if (ROOT / opt).exists():
             test_dirs.append(opt)
