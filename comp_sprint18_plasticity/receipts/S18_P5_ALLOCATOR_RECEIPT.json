@@ -1,0 +1,272 @@
+{
+  "stage": "SPRINT18_P5_COGNITIVE_RESOURCE_ALLOCATOR",
+  "paid_llm_spend_usd": 0.0,
+  "n_campaigns_per_domain": 30,
+  "total_budget_units": 12.0,
+  "by_domain": {
+    "SAT_DOMAIN": {
+      "ADAPTIVE_UCB_ALLOCATOR": {
+        "mean_productivity": 3.6341,
+        "mean_best_gain": 23.2773,
+        "mean_spent_units": 11.842,
+        "mean_pulls_by_substrate": {
+          "EXACT_TIER1": 12.33,
+          "SYMBOLIC_TIER2": 2.17,
+          "EVOLUTIONARY_TIER3": 3.53,
+          "NEURAL_LLM_EMPIRICAL": 1.13
+        }
+      },
+      "FIXED_EXACT_TIER1": {
+        "mean_productivity": 3.8568,
+        "mean_best_gain": 23.49,
+        "mean_spent_units": 11.9,
+        "mean_pulls_by_substrate": {
+          "EXACT_TIER1": 34.0,
+          "SYMBOLIC_TIER2": 0.0,
+          "EVOLUTIONARY_TIER3": 0.0,
+          "NEURAL_LLM_EMPIRICAL": 0.0
+        }
+      },
+      "FIXED_SYMBOLIC_TIER2": {
+        "mean_productivity": 0.9148,
+        "mean_best_gain": 4.16,
+        "mean_spent_units": 5.4,
+        "mean_pulls_by_substrate": {
+          "EXACT_TIER1": 0.0,
+          "SYMBOLIC_TIER2": 12.0,
+          "EVOLUTIONARY_TIER3": 0.0,
+          "NEURAL_LLM_EMPIRICAL": 0.0
+        }
+      },
+      "FIXED_EVOLUTIONARY_TIER3": {
+        "mean_productivity": 3.4855,
+        "mean_best_gain": 23.84,
+        "mean_spent_units": 11.0,
+        "mean_pulls_by_substrate": {
+          "EXACT_TIER1": 0.0,
+          "SYMBOLIC_TIER2": 0.0,
+          "EVOLUTIONARY_TIER3": 10.0,
+          "NEURAL_LLM_EMPIRICAL": 0.0
+        }
+      },
+      "CHEAPEST_FIRST": {
+        "mean_productivity": 3.864,
+        "mean_best_gain": 23.4803,
+        "mean_spent_units": 11.8,
+        "mean_pulls_by_substrate": {
+          "EXACT_TIER1": 28.97,
+          "SYMBOLIC_TIER2": 1.17,
+          "EVOLUTIONARY_TIER3": 1.03,
+          "NEURAL_LLM_EMPIRICAL": 0.0
+        }
+      },
+      "RANDOM_ROUTING": {
+        "mean_productivity": 2.9254,
+        "mean_best_gain": 21.2497,
+        "mean_spent_units": 11.84,
+        "mean_pulls_by_substrate": {
+          "EXACT_TIER1": 3.6,
+          "SYMBOLIC_TIER2": 4.0,
+          "EVOLUTIONARY_TIER3": 3.37,
+          "NEURAL_LLM_EMPIRICAL": 2.17
+        }
+      }
+    },
+    "RCPSP_DOMAIN": {
+      "ADAPTIVE_UCB_ALLOCATOR": {
+        "mean_productivity": 0.8206,
+        "mean_best_gain": 5.4858,
+        "mean_spent_units": 11.774,
+        "mean_pulls_by_substrate": {
+          "EXACT_TIER1": 8.63,
+          "SYMBOLIC_TIER2": 2.47,
+          "EVOLUTIONARY_TIER3": 2.7,
+          "NEURAL_LLM_EMPIRICAL": 1.53
+        }
+      },
+      "FIXED_EXACT_TIER1": {
+        "mean_productivity": 0.9344,
+        "mean_best_gain": 5.07,
+        "mean_spent_units": 7.2,
+        "mean_pulls_by_substrate": {
+          "EXACT_TIER1": 18.0,
+          "SYMBOLIC_TIER2": 0.0,
+          "EVOLUTIONARY_TIER3": 0.0,
+          "NEURAL_LLM_EMPIRICAL": 0.0
+        }
+      },
+      "FIXED_SYMBOLIC_TIER2": {
+        "mean_productivity": 0.2438,
+        "mean_best_gain": 1.355,
+        "mean_spent_units": 6.6,
+        "mean_pulls_by_substrate": {
+          "EXACT_TIER1": 0.0,
+          "SYMBOLIC_TIER2": 12.0,
+          "EVOLUTIONARY_TIER3": 0.0,
+          "NEURAL_LLM_EMPIRICAL": 0.0
+        }
+      },
+      "FIXED_EVOLUTIONARY_TIER3": {
+        "mean_productivity": 0.723,
+        "mean_best_gain": 4.89,
+        "mean_spent_units": 11.25,
+        "mean_pulls_by_substrate": {
+          "EXACT_TIER1": 0.0,
+          "SYMBOLIC_TIER2": 0.0,
+          "EVOLUTIONARY_TIER3": 9.0,
+          "NEURAL_LLM_EMPIRICAL": 0.0
+        }
+      },
+      "CHEAPEST_FIRST": {
+        "mean_productivity": 0.7894,
+        "mean_best_gain": 5.07,
+        "mean_spent_units": 11.098,
+        "mean_pulls_by_substrate": {
+          "EXACT_TIER1": 10.77,
+          "SYMBOLIC_TIER2": 5.0,
+          "EVOLUTIONARY_TIER3": 3.23,
+          "NEURAL_LLM_EMPIRICAL": 0.0
+        }
+      },
+      "RANDOM_ROUTING": {
+        "mean_productivity": 0.8644,
+        "mean_best_gain": 5.9948,
+        "mean_spent_units": 11.838,
+        "mean_pulls_by_substrate": {
+          "EXACT_TIER1": 3.1,
+          "SYMBOLIC_TIER2": 2.23,
+          "EVOLUTIONARY_TIER3": 2.5,
+          "NEURAL_LLM_EMPIRICAL": 2.67
+        }
+      }
+    },
+    "SHIFTED_REGIME_DOMAIN": {
+      "ADAPTIVE_UCB_ALLOCATOR": {
+        "mean_productivity": 2.1604,
+        "mean_best_gain": 14.0,
+        "mean_spent_units": 11.83,
+        "mean_pulls_by_substrate": {
+          "EXACT_TIER1": 2.47,
+          "SYMBOLIC_TIER2": 4.93,
+          "EVOLUTIONARY_TIER3": 5.43,
+          "NEURAL_LLM_EMPIRICAL": 1.0
+        }
+      },
+      "FIXED_EXACT_TIER1": {
+        "mean_productivity": 1.3194,
+        "mean_best_gain": 8.0,
+        "mean_spent_units": 7.2,
+        "mean_pulls_by_substrate": {
+          "EXACT_TIER1": 18.0,
+          "SYMBOLIC_TIER2": 0.0,
+          "EVOLUTIONARY_TIER3": 0.0,
+          "NEURAL_LLM_EMPIRICAL": 0.0
+        }
+      },
+      "FIXED_SYMBOLIC_TIER2": {
+        "mean_productivity": 1.0764,
+        "mean_best_gain": 6.5,
+        "mean_spent_units": 9.0,
+        "mean_pulls_by_substrate": {
+          "EXACT_TIER1": 0.0,
+          "SYMBOLIC_TIER2": 18.0,
+          "EVOLUTIONARY_TIER3": 0.0,
+          "NEURAL_LLM_EMPIRICAL": 0.0
+        }
+      },
+      "FIXED_EVOLUTIONARY_TIER3": {
+        "mean_productivity": 2.0483,
+        "mean_best_gain": 14.0,
+        "mean_spent_units": 11.0,
+        "mean_pulls_by_substrate": {
+          "EXACT_TIER1": 0.0,
+          "SYMBOLIC_TIER2": 0.0,
+          "EVOLUTIONARY_TIER3": 10.0,
+          "NEURAL_LLM_EMPIRICAL": 0.0
+        }
+      },
+      "CHEAPEST_FIRST": {
+        "mean_productivity": 2.1364,
+        "mean_best_gain": 13.8667,
+        "mean_spent_units": 11.433,
+        "mean_pulls_by_substrate": {
+          "EXACT_TIER1": 4.2,
+          "SYMBOLIC_TIER2": 11.0,
+          "EVOLUTIONARY_TIER3": 3.87,
+          "NEURAL_LLM_EMPIRICAL": 0.0
+        }
+      },
+      "RANDOM_ROUTING": {
+        "mean_productivity": 1.9337,
+        "mean_best_gain": 13.0,
+        "mean_spent_units": 11.89,
+        "mean_pulls_by_substrate": {
+          "EXACT_TIER1": 3.53,
+          "SYMBOLIC_TIER2": 2.57,
+          "EVOLUTIONARY_TIER3": 2.47,
+          "NEURAL_LLM_EMPIRICAL": 2.7
+        }
+      }
+    }
+  },
+  "overall_multi_domain_summary": {
+    "ADAPTIVE_UCB_ALLOCATOR": {
+      "mean_productivity": 2.205,
+      "mean_best_gain": 14.2544
+    },
+    "FIXED_EXACT_TIER1": {
+      "mean_productivity": 2.0369,
+      "mean_best_gain": 12.1867
+    },
+    "FIXED_SYMBOLIC_TIER2": {
+      "mean_productivity": 0.745,
+      "mean_best_gain": 4.005
+    },
+    "FIXED_EVOLUTIONARY_TIER3": {
+      "mean_productivity": 2.0856,
+      "mean_best_gain": 14.2433
+    },
+    "CHEAPEST_FIRST": {
+      "mean_productivity": 2.2633,
+      "mean_best_gain": 14.139
+    },
+    "RANDOM_ROUTING": {
+      "mean_productivity": 1.9078,
+      "mean_best_gain": 13.4148
+    }
+  },
+  "paired_adaptive_vs_baselines": {
+    "ADAPTIVE_vs_FIXED_EXACT_TIER1": {
+      "productivity_delta": 0.1681,
+      "productivity_rel_pct": 8.25,
+      "best_gain_delta": 2.0677,
+      "paired_perm_p_two_sided": 0.004665
+    },
+    "ADAPTIVE_vs_FIXED_SYMBOLIC_TIER2": {
+      "productivity_delta": 1.46,
+      "productivity_rel_pct": 195.97,
+      "best_gain_delta": 10.2494,
+      "paired_perm_p_two_sided": 0.000333
+    },
+    "ADAPTIVE_vs_FIXED_EVOLUTIONARY_TIER3": {
+      "productivity_delta": 0.1194,
+      "productivity_rel_pct": 5.73,
+      "best_gain_delta": 0.0111,
+      "paired_perm_p_two_sided": 0.000333
+    },
+    "ADAPTIVE_vs_CHEAPEST_FIRST": {
+      "productivity_delta": -0.0583,
+      "productivity_rel_pct": -2.57,
+      "best_gain_delta": 0.1154,
+      "paired_perm_p_two_sided": 0.039987
+    },
+    "ADAPTIVE_vs_RANDOM_ROUTING": {
+      "productivity_delta": 0.2972,
+      "productivity_rel_pct": 15.58,
+      "best_gain_delta": 0.8396,
+      "paired_perm_p_two_sided": 0.000333
+    }
+  },
+  "elapsed_wall_sec": 0.302,
+  "elapsed_cpu_sec": 0.297
+}

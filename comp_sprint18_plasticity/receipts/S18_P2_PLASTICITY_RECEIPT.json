@@ -1,0 +1,259 @@
+{
+  "stage": "SPRINT18_P2_KNOWLEDGE_PLASTICITY_AND_DORMANT_REVIVAL",
+  "paid_llm_spend_usd": 0.0,
+  "s18_sat_val_manifest": "58bd28f539c7873a83ff35b9d1b17782f670fda769fdf26dab50121f4507f182",
+  "dormancy_preserves_factual_validity_verified": true,
+  "reversible_revival_bit_for_bit_verified": true,
+  "compression_superseded_count": 1,
+  "retrieved_revival_candidates_in_s1": [
+    "restart_periodic_1500",
+    "cw_fast_40_epistatic"
+  ],
+  "phase_a_cw_on_unweighted_s0_006s": {
+    "s0_par2": 0.03484,
+    "s0_plus_cw_par2": 0.03751,
+    "rel_gain_pct": -7.66,
+    "post_decay_state": "DORMANT",
+    "post_decay_epistemic": "CONTEXTUALLY_VALID"
+  },
+  "phase_b_evolved_s1_012s": {
+    "s0_frozen_ab": {
+      "par2_sec": 0.04736,
+      "solve_rate": 0.8667
+    },
+    "s1_cw_escape": {
+      "par2_sec": 0.03677,
+      "solve_rate": 0.9067
+    },
+    "s1_plus_revived_cw": {
+      "par2_sec": 0.0499,
+      "solve_rate": 0.86,
+      "paired_vs_s1": {
+        "n_tasks": 30,
+        "par2_delta_sec": 0.013128,
+        "par2_delta_ci95": [
+          0.005771,
+          0.021025
+        ],
+        "rel_par2_improvement_pct": -35.7,
+        "rel_par2_improv_ci95_pct": [
+          -74.62,
+          -15.32
+        ],
+        "solve_rate_delta": -0.0467,
+        "solve_rate_delta_ci95": [
+          -0.0867,
+          -0.0133
+        ],
+        "task_w_l_t": [
+          10,
+          19,
+          1
+        ],
+        "ci_excludes_zero_favorable": false
+      }
+    },
+    "s1_plus_revived_restart": {
+      "par2_sec": 0.0371,
+      "solve_rate": 0.9,
+      "paired_vs_s1": {
+        "n_tasks": 30,
+        "par2_delta_sec": 0.000326,
+        "par2_delta_ci95": [
+          -0.008869,
+          0.00917
+        ],
+        "rel_par2_improvement_pct": -0.89,
+        "rel_par2_improv_ci95_pct": [
+          -24.03,
+          28.31
+        ],
+        "solve_rate_delta": -0.0067,
+        "solve_rate_delta_ci95": [
+          -0.0467,
+          0.04
+        ],
+        "task_w_l_t": [
+          14,
+          15,
+          1
+        ],
+        "ci_excludes_zero_favorable": false
+      }
+    }
+  },
+  "plasticity_state": {
+    "dormancy_threshold": 0.25,
+    "n_artifacts": 7,
+    "metadata": {
+      "eka_04d95f7b5947304c53746344": {
+        "artifact_id": "eka_04d95f7b5947304c53746344",
+        "epistemic_status": "FACTUALLY_VALID",
+        "operational_state": "ACTIVE",
+        "relevance_score": 0.8,
+        "context_tags": [
+          "scope:barthel_3sat_local_search"
+        ],
+        "activation_preconditions": [],
+        "superseded_by": null,
+        "times_activated": 0,
+        "times_revived": 0,
+        "last_empirical_gain": 0.0,
+        "history": []
+      },
+      "eka_10a73a5eec4c1d477e946ace": {
+        "artifact_id": "eka_10a73a5eec4c1d477e946ace",
+        "epistemic_status": "FACTUALLY_VALID",
+        "operational_state": "ACTIVE",
+        "relevance_score": 0.65,
+        "context_tags": [
+          "domain:sat",
+          "horizon:medium_long"
+        ],
+        "activation_preconditions": [
+          "horizon:medium_long"
+        ],
+        "superseded_by": null,
+        "times_activated": 0,
+        "times_revived": 1,
+        "last_empirical_gain": 0.0,
+        "history": [
+          {
+            "event": "REGISTERED",
+            "epistemic": "FACTUALLY_VALID",
+            "operational": "ACTIVE"
+          },
+          {
+            "event": "DEACTIVATED_DORMANT",
+            "reason": "Dormant under ultra-short 0.015s horizon (< 1 restart cycle)",
+            "epistemic_preserved": "FACTUALLY_VALID"
+          },
+          {
+            "event": "REVIVED",
+            "reason": "Precondition horizon:medium_long satisfied in evolved S1",
+            "relevance": 0.65
+          }
+        ]
+      },
+      "eka_1330be2ee38f3049e409f9bb": {
+        "artifact_id": "eka_1330be2ee38f3049e409f9bb",
+        "epistemic_status": "CONTEXTUALLY_VALID",
+        "operational_state": "DORMANT",
+        "relevance_score": 0.35,
+        "context_tags": [
+          "scope:barthel_3sat_local_search"
+        ],
+        "activation_preconditions": [],
+        "superseded_by": null,
+        "times_activated": 0,
+        "times_revived": 0,
+        "last_empirical_gain": 0.0,
+        "history": []
+      },
+      "eka_23ebd39c348d15e9a1f66130": {
+        "artifact_id": "eka_23ebd39c348d15e9a1f66130",
+        "epistemic_status": "CONTEXTUALLY_VALID",
+        "operational_state": "ACTIVE",
+        "relevance_score": 0.65,
+        "context_tags": [
+          "domain:sat",
+          "has_weight_reader:True"
+        ],
+        "activation_preconditions": [
+          "has_weight_reader:True"
+        ],
+        "superseded_by": null,
+        "times_activated": 0,
+        "times_revived": 1,
+        "last_empirical_gain": -0.07664,
+        "history": [
+          {
+            "event": "REGISTERED",
+            "epistemic": "CONTEXTUALLY_VALID",
+            "operational": "ACTIVE"
+          },
+          {
+            "event": "DECAYED_TO_DORMANT",
+            "relevance": 0.22,
+            "epistemic_preserved": "CONTEXTUALLY_VALID",
+            "context": [
+              "domain:sat",
+              "has_weight_reader:False"
+            ]
+          },
+          {
+            "event": "REVIVED",
+            "reason": "Precondition has_weight_reader:True satisfied in evolved S1",
+            "relevance": 0.65
+          }
+        ]
+      },
+      "eka_58d3fa34d7cfc0524ec5c577": {
+        "artifact_id": "eka_58d3fa34d7cfc0524ec5c577",
+        "epistemic_status": "CONTEXTUALLY_VALID",
+        "operational_state": "SUPERSEDED",
+        "relevance_score": 0.5,
+        "context_tags": [
+          "domain:sat"
+        ],
+        "activation_preconditions": [],
+        "superseded_by": "eka_ff23be46230d25ef734e017a",
+        "times_activated": 0,
+        "times_revived": 0,
+        "last_empirical_gain": 0.0,
+        "history": [
+          {
+            "event": "REGISTERED",
+            "epistemic": "CONTEXTUALLY_VALID",
+            "operational": "ACTIVE"
+          },
+          {
+            "event": "SUPERSEDED",
+            "by": "eka_ff23be46230d25ef734e017a",
+            "reason": "Dominated on multi_step_escape (0.1000 vs 0.1400, nodes 14 vs 6)",
+            "epistemic_preserved": "CONTEXTUALLY_VALID"
+          }
+        ]
+      },
+      "eka_be7947f519cdba75704a35e7": {
+        "artifact_id": "eka_be7947f519cdba75704a35e7",
+        "epistemic_status": "FACTUALLY_VALID",
+        "operational_state": "ACTIVE",
+        "relevance_score": 0.8,
+        "context_tags": [
+          "scope:barthel_3sat_local_search"
+        ],
+        "activation_preconditions": [],
+        "superseded_by": null,
+        "times_activated": 0,
+        "times_revived": 0,
+        "last_empirical_gain": 0.0,
+        "history": []
+      },
+      "eka_ff23be46230d25ef734e017a": {
+        "artifact_id": "eka_ff23be46230d25ef734e017a",
+        "epistemic_status": "FACTUALLY_VALID",
+        "operational_state": "ACTIVE",
+        "relevance_score": 0.75,
+        "context_tags": [
+          "domain:sat",
+          "regime:stagnant"
+        ],
+        "activation_preconditions": [],
+        "superseded_by": null,
+        "times_activated": 0,
+        "times_revived": 0,
+        "last_empirical_gain": 0.0,
+        "history": [
+          {
+            "event": "REGISTERED",
+            "epistemic": "FACTUALLY_VALID",
+            "operational": "ACTIVE"
+          }
+        ]
+      }
+    }
+  },
+  "elapsed_wall_sec": 24.225,
+  "elapsed_cpu_sec": 24.109
+}

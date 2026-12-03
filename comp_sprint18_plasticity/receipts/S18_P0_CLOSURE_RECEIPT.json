@@ -1,0 +1,143 @@
+{
+  "stage": "SPRINT18_P0_SCIENTIFIC_CLOSURE",
+  "paid_llm_spend_usd": 0.0,
+  "s17_harness_seal_verified": "5a3a628c30bdb9f80f400222daeaa51108932e207dd3c459d954a81fd6a28b27",
+  "s17_ekg_integrity_checks": {
+    "S17_STAGE0_EKG.json": {
+      "exists": true,
+      "integrity_ok": true,
+      "errors": [],
+      "n_artifacts": 23
+    },
+    "S17_FINAL_EKG.json": {
+      "exists": true,
+      "integrity_ok": true,
+      "errors": [],
+      "n_artifacts": 21
+    }
+  },
+  "s17_manifest_reproducibility_ok": true,
+  "s17_preserved_failed_ood_wilcoxon_gate": {
+    "candidate": "P3_DET_BEST",
+    "id_012s_pass": true,
+    "id_012s_p_holm_global": 0.012216,
+    "ood_020s_pass": false,
+    "ood_020s_p_holm_global": 1.0,
+    "ekg_status_preserved": "HELD_UNVERIFIED_ON_CONFIRMATION",
+    "retrospective_threshold_change": false
+  },
+  "s17_spend_accounting_verified": {
+    "p4_receipt_usd": 1.694672,
+    "p5_primary_receipt_usd": 3.062824,
+    "p5_aborted_run1_logged_usd": 3.073,
+    "total_s17_paid_usd": 7.8305,
+    "authorized_s17_cap_usd": 25.0,
+    "under_cap_verified": true
+  },
+  "s17_p5a_independent_lineage_reanalysis": {
+    "statistical_unit": "INDEPENDENT_LINEAGE (N=3/arm, N=6/main-effect; dependent cycles collapsed to 1 summary per lineage)",
+    "s17_overstatement_corrected": "Sprint 17 reported Fisher exact p = 0.0002 by pooling 36 dependent cycles (3 cycles per lineage). Collapsing to independent lineages (N = 6 vs N = 6 for main effects; N = 3 vs N = 3 pairwise) gives the exact valid p-values below.",
+    "main_effect_residual_obs_on_verified_improvements": {
+      "perm_mean": {
+        "n_a": 6,
+        "n_b": 6,
+        "mean_a": 2.16667,
+        "mean_b": 0.33333,
+        "mean_diff_a_minus_b": 1.83333,
+        "exact_two_sided_p": 0.012987,
+        "n_permutations": 924
+      },
+      "mann_whitney": {
+        "u_stat": 34.0,
+        "exact_two_sided_p": 0.012987
+      }
+    },
+    "main_effect_residual_obs_on_final_dev_par2": {
+      "perm_mean": {
+        "n_a": 6,
+        "n_b": 6,
+        "mean_a": 0.02453,
+        "mean_b": 0.02815,
+        "mean_diff_a_minus_b": -0.00361,
+        "exact_two_sided_p": 0.002165,
+        "n_permutations": 924
+      }
+    },
+    "main_effect_residual_obs_on_val_012s_par2": {
+      "perm_mean": {
+        "n_a": 6,
+        "n_b": 6,
+        "mean_a": 0.0709,
+        "mean_b": 0.07372,
+        "mean_diff_a_minus_b": -0.00283,
+        "exact_two_sided_p": 0.365801,
+        "n_permutations": 924
+      }
+    },
+    "main_effect_prior_knowledge_on_val_012s_par2": {
+      "perm_mean": {
+        "n_a": 6,
+        "n_b": 6,
+        "mean_a": 0.07412,
+        "mean_b": 0.0705,
+        "mean_diff_a_minus_b": 0.00361,
+        "exact_two_sided_p": 0.253247,
+        "n_permutations": 924
+      }
+    },
+    "pairwise_arm_c_vs_arm_d_val_012s_par2": {
+      "perm_mean": {
+        "n_a": 3,
+        "n_b": 3,
+        "mean_a": 0.06808,
+        "mean_b": 0.07371,
+        "mean_diff_a_minus_b": -0.00563,
+        "exact_two_sided_p": 0.4,
+        "n_permutations": 20
+      },
+      "note": "Underpowered at N=3 vs N=3 (min possible two-sided exact p = 0.10); treated as exploratory only."
+    },
+    "candidate_explanations_not_established_causes": [
+      "Candidate Hypothesis H_stale: ARM_D_BOTH lost fresh local P2 counterfactuals after Cycle 1.",
+      "Candidate Hypothesis H_anchor: Retaining Cycle-1 hooks induced local-optimum anchoring in P4 HETEROGENEOUS and P5 ARM_D.",
+      "Both are explicitly treated as UNESTABLISHED candidate mechanisms to be tested experimentally in Sprint 18 P1\u2013P3."
+    ]
+  },
+  "s18_sat_disjoint_from_s16_and_s17": true,
+  "s18_sat_manifests": {
+    "S18_SAT_DEV": "5505dc42e37eee4b53c077a2e8274fc2b29202bf530baaaa88aeb87341c04875",
+    "S18_SAT_VAL": "58bd28f539c7873a83ff35b9d1b17782f670fda769fdf26dab50121f4507f182",
+    "S18_SAT_CONFIRM_ID": "1ec6b52f0155581a853abfb4304b3f9f0b98a9f2b977270f3690417f2372cfa8",
+    "S18_SAT_CONFIRM_OOD": "7d792a1768d0c036e3918d93c99268bc0eedb0df979116cc0e880a9cfb1fb848"
+  },
+  "s18_rcpsp_manifests": {
+    "S18_RCPSP_DEV": "6abaa12bbfa8dbe4c3684525e57cee607af5fc69ac245b4b86c41255db0816ff",
+    "S18_RCPSP_VAL": "b9c637192c2ecdf1ffcbc641856a22984cecfd9ef6088c459d5a19ceae04b20c",
+    "S18_RCPSP_CONFIRM_ID": "c2088a2ea39d4cec826daa007bf3c046aa5b6dd4ef283e8d88ff1304ebae2a24",
+    "S18_RCPSP_CONFIRM_OOD": "8dfa6bb00d46ab87035bba5ac8ef9042a16cfb4bc5745b9b6f1585bf5921fa33"
+  },
+  "locked_confirm_splits_untouched": [
+    "S18_SAT_CONFIRM_ID",
+    "S18_SAT_CONFIRM_OOD",
+    "S18_RCPSP_CONFIRM_ID",
+    "S18_RCPSP_CONFIRM_OOD"
+  ],
+  "overhead_audit": {
+    "modular_execution_overhead_s18_dev12": {
+      "raw_frozen_ab_flips_per_cpu_sec": 342115.3,
+      "noop_all_hooks_flips_per_cpu_sec": 227685.2,
+      "noop_throughput_ratio": 0.6655,
+      "p3_3hook_flips_per_cpu_sec": 196764.0,
+      "p3_3hook_throughput_ratio": 0.5751
+    },
+    "observation_generation_overhead_s18_dev12": {
+      "n_instances": 12,
+      "total_counterfactual_rows": 407,
+      "wall_sec": 0.737,
+      "cpu_sec": 0.734,
+      "cpu_ms_per_row": 1.804
+    }
+  },
+  "elapsed_wall_sec": 3.295,
+  "elapsed_cpu_sec": 3.266
+}
