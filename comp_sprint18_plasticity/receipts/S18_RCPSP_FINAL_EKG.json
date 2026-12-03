@@ -1,0 +1,387 @@
+{
+  "artifacts": [
+    {
+      "artifact_id": "eka_29fb88e4723837a58117b730",
+      "builtin_ref": null,
+      "canonical_dsl": null,
+      "claim": "Zero-RCPSP-feature transfer of abstract Sprint 17 SAT principles onto frozen ILS_LFT_FBI.",
+      "compatibility_constraints": [
+        "modular_reference_composition_only"
+      ],
+      "composed_base_id": "eka_989f887aa7152facd382b7a1",
+      "composed_hooks": {
+        "rcpsp_perturbation_rate": "eka_ed74e3d54c236ea8f2eb1579",
+        "rcpsp_restart_policy": "eka_790cbb3dac5ac9b4f0e0dc9b",
+        "rcpsp_swap_bias": "eka_ef5601d68a07c591009ddc2e"
+      },
+      "dependencies": [
+        "eka_790cbb3dac5ac9b4f0e0dc9b",
+        "eka_989f887aa7152facd382b7a1",
+        "eka_ed74e3d54c236ea8f2eb1579",
+        "eka_ef5601d68a07c591009ddc2e"
+      ],
+      "dsl_source": null,
+      "evidence_receipts": [],
+      "formal_preconditions": [
+        "acyclic_precedence_dag",
+        "exact_rcpsp_verifier"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_8fcc2ca1f1e3fc69f7d9d5ae",
+      "invariants": [
+        "I_RCPSP_100pct_precedence_and_capacity_feasibility"
+      ],
+      "kind": "COMPOSED_EXECUTABLE",
+      "known_failure_regimes": [],
+      "lifecycle_state": "DISCOVERED",
+      "name": "SAT_PRINCIPLES_TRANSFER_ONLY",
+      "record_digest": "rd_909e1df3c86f1ea2e447186700800d6e",
+      "resource_profile": {
+        "n_active_hooks": 3
+      },
+      "revocation_lineage": [],
+      "scope": "rcpsp_renewable_dag_scheduling",
+      "typed_interface": {
+        "active_hooks": [
+          "rcpsp_perturbation_rate",
+          "rcpsp_restart_policy",
+          "rcpsp_swap_bias"
+        ],
+        "base_solver": "s18_rcpsp_domain:ILS_LFT_FBI@p=0.15"
+      },
+      "verification_certificate": null,
+      "verification_status": "COMPOSED_UNVERIFIED"
+    },
+    {
+      "artifact_id": "eka_3404480d78d9372dcec043d4",
+      "builtin_ref": null,
+      "canonical_dsl": null,
+      "claim": "RCPSP Stage 0 DEV/VAL-selected modular composition over frozen ILS_LFT_FBI.",
+      "compatibility_constraints": [
+        "modular_reference_composition_only"
+      ],
+      "composed_base_id": "eka_989f887aa7152facd382b7a1",
+      "composed_hooks": {
+        "rcpsp_perturbation_rate": "eka_eded05e12c162ee0b83498d5"
+      },
+      "dependencies": [
+        "eka_989f887aa7152facd382b7a1",
+        "eka_eded05e12c162ee0b83498d5"
+      ],
+      "dsl_source": null,
+      "evidence_receipts": [],
+      "formal_preconditions": [
+        "acyclic_precedence_dag",
+        "exact_rcpsp_verifier"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_ab54b9bebc12190a7abbfcdb",
+      "invariants": [
+        "I_RCPSP_100pct_precedence_and_capacity_feasibility"
+      ],
+      "kind": "COMPOSED_EXECUTABLE",
+      "known_failure_regimes": [],
+      "lifecycle_state": "DISCOVERED",
+      "name": "ILS_PLUS_C_WINNER",
+      "record_digest": "rd_0a1247487341baf37aee3031b302e089",
+      "resource_profile": {
+        "n_active_hooks": 1
+      },
+      "revocation_lineage": [],
+      "scope": "rcpsp_renewable_dag_scheduling",
+      "typed_interface": {
+        "active_hooks": [
+          "rcpsp_perturbation_rate"
+        ],
+        "base_solver": "s18_rcpsp_domain:ILS_LFT_FBI@p=0.15"
+      },
+      "verification_certificate": null,
+      "verification_status": "COMPOSED_UNVERIFIED"
+    },
+    {
+      "artifact_id": "eka_790cbb3dac5ac9b4f0e0dc9b",
+      "builtin_ref": null,
+      "canonical_dsl": "(iters_since_restart >= 30.0)",
+      "claim": "Verified restricted-DSL RCPSP residual hook for rcpsp_restart_policy: (iters_since_restart >= 30.0)",
+      "compatibility_constraints": [
+        "hook_slot:rcpsp_restart_policy"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_989f887aa7152facd382b7a1"
+      ],
+      "dsl_source": "(iters_since_restart >= 30.0)",
+      "evidence_receipts": [],
+      "formal_preconditions": [
+        "hook_scope:rcpsp_restart_policy",
+        "I_RCPSP_feasibility"
+      ],
+      "hook_name": "rcpsp_restart_policy",
+      "implementation_digest": "impl_52140eff62d93eb8626dacc9",
+      "invariants": [
+        "output_bounds:[0.0, 1.0]",
+        "return_type:bool"
+      ],
+      "kind": "FROZEN_PRIMITIVE",
+      "known_failure_regimes": [],
+      "lifecycle_state": "DISCOVERED",
+      "name": "SAT_PRINCIPLES_TRANSFER_ONLY_rcpsp_restart_policy",
+      "record_digest": "rd_240b806e69b82b1ed11b721766528344",
+      "resource_profile": {
+        "dsl_source": "(iters_since_restart >= 30.0)"
+      },
+      "revocation_lineage": [],
+      "scope": "rcpsp_renewable_dag_scheduling",
+      "typed_interface": {
+        "hook_name": "rcpsp_restart_policy",
+        "input_types": {
+          "best_makespan": "num",
+          "cpm_lb": "num",
+          "cur_makespan": "num",
+          "gap_to_cpm": "num",
+          "iter": "num",
+          "iters_since_restart": "num",
+          "makespan_gap": "num",
+          "n_jobs": "num",
+          "restarts": "num",
+          "stag_iters": "num"
+        },
+        "output_bounds": [
+          0.0,
+          1.0
+        ],
+        "return_type": "bool"
+      },
+      "verification_certificate": null,
+      "verification_status": "UNVERIFIED_CANDIDATE"
+    },
+    {
+      "artifact_id": "eka_989f887aa7152facd382b7a1",
+      "builtin_ref": "s18_rcpsp_domain:ILS_LFT_FBI@p=0.15",
+      "canonical_dsl": null,
+      "claim": "Immutable established RCPSP baseline: Serial SGS (LFT) + Forward-Backward Improvement + Iterated Local Search (p_perturb=0.15).",
+      "compatibility_constraints": [
+        "accepts_verifier_owned_rcpsp_dsl_hooks"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [],
+      "dsl_source": null,
+      "evidence_receipts": [],
+      "formal_preconditions": [
+        "acyclic_precedence_dag",
+        "renewable_resource_capacities",
+        "exact_rcpsp_verifier"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_ff953ed6771d742bf1c6fc2a",
+      "invariants": [
+        "I_RCPSP_100pct_precedence_and_capacity_feasibility"
+      ],
+      "kind": "FROZEN_BASELINE_SOLVER",
+      "known_failure_regimes": [
+        "tight_resource_bottleneck_local_minima"
+      ],
+      "lifecycle_state": "VERIFIED",
+      "name": "ILS_LFT_FBI_BASE",
+      "record_digest": "rd_7e3bad3aac61cc4dca48a8f458337ab1",
+      "resource_profile": {
+        "harness_seal": "f04905477607d1bcae00146a8af347548b47ee4130b1e7a4b4718cdc6190588d"
+      },
+      "revocation_lineage": [],
+      "scope": "rcpsp_renewable_dag_scheduling",
+      "typed_interface": {
+        "base_perturb_rate": 0.15,
+        "harness_seal": "f04905477607d1bcae00146a8af347548b47ee4130b1e7a4b4718cdc6190588d",
+        "solver": "ILS_LFT_FBI"
+      },
+      "verification_certificate": null,
+      "verification_status": "FROZEN_REFERENCE"
+    },
+    {
+      "artifact_id": "eka_ed74e3d54c236ea8f2eb1579",
+      "builtin_ref": null,
+      "canonical_dsl": "clamp((0.08 + (0.006 * stag_iters)), 0.06, 0.38)",
+      "claim": "Verified restricted-DSL RCPSP residual hook for rcpsp_perturbation_rate: clamp((0.08 + (0.006 * stag_iters)), 0.06, 0.38)",
+      "compatibility_constraints": [
+        "hook_slot:rcpsp_perturbation_rate"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_989f887aa7152facd382b7a1"
+      ],
+      "dsl_source": "clamp((0.08 + (0.006 * stag_iters)), 0.06, 0.38)",
+      "evidence_receipts": [],
+      "formal_preconditions": [
+        "hook_scope:rcpsp_perturbation_rate",
+        "I_RCPSP_feasibility"
+      ],
+      "hook_name": "rcpsp_perturbation_rate",
+      "implementation_digest": "impl_af7711ba18ff88d248a6deaa",
+      "invariants": [
+        "output_bounds:[0.03, 0.45]",
+        "return_type:num"
+      ],
+      "kind": "FROZEN_PRIMITIVE",
+      "known_failure_regimes": [],
+      "lifecycle_state": "DISCOVERED",
+      "name": "SAT_PRINCIPLES_TRANSFER_ONLY_rcpsp_perturbation_rate",
+      "record_digest": "rd_a7c341211aa27f7295f8a9297e5d6b0d",
+      "resource_profile": {
+        "dsl_source": "clamp((0.08 + (0.006 * stag_iters)), 0.06, 0.38)"
+      },
+      "revocation_lineage": [],
+      "scope": "rcpsp_renewable_dag_scheduling",
+      "typed_interface": {
+        "hook_name": "rcpsp_perturbation_rate",
+        "input_types": {
+          "best_makespan": "num",
+          "cpm_lb": "num",
+          "cur_makespan": "num",
+          "gap_to_cpm": "num",
+          "iter": "num",
+          "iters_since_restart": "num",
+          "makespan_gap": "num",
+          "n_jobs": "num",
+          "restarts": "num",
+          "stag_iters": "num"
+        },
+        "output_bounds": [
+          0.03,
+          0.45
+        ],
+        "return_type": "num"
+      },
+      "verification_certificate": null,
+      "verification_status": "UNVERIFIED_CANDIDATE"
+    },
+    {
+      "artifact_id": "eka_eded05e12c162ee0b83498d5",
+      "builtin_ref": null,
+      "canonical_dsl": "0.3",
+      "claim": "Verified restricted-DSL RCPSP residual hook for rcpsp_perturbation_rate: 0.3",
+      "compatibility_constraints": [
+        "hook_slot:rcpsp_perturbation_rate"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_989f887aa7152facd382b7a1"
+      ],
+      "dsl_source": "0.3",
+      "evidence_receipts": [],
+      "formal_preconditions": [
+        "hook_scope:rcpsp_perturbation_rate",
+        "I_RCPSP_feasibility"
+      ],
+      "hook_name": "rcpsp_perturbation_rate",
+      "implementation_digest": "impl_3085cee591b0a80a4360d647",
+      "invariants": [
+        "output_bounds:[0.03, 0.45]",
+        "return_type:num"
+      ],
+      "kind": "FROZEN_PRIMITIVE",
+      "known_failure_regimes": [],
+      "lifecycle_state": "DISCOVERED",
+      "name": "ILS_PLUS_C_WINNER_rcpsp_perturbation_rate",
+      "record_digest": "rd_6bcd8b9ebd97b0d54505d625a6ef6767",
+      "resource_profile": {
+        "dsl_source": "0.3"
+      },
+      "revocation_lineage": [],
+      "scope": "rcpsp_renewable_dag_scheduling",
+      "typed_interface": {
+        "hook_name": "rcpsp_perturbation_rate",
+        "input_types": {
+          "best_makespan": "num",
+          "cpm_lb": "num",
+          "cur_makespan": "num",
+          "gap_to_cpm": "num",
+          "iter": "num",
+          "iters_since_restart": "num",
+          "makespan_gap": "num",
+          "n_jobs": "num",
+          "restarts": "num",
+          "stag_iters": "num"
+        },
+        "output_bounds": [
+          0.03,
+          0.45
+        ],
+        "return_type": "num"
+      },
+      "verification_certificate": null,
+      "verification_status": "UNVERIFIED_CANDIDATE"
+    },
+    {
+      "artifact_id": "eka_ef5601d68a07c591009ddc2e",
+      "builtin_ref": null,
+      "canonical_dsl": "(log1p_pos(swap_age) - (0.5 * swap_count))",
+      "claim": "Verified restricted-DSL RCPSP residual hook for rcpsp_swap_bias: (log1p_pos(swap_age) - (0.5 * swap_count))",
+      "compatibility_constraints": [
+        "hook_slot:rcpsp_swap_bias"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_989f887aa7152facd382b7a1"
+      ],
+      "dsl_source": "(log1p_pos(swap_age) - (0.5 * swap_count))",
+      "evidence_receipts": [],
+      "formal_preconditions": [
+        "hook_scope:rcpsp_swap_bias",
+        "I_RCPSP_feasibility"
+      ],
+      "hook_name": "rcpsp_swap_bias",
+      "implementation_digest": "impl_065db1957730f571e3a1ab12",
+      "invariants": [
+        "output_bounds:[-1000000.0, 1000000.0]",
+        "return_type:num"
+      ],
+      "kind": "FROZEN_PRIMITIVE",
+      "known_failure_regimes": [],
+      "lifecycle_state": "DISCOVERED",
+      "name": "SAT_PRINCIPLES_TRANSFER_ONLY_rcpsp_swap_bias",
+      "record_digest": "rd_45992d40a7a674bc5a9e570be13afa28",
+      "resource_profile": {
+        "dsl_source": "(log1p_pos(swap_age) - (0.5 * swap_count))"
+      },
+      "revocation_lineage": [],
+      "scope": "rcpsp_renewable_dag_scheduling",
+      "typed_interface": {
+        "hook_name": "rcpsp_swap_bias",
+        "input_types": {
+          "gap_to_cpm": "num",
+          "stag_iters": "num",
+          "swap_age": "num",
+          "swap_count": "num",
+          "u_bottleneck": "num",
+          "u_dur": "num",
+          "u_lf": "num",
+          "u_res": "num",
+          "u_rpw": "num",
+          "u_slack": "num",
+          "v_bottleneck": "num",
+          "v_dur": "num",
+          "v_lf": "num",
+          "v_res": "num",
+          "v_rpw": "num",
+          "v_slack": "num"
+        },
+        "output_bounds": [
+          -1000000.0,
+          1000000.0
+        ],
+        "return_type": "num"
+      },
+      "verification_certificate": null,
+      "verification_status": "UNVERIFIED_CANDIDATE"
+    }
+  ],
+  "count": 7,
+  "graph_digest": "1febfe4b22e050ee2a0dae6a8d2b13dd4a92ea118483e800e60c6d61b022c241",
+  "harness_seal_sha256": "5a3a628c30bdb9f80f400222daeaa51108932e207dd3c459d954a81fd6a28b27",
+  "schema_version": "prometheus_ekg_v1_executable"
+}

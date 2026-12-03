@@ -226,3 +226,29 @@ def test_s18_p5_resource_allocator_budget_and_routing() -> None:
         alloc.record_outcome(pick, actual_cost=1.0, verified_gain=(10.0 if pick == "GOOD" else 0.0))
     assert counts["GOOD"] > counts["BAD"] * 2
     assert alloc.select_substrate(0.5) is None  # Respects budget cap!
+
+
+def test_s18_rcpsp_confirmation_receipt_and_ekg_integrity() -> None:
+    import json
+    from pathlib import Path
+    from comp_sprint17_composition.s17_ekg import ExecutableKnowledgeGraph
+
+    ekg_path = Path("comp_sprint18_plasticity/receipts/S18_RCPSP_FINAL_EKG.json")
+    rcpt_path = Path("comp_sprint18_plasticity/receipts/S18_P4_RCPSP_CONFIRMATION_RECEIPT.json")
+    assert ekg_path.exists() and rcpt_path.exists()
+
+    ekg = ExecutableKnowledgeGraph.load(ekg_path)
+    ok, errs = ekg.verify_graph_integrity()
+    assert ok and errs == []
+
+    rcpt = json.loads(rcpt_path.read_text(encoding="utf-8"))
+    assert rcpt["paid_llm_spend_usd"] == 0.0
+    assert rcpt["exact_c_removal_verified"] == {"S18_RCPSP_CONFIRM_ID": True, "S18_RCPSP_CONFIRM_OOD": True}
+    assert rcpt["sat_confirm_splits_still_untouched"] == ["S18_SAT_CONFIRM_ID", "S18_SAT_CONFIRM_OOD"]
+    for split_key in ("confirm_id", "confirm_ood"):
+        for bd in rcpt[split_key]["by_budget"].values():
+            for ev in bd["results"].values():
+                assert ev["all_feasible"] is True
+    # Verify honest pre-registered gate preservation (neither cleared >= 1.5% makespan / >= 8% CPM gap)
+    assert rcpt["promotion_decisions"]["ILS_PLUS_C_WINNER"]["ekg_status"] == "HELD_BELOW_PRE_REGISTERED_THRESHOLD"
+    assert rcpt["promotion_decisions"]["SAT_PRINCIPLES_TRANSFER_ONLY"]["ekg_status"] == "HELD_BELOW_PRE_REGISTERED_THRESHOLD"
