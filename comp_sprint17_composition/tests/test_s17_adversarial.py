@@ -414,3 +414,85 @@ def test_gate7_cost_accounting_and_p2_observatory_smoke() -> None:
     assert len(ds["exploration_schedule"]) >= 2
     assert len(ds["multi_step_escape"]) >= 3
 
+
+def test_stage1_opaque_codec_budget_guard_and_prompt_blinding() -> None:
+    """Stage 1 Adversarial Gate: Opaque DSL codec round-trip, raw-name rejection, hard budget cap, zero prompt leakage."""
+    from comp_sprint17_composition.s17_llm_substrate import (
+        BudgetExceededError,
+        BudgetGuard,
+        OpaqueHookCodec,
+        assert_prompt_strictly_blinded,
+        opaque_session_tag,
+    )
+    from comp_sprint17_composition.s17_p4_heterogeneous import build_p4_proposal_prompt
+
+    c1 = OpaqueHookCodec(session_seed=101)
+    c2 = OpaqueHookCodec(session_seed=202)
+    assert c1.raw_to_opaque != c2.raw_to_opaque, "Per-session variable permutation must vary!"
+
+    # Round-trip exactness across all 5 hook slots
+    samples = [
+        ("tie_break", "slot_tie", "flip_age + 10.0 * make_cnt"),
+        ("exploration_schedule", "slot_explore", "clamp(0.22 + 0.0025 * stag_steps, 0.2, 0.6)"),
+        ("clause_weight", "slot_weight", "stag_steps >= 60.0 and unsat_gap >= 2.0"),
+        ("restart_policy", "slot_restart", "steps_since_restart >= 1500.0"),
+        ("multi_step_escape", "slot_escape", "2.0 * net_gain + log1p_pos(flip_age)"),
+    ]
+    for hname, sname, raw_src in samples:
+        encoded = c1.encode_dsl(raw_src, hname)
+        dec_h, ce = c1.decode_and_compile_dsl(encoded, sname)
+        orig_ce = compile_dsl_expression(raw_src, HOOK_SCHEMAS[hname])
+        assert dec_h == hname
+        assert ce.canonical_source == orig_ce.canonical_source
+
+    # Reject raw domain variable names sneaking into opaque DSL!
+    with pytest.raises(DSLValidationError):
+        c1.decode_and_compile_dsl("flip_age + 1.0", "slot_tie")
+
+    # Hard BudgetGuard reservation enforcement
+    bg = BudgetGuard(max_budget_usd=1.00, reserve_per_call_usd=0.60)
+    r1 = bg.try_reserve()
+    with pytest.raises(BudgetExceededError):
+        bg.try_reserve()
+    bg.settle(r1, 0.35, tag="t1", wall_sec=1.0)
+    r2 = bg.try_reserve()
+    bg.settle(r2, 0.40, tag="t2", wall_sec=1.0)
+    assert bg.spent_usd == 0.75
+
+    # Prompt blinding check with telemetry + seeds
+    pr = build_p4_proposal_prompt(
+        session_tag=opaque_session_tag("p4_test", 101),
+        codec=c1,
+        baseline_telemetry={"solve_rate": 0.70, "par2_sec": 0.028, "opaque_var_ranges": {"x0": {"min": 0, "p50": 1, "max": 5}}},
+        seed_artifacts_opaque=[{"candidate_id": "engine_a_cand_1", "hooks": {"slot_restart": c1.encode_dsl("steps_since_restart >= 1500.0", "restart_policy")}, "dev_par2_sec": 0.024}],
+        round_feedback=[{"name": "p1", "status": "COMPILED_AND_SCREENED", "dev_par2_sec": 0.023}],
+        round_idx=2,
+    )
+    assert_prompt_strictly_blinded(pr)
+
+    # P5 2x2 factorial prompt blinding check + Holm-Bonferroni check
+    from comp_sprint17_composition.s17_p5_cumulative_and_confirm import (
+        P5_FACTORIAL_ARMS,
+        build_p5_cycle_prompt,
+        holm_bonferroni,
+        paired_wilcoxon_par2,
+    )
+
+    for arm_name, (rp, pr_obs) in P5_FACTORIAL_ARMS.items():
+        p5_pr = build_p5_cycle_prompt(
+            session_tag=opaque_session_tag(f"p5_{arm_name}", 303),
+            cycle_idx=2,
+            codec=c2,
+            prior_knowledge_block={"current_verified_hooks": {"slot_restart": c2.encode_dsl("steps_since_restart >= 1500.0", "restart_policy")}} if rp else None,
+            residual_telemetry_block={"solve_rate": 0.72, "par2_sec": 0.026} if pr_obs else None,
+        )
+        assert_prompt_strictly_blinded(p5_pr)
+
+    assert holm_bonferroni([0.01, 0.04, 0.03, 0.20]) == [0.04, 0.09, 0.09, 0.2]
+    pw_val = paired_wilcoxon_par2(
+        {"per_task_par2": {f"t{i}": 0.02 for i in range(10)}},
+        {"per_task_par2": {f"t{i}": 0.05 for i in range(10)}},
+    )
+    assert 0.0 <= pw_val < 0.01
+
+

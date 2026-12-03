@@ -1,0 +1,1392 @@
+{
+  "artifacts": [
+    {
+      "artifact_id": "eka_04d95f7b5947304c53746344",
+      "builtin_ref": "s17_modular_solver:WALKSAT_SKC",
+      "canonical_dsl": null,
+      "claim": "Take break_cnt == 0 freebies unconditionally; else minimize break_cnt under matched exploration noise.",
+      "compatibility_constraints": [
+        "composable_with:sat_primitive_b_max_flip_age"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [],
+      "dsl_source": null,
+      "evidence_receipts": [],
+      "formal_preconditions": [
+        "valid_3sat_unsat_clause"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_27e2b2a7617ebf6ccf926efa",
+      "invariants": [
+        "I1_zero_break_freebie"
+      ],
+      "kind": "FROZEN_PRIMITIVE",
+      "known_failure_regimes": [
+        "tie_cycling_on_equal_break_moves"
+      ],
+      "lifecycle_state": "VERIFIED",
+      "name": "sat_primitive_a_min_break",
+      "record_digest": "rd_9683cb260032dd6d47bc616be0860337",
+      "resource_profile": {
+        "per_step_inspections": 3
+      },
+      "revocation_lineage": [],
+      "scope": "barthel_3sat_local_search",
+      "typed_interface": {
+        "base_noise": 0.3,
+        "primitive": "min_break_with_zero_freebie"
+      },
+      "verification_certificate": null,
+      "verification_status": "FROZEN_REFERENCE"
+    },
+    {
+      "artifact_id": "eka_1330be2ee38f3049e409f9bb",
+      "builtin_ref": "s17_modular_solver:AGE_TIEBREAK",
+      "canonical_dsl": null,
+      "claim": "Maximizing flip_age fails standalone (CONTEXT_DEPENDENT) but breaks equal-break ties epistatically when composed with A.",
+      "compatibility_constraints": [
+        "requires_context:sat_primitive_a_min_break"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [],
+      "dsl_source": null,
+      "evidence_receipts": [],
+      "formal_preconditions": [
+        "requires_context:sat_primitive_a_min_break"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_8283ec1ce90dc606fcefb9c2",
+      "invariants": [
+        "strictly_breaks_ties_within_equal_break_set"
+      ],
+      "kind": "FROZEN_PRIMITIVE",
+      "known_failure_regimes": [
+        "fails_standalone_without_break_filter"
+      ],
+      "lifecycle_state": "CONTEXT_DEPENDENT",
+      "name": "sat_primitive_b_max_flip_age",
+      "record_digest": "rd_409f55cda30008f9a3ac499d04b56caf",
+      "resource_profile": {
+        "per_step_extra_ops": "O(1)_array_lookup"
+      },
+      "revocation_lineage": [],
+      "scope": "barthel_3sat_local_search",
+      "typed_interface": {
+        "primitive": "max_flip_age_tiebreak"
+      },
+      "verification_certificate": null,
+      "verification_status": "FROZEN_REFERENCE"
+    },
+    {
+      "artifact_id": "eka_23ef28f83b28f656734a4441",
+      "builtin_ref": null,
+      "canonical_dsl": null,
+      "claim": "Stage 1B P5 best lineage (ARM_C_RESIDUAL_ONLY_L02)",
+      "compatibility_constraints": [
+        "modular_reference_composition_only"
+      ],
+      "composed_base_id": "eka_be7947f519cdba75704a35e7",
+      "composed_hooks": {
+        "multi_step_escape": "eka_4eaf29cf4659579e033a98c9",
+        "restart_policy": "eka_473567251dff8224c72daec8"
+      },
+      "dependencies": [
+        "eka_473567251dff8224c72daec8",
+        "eka_4eaf29cf4659579e033a98c9",
+        "eka_be7947f519cdba75704a35e7"
+      ],
+      "dsl_source": null,
+      "evidence_receipts": [],
+      "formal_preconditions": [
+        "hook_scope:multi_step_escape",
+        "hook_scope:restart_policy",
+        "protected_invariants:I1,I2",
+        "strict_binary_verifier",
+        "valid_3sat_instance"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_b4a378bcc2bfc867cd5470f8",
+      "invariants": [
+        "I1_zero_break_freebie",
+        "I2_authorized_hook_scope",
+        "output_bounds:[-1000000.0, 1000000.0]",
+        "output_bounds:[0.0, 1.0]",
+        "return_type:bool",
+        "return_type:num",
+        "zero_break_freebie_protected"
+      ],
+      "kind": "COMPOSED_EXECUTABLE",
+      "known_failure_regimes": [
+        "community_and_backbone_stagnation_plateaus"
+      ],
+      "lifecycle_state": "DISCOVERED",
+      "name": "P5_CUMULATIVE_BEST",
+      "record_digest": "rd_bed02f57842734c580626c0e257514dc",
+      "resource_profile": {
+        "n_active_hooks": 2,
+        "total_hook_ast_nodes": 10
+      },
+      "revocation_lineage": [],
+      "scope": "barthel_3sat_local_search",
+      "typed_interface": {
+        "active_hooks": [
+          "multi_step_escape",
+          "restart_policy"
+        ],
+        "base_solver": "s17_modular_solver:SCORE_AND_AGE_AB@p=0.3",
+        "protected_invariants": [
+          "I1_zero_break_freebie",
+          "I2_authorized_hook_scope"
+        ]
+      },
+      "verification_certificate": null,
+      "verification_status": "COMPOSED_UNVERIFIED"
+    },
+    {
+      "artifact_id": "eka_2534a31a368cf72598a7b73e",
+      "builtin_ref": null,
+      "canonical_dsl": "clamp((0.22 + (0.0025 * stag_steps)), 0.2, 0.6)",
+      "claim": "Stage 0 P3 Deterministic 3-Tier winner (exploration_schedule)",
+      "compatibility_constraints": [
+        "hook_slot:exploration_schedule"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_be7947f519cdba75704a35e7"
+      ],
+      "dsl_source": "clamp((0.22 + (0.0025 * stag_steps)), 0.2, 0.6)",
+      "evidence_receipts": [],
+      "formal_preconditions": [
+        "hook_scope:exploration_schedule",
+        "protected_invariants:I1,I2"
+      ],
+      "hook_name": "exploration_schedule",
+      "implementation_digest": "impl_85751bac75e9bd4d3a59332b",
+      "invariants": [
+        "zero_break_freebie_protected",
+        "output_bounds:[0.05, 0.75]",
+        "return_type:num"
+      ],
+      "kind": "RESIDUAL_HOOK_DSL",
+      "known_failure_regimes": [],
+      "lifecycle_state": "DISCOVERED",
+      "name": "P3_DET_BEST_exploration_schedule",
+      "record_digest": "rd_a2f2d69602a5e26840c539224a6a815d",
+      "resource_profile": {
+        "ast_depth": 4,
+        "ast_nodes": 8,
+        "expr_sha256": "6ac30cf145e7cc06fc43c08021266683c1ef4ad33ffa21ee2860c2b81b1a09cb",
+        "used_vars": [
+          "stag_steps"
+        ]
+      },
+      "revocation_lineage": [],
+      "scope": "barthel_3sat_local_search",
+      "typed_interface": {
+        "hook_name": "exploration_schedule",
+        "input_types": {
+          "avg_cand_flips": "num",
+          "best_unsat": "num",
+          "clause_w": "num",
+          "max_age": "num",
+          "max_break": "num",
+          "max_clause_w": "num",
+          "max_make": "num",
+          "min_age": "num",
+          "min_break": "num",
+          "n_clauses": "num",
+          "n_vars": "num",
+          "restarts": "num",
+          "stag_steps": "num",
+          "step": "num",
+          "steps_since_bump": "num",
+          "steps_since_restart": "num",
+          "sum_break": "num",
+          "unsat_count": "num",
+          "unsat_gap": "num",
+          "weight_bumps": "num"
+        },
+        "output_bounds": [
+          0.05,
+          0.75
+        ],
+        "return_type": "num"
+      },
+      "verification_certificate": null,
+      "verification_status": "UNVERIFIED_CANDIDATE"
+    },
+    {
+      "artifact_id": "eka_2580f112ba7f1bf782e08711",
+      "builtin_ref": null,
+      "canonical_dsl": "(0.0 - flip_count)",
+      "claim": "Stage 1A P4 Blinded LLM_ONLY VAL-selected winner (LLM_ONLY_EP01) (multi_step_escape)",
+      "compatibility_constraints": [
+        "hook_slot:multi_step_escape"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_be7947f519cdba75704a35e7"
+      ],
+      "dsl_source": "(0.0 - flip_count)",
+      "evidence_receipts": [],
+      "formal_preconditions": [
+        "hook_scope:multi_step_escape",
+        "protected_invariants:I1,I2"
+      ],
+      "hook_name": "multi_step_escape",
+      "implementation_digest": "impl_5c97b75d2f6b6ce6bb82a910",
+      "invariants": [
+        "zero_break_freebie_protected",
+        "output_bounds:[-1000000.0, 1000000.0]",
+        "return_type:num"
+      ],
+      "kind": "RESIDUAL_HOOK_DSL",
+      "known_failure_regimes": [],
+      "lifecycle_state": "DISCOVERED",
+      "name": "P4_LLM_BEST_multi_step_escape",
+      "record_digest": "rd_a0964483e359e1275cee2831a2646749",
+      "resource_profile": {
+        "ast_depth": 2,
+        "ast_nodes": 3,
+        "expr_sha256": "05ad29c7e77190eb38077cf144a853ecceab533c7671e749419f864442bced52",
+        "used_vars": [
+          "flip_count"
+        ]
+      },
+      "revocation_lineage": [],
+      "scope": "barthel_3sat_local_search",
+      "typed_interface": {
+        "hook_name": "multi_step_escape",
+        "input_types": {
+          "break_cnt": "num",
+          "clause_w": "num",
+          "clause_weight_gain": "num",
+          "cur_sat_occ": "num",
+          "cur_unsat_occ": "num",
+          "flip_age": "num",
+          "flip_count": "num",
+          "make_cnt": "num",
+          "neg_occ": "num",
+          "net_gain": "num",
+          "pos_occ": "num",
+          "second_sat_cnt": "num",
+          "stag_steps": "num",
+          "step": "num",
+          "unsat_count": "num",
+          "unsat_gap": "num",
+          "w_break": "num",
+          "w_make": "num"
+        },
+        "output_bounds": [
+          -1000000.0,
+          1000000.0
+        ],
+        "return_type": "num"
+      },
+      "verification_certificate": null,
+      "verification_status": "UNVERIFIED_CANDIDATE"
+    },
+    {
+      "artifact_id": "eka_387b3b3043d6026b12c6b610",
+      "builtin_ref": null,
+      "canonical_dsl": null,
+      "claim": "Stage 1A P4 Heterogeneous VAL-selected winner (HETEROGENEOUS_EP04)",
+      "compatibility_constraints": [
+        "modular_reference_composition_only"
+      ],
+      "composed_base_id": "eka_be7947f519cdba75704a35e7",
+      "composed_hooks": {
+        "exploration_schedule": "eka_39d40831a2620927ce249387",
+        "multi_step_escape": "eka_ee9db917f11ba7cc736f7d52",
+        "restart_policy": "eka_5b15ab6bd66e01325c10978d"
+      },
+      "dependencies": [
+        "eka_39d40831a2620927ce249387",
+        "eka_5b15ab6bd66e01325c10978d",
+        "eka_be7947f519cdba75704a35e7",
+        "eka_ee9db917f11ba7cc736f7d52"
+      ],
+      "dsl_source": null,
+      "evidence_receipts": [],
+      "formal_preconditions": [
+        "hook_scope:exploration_schedule",
+        "hook_scope:multi_step_escape",
+        "hook_scope:restart_policy",
+        "protected_invariants:I1,I2",
+        "strict_binary_verifier",
+        "valid_3sat_instance"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_61605977f56f5018426c3a7d",
+      "invariants": [
+        "I1_zero_break_freebie",
+        "I2_authorized_hook_scope",
+        "output_bounds:[-1000000.0, 1000000.0]",
+        "output_bounds:[0.0, 1.0]",
+        "output_bounds:[0.05, 0.75]",
+        "return_type:bool",
+        "return_type:num",
+        "zero_break_freebie_protected"
+      ],
+      "kind": "COMPOSED_EXECUTABLE",
+      "known_failure_regimes": [
+        "community_and_backbone_stagnation_plateaus"
+      ],
+      "lifecycle_state": "DISCOVERED",
+      "name": "P4_HETERO_BEST",
+      "record_digest": "rd_3e150bfc901ed05640e7069af4839a1d",
+      "resource_profile": {
+        "n_active_hooks": 3,
+        "total_hook_ast_nodes": 20
+      },
+      "revocation_lineage": [],
+      "scope": "barthel_3sat_local_search",
+      "typed_interface": {
+        "active_hooks": [
+          "exploration_schedule",
+          "multi_step_escape",
+          "restart_policy"
+        ],
+        "base_solver": "s17_modular_solver:SCORE_AND_AGE_AB@p=0.3",
+        "protected_invariants": [
+          "I1_zero_break_freebie",
+          "I2_authorized_hook_scope"
+        ]
+      },
+      "verification_certificate": null,
+      "verification_status": "COMPOSED_UNVERIFIED"
+    },
+    {
+      "artifact_id": "eka_39d40831a2620927ce249387",
+      "builtin_ref": null,
+      "canonical_dsl": "min((0.22 + (0.0025 * stag_steps)), 0.6)",
+      "claim": "Stage 1A P4 Heterogeneous VAL-selected winner (HETEROGENEOUS_EP04) (exploration_schedule)",
+      "compatibility_constraints": [
+        "hook_slot:exploration_schedule"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_be7947f519cdba75704a35e7"
+      ],
+      "dsl_source": "min((0.22 + (0.0025 * stag_steps)), 0.6)",
+      "evidence_receipts": [],
+      "formal_preconditions": [
+        "hook_scope:exploration_schedule",
+        "protected_invariants:I1,I2"
+      ],
+      "hook_name": "exploration_schedule",
+      "implementation_digest": "impl_a2836432e576464f5dd9a06b",
+      "invariants": [
+        "zero_break_freebie_protected",
+        "output_bounds:[0.05, 0.75]",
+        "return_type:num"
+      ],
+      "kind": "RESIDUAL_HOOK_DSL",
+      "known_failure_regimes": [],
+      "lifecycle_state": "DISCOVERED",
+      "name": "P4_HETERO_BEST_exploration_schedule",
+      "record_digest": "rd_1faaaf62780074a7ed7474d7c752357e",
+      "resource_profile": {
+        "ast_depth": 4,
+        "ast_nodes": 7,
+        "expr_sha256": "7a1203f065a54a485d110ccaaf1c3d9048b477c0898efb9d722631f8de7be284",
+        "used_vars": [
+          "stag_steps"
+        ]
+      },
+      "revocation_lineage": [],
+      "scope": "barthel_3sat_local_search",
+      "typed_interface": {
+        "hook_name": "exploration_schedule",
+        "input_types": {
+          "avg_cand_flips": "num",
+          "best_unsat": "num",
+          "clause_w": "num",
+          "max_age": "num",
+          "max_break": "num",
+          "max_clause_w": "num",
+          "max_make": "num",
+          "min_age": "num",
+          "min_break": "num",
+          "n_clauses": "num",
+          "n_vars": "num",
+          "restarts": "num",
+          "stag_steps": "num",
+          "step": "num",
+          "steps_since_bump": "num",
+          "steps_since_restart": "num",
+          "sum_break": "num",
+          "unsat_count": "num",
+          "unsat_gap": "num",
+          "weight_bumps": "num"
+        },
+        "output_bounds": [
+          0.05,
+          0.75
+        ],
+        "return_type": "num"
+      },
+      "verification_certificate": null,
+      "verification_status": "UNVERIFIED_CANDIDATE"
+    },
+    {
+      "artifact_id": "eka_4341527b49bc60fdc5225c15",
+      "builtin_ref": null,
+      "canonical_dsl": null,
+      "claim": "Stage 1A P4 Blinded LLM_ONLY VAL-selected winner (LLM_ONLY_EP01)",
+      "compatibility_constraints": [
+        "modular_reference_composition_only"
+      ],
+      "composed_base_id": "eka_be7947f519cdba75704a35e7",
+      "composed_hooks": {
+        "multi_step_escape": "eka_2580f112ba7f1bf782e08711",
+        "restart_policy": "eka_cabf3341de5f18e07a1f1593"
+      },
+      "dependencies": [
+        "eka_2580f112ba7f1bf782e08711",
+        "eka_be7947f519cdba75704a35e7",
+        "eka_cabf3341de5f18e07a1f1593"
+      ],
+      "dsl_source": null,
+      "evidence_receipts": [],
+      "formal_preconditions": [
+        "hook_scope:multi_step_escape",
+        "hook_scope:restart_policy",
+        "protected_invariants:I1,I2",
+        "strict_binary_verifier",
+        "valid_3sat_instance"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_986febb5ad4f3db1f74d6777",
+      "invariants": [
+        "I1_zero_break_freebie",
+        "I2_authorized_hook_scope",
+        "output_bounds:[-1000000.0, 1000000.0]",
+        "output_bounds:[0.0, 1.0]",
+        "return_type:bool",
+        "return_type:num",
+        "zero_break_freebie_protected"
+      ],
+      "kind": "COMPOSED_EXECUTABLE",
+      "known_failure_regimes": [
+        "community_and_backbone_stagnation_plateaus"
+      ],
+      "lifecycle_state": "DISCOVERED",
+      "name": "P4_LLM_BEST",
+      "record_digest": "rd_d98a4d4c85edb2c0b139aa19923f2f0c",
+      "resource_profile": {
+        "n_active_hooks": 2,
+        "total_hook_ast_nodes": 10
+      },
+      "revocation_lineage": [],
+      "scope": "barthel_3sat_local_search",
+      "typed_interface": {
+        "active_hooks": [
+          "multi_step_escape",
+          "restart_policy"
+        ],
+        "base_solver": "s17_modular_solver:SCORE_AND_AGE_AB@p=0.3",
+        "protected_invariants": [
+          "I1_zero_break_freebie",
+          "I2_authorized_hook_scope"
+        ]
+      },
+      "verification_certificate": null,
+      "verification_status": "COMPOSED_UNVERIFIED"
+    },
+    {
+      "artifact_id": "eka_473567251dff8224c72daec8",
+      "builtin_ref": null,
+      "canonical_dsl": "((unsat_gap >= 3.0) and (unsat_count >= 10.0))",
+      "claim": "Stage 1B P5 best lineage (ARM_C_RESIDUAL_ONLY_L02) (restart_policy)",
+      "compatibility_constraints": [
+        "hook_slot:restart_policy"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_be7947f519cdba75704a35e7"
+      ],
+      "dsl_source": "((unsat_gap >= 3.0) and (unsat_count >= 10.0))",
+      "evidence_receipts": [],
+      "formal_preconditions": [
+        "hook_scope:restart_policy",
+        "protected_invariants:I1,I2"
+      ],
+      "hook_name": "restart_policy",
+      "implementation_digest": "impl_3dcf544fdad9757402174614",
+      "invariants": [
+        "zero_break_freebie_protected",
+        "output_bounds:[0.0, 1.0]",
+        "return_type:bool"
+      ],
+      "kind": "RESIDUAL_HOOK_DSL",
+      "known_failure_regimes": [],
+      "lifecycle_state": "DISCOVERED",
+      "name": "P5_CUMULATIVE_BEST_restart_policy",
+      "record_digest": "rd_49599b68a72d1e2164ec482cd1fa9766",
+      "resource_profile": {
+        "ast_depth": 3,
+        "ast_nodes": 7,
+        "expr_sha256": "68c330c2faf6a74fecad30348367411263e84892262ef38edc975f454363eb2c",
+        "used_vars": [
+          "unsat_count",
+          "unsat_gap"
+        ]
+      },
+      "revocation_lineage": [],
+      "scope": "barthel_3sat_local_search",
+      "typed_interface": {
+        "hook_name": "restart_policy",
+        "input_types": {
+          "avg_cand_flips": "num",
+          "best_unsat": "num",
+          "max_clause_w": "num",
+          "n_clauses": "num",
+          "n_vars": "num",
+          "restarts": "num",
+          "stag_steps": "num",
+          "step": "num",
+          "steps_since_restart": "num",
+          "unsat_count": "num",
+          "unsat_gap": "num",
+          "weight_bumps": "num"
+        },
+        "output_bounds": [
+          0.0,
+          1.0
+        ],
+        "return_type": "bool"
+      },
+      "verification_certificate": null,
+      "verification_status": "UNVERIFIED_CANDIDATE"
+    },
+    {
+      "artifact_id": "eka_4eaf29cf4659579e033a98c9",
+      "builtin_ref": null,
+      "canonical_dsl": "(0.0 - flip_count)",
+      "claim": "Stage 1B P5 best lineage (ARM_C_RESIDUAL_ONLY_L02) (multi_step_escape)",
+      "compatibility_constraints": [
+        "hook_slot:multi_step_escape"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_be7947f519cdba75704a35e7"
+      ],
+      "dsl_source": "(0.0 - flip_count)",
+      "evidence_receipts": [],
+      "formal_preconditions": [
+        "hook_scope:multi_step_escape",
+        "protected_invariants:I1,I2"
+      ],
+      "hook_name": "multi_step_escape",
+      "implementation_digest": "impl_5c97b75d2f6b6ce6bb82a910",
+      "invariants": [
+        "zero_break_freebie_protected",
+        "output_bounds:[-1000000.0, 1000000.0]",
+        "return_type:num"
+      ],
+      "kind": "RESIDUAL_HOOK_DSL",
+      "known_failure_regimes": [],
+      "lifecycle_state": "DISCOVERED",
+      "name": "P5_CUMULATIVE_BEST_multi_step_escape",
+      "record_digest": "rd_bd90cfbc14b6fefab1b0fc28618b0ce2",
+      "resource_profile": {
+        "ast_depth": 2,
+        "ast_nodes": 3,
+        "expr_sha256": "05ad29c7e77190eb38077cf144a853ecceab533c7671e749419f864442bced52",
+        "used_vars": [
+          "flip_count"
+        ]
+      },
+      "revocation_lineage": [],
+      "scope": "barthel_3sat_local_search",
+      "typed_interface": {
+        "hook_name": "multi_step_escape",
+        "input_types": {
+          "break_cnt": "num",
+          "clause_w": "num",
+          "clause_weight_gain": "num",
+          "cur_sat_occ": "num",
+          "cur_unsat_occ": "num",
+          "flip_age": "num",
+          "flip_count": "num",
+          "make_cnt": "num",
+          "neg_occ": "num",
+          "net_gain": "num",
+          "pos_occ": "num",
+          "second_sat_cnt": "num",
+          "stag_steps": "num",
+          "step": "num",
+          "unsat_count": "num",
+          "unsat_gap": "num",
+          "w_break": "num",
+          "w_make": "num"
+        },
+        "output_bounds": [
+          -1000000.0,
+          1000000.0
+        ],
+        "return_type": "num"
+      },
+      "verification_certificate": null,
+      "verification_status": "UNVERIFIED_CANDIDATE"
+    },
+    {
+      "artifact_id": "eka_5b15ab6bd66e01325c10978d",
+      "builtin_ref": null,
+      "canonical_dsl": "((unsat_gap >= 5.0) and (unsat_count >= 16.0))",
+      "claim": "Stage 1A P4 Heterogeneous VAL-selected winner (HETEROGENEOUS_EP04) (restart_policy)",
+      "compatibility_constraints": [
+        "hook_slot:restart_policy"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_be7947f519cdba75704a35e7"
+      ],
+      "dsl_source": "((unsat_gap >= 5.0) and (unsat_count >= 16.0))",
+      "evidence_receipts": [],
+      "formal_preconditions": [
+        "hook_scope:restart_policy",
+        "protected_invariants:I1,I2"
+      ],
+      "hook_name": "restart_policy",
+      "implementation_digest": "impl_0bf804a12529e23b106f8f41",
+      "invariants": [
+        "zero_break_freebie_protected",
+        "output_bounds:[0.0, 1.0]",
+        "return_type:bool"
+      ],
+      "kind": "RESIDUAL_HOOK_DSL",
+      "known_failure_regimes": [],
+      "lifecycle_state": "DISCOVERED",
+      "name": "P4_HETERO_BEST_restart_policy",
+      "record_digest": "rd_d63d0c29e695bb76ca84b7d562488bce",
+      "resource_profile": {
+        "ast_depth": 3,
+        "ast_nodes": 7,
+        "expr_sha256": "d891460dcc5c9a9580acf98d5481558e34419f75a958e6a4cefad1d7f9fe0f84",
+        "used_vars": [
+          "unsat_count",
+          "unsat_gap"
+        ]
+      },
+      "revocation_lineage": [],
+      "scope": "barthel_3sat_local_search",
+      "typed_interface": {
+        "hook_name": "restart_policy",
+        "input_types": {
+          "avg_cand_flips": "num",
+          "best_unsat": "num",
+          "max_clause_w": "num",
+          "n_clauses": "num",
+          "n_vars": "num",
+          "restarts": "num",
+          "stag_steps": "num",
+          "step": "num",
+          "steps_since_restart": "num",
+          "unsat_count": "num",
+          "unsat_gap": "num",
+          "weight_bumps": "num"
+        },
+        "output_bounds": [
+          0.0,
+          1.0
+        ],
+        "return_type": "bool"
+      },
+      "verification_certificate": null,
+      "verification_status": "UNVERIFIED_CANDIDATE"
+    },
+    {
+      "artifact_id": "eka_673345f532dd130163e127f6",
+      "builtin_ref": null,
+      "canonical_dsl": null,
+      "claim": "Negative causal control on confirmation suites.",
+      "compatibility_constraints": [
+        "modular_reference_composition_only"
+      ],
+      "composed_base_id": "eka_be7947f519cdba75704a35e7",
+      "composed_hooks": {
+        "exploration_schedule": "eka_ea3b3cd7257a590561df5210",
+        "multi_step_escape": "eka_a21e5650ef05dba7002c4d23",
+        "restart_policy": "eka_bb6a9e4207c26809c13cfe2a"
+      },
+      "dependencies": [
+        "eka_a21e5650ef05dba7002c4d23",
+        "eka_bb6a9e4207c26809c13cfe2a",
+        "eka_be7947f519cdba75704a35e7",
+        "eka_ea3b3cd7257a590561df5210"
+      ],
+      "dsl_source": null,
+      "evidence_receipts": [],
+      "formal_preconditions": [
+        "hook_scope:exploration_schedule",
+        "hook_scope:multi_step_escape",
+        "hook_scope:restart_policy",
+        "protected_invariants:I1,I2",
+        "strict_binary_verifier",
+        "valid_3sat_instance"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_5f6f3adf500c14aa47f412d4",
+      "invariants": [
+        "I1_zero_break_freebie",
+        "I2_authorized_hook_scope",
+        "output_bounds:[-1000000.0, 1000000.0]",
+        "output_bounds:[0.0, 1.0]",
+        "output_bounds:[0.05, 0.75]",
+        "return_type:bool",
+        "return_type:num",
+        "zero_break_freebie_protected"
+      ],
+      "kind": "COMPOSED_EXECUTABLE",
+      "known_failure_regimes": [
+        "community_and_backbone_stagnation_plateaus"
+      ],
+      "lifecycle_state": "DISCOVERED",
+      "name": "CONFIRM_AB_WRONG_C",
+      "record_digest": "rd_bbd6e97c4f064f44078f72f039537838",
+      "resource_profile": {
+        "n_active_hooks": 3,
+        "total_hook_ast_nodes": 24
+      },
+      "revocation_lineage": [],
+      "scope": "barthel_3sat_local_search",
+      "typed_interface": {
+        "active_hooks": [
+          "exploration_schedule",
+          "multi_step_escape",
+          "restart_policy"
+        ],
+        "base_solver": "s17_modular_solver:SCORE_AND_AGE_AB@p=0.3",
+        "protected_invariants": [
+          "I1_zero_break_freebie",
+          "I2_authorized_hook_scope"
+        ]
+      },
+      "verification_certificate": null,
+      "verification_status": "COMPOSED_UNVERIFIED"
+    },
+    {
+      "artifact_id": "eka_7a62da1e361818ec7d1f1150",
+      "builtin_ref": null,
+      "canonical_dsl": null,
+      "claim": "Stage 0 P3 Deterministic 3-Tier winner",
+      "compatibility_constraints": [
+        "modular_reference_composition_only"
+      ],
+      "composed_base_id": "eka_be7947f519cdba75704a35e7",
+      "composed_hooks": {
+        "exploration_schedule": "eka_2534a31a368cf72598a7b73e",
+        "multi_step_escape": "eka_bc44e50886ca63f959fb1db8",
+        "restart_policy": "eka_e9d3838fa6d27d16ab659da5"
+      },
+      "dependencies": [
+        "eka_2534a31a368cf72598a7b73e",
+        "eka_bc44e50886ca63f959fb1db8",
+        "eka_be7947f519cdba75704a35e7",
+        "eka_e9d3838fa6d27d16ab659da5"
+      ],
+      "dsl_source": null,
+      "evidence_receipts": [],
+      "formal_preconditions": [
+        "hook_scope:exploration_schedule",
+        "hook_scope:multi_step_escape",
+        "hook_scope:restart_policy",
+        "protected_invariants:I1,I2",
+        "strict_binary_verifier",
+        "valid_3sat_instance"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_d162897f43890a8d4d2cbf96",
+      "invariants": [
+        "I1_zero_break_freebie",
+        "I2_authorized_hook_scope",
+        "output_bounds:[-1000000.0, 1000000.0]",
+        "output_bounds:[0.0, 1.0]",
+        "output_bounds:[0.05, 0.75]",
+        "return_type:bool",
+        "return_type:num",
+        "zero_break_freebie_protected"
+      ],
+      "kind": "COMPOSED_EXECUTABLE",
+      "known_failure_regimes": [
+        "community_and_backbone_stagnation_plateaus"
+      ],
+      "lifecycle_state": "DISCOVERED",
+      "name": "P3_DET_BEST",
+      "record_digest": "rd_e622a3cc394f2786d6ddc1fcefccc06c",
+      "resource_profile": {
+        "n_active_hooks": 3,
+        "total_hook_ast_nodes": 17
+      },
+      "revocation_lineage": [],
+      "scope": "barthel_3sat_local_search",
+      "typed_interface": {
+        "active_hooks": [
+          "exploration_schedule",
+          "multi_step_escape",
+          "restart_policy"
+        ],
+        "base_solver": "s17_modular_solver:SCORE_AND_AGE_AB@p=0.3",
+        "protected_invariants": [
+          "I1_zero_break_freebie",
+          "I2_authorized_hook_scope"
+        ]
+      },
+      "verification_certificate": null,
+      "verification_status": "COMPOSED_UNVERIFIED"
+    },
+    {
+      "artifact_id": "eka_a21e5650ef05dba7002c4d23",
+      "builtin_ref": null,
+      "canonical_dsl": "(-((2.0 * net_gain) + log1p_pos(flip_age)))",
+      "claim": "Negative control (inverted multi_step_escape) for confirmation.",
+      "compatibility_constraints": [
+        "hook_slot:multi_step_escape"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_be7947f519cdba75704a35e7"
+      ],
+      "dsl_source": "-(((2.0 * net_gain) + log1p_pos(flip_age)))",
+      "evidence_receipts": [],
+      "formal_preconditions": [
+        "hook_scope:multi_step_escape",
+        "protected_invariants:I1,I2"
+      ],
+      "hook_name": "multi_step_escape",
+      "implementation_digest": "impl_a863651b8ec86357ac7f45c3",
+      "invariants": [
+        "zero_break_freebie_protected",
+        "output_bounds:[-1000000.0, 1000000.0]",
+        "return_type:num"
+      ],
+      "kind": "RESIDUAL_HOOK_DSL",
+      "known_failure_regimes": [],
+      "lifecycle_state": "DISCOVERED",
+      "name": "CONFIRM_WRONG_multi_step_escape",
+      "record_digest": "rd_baa219ef8eaf6763c676c00860dbdc2e",
+      "resource_profile": {
+        "ast_depth": 4,
+        "ast_nodes": 7,
+        "expr_sha256": "6d0ab8053ef515fd28b6b51c9bef67ac0f756fc7efeb76c3776577ad47338c56",
+        "used_vars": [
+          "flip_age",
+          "net_gain"
+        ]
+      },
+      "revocation_lineage": [],
+      "scope": "barthel_3sat_local_search",
+      "typed_interface": {
+        "hook_name": "multi_step_escape",
+        "input_types": {
+          "break_cnt": "num",
+          "clause_w": "num",
+          "clause_weight_gain": "num",
+          "cur_sat_occ": "num",
+          "cur_unsat_occ": "num",
+          "flip_age": "num",
+          "flip_count": "num",
+          "make_cnt": "num",
+          "neg_occ": "num",
+          "net_gain": "num",
+          "pos_occ": "num",
+          "second_sat_cnt": "num",
+          "stag_steps": "num",
+          "step": "num",
+          "unsat_count": "num",
+          "unsat_gap": "num",
+          "w_break": "num",
+          "w_make": "num"
+        },
+        "output_bounds": [
+          -1000000.0,
+          1000000.0
+        ],
+        "return_type": "num"
+      },
+      "verification_certificate": null,
+      "verification_status": "UNVERIFIED_CANDIDATE"
+    },
+    {
+      "artifact_id": "eka_bb6a9e4207c26809c13cfe2a",
+      "builtin_ref": null,
+      "canonical_dsl": "(not (steps_since_restart >= 1500.0))",
+      "claim": "Negative control (inverted restart_policy) for confirmation.",
+      "compatibility_constraints": [
+        "hook_slot:restart_policy"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_be7947f519cdba75704a35e7"
+      ],
+      "dsl_source": "not ((steps_since_restart >= 1500.0))",
+      "evidence_receipts": [],
+      "formal_preconditions": [
+        "hook_scope:restart_policy",
+        "protected_invariants:I1,I2"
+      ],
+      "hook_name": "restart_policy",
+      "implementation_digest": "impl_b40cc5dcf94978007698dd33",
+      "invariants": [
+        "zero_break_freebie_protected",
+        "output_bounds:[0.0, 1.0]",
+        "return_type:bool"
+      ],
+      "kind": "RESIDUAL_HOOK_DSL",
+      "known_failure_regimes": [],
+      "lifecycle_state": "DISCOVERED",
+      "name": "CONFIRM_WRONG_restart_policy",
+      "record_digest": "rd_0989bfd0dd2eaec55935d38053a63591",
+      "resource_profile": {
+        "ast_depth": 3,
+        "ast_nodes": 4,
+        "expr_sha256": "a753f9d92e45f5903601582d2777a6959a7160d84ce7a71ba7738ddfdadaa745",
+        "used_vars": [
+          "steps_since_restart"
+        ]
+      },
+      "revocation_lineage": [],
+      "scope": "barthel_3sat_local_search",
+      "typed_interface": {
+        "hook_name": "restart_policy",
+        "input_types": {
+          "avg_cand_flips": "num",
+          "best_unsat": "num",
+          "max_clause_w": "num",
+          "n_clauses": "num",
+          "n_vars": "num",
+          "restarts": "num",
+          "stag_steps": "num",
+          "step": "num",
+          "steps_since_restart": "num",
+          "unsat_count": "num",
+          "unsat_gap": "num",
+          "weight_bumps": "num"
+        },
+        "output_bounds": [
+          0.0,
+          1.0
+        ],
+        "return_type": "bool"
+      },
+      "verification_certificate": null,
+      "verification_status": "UNVERIFIED_CANDIDATE"
+    },
+    {
+      "artifact_id": "eka_bc44e50886ca63f959fb1db8",
+      "builtin_ref": null,
+      "canonical_dsl": "((2.0 * net_gain) + log1p_pos(flip_age))",
+      "claim": "Stage 0 P3 Deterministic 3-Tier winner (multi_step_escape)",
+      "compatibility_constraints": [
+        "hook_slot:multi_step_escape"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_be7947f519cdba75704a35e7"
+      ],
+      "dsl_source": "((2.0 * net_gain) + log1p_pos(flip_age))",
+      "evidence_receipts": [],
+      "formal_preconditions": [
+        "hook_scope:multi_step_escape",
+        "protected_invariants:I1,I2"
+      ],
+      "hook_name": "multi_step_escape",
+      "implementation_digest": "impl_07397bd03e56e16d637d3869",
+      "invariants": [
+        "zero_break_freebie_protected",
+        "output_bounds:[-1000000.0, 1000000.0]",
+        "return_type:num"
+      ],
+      "kind": "RESIDUAL_HOOK_DSL",
+      "known_failure_regimes": [],
+      "lifecycle_state": "DISCOVERED",
+      "name": "P3_DET_BEST_multi_step_escape",
+      "record_digest": "rd_9051caac61a70e811a5d6d8350af11d1",
+      "resource_profile": {
+        "ast_depth": 3,
+        "ast_nodes": 6,
+        "expr_sha256": "cc8d7c7001b8519a319fd1261fe1c5944e14f7797fe229b76613c82eb0bd2810",
+        "used_vars": [
+          "flip_age",
+          "net_gain"
+        ]
+      },
+      "revocation_lineage": [],
+      "scope": "barthel_3sat_local_search",
+      "typed_interface": {
+        "hook_name": "multi_step_escape",
+        "input_types": {
+          "break_cnt": "num",
+          "clause_w": "num",
+          "clause_weight_gain": "num",
+          "cur_sat_occ": "num",
+          "cur_unsat_occ": "num",
+          "flip_age": "num",
+          "flip_count": "num",
+          "make_cnt": "num",
+          "neg_occ": "num",
+          "net_gain": "num",
+          "pos_occ": "num",
+          "second_sat_cnt": "num",
+          "stag_steps": "num",
+          "step": "num",
+          "unsat_count": "num",
+          "unsat_gap": "num",
+          "w_break": "num",
+          "w_make": "num"
+        },
+        "output_bounds": [
+          -1000000.0,
+          1000000.0
+        ],
+        "return_type": "num"
+      },
+      "verification_certificate": null,
+      "verification_status": "UNVERIFIED_CANDIDATE"
+    },
+    {
+      "artifact_id": "eka_be7947f519cdba75704a35e7",
+      "builtin_ref": "s17_modular_solver:SCORE_AND_AGE_AB@p=0.3",
+      "canonical_dsl": null,
+      "claim": "Immutable frozen A+B baseline: zero-break freebie -> noise 0.3 -> min(break_cnt) tie-broken by max(flip_age), unified 200-step weight bump.",
+      "compatibility_constraints": [
+        "accepts_verifier_owned_residual_hooks"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_04d95f7b5947304c53746344",
+        "eka_1330be2ee38f3049e409f9bb"
+      ],
+      "dsl_source": null,
+      "evidence_receipts": [],
+      "formal_preconditions": [
+        "valid_3sat_instance",
+        "strict_binary_verifier"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_985960960d07cff994e8f0e8",
+      "invariants": [
+        "I1_zero_break_freebie",
+        "I2_authorized_hook_scope"
+      ],
+      "kind": "FROZEN_BASELINE_SOLVER",
+      "known_failure_regimes": [
+        "community_and_backbone_stagnation_plateaus"
+      ],
+      "lifecycle_state": "VERIFIED",
+      "name": "SCORE_AND_AGE_AB",
+      "record_digest": "rd_8492b5ffc9c62ae85266f0c2b25aa1f1",
+      "resource_profile": {
+        "harness_seal": "5a3a628c30bdb9f80f400222daeaa51108932e207dd3c459d954a81fd6a28b27",
+        "per_step_inspections": 3
+      },
+      "revocation_lineage": [],
+      "scope": "barthel_3sat_local_search",
+      "typed_interface": {
+        "base_noise": 0.3,
+        "harness_seal": "5a3a628c30bdb9f80f400222daeaa51108932e207dd3c459d954a81fd6a28b27",
+        "solver": "SCORE_AND_AGE_AB"
+      },
+      "verification_certificate": null,
+      "verification_status": "FROZEN_REFERENCE"
+    },
+    {
+      "artifact_id": "eka_cabf3341de5f18e07a1f1593",
+      "builtin_ref": null,
+      "canonical_dsl": "((unsat_gap >= 3.0) and (weight_bumps == 0.0))",
+      "claim": "Stage 1A P4 Blinded LLM_ONLY VAL-selected winner (LLM_ONLY_EP01) (restart_policy)",
+      "compatibility_constraints": [
+        "hook_slot:restart_policy"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_be7947f519cdba75704a35e7"
+      ],
+      "dsl_source": "((unsat_gap >= 3.0) and (weight_bumps == 0.0))",
+      "evidence_receipts": [],
+      "formal_preconditions": [
+        "hook_scope:restart_policy",
+        "protected_invariants:I1,I2"
+      ],
+      "hook_name": "restart_policy",
+      "implementation_digest": "impl_cf9414443355239500fb685a",
+      "invariants": [
+        "zero_break_freebie_protected",
+        "output_bounds:[0.0, 1.0]",
+        "return_type:bool"
+      ],
+      "kind": "RESIDUAL_HOOK_DSL",
+      "known_failure_regimes": [],
+      "lifecycle_state": "DISCOVERED",
+      "name": "P4_LLM_BEST_restart_policy",
+      "record_digest": "rd_0acea635f8038424c38d86dbcc9f5f7d",
+      "resource_profile": {
+        "ast_depth": 3,
+        "ast_nodes": 7,
+        "expr_sha256": "9ace76302a4ceff8f5067ca414ef534ec349da86b2109df0291780d9fa9bef70",
+        "used_vars": [
+          "unsat_gap",
+          "weight_bumps"
+        ]
+      },
+      "revocation_lineage": [],
+      "scope": "barthel_3sat_local_search",
+      "typed_interface": {
+        "hook_name": "restart_policy",
+        "input_types": {
+          "avg_cand_flips": "num",
+          "best_unsat": "num",
+          "max_clause_w": "num",
+          "n_clauses": "num",
+          "n_vars": "num",
+          "restarts": "num",
+          "stag_steps": "num",
+          "step": "num",
+          "steps_since_restart": "num",
+          "unsat_count": "num",
+          "unsat_gap": "num",
+          "weight_bumps": "num"
+        },
+        "output_bounds": [
+          0.0,
+          1.0
+        ],
+        "return_type": "bool"
+      },
+      "verification_certificate": null,
+      "verification_status": "UNVERIFIED_CANDIDATE"
+    },
+    {
+      "artifact_id": "eka_e9d3838fa6d27d16ab659da5",
+      "builtin_ref": null,
+      "canonical_dsl": "(steps_since_restart >= 1500.0)",
+      "claim": "Stage 0 P3 Deterministic 3-Tier winner (restart_policy)",
+      "compatibility_constraints": [
+        "hook_slot:restart_policy"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_be7947f519cdba75704a35e7"
+      ],
+      "dsl_source": "(steps_since_restart >= 1500.0)",
+      "evidence_receipts": [],
+      "formal_preconditions": [
+        "hook_scope:restart_policy",
+        "protected_invariants:I1,I2"
+      ],
+      "hook_name": "restart_policy",
+      "implementation_digest": "impl_f9c3a79436c55b7a47debc35",
+      "invariants": [
+        "zero_break_freebie_protected",
+        "output_bounds:[0.0, 1.0]",
+        "return_type:bool"
+      ],
+      "kind": "RESIDUAL_HOOK_DSL",
+      "known_failure_regimes": [],
+      "lifecycle_state": "DISCOVERED",
+      "name": "P3_DET_BEST_restart_policy",
+      "record_digest": "rd_146b4e0a9f70c2f9ab89608d5c34ec4a",
+      "resource_profile": {
+        "ast_depth": 2,
+        "ast_nodes": 3,
+        "expr_sha256": "c423bb88e646dbefe357eeadf5d330041f09e9396b638ef404e0862e9ae28be1",
+        "used_vars": [
+          "steps_since_restart"
+        ]
+      },
+      "revocation_lineage": [],
+      "scope": "barthel_3sat_local_search",
+      "typed_interface": {
+        "hook_name": "restart_policy",
+        "input_types": {
+          "avg_cand_flips": "num",
+          "best_unsat": "num",
+          "max_clause_w": "num",
+          "n_clauses": "num",
+          "n_vars": "num",
+          "restarts": "num",
+          "stag_steps": "num",
+          "step": "num",
+          "steps_since_restart": "num",
+          "unsat_count": "num",
+          "unsat_gap": "num",
+          "weight_bumps": "num"
+        },
+        "output_bounds": [
+          0.0,
+          1.0
+        ],
+        "return_type": "bool"
+      },
+      "verification_certificate": null,
+      "verification_status": "UNVERIFIED_CANDIDATE"
+    },
+    {
+      "artifact_id": "eka_ea3b3cd7257a590561df5210",
+      "builtin_ref": null,
+      "canonical_dsl": "clamp((0.8 - clamp((0.22 + (0.0025 * stag_steps)), 0.2, 0.6)), 0.05, 0.75)",
+      "claim": "Negative control (inverted exploration_schedule) for confirmation.",
+      "compatibility_constraints": [
+        "hook_slot:exploration_schedule"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_be7947f519cdba75704a35e7"
+      ],
+      "dsl_source": "clamp(0.80 - (clamp((0.22 + (0.0025 * stag_steps)), 0.2, 0.6)), 0.05, 0.75)",
+      "evidence_receipts": [],
+      "formal_preconditions": [
+        "hook_scope:exploration_schedule",
+        "protected_invariants:I1,I2"
+      ],
+      "hook_name": "exploration_schedule",
+      "implementation_digest": "impl_3bbd1ff11dcae981c4f24112",
+      "invariants": [
+        "zero_break_freebie_protected",
+        "output_bounds:[0.05, 0.75]",
+        "return_type:num"
+      ],
+      "kind": "RESIDUAL_HOOK_DSL",
+      "known_failure_regimes": [],
+      "lifecycle_state": "DISCOVERED",
+      "name": "CONFIRM_WRONG_exploration_schedule",
+      "record_digest": "rd_dc3d3c7f1edd3dab66a40b35e8aeebf4",
+      "resource_profile": {
+        "ast_depth": 6,
+        "ast_nodes": 13,
+        "expr_sha256": "fcdd10a1a522e0bbd5589d6a9c3faa3dfd8f090e346871a57cb1934439122d99",
+        "used_vars": [
+          "stag_steps"
+        ]
+      },
+      "revocation_lineage": [],
+      "scope": "barthel_3sat_local_search",
+      "typed_interface": {
+        "hook_name": "exploration_schedule",
+        "input_types": {
+          "avg_cand_flips": "num",
+          "best_unsat": "num",
+          "clause_w": "num",
+          "max_age": "num",
+          "max_break": "num",
+          "max_clause_w": "num",
+          "max_make": "num",
+          "min_age": "num",
+          "min_break": "num",
+          "n_clauses": "num",
+          "n_vars": "num",
+          "restarts": "num",
+          "stag_steps": "num",
+          "step": "num",
+          "steps_since_bump": "num",
+          "steps_since_restart": "num",
+          "sum_break": "num",
+          "unsat_count": "num",
+          "unsat_gap": "num",
+          "weight_bumps": "num"
+        },
+        "output_bounds": [
+          0.05,
+          0.75
+        ],
+        "return_type": "num"
+      },
+      "verification_certificate": null,
+      "verification_status": "UNVERIFIED_CANDIDATE"
+    },
+    {
+      "artifact_id": "eka_ee9db917f11ba7cc736f7d52",
+      "builtin_ref": null,
+      "canonical_dsl": "((2.0 * clause_weight_gain) + log1p_pos(flip_age))",
+      "claim": "Stage 1A P4 Heterogeneous VAL-selected winner (HETEROGENEOUS_EP04) (multi_step_escape)",
+      "compatibility_constraints": [
+        "hook_slot:multi_step_escape"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_be7947f519cdba75704a35e7"
+      ],
+      "dsl_source": "((2.0 * clause_weight_gain) + log1p_pos(flip_age))",
+      "evidence_receipts": [],
+      "formal_preconditions": [
+        "hook_scope:multi_step_escape",
+        "protected_invariants:I1,I2"
+      ],
+      "hook_name": "multi_step_escape",
+      "implementation_digest": "impl_0cc114d53dfcbe277b36ec8c",
+      "invariants": [
+        "zero_break_freebie_protected",
+        "output_bounds:[-1000000.0, 1000000.0]",
+        "return_type:num"
+      ],
+      "kind": "RESIDUAL_HOOK_DSL",
+      "known_failure_regimes": [],
+      "lifecycle_state": "DISCOVERED",
+      "name": "P4_HETERO_BEST_multi_step_escape",
+      "record_digest": "rd_c3d2db96c4cb5b2ef20183918c896980",
+      "resource_profile": {
+        "ast_depth": 3,
+        "ast_nodes": 6,
+        "expr_sha256": "89b435f6d066f64319e144bfa9036e21fd448545b941693ecb2a3ac354f82e04",
+        "used_vars": [
+          "clause_weight_gain",
+          "flip_age"
+        ]
+      },
+      "revocation_lineage": [],
+      "scope": "barthel_3sat_local_search",
+      "typed_interface": {
+        "hook_name": "multi_step_escape",
+        "input_types": {
+          "break_cnt": "num",
+          "clause_w": "num",
+          "clause_weight_gain": "num",
+          "cur_sat_occ": "num",
+          "cur_unsat_occ": "num",
+          "flip_age": "num",
+          "flip_count": "num",
+          "make_cnt": "num",
+          "neg_occ": "num",
+          "net_gain": "num",
+          "pos_occ": "num",
+          "second_sat_cnt": "num",
+          "stag_steps": "num",
+          "step": "num",
+          "unsat_count": "num",
+          "unsat_gap": "num",
+          "w_break": "num",
+          "w_make": "num"
+        },
+        "output_bounds": [
+          -1000000.0,
+          1000000.0
+        ],
+        "return_type": "num"
+      },
+      "verification_certificate": null,
+      "verification_status": "UNVERIFIED_CANDIDATE"
+    }
+  ],
+  "count": 21,
+  "graph_digest": "f612fb1719d924e67fd272ad22e35c5f401c0cf5227db1ee626a04bc4d3bc6fa",
+  "harness_seal_sha256": "5a3a628c30bdb9f80f400222daeaa51108932e207dd3c459d954a81fd6a28b27",
+  "schema_version": "prometheus_ekg_v1_executable"
+}

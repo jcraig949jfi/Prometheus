@@ -1,0 +1,3495 @@
+{
+  "stage": "SPRINT17_STAGE1A_P4_HETEROGENEOUS_DISCOVERY",
+  "model": "claude-opus-5-5",
+  "harness_seal_sha256": "5a3a628c30bdb9f80f400222daeaa51108932e207dd3c459d954a81fd6a28b27",
+  "s17_dev_manifest": "c0a8fe9593774332b20246c35717063eef5b4dddf41e7ee6cd733aa57dac79e7",
+  "s17_val_manifest": "2cb3af30f659ffdb69fdc65c97abcac14a8df4fd4c33e92ddb6eeb9ab4b26724",
+  "confirm_splits_untouched": [
+    "S17_CONFIRM_ID",
+    "S17_CONFIRM_OOD"
+  ],
+  "budget": {
+    "max_budget_usd": 10.0,
+    "spent_usd": 1.694672,
+    "remaining_usd": 8.305328,
+    "n_calls": 16,
+    "input_tokens": 32,
+    "output_tokens": 26152,
+    "cache_read_tokens": 85230
+  },
+  "budget_call_log": [
+    {
+      "call_idx": 1,
+      "tag": "LLM_ONLY_EP01_R1",
+      "status": "OK",
+      "cost_usd": 0.139104,
+      "cum_cost_usd": 0.139104,
+      "wall_sec": 15.518,
+      "input_tokens": 2,
+      "output_tokens": 1508,
+      "cache_read_tokens": 0
+    },
+    {
+      "call_idx": 2,
+      "tag": "LLM_ONLY_EP01_R2",
+      "status": "OK",
+      "cost_usd": 0.104932,
+      "cum_cost_usd": 0.244036,
+      "wall_sec": 17.64,
+      "input_tokens": 2,
+      "output_tokens": 1741,
+      "cache_read_tokens": 5682
+    },
+    {
+      "call_idx": 3,
+      "tag": "LLM_ONLY_EP02_R1",
+      "status": "OK",
+      "cost_usd": 0.09694,
+      "cum_cost_usd": 0.340976,
+      "wall_sec": 17.015,
+      "input_tokens": 2,
+      "output_tokens": 1619,
+      "cache_read_tokens": 5682
+    },
+    {
+      "call_idx": 4,
+      "tag": "LLM_ONLY_EP02_R2",
+      "status": "OK",
+      "cost_usd": 0.10182,
+      "cum_cost_usd": 0.442796,
+      "wall_sec": 16.312,
+      "input_tokens": 2,
+      "output_tokens": 1593,
+      "cache_read_tokens": 5682
+    },
+    {
+      "call_idx": 5,
+      "tag": "LLM_ONLY_EP03_R1",
+      "status": "OK",
+      "cost_usd": 0.090712,
+      "cum_cost_usd": 0.533508,
+      "wall_sec": 13.436,
+      "input_tokens": 2,
+      "output_tokens": 1306,
+      "cache_read_tokens": 5682
+    },
+    {
+      "call_idx": 6,
+      "tag": "LLM_ONLY_EP03_R2",
+      "status": "OK",
+      "cost_usd": 0.10186,
+      "cum_cost_usd": 0.635368,
+      "wall_sec": 16.978,
+      "input_tokens": 2,
+      "output_tokens": 1603,
+      "cache_read_tokens": 5682
+    },
+    {
+      "call_idx": 7,
+      "tag": "LLM_ONLY_EP04_R1",
+      "status": "OK",
+      "cost_usd": 0.093088,
+      "cum_cost_usd": 0.728456,
+      "wall_sec": 14.248,
+      "input_tokens": 2,
+      "output_tokens": 1426,
+      "cache_read_tokens": 5682
+    },
+    {
+      "call_idx": 8,
+      "tag": "LLM_ONLY_EP04_R2",
+      "status": "OK",
+      "cost_usd": 0.10912,
+      "cum_cost_usd": 0.837576,
+      "wall_sec": 19.783,
+      "input_tokens": 2,
+      "output_tokens": 1986,
+      "cache_read_tokens": 5682
+    },
+    {
+      "call_idx": 9,
+      "tag": "HETEROGENEOUS_EP01_R1",
+      "status": "OK",
+      "cost_usd": 0.102184,
+      "cum_cost_usd": 0.93976,
+      "wall_sec": 15.671,
+      "input_tokens": 2,
+      "output_tokens": 1566,
+      "cache_read_tokens": 5682
+    },
+    {
+      "call_idx": 10,
+      "tag": "HETEROGENEOUS_EP01_R2",
+      "status": "OK",
+      "cost_usd": 0.10688,
+      "cum_cost_usd": 1.04664,
+      "wall_sec": 15.791,
+      "input_tokens": 2,
+      "output_tokens": 1544,
+      "cache_read_tokens": 5682
+    },
+    {
+      "call_idx": 11,
+      "tag": "HETEROGENEOUS_EP02_R1",
+      "status": "OK",
+      "cost_usd": 0.105228,
+      "cum_cost_usd": 1.151868,
+      "wall_sec": 17.159,
+      "input_tokens": 2,
+      "output_tokens": 1717,
+      "cache_read_tokens": 5682
+    },
+    {
+      "call_idx": 12,
+      "tag": "HETEROGENEOUS_EP02_R2",
+      "status": "OK",
+      "cost_usd": 0.11084,
+      "cum_cost_usd": 1.262708,
+      "wall_sec": 17.462,
+      "input_tokens": 2,
+      "output_tokens": 1704,
+      "cache_read_tokens": 5682
+    },
+    {
+      "call_idx": 13,
+      "tag": "HETEROGENEOUS_EP03_R1",
+      "status": "OK",
+      "cost_usd": 0.105348,
+      "cum_cost_usd": 1.368056,
+      "wall_sec": 16.461,
+      "input_tokens": 2,
+      "output_tokens": 1723,
+      "cache_read_tokens": 5682
+    },
+    {
+      "call_idx": 14,
+      "tag": "HETEROGENEOUS_EP03_R2",
+      "status": "OK",
+      "cost_usd": 0.109012,
+      "cum_cost_usd": 1.477068,
+      "wall_sec": 17.004,
+      "input_tokens": 2,
+      "output_tokens": 1617,
+      "cache_read_tokens": 5682
+    },
+    {
+      "call_idx": 15,
+      "tag": "HETEROGENEOUS_EP04_R1",
+      "status": "OK",
+      "cost_usd": 0.103376,
+      "cum_cost_usd": 1.580444,
+      "wall_sec": 16.388,
+      "input_tokens": 2,
+      "output_tokens": 1624,
+      "cache_read_tokens": 5682
+    },
+    {
+      "call_idx": 16,
+      "tag": "HETEROGENEOUS_EP04_R2",
+      "status": "OK",
+      "cost_usd": 0.114228,
+      "cum_cost_usd": 1.694672,
+      "wall_sec": 19.177,
+      "input_tokens": 2,
+      "output_tokens": 1875,
+      "cache_read_tokens": 5682
+    }
+  ],
+  "dev_baseline_004s": {
+    "par2_sec": 0.02839,
+    "solve_rate": 0.7083
+  },
+  "val_references": {
+    "0.06s": {
+      "FROZEN_AB": {
+        "n_tasks": 30,
+        "n_runs": 150,
+        "solved_runs": 103,
+        "solve_rate": 0.6867,
+        "solve_rate_ci95": [
+          0.54,
+          0.8267
+        ],
+        "par2_sec": 0.04464,
+        "par2_ci95": [
+          0.02936,
+          0.06222
+        ],
+        "mean_flips_per_run": 8393.3,
+        "total_flips": 1258996,
+        "total_wall_sec": 3.8781,
+        "total_cpu_sec": 3.875,
+        "flips_per_cpu_sec": 324902.2,
+        "total_inspections": 3776988,
+        "total_hook_calls": 0,
+        "total_invalid_hooks": 0,
+        "total_restarts": 0,
+        "total_weight_bumps": 5985,
+        "per_family_solve_rate": {
+          "barthel_community": 0.72,
+          "barthel_hard_backbone": 0.72,
+          "barthel_uniform": 0.62
+        },
+        "per_task_par2": {
+          "s17_val_00_n100_unif": 0.00162,
+          "s17_val_01_n115_comm": 0.050954,
+          "s17_val_02_n130_hard": 0.003081,
+          "s17_val_03_n100_unif": 0.100381,
+          "s17_val_04_n115_comm": 0.12,
+          "s17_val_05_n130_hard": 0.096438,
+          "s17_val_06_n100_unif": 0.003216,
+          "s17_val_07_n115_comm": 0.069305,
+          "s17_val_08_n130_hard": 0.002334,
+          "s17_val_09_n100_unif": 0.04879,
+          "s17_val_10_n115_comm": 0.03554,
+          "s17_val_11_n130_hard": 0.12,
+          "s17_val_12_n100_unif": 0.0033,
+          "s17_val_13_n115_comm": 0.009106,
+          "s17_val_14_n130_hard": 0.009158,
+          "s17_val_15_n100_unif": 0.011195,
+          "s17_val_16_n115_comm": 0.005029,
+          "s17_val_17_n130_hard": 0.030746,
+          "s17_val_18_n100_unif": 0.12,
+          "s17_val_19_n115_comm": 0.015917,
+          "s17_val_20_n130_hard": 0.030843,
+          "s17_val_21_n100_unif": 0.098954,
+          "s17_val_22_n115_comm": 0.00344,
+          "s17_val_23_n130_hard": 0.004,
+          "s17_val_24_n100_unif": 0.096562,
+          "s17_val_25_n115_comm": 0.12,
+          "s17_val_26_n130_hard": 0.107649,
+          "s17_val_27_n100_unif": 0.003535,
+          "s17_val_28_n115_comm": 0.003631,
+          "s17_val_29_n130_hard": 0.014418
+        },
+        "per_task_solved": {
+          "s17_val_00_n100_unif": 1.0,
+          "s17_val_01_n115_comm": 0.8,
+          "s17_val_02_n130_hard": 1.0,
+          "s17_val_03_n100_unif": 0.2,
+          "s17_val_04_n115_comm": 0.0,
+          "s17_val_05_n130_hard": 0.2,
+          "s17_val_06_n100_unif": 1.0,
+          "s17_val_07_n115_comm": 0.6,
+          "s17_val_08_n130_hard": 1.0,
+          "s17_val_09_n100_unif": 0.6,
+          "s17_val_10_n115_comm": 0.8,
+          "s17_val_11_n130_hard": 0.0,
+          "s17_val_12_n100_unif": 1.0,
+          "s17_val_13_n115_comm": 1.0,
+          "s17_val_14_n130_hard": 1.0,
+          "s17_val_15_n100_unif": 1.0,
+          "s17_val_16_n115_comm": 1.0,
+          "s17_val_17_n130_hard": 0.8,
+          "s17_val_18_n100_unif": 0.0,
+          "s17_val_19_n115_comm": 1.0,
+          "s17_val_20_n130_hard": 1.0,
+          "s17_val_21_n100_unif": 0.2,
+          "s17_val_22_n115_comm": 1.0,
+          "s17_val_23_n130_hard": 1.0,
+          "s17_val_24_n100_unif": 0.2,
+          "s17_val_25_n115_comm": 0.0,
+          "s17_val_26_n130_hard": 0.2,
+          "s17_val_27_n100_unif": 1.0,
+          "s17_val_28_n115_comm": 1.0,
+          "s17_val_29_n130_hard": 1.0
+        }
+      },
+      "PROBSAT_CB23": {
+        "n_tasks": 30,
+        "n_runs": 150,
+        "solved_runs": 93,
+        "solve_rate": 0.62,
+        "solve_rate_ci95": [
+          0.4533,
+          0.78
+        ],
+        "par2_sec": 0.05126,
+        "par2_ci95": [
+          0.03398,
+          0.07031
+        ],
+        "mean_flips_per_run": 10101.4,
+        "total_flips": 1515214,
+        "total_wall_sec": 4.2725,
+        "total_cpu_sec": 4.2188,
+        "flips_per_cpu_sec": 359161.8,
+        "total_inspections": 4545642,
+        "total_hook_calls": 0,
+        "total_invalid_hooks": 0,
+        "total_restarts": 0,
+        "total_weight_bumps": 7196,
+        "per_family_solve_rate": {
+          "barthel_community": 0.66,
+          "barthel_hard_backbone": 0.62,
+          "barthel_uniform": 0.58
+        },
+        "per_task_par2": {
+          "s17_val_00_n100_unif": 0.010935,
+          "s17_val_01_n115_comm": 0.042495,
+          "s17_val_02_n130_hard": 0.006591,
+          "s17_val_03_n100_unif": 0.12,
+          "s17_val_04_n115_comm": 0.12,
+          "s17_val_05_n130_hard": 0.12,
+          "s17_val_06_n100_unif": 0.002575,
+          "s17_val_07_n115_comm": 0.106009,
+          "s17_val_08_n130_hard": 0.002348,
+          "s17_val_09_n100_unif": 0.076774,
+          "s17_val_10_n115_comm": 0.060614,
+          "s17_val_11_n130_hard": 0.12,
+          "s17_val_12_n100_unif": 0.002356,
+          "s17_val_13_n115_comm": 0.00647,
+          "s17_val_14_n130_hard": 0.008271,
+          "s17_val_15_n100_unif": 0.012272,
+          "s17_val_16_n115_comm": 0.014081,
+          "s17_val_17_n130_hard": 0.018484,
+          "s17_val_18_n100_unif": 0.12,
+          "s17_val_19_n115_comm": 0.007225,
+          "s17_val_20_n130_hard": 0.099564,
+          "s17_val_21_n100_unif": 0.07355,
+          "s17_val_22_n115_comm": 0.00399,
+          "s17_val_23_n130_hard": 0.003619,
+          "s17_val_24_n100_unif": 0.12,
+          "s17_val_25_n115_comm": 0.12,
+          "s17_val_26_n130_hard": 0.12,
+          "s17_val_27_n100_unif": 0.010437,
+          "s17_val_28_n115_comm": 0.002383,
+          "s17_val_29_n130_hard": 0.006892
+        },
+        "per_task_solved": {
+          "s17_val_00_n100_unif": 1.0,
+          "s17_val_01_n115_comm": 0.8,
+          "s17_val_02_n130_hard": 1.0,
+          "s17_val_03_n100_unif": 0.0,
+          "s17_val_04_n115_comm": 0.0,
+          "s17_val_05_n130_hard": 0.0,
+          "s17_val_06_n100_unif": 1.0,
+          "s17_val_07_n115_comm": 0.2,
+          "s17_val_08_n130_hard": 1.0,
+          "s17_val_09_n100_unif": 0.4,
+          "s17_val_10_n115_comm": 0.6,
+          "s17_val_11_n130_hard": 0.0,
+          "s17_val_12_n100_unif": 1.0,
+          "s17_val_13_n115_comm": 1.0,
+          "s17_val_14_n130_hard": 1.0,
+          "s17_val_15_n100_unif": 1.0,
+          "s17_val_16_n115_comm": 1.0,
+          "s17_val_17_n130_hard": 1.0,
+          "s17_val_18_n100_unif": 0.0,
+          "s17_val_19_n115_comm": 1.0,
+          "s17_val_20_n130_hard": 0.2,
+          "s17_val_21_n100_unif": 0.4,
+          "s17_val_22_n115_comm": 1.0,
+          "s17_val_23_n130_hard": 1.0,
+          "s17_val_24_n100_unif": 0.0,
+          "s17_val_25_n115_comm": 0.0,
+          "s17_val_26_n130_hard": 0.0,
+          "s17_val_27_n100_unif": 1.0,
+          "s17_val_28_n115_comm": 1.0,
+          "s17_val_29_n130_hard": 1.0
+        }
+      }
+    },
+    "0.12s": {
+      "FROZEN_AB": {
+        "n_tasks": 30,
+        "n_runs": 150,
+        "solved_runs": 110,
+        "solve_rate": 0.7333,
+        "solve_rate_ci95": [
+          0.5867,
+          0.8667
+        ],
+        "par2_sec": 0.07489,
+        "par2_ci95": [
+          0.04419,
+          0.10928
+        ],
+        "mean_flips_per_run": 13937.3,
+        "total_flips": 2090588,
+        "total_wall_sec": 6.4361,
+        "total_cpu_sec": 6.4219,
+        "flips_per_cpu_sec": 325541.7,
+        "total_inspections": 6271764,
+        "total_hook_calls": 0,
+        "total_invalid_hooks": 0,
+        "total_restarts": 0,
+        "total_weight_bumps": 10140,
+        "per_family_solve_rate": {
+          "barthel_community": 0.78,
+          "barthel_hard_backbone": 0.74,
+          "barthel_uniform": 0.68
+        },
+        "per_task_par2": {
+          "s17_val_00_n100_unif": 0.001378,
+          "s17_val_01_n115_comm": 0.04225,
+          "s17_val_02_n130_hard": 0.003104,
+          "s17_val_03_n100_unif": 0.196436,
+          "s17_val_04_n115_comm": 0.24,
+          "s17_val_05_n130_hard": 0.192452,
+          "s17_val_06_n100_unif": 0.00324,
+          "s17_val_07_n115_comm": 0.090296,
+          "s17_val_08_n130_hard": 0.002332,
+          "s17_val_09_n100_unif": 0.06344,
+          "s17_val_10_n115_comm": 0.027858,
+          "s17_val_11_n130_hard": 0.24,
+          "s17_val_12_n100_unif": 0.002933,
+          "s17_val_13_n115_comm": 0.008908,
+          "s17_val_14_n130_hard": 0.009025,
+          "s17_val_15_n100_unif": 0.011196,
+          "s17_val_16_n115_comm": 0.005016,
+          "s17_val_17_n130_hard": 0.019402,
+          "s17_val_18_n100_unif": 0.207677,
+          "s17_val_19_n115_comm": 0.015972,
+          "s17_val_20_n130_hard": 0.030748,
+          "s17_val_21_n100_unif": 0.167927,
+          "s17_val_22_n115_comm": 0.003406,
+          "s17_val_23_n130_hard": 0.0039,
+          "s17_val_24_n100_unif": 0.192498,
+          "s17_val_25_n115_comm": 0.24,
+          "s17_val_26_n130_hard": 0.203689,
+          "s17_val_27_n100_unif": 0.003681,
+          "s17_val_28_n115_comm": 0.003638,
+          "s17_val_29_n130_hard": 0.014398
+        },
+        "per_task_solved": {
+          "s17_val_00_n100_unif": 1.0,
+          "s17_val_01_n115_comm": 1.0,
+          "s17_val_02_n130_hard": 1.0,
+          "s17_val_03_n100_unif": 0.2,
+          "s17_val_04_n115_comm": 0.0,
+          "s17_val_05_n130_hard": 0.2,
+          "s17_val_06_n100_unif": 1.0,
+          "s17_val_07_n115_comm": 0.8,
+          "s17_val_08_n130_hard": 1.0,
+          "s17_val_09_n100_unif": 0.8,
+          "s17_val_10_n115_comm": 1.0,
+          "s17_val_11_n130_hard": 0.0,
+          "s17_val_12_n100_unif": 1.0,
+          "s17_val_13_n115_comm": 1.0,
+          "s17_val_14_n130_hard": 1.0,
+          "s17_val_15_n100_unif": 1.0,
+          "s17_val_16_n115_comm": 1.0,
+          "s17_val_17_n130_hard": 1.0,
+          "s17_val_18_n100_unif": 0.2,
+          "s17_val_19_n115_comm": 1.0,
+          "s17_val_20_n130_hard": 1.0,
+          "s17_val_21_n100_unif": 0.4,
+          "s17_val_22_n115_comm": 1.0,
+          "s17_val_23_n130_hard": 1.0,
+          "s17_val_24_n100_unif": 0.2,
+          "s17_val_25_n115_comm": 0.0,
+          "s17_val_26_n130_hard": 0.2,
+          "s17_val_27_n100_unif": 1.0,
+          "s17_val_28_n115_comm": 1.0,
+          "s17_val_29_n130_hard": 1.0
+        }
+      },
+      "PROBSAT_CB23": {
+        "n_tasks": 30,
+        "n_runs": 150,
+        "solved_runs": 100,
+        "solve_rate": 0.6667,
+        "solve_rate_ci95": [
+          0.5067,
+          0.82
+        ],
+        "par2_sec": 0.0897,
+        "par2_ci95": [
+          0.05586,
+          0.12953
+        ],
+        "mean_flips_per_run": 17692.0,
+        "total_flips": 2653798,
+        "total_wall_sec": 7.4568,
+        "total_cpu_sec": 7.375,
+        "flips_per_cpu_sec": 359837.0,
+        "total_inspections": 7961394,
+        "total_hook_calls": 0,
+        "total_invalid_hooks": 0,
+        "total_restarts": 0,
+        "total_weight_bumps": 12888,
+        "per_family_solve_rate": {
+          "barthel_community": 0.74,
+          "barthel_hard_backbone": 0.66,
+          "barthel_uniform": 0.6
+        },
+        "per_task_par2": {
+          "s17_val_00_n100_unif": 0.010839,
+          "s17_val_01_n115_comm": 0.066555,
+          "s17_val_02_n130_hard": 0.006639,
+          "s17_val_03_n100_unif": 0.24,
+          "s17_val_04_n115_comm": 0.24,
+          "s17_val_05_n130_hard": 0.24,
+          "s17_val_06_n100_unif": 0.002615,
+          "s17_val_07_n115_comm": 0.138703,
+          "s17_val_08_n130_hard": 0.002359,
+          "s17_val_09_n100_unif": 0.148819,
+          "s17_val_10_n115_comm": 0.04557,
+          "s17_val_11_n130_hard": 0.24,
+          "s17_val_12_n100_unif": 0.002395,
+          "s17_val_13_n115_comm": 0.006374,
+          "s17_val_14_n130_hard": 0.008174,
+          "s17_val_15_n100_unif": 0.012196,
+          "s17_val_16_n115_comm": 0.013969,
+          "s17_val_17_n130_hard": 0.018239,
+          "s17_val_18_n100_unif": 0.24,
+          "s17_val_19_n115_comm": 0.007747,
+          "s17_val_20_n130_hard": 0.134753,
+          "s17_val_21_n100_unif": 0.118037,
+          "s17_val_22_n115_comm": 0.003964,
+          "s17_val_23_n130_hard": 0.003681,
+          "s17_val_24_n100_unif": 0.24,
+          "s17_val_25_n115_comm": 0.24,
+          "s17_val_26_n130_hard": 0.24,
+          "s17_val_27_n100_unif": 0.010139,
+          "s17_val_28_n115_comm": 0.002346,
+          "s17_val_29_n130_hard": 0.006812
+        },
+        "per_task_solved": {
+          "s17_val_00_n100_unif": 1.0,
+          "s17_val_01_n115_comm": 0.8,
+          "s17_val_02_n130_hard": 1.0,
+          "s17_val_03_n100_unif": 0.0,
+          "s17_val_04_n115_comm": 0.0,
+          "s17_val_05_n130_hard": 0.0,
+          "s17_val_06_n100_unif": 1.0,
+          "s17_val_07_n115_comm": 0.6,
+          "s17_val_08_n130_hard": 1.0,
+          "s17_val_09_n100_unif": 0.4,
+          "s17_val_10_n115_comm": 1.0,
+          "s17_val_11_n130_hard": 0.0,
+          "s17_val_12_n100_unif": 1.0,
+          "s17_val_13_n115_comm": 1.0,
+          "s17_val_14_n130_hard": 1.0,
+          "s17_val_15_n100_unif": 1.0,
+          "s17_val_16_n115_comm": 1.0,
+          "s17_val_17_n130_hard": 1.0,
+          "s17_val_18_n100_unif": 0.0,
+          "s17_val_19_n115_comm": 1.0,
+          "s17_val_20_n130_hard": 0.6,
+          "s17_val_21_n100_unif": 0.6,
+          "s17_val_22_n115_comm": 1.0,
+          "s17_val_23_n130_hard": 1.0,
+          "s17_val_24_n100_unif": 0.0,
+          "s17_val_25_n115_comm": 0.0,
+          "s17_val_26_n130_hard": 0.0,
+          "s17_val_27_n100_unif": 1.0,
+          "s17_val_28_n115_comm": 1.0,
+          "s17_val_29_n130_hard": 1.0
+        }
+      }
+    },
+    "fixed_20k": {
+      "FROZEN_AB": {
+        "n_tasks": 30,
+        "n_runs": 150,
+        "solved_runs": 103,
+        "solve_rate": 0.6867,
+        "solve_rate_ci95": [
+          0.54,
+          0.8267
+        ],
+        "par2_sec": 0.0697,
+        "par2_ci95": [
+          0.04315,
+          0.09911
+        ],
+        "mean_flips_per_run": 8494.6,
+        "total_flips": 1274196,
+        "total_wall_sec": 3.9708,
+        "total_cpu_sec": 3.9688,
+        "flips_per_cpu_sec": 321057.3,
+        "total_inspections": 3822588,
+        "total_hook_calls": 0,
+        "total_invalid_hooks": 0,
+        "total_restarts": 0,
+        "total_weight_bumps": 6057,
+        "per_family_solve_rate": {
+          "barthel_community": 0.72,
+          "barthel_hard_backbone": 0.72,
+          "barthel_uniform": 0.62
+        },
+        "per_task_par2": {
+          "s17_val_00_n100_unif": 0.001347,
+          "s17_val_01_n115_comm": 0.066842,
+          "s17_val_02_n130_hard": 0.003108,
+          "s17_val_03_n100_unif": 0.164359,
+          "s17_val_04_n115_comm": 0.2,
+          "s17_val_05_n130_hard": 0.160435,
+          "s17_val_06_n100_unif": 0.003369,
+          "s17_val_07_n115_comm": 0.101425,
+          "s17_val_08_n130_hard": 0.002347,
+          "s17_val_09_n100_unif": 0.080794,
+          "s17_val_10_n115_comm": 0.051385,
+          "s17_val_11_n130_hard": 0.2,
+          "s17_val_12_n100_unif": 0.002951,
+          "s17_val_13_n115_comm": 0.008717,
+          "s17_val_14_n130_hard": 0.008996,
+          "s17_val_15_n100_unif": 0.011163,
+          "s17_val_16_n115_comm": 0.004966,
+          "s17_val_17_n130_hard": 0.04672,
+          "s17_val_18_n100_unif": 0.2,
+          "s17_val_19_n115_comm": 0.01578,
+          "s17_val_20_n130_hard": 0.030288,
+          "s17_val_21_n100_unif": 0.164054,
+          "s17_val_22_n115_comm": 0.003453,
+          "s17_val_23_n130_hard": 0.003957,
+          "s17_val_24_n100_unif": 0.160509,
+          "s17_val_25_n115_comm": 0.2,
+          "s17_val_26_n130_hard": 0.171847,
+          "s17_val_27_n100_unif": 0.003647,
+          "s17_val_28_n115_comm": 0.003612,
+          "s17_val_29_n130_hard": 0.014798
+        },
+        "per_task_solved": {
+          "s17_val_00_n100_unif": 1.0,
+          "s17_val_01_n115_comm": 0.8,
+          "s17_val_02_n130_hard": 1.0,
+          "s17_val_03_n100_unif": 0.2,
+          "s17_val_04_n115_comm": 0.0,
+          "s17_val_05_n130_hard": 0.2,
+          "s17_val_06_n100_unif": 1.0,
+          "s17_val_07_n115_comm": 0.6,
+          "s17_val_08_n130_hard": 1.0,
+          "s17_val_09_n100_unif": 0.6,
+          "s17_val_10_n115_comm": 0.8,
+          "s17_val_11_n130_hard": 0.0,
+          "s17_val_12_n100_unif": 1.0,
+          "s17_val_13_n115_comm": 1.0,
+          "s17_val_14_n130_hard": 1.0,
+          "s17_val_15_n100_unif": 1.0,
+          "s17_val_16_n115_comm": 1.0,
+          "s17_val_17_n130_hard": 0.8,
+          "s17_val_18_n100_unif": 0.0,
+          "s17_val_19_n115_comm": 1.0,
+          "s17_val_20_n130_hard": 1.0,
+          "s17_val_21_n100_unif": 0.2,
+          "s17_val_22_n115_comm": 1.0,
+          "s17_val_23_n130_hard": 1.0,
+          "s17_val_24_n100_unif": 0.2,
+          "s17_val_25_n115_comm": 0.0,
+          "s17_val_26_n130_hard": 0.2,
+          "s17_val_27_n100_unif": 1.0,
+          "s17_val_28_n115_comm": 1.0,
+          "s17_val_29_n130_hard": 1.0
+        }
+      }
+    }
+  },
+  "substrates": {
+    "DETERMINISTIC_ONLY": {
+      "dev": {
+        "substrate": "DETERMINISTIC_ONLY",
+        "paid_cost_usd": 0.0,
+        "cpu_sec": 90.797,
+        "wall_sec": 91.922,
+        "best_by_hook": {
+          "tie_break": {
+            "label": "t1_neg_flip_cnt",
+            "tier": "tier1",
+            "hook_name": "tie_break",
+            "dsl_source": "((-100.0 * flip_count) + flip_age)",
+            "ast_nodes": 6,
+            "dev_par2_sec": 0.02608,
+            "dev_solve_rate": 0.7639,
+            "dev_flips_per_cpu": 269359.4,
+            "dev_rel_gain_pct": 8.14
+          },
+          "exploration_schedule": {
+            "label": "t1_adapt_stag_fast",
+            "tier": "tier1",
+            "hook_name": "exploration_schedule",
+            "dsl_source": "clamp((0.22 + (0.0025 * stag_steps)), 0.2, 0.6)",
+            "ast_nodes": 8,
+            "dev_par2_sec": 0.02542,
+            "dev_solve_rate": 0.7639,
+            "dev_flips_per_cpu": 271934.2,
+            "dev_rel_gain_pct": 10.46
+          },
+          "clause_weight": {
+            "label": "t1_cw_fast_30",
+            "tier": "tier1",
+            "hook_name": "clause_weight",
+            "dsl_source": "(stag_steps >= 30.0)",
+            "ast_nodes": 3,
+            "dev_par2_sec": 0.03057,
+            "dev_solve_rate": 0.6806,
+            "dev_flips_per_cpu": 262141.7,
+            "dev_rel_gain_pct": -7.68
+          },
+          "restart_policy": {
+            "label": "t1_rst_steps_1500",
+            "tier": "tier1",
+            "hook_name": "restart_policy",
+            "dsl_source": "(steps_since_restart >= 1500.0)",
+            "ast_nodes": 3,
+            "dev_par2_sec": 0.02379,
+            "dev_solve_rate": 0.7639,
+            "dev_flips_per_cpu": 301910.6,
+            "dev_rel_gain_pct": 16.2
+          },
+          "multi_step_escape": {
+            "label": "t1_esc_cw_gain_age",
+            "tier": "tier1",
+            "hook_name": "multi_step_escape",
+            "dsl_source": "((2.0 * clause_weight_gain) + log1p_pos(flip_age))",
+            "ast_nodes": 6,
+            "dev_par2_sec": 0.02229,
+            "dev_solve_rate": 0.7917,
+            "dev_flips_per_cpu": 236047.5,
+            "dev_rel_gain_pct": 21.49
+          }
+        },
+        "screened_compositions": [
+          {
+            "name": "det_top3",
+            "hooks": {
+              "multi_step_escape": "((2.0 * clause_weight_gain) + log1p_pos(flip_age))",
+              "restart_policy": "(steps_since_restart >= 1500.0)",
+              "exploration_schedule": "clamp((0.22 + (0.0025 * stag_steps)), 0.2, 0.6)"
+            },
+            "dev_par2_sec": 0.0215,
+            "dev_solve_rate": 0.8056,
+            "dev_flips_per_cpu": 184114.6,
+            "dev_rel_gain_pct": 24.27
+          },
+          {
+            "name": "det_multi_step_escape",
+            "hooks": {
+              "multi_step_escape": "((2.0 * clause_weight_gain) + log1p_pos(flip_age))"
+            },
+            "dev_par2_sec": 0.0222,
+            "dev_solve_rate": 0.7917,
+            "dev_flips_per_cpu": 235096.4,
+            "dev_rel_gain_pct": 21.8
+          },
+          {
+            "name": "det_restart_policy",
+            "hooks": {
+              "restart_policy": "(steps_since_restart >= 1500.0)"
+            },
+            "dev_par2_sec": 0.02384,
+            "dev_solve_rate": 0.7639,
+            "dev_flips_per_cpu": 294884.8,
+            "dev_rel_gain_pct": 16.03
+          },
+          {
+            "name": "det_exploration_schedule",
+            "hooks": {
+              "exploration_schedule": "clamp((0.22 + (0.0025 * stag_steps)), 0.2, 0.6)"
+            },
+            "dev_par2_sec": 0.02531,
+            "dev_solve_rate": 0.7639,
+            "dev_flips_per_cpu": 258065.3,
+            "dev_rel_gain_pct": 10.85
+          },
+          {
+            "name": "det_top2",
+            "hooks": {
+              "multi_step_escape": "((2.0 * clause_weight_gain) + log1p_pos(flip_age))",
+              "restart_policy": "(steps_since_restart >= 1500.0)"
+            },
+            "dev_par2_sec": 0.02591,
+            "dev_solve_rate": 0.7361,
+            "dev_flips_per_cpu": 227964.4,
+            "dev_rel_gain_pct": 8.74
+          }
+        ],
+        "winner": {
+          "name": "det_top3",
+          "hooks": {
+            "multi_step_escape": "((2.0 * clause_weight_gain) + log1p_pos(flip_age))",
+            "restart_policy": "(steps_since_restart >= 1500.0)",
+            "exploration_schedule": "clamp((0.22 + (0.0025 * stag_steps)), 0.2, 0.6)"
+          },
+          "dev_par2_sec": 0.0215,
+          "dev_solve_rate": 0.8056,
+          "dev_flips_per_cpu": 184114.6,
+          "dev_rel_gain_pct": 24.27
+        }
+      },
+      "val": {
+        "0.06s": {
+          "n_tasks": 30,
+          "n_runs": 150,
+          "solved_runs": 106,
+          "solve_rate": 0.7067,
+          "solve_rate_ci95": [
+            0.5667,
+            0.8333
+          ],
+          "par2_sec": 0.04269,
+          "par2_ci95": [
+            0.0277,
+            0.06096
+          ],
+          "mean_flips_per_run": 4567.6,
+          "total_flips": 685139,
+          "total_wall_sec": 3.7671,
+          "total_cpu_sec": 3.7344,
+          "flips_per_cpu_sec": 183468.2,
+          "total_inspections": 2055417,
+          "total_hook_calls": 1308229,
+          "total_invalid_hooks": 0,
+          "total_restarts": 388,
+          "total_weight_bumps": 2394,
+          "per_family_solve_rate": {
+            "barthel_community": 0.68,
+            "barthel_hard_backbone": 0.74,
+            "barthel_uniform": 0.7
+          },
+          "per_task_par2": {
+            "s17_val_00_n100_unif": 0.004603,
+            "s17_val_01_n115_comm": 0.084079,
+            "s17_val_02_n130_hard": 0.004892,
+            "s17_val_03_n100_unif": 0.06814,
+            "s17_val_04_n115_comm": 0.12,
+            "s17_val_05_n130_hard": 0.104479,
+            "s17_val_06_n100_unif": 0.00206,
+            "s17_val_07_n115_comm": 0.087172,
+            "s17_val_08_n130_hard": 0.001876,
+            "s17_val_09_n100_unif": 0.041867,
+            "s17_val_10_n115_comm": 0.017306,
+            "s17_val_11_n130_hard": 0.105081,
+            "s17_val_12_n100_unif": 0.001367,
+            "s17_val_13_n115_comm": 0.003438,
+            "s17_val_14_n130_hard": 0.006511,
+            "s17_val_15_n100_unif": 0.01281,
+            "s17_val_16_n115_comm": 0.016523,
+            "s17_val_17_n130_hard": 0.008859,
+            "s17_val_18_n100_unif": 0.12,
+            "s17_val_19_n115_comm": 0.004721,
+            "s17_val_20_n130_hard": 0.083448,
+            "s17_val_21_n100_unif": 0.055448,
+            "s17_val_22_n115_comm": 0.002136,
+            "s17_val_23_n130_hard": 0.003214,
+            "s17_val_24_n100_unif": 0.12,
+            "s17_val_25_n115_comm": 0.12,
+            "s17_val_26_n130_hard": 0.067397,
+            "s17_val_27_n100_unif": 0.00357,
+            "s17_val_28_n115_comm": 0.002067,
+            "s17_val_29_n130_hard": 0.007498
+          },
+          "per_task_solved": {
+            "s17_val_00_n100_unif": 1.0,
+            "s17_val_01_n115_comm": 0.4,
+            "s17_val_02_n130_hard": 1.0,
+            "s17_val_03_n100_unif": 0.6,
+            "s17_val_04_n115_comm": 0.0,
+            "s17_val_05_n130_hard": 0.2,
+            "s17_val_06_n100_unif": 1.0,
+            "s17_val_07_n115_comm": 0.4,
+            "s17_val_08_n130_hard": 1.0,
+            "s17_val_09_n100_unif": 0.8,
+            "s17_val_10_n115_comm": 1.0,
+            "s17_val_11_n130_hard": 0.2,
+            "s17_val_12_n100_unif": 1.0,
+            "s17_val_13_n115_comm": 1.0,
+            "s17_val_14_n130_hard": 1.0,
+            "s17_val_15_n100_unif": 1.0,
+            "s17_val_16_n115_comm": 1.0,
+            "s17_val_17_n130_hard": 1.0,
+            "s17_val_18_n100_unif": 0.0,
+            "s17_val_19_n115_comm": 1.0,
+            "s17_val_20_n130_hard": 0.4,
+            "s17_val_21_n100_unif": 0.6,
+            "s17_val_22_n115_comm": 1.0,
+            "s17_val_23_n130_hard": 1.0,
+            "s17_val_24_n100_unif": 0.0,
+            "s17_val_25_n115_comm": 0.0,
+            "s17_val_26_n130_hard": 0.6,
+            "s17_val_27_n100_unif": 1.0,
+            "s17_val_28_n115_comm": 1.0,
+            "s17_val_29_n130_hard": 1.0
+          }
+        },
+        "0.12s": {
+          "n_tasks": 30,
+          "n_runs": 150,
+          "solved_runs": 118,
+          "solve_rate": 0.7867,
+          "solve_rate_ci95": [
+            0.6533,
+            0.9133
+          ],
+          "par2_sec": 0.06526,
+          "par2_ci95": [
+            0.03708,
+            0.09947
+          ],
+          "mean_flips_per_run": 7175.0,
+          "total_flips": 1076253,
+          "total_wall_sec": 5.9518,
+          "total_cpu_sec": 5.9375,
+          "flips_per_cpu_sec": 181263.7,
+          "total_inspections": 3228759,
+          "total_hook_calls": 2067578,
+          "total_invalid_hooks": 0,
+          "total_restarts": 637,
+          "total_weight_bumps": 3830,
+          "per_family_solve_rate": {
+            "barthel_community": 0.76,
+            "barthel_hard_backbone": 0.82,
+            "barthel_uniform": 0.78
+          },
+          "per_task_par2": {
+            "s17_val_00_n100_unif": 0.004584,
+            "s17_val_01_n115_comm": 0.087507,
+            "s17_val_02_n130_hard": 0.004773,
+            "s17_val_03_n100_unif": 0.116075,
+            "s17_val_04_n115_comm": 0.24,
+            "s17_val_05_n130_hard": 0.200761,
+            "s17_val_06_n100_unif": 0.002199,
+            "s17_val_07_n115_comm": 0.099273,
+            "s17_val_08_n130_hard": 0.001864,
+            "s17_val_09_n100_unif": 0.031275,
+            "s17_val_10_n115_comm": 0.017604,
+            "s17_val_11_n130_hard": 0.201021,
+            "s17_val_12_n100_unif": 0.00137,
+            "s17_val_13_n115_comm": 0.003426,
+            "s17_val_14_n130_hard": 0.00655,
+            "s17_val_15_n100_unif": 0.012889,
+            "s17_val_16_n115_comm": 0.016536,
+            "s17_val_17_n130_hard": 0.008845,
+            "s17_val_18_n100_unif": 0.21184,
+            "s17_val_19_n115_comm": 0.004697,
+            "s17_val_20_n130_hard": 0.053052,
+            "s17_val_21_n100_unif": 0.047024,
+            "s17_val_22_n115_comm": 0.002157,
+            "s17_val_23_n130_hard": 0.003053,
+            "s17_val_24_n100_unif": 0.24,
+            "s17_val_25_n115_comm": 0.24,
+            "s17_val_26_n130_hard": 0.085866,
+            "s17_val_27_n100_unif": 0.003742,
+            "s17_val_28_n115_comm": 0.002043,
+            "s17_val_29_n130_hard": 0.007671
+          },
+          "per_task_solved": {
+            "s17_val_00_n100_unif": 1.0,
+            "s17_val_01_n115_comm": 0.8,
+            "s17_val_02_n130_hard": 1.0,
+            "s17_val_03_n100_unif": 0.6,
+            "s17_val_04_n115_comm": 0.0,
+            "s17_val_05_n130_hard": 0.2,
+            "s17_val_06_n100_unif": 1.0,
+            "s17_val_07_n115_comm": 0.8,
+            "s17_val_08_n130_hard": 1.0,
+            "s17_val_09_n100_unif": 1.0,
+            "s17_val_10_n115_comm": 1.0,
+            "s17_val_11_n130_hard": 0.2,
+            "s17_val_12_n100_unif": 1.0,
+            "s17_val_13_n115_comm": 1.0,
+            "s17_val_14_n130_hard": 1.0,
+            "s17_val_15_n100_unif": 1.0,
+            "s17_val_16_n115_comm": 1.0,
+            "s17_val_17_n130_hard": 1.0,
+            "s17_val_18_n100_unif": 0.2,
+            "s17_val_19_n115_comm": 1.0,
+            "s17_val_20_n130_hard": 1.0,
+            "s17_val_21_n100_unif": 1.0,
+            "s17_val_22_n115_comm": 1.0,
+            "s17_val_23_n130_hard": 1.0,
+            "s17_val_24_n100_unif": 0.0,
+            "s17_val_25_n115_comm": 0.0,
+            "s17_val_26_n130_hard": 0.8,
+            "s17_val_27_n100_unif": 1.0,
+            "s17_val_28_n115_comm": 1.0,
+            "s17_val_29_n130_hard": 1.0
+          }
+        },
+        "fixed_20k": {
+          "n_tasks": 30,
+          "n_runs": 150,
+          "solved_runs": 117,
+          "solve_rate": 0.78,
+          "solve_rate_ci95": [
+            0.64,
+            0.9
+          ],
+          "par2_sec": 0.05729,
+          "par2_ci95": [
+            0.03306,
+            0.08514
+          ],
+          "mean_flips_per_run": 6816.7,
+          "total_flips": 1022498,
+          "total_wall_sec": 5.6101,
+          "total_cpu_sec": 5.5781,
+          "flips_per_cpu_sec": 183305.0,
+          "total_inspections": 3067494,
+          "total_hook_calls": 1965943,
+          "total_invalid_hooks": 0,
+          "total_restarts": 614,
+          "total_weight_bumps": 3661,
+          "per_family_solve_rate": {
+            "barthel_community": 0.76,
+            "barthel_hard_backbone": 0.82,
+            "barthel_uniform": 0.76
+          },
+          "per_task_par2": {
+            "s17_val_00_n100_unif": 0.004454,
+            "s17_val_01_n115_comm": 0.079464,
+            "s17_val_02_n130_hard": 0.004741,
+            "s17_val_03_n100_unif": 0.099838,
+            "s17_val_04_n115_comm": 0.2,
+            "s17_val_05_n130_hard": 0.168485,
+            "s17_val_06_n100_unif": 0.002077,
+            "s17_val_07_n115_comm": 0.090279,
+            "s17_val_08_n130_hard": 0.001835,
+            "s17_val_09_n100_unif": 0.031018,
+            "s17_val_10_n115_comm": 0.017667,
+            "s17_val_11_n130_hard": 0.169211,
+            "s17_val_12_n100_unif": 0.001289,
+            "s17_val_13_n115_comm": 0.003528,
+            "s17_val_14_n130_hard": 0.006835,
+            "s17_val_15_n100_unif": 0.013128,
+            "s17_val_16_n115_comm": 0.016795,
+            "s17_val_17_n130_hard": 0.009123,
+            "s17_val_18_n100_unif": 0.180185,
+            "s17_val_19_n115_comm": 0.004729,
+            "s17_val_20_n130_hard": 0.052945,
+            "s17_val_21_n100_unif": 0.063932,
+            "s17_val_22_n115_comm": 0.002121,
+            "s17_val_23_n130_hard": 0.003166,
+            "s17_val_24_n100_unif": 0.2,
+            "s17_val_25_n115_comm": 0.2,
+            "s17_val_26_n130_hard": 0.078108,
+            "s17_val_27_n100_unif": 0.003914,
+            "s17_val_28_n115_comm": 0.002377,
+            "s17_val_29_n130_hard": 0.00758
+          },
+          "per_task_solved": {
+            "s17_val_00_n100_unif": 1.0,
+            "s17_val_01_n115_comm": 0.8,
+            "s17_val_02_n130_hard": 1.0,
+            "s17_val_03_n100_unif": 0.6,
+            "s17_val_04_n115_comm": 0.0,
+            "s17_val_05_n130_hard": 0.2,
+            "s17_val_06_n100_unif": 1.0,
+            "s17_val_07_n115_comm": 0.8,
+            "s17_val_08_n130_hard": 1.0,
+            "s17_val_09_n100_unif": 1.0,
+            "s17_val_10_n115_comm": 1.0,
+            "s17_val_11_n130_hard": 0.2,
+            "s17_val_12_n100_unif": 1.0,
+            "s17_val_13_n115_comm": 1.0,
+            "s17_val_14_n130_hard": 1.0,
+            "s17_val_15_n100_unif": 1.0,
+            "s17_val_16_n115_comm": 1.0,
+            "s17_val_17_n130_hard": 1.0,
+            "s17_val_18_n100_unif": 0.2,
+            "s17_val_19_n115_comm": 1.0,
+            "s17_val_20_n130_hard": 1.0,
+            "s17_val_21_n100_unif": 0.8,
+            "s17_val_22_n115_comm": 1.0,
+            "s17_val_23_n130_hard": 1.0,
+            "s17_val_24_n100_unif": 0.0,
+            "s17_val_25_n115_comm": 0.0,
+            "s17_val_26_n130_hard": 0.8,
+            "s17_val_27_n100_unif": 1.0,
+            "s17_val_28_n115_comm": 1.0,
+            "s17_val_29_n130_hard": 1.0
+          }
+        },
+        "paired_vs_ab_006s": {
+          "n_tasks": 30,
+          "par2_delta_sec": -0.001953,
+          "par2_delta_ci95": [
+            -0.008342,
+            0.004441
+          ],
+          "rel_par2_improvement_pct": 4.37,
+          "rel_par2_improv_ci95_pct": [
+            -11.97,
+            19.18
+          ],
+          "solve_rate_delta": 0.02,
+          "solve_rate_delta_ci95": [
+            -0.0533,
+            0.0933
+          ],
+          "task_w_l_t": [
+            17,
+            10,
+            3
+          ],
+          "ci_excludes_zero_favorable": false
+        },
+        "paired_vs_ab_012s": {
+          "n_tasks": 30,
+          "par2_delta_sec": -0.009637,
+          "par2_delta_ci95": [
+            -0.022896,
+            0.00258
+          ],
+          "rel_par2_improvement_pct": 12.87,
+          "rel_par2_improv_ci95_pct": [
+            -3.81,
+            29.69
+          ],
+          "solve_rate_delta": 0.0533,
+          "solve_rate_delta_ci95": [
+            -0.0067,
+            0.12
+          ],
+          "task_w_l_t": [
+            17,
+            11,
+            2
+          ],
+          "ci_excludes_zero_favorable": false
+        },
+        "paired_vs_ab_20k": {
+          "n_tasks": 30,
+          "par2_delta_sec": -0.012402,
+          "par2_delta_ci95": [
+            -0.023463,
+            -0.002415
+          ],
+          "rel_par2_improvement_pct": 17.79,
+          "rel_par2_improv_ci95_pct": [
+            4.28,
+            32.87
+          ],
+          "solve_rate_delta": 0.0933,
+          "solve_rate_delta_ci95": [
+            0.0333,
+            0.1667
+          ],
+          "task_w_l_t": [
+            19,
+            9,
+            2
+          ],
+          "ci_excludes_zero_favorable": true
+        }
+      }
+    },
+    "EVOLUTIONARY_ONLY": {
+      "dev": {
+        "substrate": "EVOLUTIONARY_ONLY",
+        "paid_cost_usd": 0.0,
+        "cpu_sec": 158.328,
+        "wall_sec": 160.58,
+        "best_by_hook": {
+          "tie_break": {
+            "label": "evo_only_tie_break",
+            "tier": "evolutionary_only",
+            "hook_name": "tie_break",
+            "dsl_source": "((ite((clause_w >= 20.0), (flip_age + 4.0), flip_age) + (0.25 * cur_unsat_occ)) + (0.25 * log1p_pos(neg_occ)))",
+            "ast_nodes": 17,
+            "dev_par2_sec": 0.02926,
+            "dev_solve_rate": 0.7083,
+            "dev_flips_per_cpu": 242863.6,
+            "dev_rel_gain_pct": -3.06
+          },
+          "exploration_schedule": {
+            "label": "evo_only_exploration_schedule",
+            "tier": "evolutionary_only",
+            "hook_name": "exploration_schedule",
+            "dsl_source": "clamp(((0.5 * clamp(((0.5 * 0.3) + 0.125), 0.15, 0.72)) + 0.15), 0.2, 0.45)",
+            "ast_nodes": 15,
+            "dev_par2_sec": 0.02756,
+            "dev_solve_rate": 0.7222,
+            "dev_flips_per_cpu": 242686.3,
+            "dev_rel_gain_pct": 2.92
+          },
+          "clause_weight": {
+            "label": "evo_only_clause_weight",
+            "tier": "evolutionary_only",
+            "hook_name": "clause_weight",
+            "dsl_source": "(unsat_count <= 40.0)",
+            "ast_nodes": 3,
+            "dev_par2_sec": 0.02928,
+            "dev_solve_rate": 0.6944,
+            "dev_flips_per_cpu": 303044.1,
+            "dev_rel_gain_pct": -3.13
+          },
+          "restart_policy": {
+            "label": "evo_only_restart_policy",
+            "tier": "evolutionary_only",
+            "hook_name": "restart_policy",
+            "dsl_source": "(n_clauses <= 40.0)",
+            "ast_nodes": 3,
+            "dev_par2_sec": 0.02919,
+            "dev_solve_rate": 0.6944,
+            "dev_flips_per_cpu": 308488.1,
+            "dev_rel_gain_pct": -2.82
+          },
+          "multi_step_escape": {
+            "label": "evo_only_multi_step_escape",
+            "tier": "evolutionary_only",
+            "hook_name": "multi_step_escape",
+            "dsl_source": "((0.0 + (0.05 * log1p_pos(flip_age))) + (-0.25 * make_cnt))",
+            "ast_nodes": 11,
+            "dev_par2_sec": 0.02718,
+            "dev_solve_rate": 0.7361,
+            "dev_flips_per_cpu": 247966.3,
+            "dev_rel_gain_pct": 4.26
+          }
+        },
+        "screened_compositions": [
+          {
+            "name": "evo_multi_step_escape",
+            "hooks": {
+              "multi_step_escape": "((0.0 + (0.05 * log1p_pos(flip_age))) + (-0.25 * make_cnt))"
+            },
+            "dev_par2_sec": 0.02719,
+            "dev_solve_rate": 0.7361,
+            "dev_flips_per_cpu": 237400.9,
+            "dev_rel_gain_pct": 4.23
+          },
+          {
+            "name": "evo_exploration_schedule",
+            "hooks": {
+              "exploration_schedule": "clamp(((0.5 * clamp(((0.5 * 0.3) + 0.125), 0.15, 0.72)) + 0.15), 0.2, 0.45)"
+            },
+            "dev_par2_sec": 0.02753,
+            "dev_solve_rate": 0.7222,
+            "dev_flips_per_cpu": 250850.6,
+            "dev_rel_gain_pct": 3.03
+          },
+          {
+            "name": "evo_top2",
+            "hooks": {
+              "multi_step_escape": "((0.0 + (0.05 * log1p_pos(flip_age))) + (-0.25 * make_cnt))",
+              "exploration_schedule": "clamp(((0.5 * clamp(((0.5 * 0.3) + 0.125), 0.15, 0.72)) + 0.15), 0.2, 0.45)"
+            },
+            "dev_par2_sec": 0.03136,
+            "dev_solve_rate": 0.6528,
+            "dev_flips_per_cpu": 202777.9,
+            "dev_rel_gain_pct": -10.46
+          }
+        ],
+        "winner": {
+          "name": "evo_multi_step_escape",
+          "hooks": {
+            "multi_step_escape": "((0.0 + (0.05 * log1p_pos(flip_age))) + (-0.25 * make_cnt))"
+          },
+          "dev_par2_sec": 0.02719,
+          "dev_solve_rate": 0.7361,
+          "dev_flips_per_cpu": 237400.9,
+          "dev_rel_gain_pct": 4.23
+        }
+      },
+      "val": {
+        "0.06s": {
+          "n_tasks": 30,
+          "n_runs": 150,
+          "solved_runs": 102,
+          "solve_rate": 0.68,
+          "solve_rate_ci95": [
+            0.52,
+            0.8267
+          ],
+          "par2_sec": 0.04499,
+          "par2_ci95": [
+            0.02858,
+            0.06391
+          ],
+          "mean_flips_per_run": 6240.2,
+          "total_flips": 936024,
+          "total_wall_sec": 3.8721,
+          "total_cpu_sec": 3.8594,
+          "flips_per_cpu_sec": 242532.5,
+          "total_inspections": 2808072,
+          "total_hook_calls": 633042,
+          "total_invalid_hooks": 0,
+          "total_restarts": 0,
+          "total_weight_bumps": 4387,
+          "per_family_solve_rate": {
+            "barthel_community": 0.74,
+            "barthel_hard_backbone": 0.68,
+            "barthel_uniform": 0.62
+          },
+          "per_task_par2": {
+            "s17_val_00_n100_unif": 0.006957,
+            "s17_val_01_n115_comm": 0.021758,
+            "s17_val_02_n130_hard": 0.004492,
+            "s17_val_03_n100_unif": 0.12,
+            "s17_val_04_n115_comm": 0.096957,
+            "s17_val_05_n130_hard": 0.12,
+            "s17_val_06_n100_unif": 0.002043,
+            "s17_val_07_n115_comm": 0.104199,
+            "s17_val_08_n130_hard": 0.001909,
+            "s17_val_09_n100_unif": 0.062035,
+            "s17_val_10_n115_comm": 0.016844,
+            "s17_val_11_n130_hard": 0.12,
+            "s17_val_12_n100_unif": 0.001272,
+            "s17_val_13_n115_comm": 0.007516,
+            "s17_val_14_n130_hard": 0.009048,
+            "s17_val_15_n100_unif": 0.019039,
+            "s17_val_16_n115_comm": 0.008601,
+            "s17_val_17_n130_hard": 0.007132,
+            "s17_val_18_n100_unif": 0.12,
+            "s17_val_19_n115_comm": 0.006142,
+            "s17_val_20_n130_hard": 0.072982,
+            "s17_val_21_n100_unif": 0.059526,
+            "s17_val_22_n115_comm": 0.003337,
+            "s17_val_23_n130_hard": 0.004257,
+            "s17_val_24_n100_unif": 0.12,
+            "s17_val_25_n115_comm": 0.12,
+            "s17_val_26_n130_hard": 0.100697,
+            "s17_val_27_n100_unif": 0.005765,
+            "s17_val_28_n115_comm": 0.003455,
+            "s17_val_29_n130_hard": 0.003782
+          },
+          "per_task_solved": {
+            "s17_val_00_n100_unif": 1.0,
+            "s17_val_01_n115_comm": 1.0,
+            "s17_val_02_n130_hard": 1.0,
+            "s17_val_03_n100_unif": 0.0,
+            "s17_val_04_n115_comm": 0.2,
+            "s17_val_05_n130_hard": 0.0,
+            "s17_val_06_n100_unif": 1.0,
+            "s17_val_07_n115_comm": 0.2,
+            "s17_val_08_n130_hard": 1.0,
+            "s17_val_09_n100_unif": 0.6,
+            "s17_val_10_n115_comm": 1.0,
+            "s17_val_11_n130_hard": 0.0,
+            "s17_val_12_n100_unif": 1.0,
+            "s17_val_13_n115_comm": 1.0,
+            "s17_val_14_n130_hard": 1.0,
+            "s17_val_15_n100_unif": 1.0,
+            "s17_val_16_n115_comm": 1.0,
+            "s17_val_17_n130_hard": 1.0,
+            "s17_val_18_n100_unif": 0.0,
+            "s17_val_19_n115_comm": 1.0,
+            "s17_val_20_n130_hard": 0.6,
+            "s17_val_21_n100_unif": 0.6,
+            "s17_val_22_n115_comm": 1.0,
+            "s17_val_23_n130_hard": 1.0,
+            "s17_val_24_n100_unif": 0.0,
+            "s17_val_25_n115_comm": 0.0,
+            "s17_val_26_n130_hard": 0.2,
+            "s17_val_27_n100_unif": 1.0,
+            "s17_val_28_n115_comm": 1.0,
+            "s17_val_29_n130_hard": 1.0
+          }
+        },
+        "0.12s": {
+          "n_tasks": 30,
+          "n_runs": 150,
+          "solved_runs": 109,
+          "solve_rate": 0.7267,
+          "solve_rate_ci95": [
+            0.58,
+            0.8667
+          ],
+          "par2_sec": 0.07555,
+          "par2_ci95": [
+            0.04147,
+            0.11057
+          ],
+          "mean_flips_per_run": 10379.7,
+          "total_flips": 1556949,
+          "total_wall_sec": 6.416,
+          "total_cpu_sec": 6.3906,
+          "flips_per_cpu_sec": 243630.2,
+          "total_inspections": 4670847,
+          "total_hook_calls": 1062729,
+          "total_invalid_hooks": 0,
+          "total_restarts": 0,
+          "total_weight_bumps": 7492,
+          "per_family_solve_rate": {
+            "barthel_community": 0.78,
+            "barthel_hard_backbone": 0.72,
+            "barthel_uniform": 0.68
+          },
+          "per_task_par2": {
+            "s17_val_00_n100_unif": 0.006865,
+            "s17_val_01_n115_comm": 0.021453,
+            "s17_val_02_n130_hard": 0.004521,
+            "s17_val_03_n100_unif": 0.205191,
+            "s17_val_04_n115_comm": 0.192941,
+            "s17_val_05_n130_hard": 0.24,
+            "s17_val_06_n100_unif": 0.001989,
+            "s17_val_07_n115_comm": 0.200358,
+            "s17_val_08_n130_hard": 0.001883,
+            "s17_val_09_n100_unif": 0.078499,
+            "s17_val_10_n115_comm": 0.016813,
+            "s17_val_11_n130_hard": 0.24,
+            "s17_val_12_n100_unif": 0.0013,
+            "s17_val_13_n115_comm": 0.007943,
+            "s17_val_14_n130_hard": 0.008873,
+            "s17_val_15_n100_unif": 0.018585,
+            "s17_val_16_n115_comm": 0.008398,
+            "s17_val_17_n130_hard": 0.007103,
+            "s17_val_18_n100_unif": 0.24,
+            "s17_val_19_n115_comm": 0.006129,
+            "s17_val_20_n130_hard": 0.050387,
+            "s17_val_21_n100_unif": 0.072765,
+            "s17_val_22_n115_comm": 0.003275,
+            "s17_val_23_n130_hard": 0.004187,
+            "s17_val_24_n100_unif": 0.24,
+            "s17_val_25_n115_comm": 0.176966,
+            "s17_val_26_n130_hard": 0.196665,
+            "s17_val_27_n100_unif": 0.006356,
+            "s17_val_28_n115_comm": 0.003436,
+            "s17_val_29_n130_hard": 0.003755
+          },
+          "per_task_solved": {
+            "s17_val_00_n100_unif": 1.0,
+            "s17_val_01_n115_comm": 1.0,
+            "s17_val_02_n130_hard": 1.0,
+            "s17_val_03_n100_unif": 0.2,
+            "s17_val_04_n115_comm": 0.2,
+            "s17_val_05_n130_hard": 0.0,
+            "s17_val_06_n100_unif": 1.0,
+            "s17_val_07_n115_comm": 0.2,
+            "s17_val_08_n130_hard": 1.0,
+            "s17_val_09_n100_unif": 0.8,
+            "s17_val_10_n115_comm": 1.0,
+            "s17_val_11_n130_hard": 0.0,
+            "s17_val_12_n100_unif": 1.0,
+            "s17_val_13_n115_comm": 1.0,
+            "s17_val_14_n130_hard": 1.0,
+            "s17_val_15_n100_unif": 1.0,
+            "s17_val_16_n115_comm": 1.0,
+            "s17_val_17_n130_hard": 1.0,
+            "s17_val_18_n100_unif": 0.0,
+            "s17_val_19_n115_comm": 1.0,
+            "s17_val_20_n130_hard": 1.0,
+            "s17_val_21_n100_unif": 0.8,
+            "s17_val_22_n115_comm": 1.0,
+            "s17_val_23_n130_hard": 1.0,
+            "s17_val_24_n100_unif": 0.0,
+            "s17_val_25_n115_comm": 0.4,
+            "s17_val_26_n130_hard": 0.2,
+            "s17_val_27_n100_unif": 1.0,
+            "s17_val_28_n115_comm": 1.0,
+            "s17_val_29_n130_hard": 1.0
+          }
+        },
+        "fixed_20k": {
+          "n_tasks": 30,
+          "n_runs": 150,
+          "solved_runs": 108,
+          "solve_rate": 0.72,
+          "solve_rate_ci95": [
+            0.5733,
+            0.8667
+          ],
+          "par2_sec": 0.06511,
+          "par2_ci95": [
+            0.03693,
+            0.09458
+          ],
+          "mean_flips_per_run": 7828.9,
+          "total_flips": 1174330,
+          "total_wall_sec": 4.7737,
+          "total_cpu_sec": 4.7656,
+          "flips_per_cpu_sec": 246416.8,
+          "total_inspections": 3522990,
+          "total_hook_calls": 797934,
+          "total_invalid_hooks": 0,
+          "total_restarts": 0,
+          "total_weight_bumps": 5579,
+          "per_family_solve_rate": {
+            "barthel_community": 0.76,
+            "barthel_hard_backbone": 0.72,
+            "barthel_uniform": 0.68
+          },
+          "per_task_par2": {
+            "s17_val_00_n100_unif": 0.006785,
+            "s17_val_01_n115_comm": 0.021101,
+            "s17_val_02_n130_hard": 0.004407,
+            "s17_val_03_n100_unif": 0.1729,
+            "s17_val_04_n115_comm": 0.160911,
+            "s17_val_05_n130_hard": 0.2,
+            "s17_val_06_n100_unif": 0.00196,
+            "s17_val_07_n115_comm": 0.168065,
+            "s17_val_08_n130_hard": 0.001844,
+            "s17_val_09_n100_unif": 0.069625,
+            "s17_val_10_n115_comm": 0.016401,
+            "s17_val_11_n130_hard": 0.2,
+            "s17_val_12_n100_unif": 0.001263,
+            "s17_val_13_n115_comm": 0.007416,
+            "s17_val_14_n130_hard": 0.009018,
+            "s17_val_15_n100_unif": 0.018049,
+            "s17_val_16_n115_comm": 0.008414,
+            "s17_val_17_n130_hard": 0.007053,
+            "s17_val_18_n100_unif": 0.2,
+            "s17_val_19_n115_comm": 0.005963,
+            "s17_val_20_n130_hard": 0.049129,
+            "s17_val_21_n100_unif": 0.063748,
+            "s17_val_22_n115_comm": 0.003158,
+            "s17_val_23_n130_hard": 0.004116,
+            "s17_val_24_n100_unif": 0.2,
+            "s17_val_25_n115_comm": 0.174378,
+            "s17_val_26_n130_hard": 0.164668,
+            "s17_val_27_n100_unif": 0.005705,
+            "s17_val_28_n115_comm": 0.003402,
+            "s17_val_29_n130_hard": 0.003753
+          },
+          "per_task_solved": {
+            "s17_val_00_n100_unif": 1.0,
+            "s17_val_01_n115_comm": 1.0,
+            "s17_val_02_n130_hard": 1.0,
+            "s17_val_03_n100_unif": 0.2,
+            "s17_val_04_n115_comm": 0.2,
+            "s17_val_05_n130_hard": 0.0,
+            "s17_val_06_n100_unif": 1.0,
+            "s17_val_07_n115_comm": 0.2,
+            "s17_val_08_n130_hard": 1.0,
+            "s17_val_09_n100_unif": 0.8,
+            "s17_val_10_n115_comm": 1.0,
+            "s17_val_11_n130_hard": 0.0,
+            "s17_val_12_n100_unif": 1.0,
+            "s17_val_13_n115_comm": 1.0,
+            "s17_val_14_n130_hard": 1.0,
+            "s17_val_15_n100_unif": 1.0,
+            "s17_val_16_n115_comm": 1.0,
+            "s17_val_17_n130_hard": 1.0,
+            "s17_val_18_n100_unif": 0.0,
+            "s17_val_19_n115_comm": 1.0,
+            "s17_val_20_n130_hard": 1.0,
+            "s17_val_21_n100_unif": 0.8,
+            "s17_val_22_n115_comm": 1.0,
+            "s17_val_23_n130_hard": 1.0,
+            "s17_val_24_n100_unif": 0.0,
+            "s17_val_25_n115_comm": 0.2,
+            "s17_val_26_n130_hard": 0.2,
+            "s17_val_27_n100_unif": 1.0,
+            "s17_val_28_n115_comm": 1.0,
+            "s17_val_29_n130_hard": 1.0
+          }
+        },
+        "paired_vs_ab_006s": {
+          "n_tasks": 30,
+          "par2_delta_sec": 0.000353,
+          "par2_delta_ci95": [
+            -0.005571,
+            0.006226
+          ],
+          "rel_par2_improvement_pct": -0.79,
+          "rel_par2_improv_ci95_pct": [
+            -14.53,
+            12.97
+          ],
+          "solve_rate_delta": -0.0067,
+          "solve_rate_delta_ci95": [
+            -0.06,
+            0.0467
+          ],
+          "task_w_l_t": [
+            15,
+            12,
+            3
+          ],
+          "ci_excludes_zero_favorable": false
+        },
+        "paired_vs_ab_012s": {
+          "n_tasks": 30,
+          "par2_delta_sec": 0.000661,
+          "par2_delta_ci95": [
+            -0.010672,
+            0.012169
+          ],
+          "rel_par2_improvement_pct": -0.88,
+          "rel_par2_improv_ci95_pct": [
+            -18.81,
+            14.44
+          ],
+          "solve_rate_delta": -0.0067,
+          "solve_rate_delta_ci95": [
+            -0.0667,
+            0.0533
+          ],
+          "task_w_l_t": [
+            16,
+            13,
+            1
+          ],
+          "ci_excludes_zero_favorable": false
+        },
+        "paired_vs_ab_20k": {
+          "n_tasks": 30,
+          "par2_delta_sec": -0.004588,
+          "par2_delta_ci95": [
+            -0.014868,
+            0.005277
+          ],
+          "rel_par2_improvement_pct": 6.58,
+          "rel_par2_improv_ci95_pct": [
+            -8.29,
+            21.02
+          ],
+          "solve_rate_delta": 0.0333,
+          "solve_rate_delta_ci95": [
+            -0.02,
+            0.0867
+          ],
+          "task_w_l_t": [
+            16,
+            12,
+            2
+          ],
+          "ci_excludes_zero_favorable": false
+        }
+      }
+    },
+    "LLM_ONLY": {
+      "episodes_dev": [
+        {
+          "episode_id": "LLM_ONLY_EP01",
+          "substrate": "LLM_ONLY",
+          "session_tag": "SES_7E53C3B0FD",
+          "episode_seed": 17497,
+          "status": "VALID_CANDIDATE",
+          "cost_usd": 0.244036,
+          "cpu_sec": 8.859,
+          "wall_sec": 42.012,
+          "n_compiled_total": 6,
+          "round_logs": [
+            {
+              "round": 1,
+              "cost_usd": 0.139104,
+              "wall_sec": 15.518,
+              "n_proposed": 3,
+              "n_compiled": 3,
+              "feedback": [
+                {
+                  "name": "prop_1_restart_escape",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_restart": "x26 >= 4 and x5 == 0",
+                    "slot_escape": "0 - x15"
+                  },
+                  "dev_par2_sec": 0.02654,
+                  "dev_solve_rate": 0.75,
+                  "dev_rel_par2_gain_pct": 6.52,
+                  "steps_per_cpu_sec": 263295.2
+                },
+                {
+                  "name": "prop_2_tie_x15_plus_restart",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_tie": "0 - x15",
+                    "slot_restart": "x26 >= 4 and x5 == 0",
+                    "slot_escape": "0 - x15"
+                  },
+                  "dev_par2_sec": 0.0309,
+                  "dev_solve_rate": 0.7222,
+                  "dev_rel_par2_gain_pct": -8.84,
+                  "steps_per_cpu_sec": 243832.9
+                },
+                {
+                  "name": "prop_3_adaptive_explore",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_explore": "clamp(0.08 + 0.06 * x28 - 0.0003 * x24, 0.05, 0.35)",
+                    "slot_restart": "(x26 >= 4 or x25 >= 18) and x5 == 0",
+                    "slot_escape": "0 - x15"
+                  },
+                  "dev_par2_sec": 0.03191,
+                  "dev_solve_rate": 0.6806,
+                  "dev_rel_par2_gain_pct": -12.4,
+                  "steps_per_cpu_sec": 222042.2
+                }
+              ]
+            },
+            {
+              "round": 2,
+              "cost_usd": 0.104932,
+              "wall_sec": 17.64,
+              "n_proposed": 3,
+              "n_compiled": 3,
+              "feedback": [
+                {
+                  "name": "prop_1_earlier_restart",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_restart": "x26 >= 3 and x5 == 0",
+                    "slot_escape": "0 - x15"
+                  },
+                  "dev_par2_sec": 0.0258,
+                  "dev_solve_rate": 0.7639,
+                  "dev_rel_par2_gain_pct": 9.12,
+                  "steps_per_cpu_sec": 260827.8
+                },
+                {
+                  "name": "prop_2_escape_x22_tiebreak",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_restart": "x26 >= 4 and x5 == 0",
+                    "slot_escape": "x22 - x15"
+                  },
+                  "dev_par2_sec": 0.02748,
+                  "dev_solve_rate": 0.7222,
+                  "dev_rel_par2_gain_pct": 3.21,
+                  "steps_per_cpu_sec": 215218.5
+                },
+                {
+                  "name": "prop_3_restart_only",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_restart": "x26 >= 4 and x5 == 0"
+                  },
+                  "dev_par2_sec": 0.02788,
+                  "dev_solve_rate": 0.7222,
+                  "dev_rel_par2_gain_pct": 1.8,
+                  "steps_per_cpu_sec": 309615.4
+                }
+              ]
+            }
+          ],
+          "best_dev_candidate": {
+            "name": "prop_1_earlier_restart",
+            "rationale": "Same structure as the Round-1 winner, but the restart fires sooner (x26>=3 instead of 4). Restart is checked only every 64 steps with a cooldown of at least 250, so the overhead stays negligible. Since the baseline never restarts and 60% of runs stall, earlier restarts should recover stalled runs be",
+            "hooks_raw": {
+              "restart_policy": "((unsat_gap >= 3.0) and (weight_bumps == 0.0))",
+              "multi_step_escape": "(0.0 - flip_count)"
+            },
+            "hooks_opaque": {
+              "slot_restart": "x26 >= 3 and x5 == 0",
+              "slot_escape": "0 - x15"
+            },
+            "total_ast_nodes": 10,
+            "dev_par2_sec": 0.0258,
+            "dev_solve_rate": 0.7639,
+            "dev_flips_per_cpu": 260827.8,
+            "dev_rel_gain_pct": 9.12
+          }
+        },
+        {
+          "episode_id": "LLM_ONLY_EP02",
+          "substrate": "LLM_ONLY",
+          "session_tag": "SES_BDC1452E22",
+          "episode_seed": 17594,
+          "status": "VALID_CANDIDATE",
+          "cost_usd": 0.198761,
+          "cpu_sec": 8.062,
+          "wall_sec": 41.392,
+          "n_compiled_total": 6,
+          "round_logs": [
+            {
+              "round": 1,
+              "cost_usd": 0.09694,
+              "wall_sec": 17.015,
+              "n_proposed": 3,
+              "n_compiled": 3,
+              "feedback": [
+                {
+                  "name": "prop_1",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_restart": "(x25 >= 3) and (x29 >= 8) and (x14 < 1)",
+                    "slot_escape": "0 - x16"
+                  },
+                  "dev_par2_sec": 0.02325,
+                  "dev_solve_rate": 0.7778,
+                  "dev_rel_par2_gain_pct": 18.1,
+                  "steps_per_cpu_sec": 266667.6
+                },
+                {
+                  "name": "prop_2",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_tie": "0 - x16",
+                    "slot_restart": "(x25 >= 3) and (x29 >= 8) and (x14 < 1)",
+                    "slot_escape": "0 - x16"
+                  },
+                  "dev_par2_sec": 0.02732,
+                  "dev_solve_rate": 0.7361,
+                  "dev_rel_par2_gain_pct": 3.77,
+                  "steps_per_cpu_sec": 240881.2
+                },
+                {
+                  "name": "prop_3",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_explore": "clamp(0.12 * x3 + sdiv(10, x5), 0.08, 0.5)",
+                    "slot_restart": "((x25 >= 2) or (x29 >= 12)) and (x14 < 1)"
+                  },
+                  "dev_par2_sec": 0.02683,
+                  "dev_solve_rate": 0.7361,
+                  "dev_rel_par2_gain_pct": 5.49,
+                  "steps_per_cpu_sec": 234124.8
+                }
+              ]
+            },
+            {
+              "round": 2,
+              "cost_usd": 0.10182,
+              "wall_sec": 16.312,
+              "n_proposed": 3,
+              "n_compiled": 3,
+              "feedback": [
+                {
+                  "name": "prop_1",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_restart": "(x25 >= 3) and (x29 >= 8) and (x14 < 1)",
+                    "slot_escape": "x18 - x16"
+                  },
+                  "dev_par2_sec": 0.02638,
+                  "dev_solve_rate": 0.75,
+                  "dev_rel_par2_gain_pct": 7.08,
+                  "steps_per_cpu_sec": 210798.9
+                },
+                {
+                  "name": "prop_2",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_restart": "(x25 >= 2) and (x29 >= 8) and (x14 < 1)",
+                    "slot_escape": "0 - x16"
+                  },
+                  "dev_par2_sec": 0.02171,
+                  "dev_solve_rate": 0.8056,
+                  "dev_rel_par2_gain_pct": 23.53,
+                  "steps_per_cpu_sec": 268282.0
+                },
+                {
+                  "name": "prop_3",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_restart": "(x25 >= 3) and (x29 >= 6)",
+                    "slot_escape": "0 - x16"
+                  },
+                  "dev_par2_sec": 0.02857,
+                  "dev_solve_rate": 0.6944,
+                  "dev_rel_par2_gain_pct": -0.63,
+                  "steps_per_cpu_sec": 252080.6
+                }
+              ]
+            }
+          ],
+          "best_dev_candidate": {
+            "name": "prop_2",
+            "rationale": "Keeps prop_1's escape and loosens the restart threshold on x25 from 3 to 2, so more of the stalled 60% of runs get a restart. The x29 >= 8 and x14 < 1 guards still block restarts early in a run or when progress is recent. The 250-step cooldown limits how much this can cost.",
+            "hooks_raw": {
+              "restart_policy": "((unsat_gap >= 2.0) and (unsat_count >= 8.0) and (weight_bumps < 1.0))",
+              "multi_step_escape": "(0.0 - flip_count)"
+            },
+            "hooks_opaque": {
+              "slot_restart": "(x25 >= 2) and (x29 >= 8) and (x14 < 1)",
+              "slot_escape": "0 - x16"
+            },
+            "total_ast_nodes": 13,
+            "dev_par2_sec": 0.02171,
+            "dev_solve_rate": 0.8056,
+            "dev_flips_per_cpu": 268282.0,
+            "dev_rel_gain_pct": 23.53
+          }
+        },
+        {
+          "episode_id": "LLM_ONLY_EP03",
+          "substrate": "LLM_ONLY",
+          "session_tag": "SES_5725D9AA77",
+          "episode_seed": 17691,
+          "status": "VALID_CANDIDATE",
+          "cost_usd": 0.192573,
+          "cpu_sec": 9.281,
+          "wall_sec": 39.727,
+          "n_compiled_total": 6,
+          "round_logs": [
+            {
+              "round": 1,
+              "cost_usd": 0.090712,
+              "wall_sec": 13.436,
+              "n_proposed": 3,
+              "n_compiled": 3,
+              "feedback": [
+                {
+                  "name": "prop_1_restart_tie",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_tie": "0 - x16",
+                    "slot_restart": "x32 >= 12 and x30 < 1"
+                  },
+                  "dev_par2_sec": 0.03193,
+                  "dev_solve_rate": 0.6528,
+                  "dev_rel_par2_gain_pct": -12.47,
+                  "steps_per_cpu_sec": 275726.0
+                },
+                {
+                  "name": "prop_2_restart_escape",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_restart": "(x15 >= 3 or x32 >= 14) and x30 < 1",
+                    "slot_escape": "0 - x16"
+                  },
+                  "dev_par2_sec": 0.02579,
+                  "dev_solve_rate": 0.7639,
+                  "dev_rel_par2_gain_pct": 9.16,
+                  "steps_per_cpu_sec": 268984.2
+                },
+                {
+                  "name": "prop_3_adaptive_explore",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_explore": "clamp(0.08 + 0.07 * x13 - 0.0004 * x8, 0.05, 0.35)",
+                    "slot_restart": "x32 >= 12 and x30 < 1"
+                  },
+                  "dev_par2_sec": 0.04039,
+                  "dev_solve_rate": 0.5556,
+                  "dev_rel_par2_gain_pct": -42.27,
+                  "steps_per_cpu_sec": 235864.4
+                }
+              ]
+            },
+            {
+              "round": 2,
+              "cost_usd": 0.10186,
+              "wall_sec": 16.978,
+              "n_proposed": 3,
+              "n_compiled": 3,
+              "feedback": [
+                {
+                  "name": "prop_1_restart_escape_aggressive",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_restart": "(x15 >= 2 or x32 >= 12) and x30 < 1",
+                    "slot_escape": "0 - x16"
+                  },
+                  "dev_par2_sec": 0.02997,
+                  "dev_solve_rate": 0.7083,
+                  "dev_rel_par2_gain_pct": -5.57,
+                  "steps_per_cpu_sec": 261701.4
+                },
+                {
+                  "name": "prop_2_restart_only",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_restart": "(x15 >= 3 or x32 >= 14) and x30 < 1"
+                  },
+                  "dev_par2_sec": 0.03063,
+                  "dev_solve_rate": 0.6806,
+                  "dev_rel_par2_gain_pct": -7.89,
+                  "steps_per_cpu_sec": 305309.3
+                },
+                {
+                  "name": "prop_3_restart_escape_x25",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_restart": "(x15 >= 3 or x32 >= 14) and x30 < 1",
+                    "slot_escape": "x25 - x16"
+                  },
+                  "dev_par2_sec": 0.0298,
+                  "dev_solve_rate": 0.7083,
+                  "dev_rel_par2_gain_pct": -4.97,
+                  "steps_per_cpu_sec": 213456.0
+                }
+              ]
+            }
+          ],
+          "best_dev_candidate": {
+            "name": "prop_2_restart_escape",
+            "rationale": "Uses only event-triggered slots, so normal per-step speed stays at baseline. Escape ranks the 3 candidates by -x16 on stagnating steps. Restart combines a high x15 or a high x32 with a low x30, following the slot's three main directional variables.",
+            "hooks_raw": {
+              "restart_policy": "(((unsat_gap >= 3.0) or (unsat_count >= 14.0)) and (weight_bumps < 1.0))",
+              "multi_step_escape": "(0.0 - flip_count)"
+            },
+            "hooks_opaque": {
+              "slot_restart": "(x15 >= 3 or x32 >= 14) and x30 < 1",
+              "slot_escape": "0 - x16"
+            },
+            "total_ast_nodes": 14,
+            "dev_par2_sec": 0.02579,
+            "dev_solve_rate": 0.7639,
+            "dev_flips_per_cpu": 268984.2,
+            "dev_rel_gain_pct": 9.16
+          }
+        },
+        {
+          "episode_id": "LLM_ONLY_EP04",
+          "substrate": "LLM_ONLY",
+          "session_tag": "SES_1063947482",
+          "episode_seed": 17788,
+          "status": "VALID_CANDIDATE",
+          "cost_usd": 0.202209,
+          "cpu_sec": 8.641,
+          "wall_sec": 42.774,
+          "n_compiled_total": 6,
+          "round_logs": [
+            {
+              "round": 1,
+              "cost_usd": 0.093088,
+              "wall_sec": 14.248,
+              "n_proposed": 3,
+              "n_compiled": 3,
+              "feedback": [
+                {
+                  "name": "prop_1_restart_only",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_restart": "x28 >= 4 and x33 == 0"
+                  },
+                  "dev_par2_sec": 0.02789,
+                  "dev_solve_rate": 0.7222,
+                  "dev_rel_par2_gain_pct": 1.76,
+                  "steps_per_cpu_sec": 314868.1
+                },
+                {
+                  "name": "prop_2_restart_plus_escape",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_restart": "(x28 >= 4 or x20 >= 12) and x33 == 0",
+                    "slot_escape": "0 - x24"
+                  },
+                  "dev_par2_sec": 0.02511,
+                  "dev_solve_rate": 0.7778,
+                  "dev_rel_par2_gain_pct": 11.55,
+                  "steps_per_cpu_sec": 266362.9
+                },
+                {
+                  "name": "prop_3_restart_plus_tie",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_tie": "0 - x24",
+                    "slot_restart": "x28 >= 4 and x33 == 0"
+                  },
+                  "dev_par2_sec": 0.03022,
+                  "dev_solve_rate": 0.6944,
+                  "dev_rel_par2_gain_pct": -6.45,
+                  "steps_per_cpu_sec": 275193.8
+                }
+              ]
+            },
+            {
+              "round": 2,
+              "cost_usd": 0.10912,
+              "wall_sec": 19.783,
+              "n_proposed": 3,
+              "n_compiled": 3,
+              "feedback": [
+                {
+                  "name": "prop_1_earlier_restart_escape",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_restart": "(x28 >= 3 or x20 >= 10) and x33 == 0",
+                    "slot_escape": "0 - x24"
+                  },
+                  "dev_par2_sec": 0.02644,
+                  "dev_solve_rate": 0.75,
+                  "dev_rel_par2_gain_pct": 6.87,
+                  "steps_per_cpu_sec": 261795.0
+                },
+                {
+                  "name": "prop_2_restart_plus_refined_escape",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_restart": "(x28 >= 4 or x20 >= 12) and x33 == 0",
+                    "slot_escape": "x19 + x6 - 2 * x24"
+                  },
+                  "dev_par2_sec": 0.02682,
+                  "dev_solve_rate": 0.7361,
+                  "dev_rel_par2_gain_pct": 5.53,
+                  "steps_per_cpu_sec": 212371.6
+                },
+                {
+                  "name": "prop_3_winner_plus_sparse_explore",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_explore": "ite(x4 >= 2, 0.3, 0.12)",
+                    "slot_restart": "(x28 >= 4 or x20 >= 12) and x33 == 0",
+                    "slot_escape": "0 - x24"
+                  },
+                  "dev_par2_sec": 0.03307,
+                  "dev_solve_rate": 0.6667,
+                  "dev_rel_par2_gain_pct": -16.48,
+                  "steps_per_cpu_sec": 244965.3
+                }
+              ]
+            }
+          ],
+          "best_dev_candidate": {
+            "name": "prop_2_restart_plus_escape",
+            "rationale": "This adds a one-variable escape score to the prop_1 restart rule. The escape score prefers candidates with low x24, following its strongest counterfactual direction. The slot only fires on stagnating perturbation steps and chooses among 3 candidates, so the extra cost is small. The restart rule also",
+            "hooks_raw": {
+              "restart_policy": "(((unsat_gap >= 4.0) or (unsat_count >= 12.0)) and (weight_bumps == 0.0))",
+              "multi_step_escape": "(0.0 - flip_count)"
+            },
+            "hooks_opaque": {
+              "slot_restart": "(x28 >= 4 or x20 >= 12) and x33 == 0",
+              "slot_escape": "0 - x24"
+            },
+            "total_ast_nodes": 14,
+            "dev_par2_sec": 0.02511,
+            "dev_solve_rate": 0.7778,
+            "dev_flips_per_cpu": 266362.9,
+            "dev_rel_gain_pct": 11.55
+          }
+        }
+      ],
+      "episodes_val_distribution": [
+        {
+          "episode_id": "LLM_ONLY_EP01",
+          "status": "VALID_CANDIDATE",
+          "cost_usd": 0.244036,
+          "hooks_raw": {
+            "restart_policy": "((unsat_gap >= 3.0) and (weight_bumps == 0.0))",
+            "multi_step_escape": "(0.0 - flip_count)"
+          },
+          "val_006s_par2": 0.04141,
+          "val_006s_sol": 0.7467,
+          "val_012s_par2": 0.06438,
+          "val_012s_sol": 0.7933,
+          "val_20k_sol": 0.7667,
+          "paired_vs_ab_006s": {
+            "n_tasks": 30,
+            "par2_delta_sec": -0.003224,
+            "par2_delta_ci95": [
+              -0.009028,
+              0.002225
+            ],
+            "rel_par2_improvement_pct": 7.22,
+            "rel_par2_improv_ci95_pct": [
+              -5.53,
+              18.9
+            ],
+            "solve_rate_delta": 0.06,
+            "solve_rate_delta_ci95": [
+              -0.0,
+              0.1267
+            ],
+            "task_w_l_t": [
+              16,
+              12,
+              2
+            ],
+            "ci_excludes_zero_favorable": false
+          },
+          "paired_vs_ab_012s": {
+            "n_tasks": 30,
+            "par2_delta_sec": -0.010509,
+            "par2_delta_ci95": [
+              -0.025997,
+              0.004205
+            ],
+            "rel_par2_improvement_pct": 14.03,
+            "rel_par2_improv_ci95_pct": [
+              -6.69,
+              31.99
+            ],
+            "solve_rate_delta": 0.06,
+            "solve_rate_delta_ci95": [
+              -0.0133,
+              0.14
+            ],
+            "task_w_l_t": [
+              16,
+              12,
+              2
+            ],
+            "ci_excludes_zero_favorable": false
+          },
+          "paired_vs_ab_20k": {
+            "n_tasks": 30,
+            "par2_delta_sec": -0.008421,
+            "par2_delta_ci95": [
+              -0.020476,
+              0.002575
+            ],
+            "rel_par2_improvement_pct": 12.08,
+            "rel_par2_improv_ci95_pct": [
+              -4.38,
+              27.31
+            ],
+            "solve_rate_delta": 0.08,
+            "solve_rate_delta_ci95": [
+              0.0133,
+              0.16
+            ],
+            "task_w_l_t": [
+              12,
+              16,
+              2
+            ],
+            "ci_excludes_zero_favorable": false
+          }
+        },
+        {
+          "episode_id": "LLM_ONLY_EP02",
+          "status": "VALID_CANDIDATE",
+          "cost_usd": 0.198761,
+          "hooks_raw": {
+            "restart_policy": "((unsat_gap >= 2.0) and (unsat_count >= 8.0) and (weight_bumps < 1.0))",
+            "multi_step_escape": "(0.0 - flip_count)"
+          },
+          "val_006s_par2": 0.04235,
+          "val_006s_sol": 0.7067,
+          "val_012s_par2": 0.0701,
+          "val_012s_sol": 0.7533,
+          "val_20k_sol": 0.7267,
+          "paired_vs_ab_006s": {
+            "n_tasks": 30,
+            "par2_delta_sec": -0.002289,
+            "par2_delta_ci95": [
+              -0.00695,
+              0.002339
+            ],
+            "rel_par2_improvement_pct": 5.13,
+            "rel_par2_improv_ci95_pct": [
+              -5.75,
+              16.96
+            ],
+            "solve_rate_delta": 0.02,
+            "solve_rate_delta_ci95": [
+              -0.0333,
+              0.0733
+            ],
+            "task_w_l_t": [
+              17,
+              11,
+              2
+            ],
+            "ci_excludes_zero_favorable": false
+          },
+          "paired_vs_ab_012s": {
+            "n_tasks": 30,
+            "par2_delta_sec": -0.004795,
+            "par2_delta_ci95": [
+              -0.016874,
+              0.006663
+            ],
+            "rel_par2_improvement_pct": 6.4,
+            "rel_par2_improv_ci95_pct": [
+              -10.79,
+              21.33
+            ],
+            "solve_rate_delta": 0.02,
+            "solve_rate_delta_ci95": [
+              -0.04,
+              0.0867
+            ],
+            "task_w_l_t": [
+              17,
+              11,
+              2
+            ],
+            "ci_excludes_zero_favorable": false
+          },
+          "paired_vs_ab_20k": {
+            "n_tasks": 30,
+            "par2_delta_sec": -0.006904,
+            "par2_delta_ci95": [
+              -0.015783,
+              0.002417
+            ],
+            "rel_par2_improvement_pct": 9.91,
+            "rel_par2_improv_ci95_pct": [
+              -3.96,
+              23.95
+            ],
+            "solve_rate_delta": 0.04,
+            "solve_rate_delta_ci95": [
+              -0.0133,
+              0.0933
+            ],
+            "task_w_l_t": [
+              18,
+              10,
+              2
+            ],
+            "ci_excludes_zero_favorable": false
+          }
+        },
+        {
+          "episode_id": "LLM_ONLY_EP03",
+          "status": "VALID_CANDIDATE",
+          "cost_usd": 0.192573,
+          "hooks_raw": {
+            "restart_policy": "(((unsat_gap >= 3.0) or (unsat_count >= 14.0)) and (weight_bumps < 1.0))",
+            "multi_step_escape": "(0.0 - flip_count)"
+          },
+          "val_006s_par2": 0.04144,
+          "val_006s_sol": 0.7467,
+          "val_012s_par2": 0.06456,
+          "val_012s_sol": 0.7933,
+          "val_20k_sol": 0.7667,
+          "paired_vs_ab_006s": {
+            "n_tasks": 30,
+            "par2_delta_sec": -0.0032,
+            "par2_delta_ci95": [
+              -0.008996,
+              0.002216
+            ],
+            "rel_par2_improvement_pct": 7.17,
+            "rel_par2_improv_ci95_pct": [
+              -5.51,
+              18.9
+            ],
+            "solve_rate_delta": 0.06,
+            "solve_rate_delta_ci95": [
+              -0.0,
+              0.1267
+            ],
+            "task_w_l_t": [
+              16,
+              12,
+              2
+            ],
+            "ci_excludes_zero_favorable": false
+          },
+          "paired_vs_ab_012s": {
+            "n_tasks": 30,
+            "par2_delta_sec": -0.010337,
+            "par2_delta_ci95": [
+              -0.025889,
+              0.00438
+            ],
+            "rel_par2_improvement_pct": 13.8,
+            "rel_par2_improv_ci95_pct": [
+              -6.97,
+              31.91
+            ],
+            "solve_rate_delta": 0.06,
+            "solve_rate_delta_ci95": [
+              -0.0133,
+              0.14
+            ],
+            "task_w_l_t": [
+              16,
+              12,
+              2
+            ],
+            "ci_excludes_zero_favorable": false
+          },
+          "paired_vs_ab_20k": {
+            "n_tasks": 30,
+            "par2_delta_sec": -0.010805,
+            "par2_delta_ci95": [
+              -0.023351,
+              0.000544
+            ],
+            "rel_par2_improvement_pct": 15.5,
+            "rel_par2_improv_ci95_pct": [
+              -0.91,
+              31.58
+            ],
+            "solve_rate_delta": 0.08,
+            "solve_rate_delta_ci95": [
+              0.0133,
+              0.16
+            ],
+            "task_w_l_t": [
+              16,
+              12,
+              2
+            ],
+            "ci_excludes_zero_favorable": false
+          }
+        },
+        {
+          "episode_id": "LLM_ONLY_EP04",
+          "status": "VALID_CANDIDATE",
+          "cost_usd": 0.202209,
+          "hooks_raw": {
+            "restart_policy": "(((unsat_gap >= 4.0) or (unsat_count >= 12.0)) and (weight_bumps == 0.0))",
+            "multi_step_escape": "(0.0 - flip_count)"
+          },
+          "val_006s_par2": 0.04308,
+          "val_006s_sol": 0.7133,
+          "val_012s_par2": 0.06701,
+          "val_012s_sol": 0.78,
+          "val_20k_sol": 0.7467,
+          "paired_vs_ab_006s": {
+            "n_tasks": 30,
+            "par2_delta_sec": -0.001561,
+            "par2_delta_ci95": [
+              -0.007501,
+              0.004805
+            ],
+            "rel_par2_improvement_pct": 3.5,
+            "rel_par2_improv_ci95_pct": [
+              -11.64,
+              17.12
+            ],
+            "solve_rate_delta": 0.0267,
+            "solve_rate_delta_ci95": [
+              -0.0467,
+              0.0933
+            ],
+            "task_w_l_t": [
+              17,
+              11,
+              2
+            ],
+            "ci_excludes_zero_favorable": false
+          },
+          "paired_vs_ab_012s": {
+            "n_tasks": 30,
+            "par2_delta_sec": -0.007879,
+            "par2_delta_ci95": [
+              -0.020948,
+              0.00505
+            ],
+            "rel_par2_improvement_pct": 10.52,
+            "rel_par2_improv_ci95_pct": [
+              -8.24,
+              26.86
+            ],
+            "solve_rate_delta": 0.0467,
+            "solve_rate_delta_ci95": [
+              -0.0133,
+              0.1133
+            ],
+            "task_w_l_t": [
+              17,
+              11,
+              2
+            ],
+            "ci_excludes_zero_favorable": false
+          },
+          "paired_vs_ab_20k": {
+            "n_tasks": 30,
+            "par2_delta_sec": -0.008271,
+            "par2_delta_ci95": [
+              -0.020137,
+              0.003747
+            ],
+            "rel_par2_improvement_pct": 11.87,
+            "rel_par2_improv_ci95_pct": [
+              -5.26,
+              27.65
+            ],
+            "solve_rate_delta": 0.06,
+            "solve_rate_delta_ci95": [
+              -0.0067,
+              0.1333
+            ],
+            "task_w_l_t": [
+              17,
+              11,
+              2
+            ],
+            "ci_excludes_zero_favorable": false
+          }
+        }
+      ],
+      "dev_selected_winner_episode": "LLM_ONLY_EP02",
+      "dev_selected_winner_val": {
+        "episode_id": "LLM_ONLY_EP02",
+        "status": "VALID_CANDIDATE",
+        "cost_usd": 0.198761,
+        "hooks_raw": {
+          "restart_policy": "((unsat_gap >= 2.0) and (unsat_count >= 8.0) and (weight_bumps < 1.0))",
+          "multi_step_escape": "(0.0 - flip_count)"
+        },
+        "val_006s_par2": 0.04235,
+        "val_006s_sol": 0.7067,
+        "val_012s_par2": 0.0701,
+        "val_012s_sol": 0.7533,
+        "val_20k_sol": 0.7267,
+        "paired_vs_ab_006s": {
+          "n_tasks": 30,
+          "par2_delta_sec": -0.002289,
+          "par2_delta_ci95": [
+            -0.00695,
+            0.002339
+          ],
+          "rel_par2_improvement_pct": 5.13,
+          "rel_par2_improv_ci95_pct": [
+            -5.75,
+            16.96
+          ],
+          "solve_rate_delta": 0.02,
+          "solve_rate_delta_ci95": [
+            -0.0333,
+            0.0733
+          ],
+          "task_w_l_t": [
+            17,
+            11,
+            2
+          ],
+          "ci_excludes_zero_favorable": false
+        },
+        "paired_vs_ab_012s": {
+          "n_tasks": 30,
+          "par2_delta_sec": -0.004795,
+          "par2_delta_ci95": [
+            -0.016874,
+            0.006663
+          ],
+          "rel_par2_improvement_pct": 6.4,
+          "rel_par2_improv_ci95_pct": [
+            -10.79,
+            21.33
+          ],
+          "solve_rate_delta": 0.02,
+          "solve_rate_delta_ci95": [
+            -0.04,
+            0.0867
+          ],
+          "task_w_l_t": [
+            17,
+            11,
+            2
+          ],
+          "ci_excludes_zero_favorable": false
+        },
+        "paired_vs_ab_20k": {
+          "n_tasks": 30,
+          "par2_delta_sec": -0.006904,
+          "par2_delta_ci95": [
+            -0.015783,
+            0.002417
+          ],
+          "rel_par2_improvement_pct": 9.91,
+          "rel_par2_improv_ci95_pct": [
+            -3.96,
+            23.95
+          ],
+          "solve_rate_delta": 0.04,
+          "solve_rate_delta_ci95": [
+            -0.0133,
+            0.0933
+          ],
+          "task_w_l_t": [
+            18,
+            10,
+            2
+          ],
+          "ci_excludes_zero_favorable": false
+        }
+      },
+      "mean_val_006s_par2": 0.04207,
+      "mean_val_012s_par2": 0.06651,
+      "total_cost_usd": 0.837579
+    },
+    "HETEROGENEOUS": {
+      "episodes_dev": [
+        {
+          "episode_id": "HETEROGENEOUS_EP01",
+          "substrate": "HETEROGENEOUS",
+          "session_tag": "SES_1A868656B8",
+          "episode_seed": 17997,
+          "status": "VALID_CANDIDATE",
+          "cost_usd": 0.209065,
+          "cpu_sec": 7.531,
+          "wall_sec": 39.005,
+          "n_compiled_total": 6,
+          "round_logs": [
+            {
+              "round": 1,
+              "cost_usd": 0.102184,
+              "wall_sec": 15.671,
+              "n_proposed": 3,
+              "n_compiled": 3,
+              "feedback": [
+                {
+                  "name": "prop_1",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_explore": "0.3",
+                    "slot_escape": "2.0 * x3 + log1p_pos(x11)"
+                  },
+                  "dev_par2_sec": 0.02248,
+                  "dev_solve_rate": 0.7917,
+                  "dev_rel_par2_gain_pct": 20.82,
+                  "steps_per_cpu_sec": 213828.8
+                },
+                {
+                  "name": "prop_2",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_restart": "x23 >= 4.0 and x8 >= 18.0 and x27 <= 0.0",
+                    "slot_escape": "2.0 * x3 + log1p_pos(x11)"
+                  },
+                  "dev_par2_sec": 0.0221,
+                  "dev_solve_rate": 0.7917,
+                  "dev_rel_par2_gain_pct": 22.16,
+                  "steps_per_cpu_sec": 234511.2
+                },
+                {
+                  "name": "prop_3",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_explore": "0.3",
+                    "slot_escape": "2.0 * x3 + log1p_pos(x11) - 0.5 * log1p_pos(x22)"
+                  },
+                  "dev_par2_sec": 0.02813,
+                  "dev_solve_rate": 0.7222,
+                  "dev_rel_par2_gain_pct": 0.92,
+                  "steps_per_cpu_sec": 203432.5
+                }
+              ]
+            },
+            {
+              "round": 2,
+              "cost_usd": 0.10688,
+              "wall_sec": 15.791,
+              "n_proposed": 3,
+              "n_compiled": 3,
+              "feedback": [
+                {
+                  "name": "prop_1",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_explore": "clamp(0.22 + 0.0025 * x32, 0.2, 0.6)",
+                    "slot_escape": "2.0 * x3 + log1p_pos(x11)"
+                  },
+                  "dev_par2_sec": 0.02061,
+                  "dev_solve_rate": 0.8194,
+                  "dev_rel_par2_gain_pct": 27.4,
+                  "steps_per_cpu_sec": 181596.9
+                },
+                {
+                  "name": "prop_2",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_explore": "clamp(0.22 + 0.0025 * x32, 0.2, 0.6)",
+                    "slot_restart": "x23 >= 4.0 and x8 >= 18.0 and x27 <= 0.0",
+                    "slot_escape": "2.0 * x3 + log1p_pos(x11)"
+                  },
+                  "dev_par2_sec": 0.02068,
+                  "dev_solve_rate": 0.8194,
+                  "dev_rel_par2_gain_pct": 27.16,
+                  "steps_per_cpu_sec": 181068.4
+                },
+                {
+                  "name": "prop_3",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_explore": "clamp(0.17 + 0.0025 * x32 + 0.05 * x30, 0.2, 0.6)",
+                    "slot_escape": "2.0 * x3 + log1p_pos(x11)"
+                  },
+                  "dev_par2_sec": 0.02396,
+                  "dev_solve_rate": 0.7639,
+                  "dev_rel_par2_gain_pct": 15.6,
+                  "steps_per_cpu_sec": 173374.1
+                }
+              ]
+            }
+          ],
+          "best_dev_candidate": {
+            "name": "prop_1",
+            "rationale": "This is engine_a_cand_1 with its restart slot removed. That restart could never fire, so removing it keeps the proven escape and adaptive-explore gains and saves the dispatch check.",
+            "hooks_raw": {
+              "exploration_schedule": "clamp((0.22 + (0.0025 * stag_steps)), 0.2, 0.6)",
+              "multi_step_escape": "((2.0 * clause_weight_gain) + log1p_pos(flip_age))"
+            },
+            "hooks_opaque": {
+              "slot_explore": "clamp(0.22 + 0.0025 * x32, 0.2, 0.6)",
+              "slot_escape": "2.0 * x3 + log1p_pos(x11)"
+            },
+            "total_ast_nodes": 14,
+            "dev_par2_sec": 0.02061,
+            "dev_solve_rate": 0.8194,
+            "dev_flips_per_cpu": 181596.9,
+            "dev_rel_gain_pct": 27.4
+          }
+        },
+        {
+          "episode_id": "HETEROGENEOUS_EP02",
+          "substrate": "HETEROGENEOUS",
+          "session_tag": "SES_C440D96123",
+          "episode_seed": 18094,
+          "status": "VALID_CANDIDATE",
+          "cost_usd": 0.216069,
+          "cpu_sec": 7.719,
+          "wall_sec": 42.386,
+          "n_compiled_total": 6,
+          "round_logs": [
+            {
+              "round": 1,
+              "cost_usd": 0.105228,
+              "wall_sec": 17.159,
+              "n_proposed": 3,
+              "n_compiled": 3,
+              "feedback": [
+                {
+                  "name": "prop_1_cand1_pruned",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_explore": "clamp(0.22 + 0.0025 * x31, 0.2, 0.6)",
+                    "slot_escape": "2.0 * x4 + log1p_pos(x10)"
+                  },
+                  "dev_par2_sec": 0.02062,
+                  "dev_solve_rate": 0.8194,
+                  "dev_rel_par2_gain_pct": 27.37,
+                  "steps_per_cpu_sec": 187513.6
+                },
+                {
+                  "name": "prop_2_escape_x21",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_explore": "clamp(0.22 + 0.0025 * x31, 0.2, 0.6)",
+                    "slot_escape": "2.0 * x4 + log1p_pos(x10) - 0.5 * log1p_pos(x21)"
+                  },
+                  "dev_par2_sec": 0.02227,
+                  "dev_solve_rate": 0.7917,
+                  "dev_rel_par2_gain_pct": 21.56,
+                  "steps_per_cpu_sec": 169420.2
+                },
+                {
+                  "name": "prop_3_live_restart",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_explore": "clamp(0.22 + 0.0025 * x31, 0.2, 0.6)",
+                    "slot_restart": "x32 >= 5 and x25 >= 12",
+                    "slot_escape": "2.0 * x4 + log1p_pos(x10)"
+                  },
+                  "dev_par2_sec": 0.02204,
+                  "dev_solve_rate": 0.7917,
+                  "dev_rel_par2_gain_pct": 22.37,
+                  "steps_per_cpu_sec": 179795.0
+                }
+              ]
+            },
+            {
+              "round": 2,
+              "cost_usd": 0.11084,
+              "wall_sec": 17.462,
+              "n_proposed": 3,
+              "n_compiled": 3,
+              "feedback": [
+                {
+                  "name": "prop_1_explore_x0_x31",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_explore": "clamp(0.18 + 0.04 * x0 + 0.0025 * x31, 0.2, 0.65)",
+                    "slot_escape": "2.0 * x4 + log1p_pos(x10)"
+                  },
+                  "dev_par2_sec": 0.02953,
+                  "dev_solve_rate": 0.6944,
+                  "dev_rel_par2_gain_pct": -4.02,
+                  "steps_per_cpu_sec": 173278.8
+                },
+                {
+                  "name": "prop_2_escape_x26",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_explore": "clamp(0.22 + 0.0025 * x31, 0.2, 0.6)",
+                    "slot_escape": "2.0 * x4 + log1p_pos(x10) + 0.5 * x26"
+                  },
+                  "dev_par2_sec": 0.02645,
+                  "dev_solve_rate": 0.7361,
+                  "dev_rel_par2_gain_pct": 6.83,
+                  "steps_per_cpu_sec": 149326.0
+                },
+                {
+                  "name": "prop_3_steeper_explore",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_explore": "clamp(0.2 + 0.0035 * x31, 0.2, 0.6)",
+                    "slot_escape": "2.0 * x4 + log1p_pos(x10)"
+                  },
+                  "dev_par2_sec": 0.02385,
+                  "dev_solve_rate": 0.7917,
+                  "dev_rel_par2_gain_pct": 15.99,
+                  "steps_per_cpu_sec": 171112.9
+                }
+              ]
+            }
+          ],
+          "best_dev_candidate": {
+            "name": "prop_1_cand1_pruned",
+            "rationale": "Keeps the proven escape and explore hooks from engine_a_cand_1 and drops the restart hook, which never fires. Search behaviour should match cand_1 (PAR-2 0.0215) with less dispatch overhead, so it should be slightly faster per step.",
+            "hooks_raw": {
+              "exploration_schedule": "clamp((0.22 + (0.0025 * stag_steps)), 0.2, 0.6)",
+              "multi_step_escape": "((2.0 * clause_weight_gain) + log1p_pos(flip_age))"
+            },
+            "hooks_opaque": {
+              "slot_explore": "clamp(0.22 + 0.0025 * x31, 0.2, 0.6)",
+              "slot_escape": "2.0 * x4 + log1p_pos(x10)"
+            },
+            "total_ast_nodes": 14,
+            "dev_par2_sec": 0.02062,
+            "dev_solve_rate": 0.8194,
+            "dev_flips_per_cpu": 187513.6,
+            "dev_rel_gain_pct": 27.37
+          }
+        },
+        {
+          "episode_id": "HETEROGENEOUS_EP03",
+          "substrate": "HETEROGENEOUS",
+          "session_tag": "SES_78293933E2",
+          "episode_seed": 18191,
+          "status": "VALID_CANDIDATE",
+          "cost_usd": 0.214361,
+          "cpu_sec": 7.328,
+          "wall_sec": 40.799,
+          "n_compiled_total": 6,
+          "round_logs": [
+            {
+              "round": 1,
+              "cost_usd": 0.105348,
+              "wall_sec": 16.461,
+              "n_proposed": 3,
+              "n_compiled": 3,
+              "feedback": [
+                {
+                  "name": "prop_1",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_explore": "clamp(0.22 + 0.0025 * x31, 0.2, 0.6)",
+                    "slot_escape": "2.0 * x11 + log1p_pos(x7)"
+                  },
+                  "dev_par2_sec": 0.02062,
+                  "dev_solve_rate": 0.8194,
+                  "dev_rel_par2_gain_pct": 27.37,
+                  "steps_per_cpu_sec": 185749.0
+                },
+                {
+                  "name": "prop_2",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_explore": "clamp(0.22 + 0.0025 * x31, 0.2, 0.6)",
+                    "slot_escape": "2.0 * x11 + log1p_pos(x7) - 0.5 * log1p_pos(x13)"
+                  },
+                  "dev_par2_sec": 0.02215,
+                  "dev_solve_rate": 0.7917,
+                  "dev_rel_par2_gain_pct": 21.98,
+                  "steps_per_cpu_sec": 168501.0
+                },
+                {
+                  "name": "prop_3",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_explore": "clamp(0.22 + 0.0025 * x31, 0.2, 0.6)",
+                    "slot_restart": "x10 >= 4.0 and x23 >= 12.0",
+                    "slot_escape": "2.0 * x11 + log1p_pos(x7)"
+                  },
+                  "dev_par2_sec": 0.02199,
+                  "dev_solve_rate": 0.7917,
+                  "dev_rel_par2_gain_pct": 22.54,
+                  "steps_per_cpu_sec": 183494.1
+                }
+              ]
+            },
+            {
+              "round": 2,
+              "cost_usd": 0.109012,
+              "wall_sec": 17.004,
+              "n_proposed": 3,
+              "n_compiled": 3,
+              "feedback": [
+                {
+                  "name": "prop_1",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_explore": "clamp(0.22 + 0.0025 * x31, 0.2, 0.6)",
+                    "slot_escape": "2.0 * x11 + log1p_pos(x7) + 0.25 * x20"
+                  },
+                  "dev_par2_sec": 0.01996,
+                  "dev_solve_rate": 0.8333,
+                  "dev_rel_par2_gain_pct": 29.69,
+                  "steps_per_cpu_sec": 162160.5
+                },
+                {
+                  "name": "prop_2",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_explore": "clamp(0.22 + 0.0025 * x31, 0.2, 0.5)",
+                    "slot_escape": "3.0 * x11 + log1p_pos(x7)"
+                  },
+                  "dev_par2_sec": 0.02457,
+                  "dev_solve_rate": 0.7778,
+                  "dev_rel_par2_gain_pct": 13.46,
+                  "steps_per_cpu_sec": 190200.0
+                },
+                {
+                  "name": "prop_3",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_explore": "0.3",
+                    "slot_escape": "2.0 * x11 + log1p_pos(x7)"
+                  },
+                  "dev_par2_sec": 0.0224,
+                  "dev_solve_rate": 0.7917,
+                  "dev_rel_par2_gain_pct": 21.1,
+                  "steps_per_cpu_sec": 221088.5
+                }
+              ]
+            }
+          ],
+          "best_dev_candidate": {
+            "name": "prop_1",
+            "rationale": "This keeps the best verified explore hook unchanged and adds 0.25*x20 to escape. That is a single cheap extra term. x20 has a positive directional signal for escape (+0.078), it is small and bounded (1 to 3), and it only runs on stagnating perturbation steps, so the cost per step is negligible.",
+            "hooks_raw": {
+              "exploration_schedule": "clamp((0.22 + (0.0025 * stag_steps)), 0.2, 0.6)",
+              "multi_step_escape": "(((2.0 * clause_weight_gain) + log1p_pos(flip_age)) + (0.25 * make_cnt))"
+            },
+            "hooks_opaque": {
+              "slot_explore": "clamp(0.22 + 0.0025 * x31, 0.2, 0.6)",
+              "slot_escape": "2.0 * x11 + log1p_pos(x7) + 0.25 * x20"
+            },
+            "total_ast_nodes": 18,
+            "dev_par2_sec": 0.01996,
+            "dev_solve_rate": 0.8333,
+            "dev_flips_per_cpu": 162160.5,
+            "dev_rel_gain_pct": 29.69
+          }
+        },
+        {
+          "episode_id": "HETEROGENEOUS_EP04",
+          "substrate": "HETEROGENEOUS",
+          "session_tag": "SES_B63E066C51",
+          "episode_seed": 18288,
+          "status": "VALID_CANDIDATE",
+          "cost_usd": 0.217605,
+          "cpu_sec": 7.156,
+          "wall_sec": 42.763,
+          "n_compiled_total": 6,
+          "round_logs": [
+            {
+              "round": 1,
+              "cost_usd": 0.103376,
+              "wall_sec": 16.388,
+              "n_proposed": 3,
+              "n_compiled": 3,
+              "feedback": [
+                {
+                  "name": "prop_1",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_explore": "clamp(0.22 + 0.0025 * x9, 0.2, 0.6)",
+                    "slot_escape": "2.0 * x28 + log1p_pos(x15)"
+                  },
+                  "dev_par2_sec": 0.02075,
+                  "dev_solve_rate": 0.8194,
+                  "dev_rel_par2_gain_pct": 26.91,
+                  "steps_per_cpu_sec": 184607.5
+                },
+                {
+                  "name": "prop_2",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_explore": "clamp(0.22 + 0.0025 * x9, 0.2, 0.6)",
+                    "slot_escape": "2.0 * x28 + log1p_pos(x15) - 0.5 * log1p_pos(x25)"
+                  },
+                  "dev_par2_sec": 0.0221,
+                  "dev_solve_rate": 0.7917,
+                  "dev_rel_par2_gain_pct": 22.16,
+                  "steps_per_cpu_sec": 172638.5
+                },
+                {
+                  "name": "prop_3",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_explore": "clamp(0.22 + 0.0025 * x9, 0.2, 0.6)",
+                    "slot_restart": "x17 >= 4.0 and x26 >= 12.0 and x30 < 1.0",
+                    "slot_escape": "2.0 * x28 + log1p_pos(x15)"
+                  },
+                  "dev_par2_sec": 0.02089,
+                  "dev_solve_rate": 0.8194,
+                  "dev_rel_par2_gain_pct": 26.42,
+                  "steps_per_cpu_sec": 180300.2
+                }
+              ]
+            },
+            {
+              "round": 2,
+              "cost_usd": 0.114228,
+              "wall_sec": 19.177,
+              "n_proposed": 3,
+              "n_compiled": 3,
+              "feedback": [
+                {
+                  "name": "prop_1",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_explore": "min(0.22 + 0.0025 * x9, 0.6)",
+                    "slot_escape": "2.0 * x28 + log1p_pos(x15)"
+                  },
+                  "dev_par2_sec": 0.02058,
+                  "dev_solve_rate": 0.8194,
+                  "dev_rel_par2_gain_pct": 27.51,
+                  "steps_per_cpu_sec": 181861.2
+                },
+                {
+                  "name": "prop_2",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_explore": "min(0.18 + 0.0025 * x9 + 0.04 * x18, 0.6)",
+                    "slot_escape": "2.0 * x28 + log1p_pos(x15)"
+                  },
+                  "dev_par2_sec": 0.02285,
+                  "dev_solve_rate": 0.7917,
+                  "dev_rel_par2_gain_pct": 19.51,
+                  "steps_per_cpu_sec": 174568.7
+                },
+                {
+                  "name": "prop_3",
+                  "status": "COMPILED_AND_SCREENED",
+                  "hooks_opaque": {
+                    "slot_explore": "min(0.22 + 0.0025 * x9, 0.6)",
+                    "slot_restart": "x17 >= 5.0 and x26 >= 16.0",
+                    "slot_escape": "2.0 * x28 + log1p_pos(x15)"
+                  },
+                  "dev_par2_sec": 0.01989,
+                  "dev_solve_rate": 0.8333,
+                  "dev_rel_par2_gain_pct": 29.94,
+                  "steps_per_cpu_sec": 182059.0
+                }
+              ]
+            }
+          ],
+          "best_dev_candidate": {
+            "name": "prop_3",
+            "rationale": "Keeps the cheaper prop_1 base and adds a sparse two-variable restart on the event slot (checked every 64 steps), so its overhead is negligible. It uses the two positive restart signals, x17 (+0.207) and x26 (+0.186), with higher thresholds than Round-1 prop_3 so that it fires only on deeply stalled ",
+            "hooks_raw": {
+              "exploration_schedule": "min((0.22 + (0.0025 * stag_steps)), 0.6)",
+              "restart_policy": "((unsat_gap >= 5.0) and (unsat_count >= 16.0))",
+              "multi_step_escape": "((2.0 * clause_weight_gain) + log1p_pos(flip_age))"
+            },
+            "hooks_opaque": {
+              "slot_explore": "min(0.22 + 0.0025 * x9, 0.6)",
+              "slot_restart": "x17 >= 5.0 and x26 >= 16.0",
+              "slot_escape": "2.0 * x28 + log1p_pos(x15)"
+            },
+            "total_ast_nodes": 20,
+            "dev_par2_sec": 0.01989,
+            "dev_solve_rate": 0.8333,
+            "dev_flips_per_cpu": 182059.0,
+            "dev_rel_gain_pct": 29.94
+          }
+        }
+      ],
+      "episodes_val_distribution": [
+        {
+          "episode_id": "HETEROGENEOUS_EP01",
+          "status": "VALID_CANDIDATE",
+          "cost_usd": 0.209065,
+          "hooks_raw": {
+            "exploration_schedule": "clamp((0.22 + (0.0025 * stag_steps)), 0.2, 0.6)",
+            "multi_step_escape": "((2.0 * clause_weight_gain) + log1p_pos(flip_age))"
+          },
+          "val_006s_par2": 0.04173,
+          "val_006s_sol": 0.7133,
+          "val_012s_par2": 0.07087,
+          "val_012s_sol": 0.7467,
+          "val_20k_sol": 0.7467,
+          "paired_vs_ab_006s": {
+            "n_tasks": 30,
+            "par2_delta_sec": -0.00291,
+            "par2_delta_ci95": [
+              -0.009667,
+              0.003634
+            ],
+            "rel_par2_improvement_pct": 6.52,
+            "rel_par2_improv_ci95_pct": [
+              -9.44,
+              21.65
+            ],
+            "solve_rate_delta": 0.0267,
+            "solve_rate_delta_ci95": [
+              -0.04,
+              0.1
+            ],
+            "task_w_l_t": [
+              18,
+              9,
+              3
+            ],
+            "ci_excludes_zero_favorable": false
+          },
+          "paired_vs_ab_012s": {
+            "n_tasks": 30,
+            "par2_delta_sec": -0.004025,
+            "par2_delta_ci95": [
+              -0.017837,
+              0.010727
+            ],
+            "rel_par2_improvement_pct": 5.37,
+            "rel_par2_improv_ci95_pct": [
+              -18.15,
+              23.45
+            ],
+            "solve_rate_delta": 0.0133,
+            "solve_rate_delta_ci95": [
+              -0.06,
+              0.08
+            ],
+            "task_w_l_t": [
+              20,
+              9,
+              1
+            ],
+            "ci_excludes_zero_favorable": false
+          },
+          "paired_vs_ab_20k": {
+            "n_tasks": 30,
+            "par2_delta_sec": -0.009027,
+            "par2_delta_ci95": [
+              -0.020895,
+              0.003096
+            ],
+            "rel_par2_improvement_pct": 12.95,
+            "rel_par2_improv_ci95_pct": [
+              -5.65,
+              29.8
+            ],
+            "solve_rate_delta": 0.06,
+            "solve_rate_delta_ci95": [
+              -0.0133,
+              0.1333
+            ],
+            "task_w_l_t": [
+              21,
+              7,
+              2
+            ],
+            "ci_excludes_zero_favorable": false
+          }
+        },
+        {
+          "episode_id": "HETEROGENEOUS_EP02",
+          "status": "VALID_CANDIDATE",
+          "cost_usd": 0.216069,
+          "hooks_raw": {
+            "exploration_schedule": "clamp((0.22 + (0.0025 * stag_steps)), 0.2, 0.6)",
+            "multi_step_escape": "((2.0 * clause_weight_gain) + log1p_pos(flip_age))"
+          },
+          "val_006s_par2": 0.04172,
+          "val_006s_sol": 0.7133,
+          "val_012s_par2": 0.07013,
+          "val_012s_sol": 0.7533,
+          "val_20k_sol": 0.7467,
+          "paired_vs_ab_006s": {
+            "n_tasks": 30,
+            "par2_delta_sec": -0.002916,
+            "par2_delta_ci95": [
+              -0.009679,
+              0.003614
+            ],
+            "rel_par2_improvement_pct": 6.53,
+            "rel_par2_improv_ci95_pct": [
+              -9.46,
+              21.69
+            ],
+            "solve_rate_delta": 0.0267,
+            "solve_rate_delta_ci95": [
+              -0.04,
+              0.1
+            ],
+            "task_w_l_t": [
+              18,
+              9,
+              3
+            ],
+            "ci_excludes_zero_favorable": false
+          },
+          "paired_vs_ab_012s": {
+            "n_tasks": 30,
+            "par2_delta_sec": -0.004768,
+            "par2_delta_ci95": [
+              -0.018144,
+              0.009497
+            ],
+            "rel_par2_improvement_pct": 6.37,
+            "rel_par2_improv_ci95_pct": [
+              -16.91,
+              24.17
+            ],
+            "solve_rate_delta": 0.02,
+            "solve_rate_delta_ci95": [
+              -0.0533,
+              0.0867
+            ],
+            "task_w_l_t": [
+              20,
+              9,
+              1
+            ],
+            "ci_excludes_zero_favorable": false
+          },
+          "paired_vs_ab_20k": {
+            "n_tasks": 30,
+            "par2_delta_sec": -0.009006,
+            "par2_delta_ci95": [
+              -0.020884,
+              0.003146
+            ],
+            "rel_par2_improvement_pct": 12.92,
+            "rel_par2_improv_ci95_pct": [
+              -5.71,
+              29.77
+            ],
+            "solve_rate_delta": 0.06,
+            "solve_rate_delta_ci95": [
+              -0.0133,
+              0.1333
+            ],
+            "task_w_l_t": [
+              21,
+              7,
+              2
+            ],
+            "ci_excludes_zero_favorable": false
+          }
+        },
+        {
+          "episode_id": "HETEROGENEOUS_EP03",
+          "status": "VALID_CANDIDATE",
+          "cost_usd": 0.214361,
+          "hooks_raw": {
+            "exploration_schedule": "clamp((0.22 + (0.0025 * stag_steps)), 0.2, 0.6)",
+            "multi_step_escape": "(((2.0 * clause_weight_gain) + log1p_pos(flip_age)) + (0.25 * make_cnt))"
+          },
+          "val_006s_par2": 0.04197,
+          "val_006s_sol": 0.7133,
+          "val_012s_par2": 0.07015,
+          "val_012s_sol": 0.7533,
+          "val_20k_sol": 0.7533,
+          "paired_vs_ab_006s": {
+            "n_tasks": 30,
+            "par2_delta_sec": -0.002666,
+            "par2_delta_ci95": [
+              -0.009387,
+              0.002902
+            ],
+            "rel_par2_improvement_pct": 5.97,
+            "rel_par2_improv_ci95_pct": [
+              -7.24,
+              20.81
+            ],
+            "solve_rate_delta": 0.0267,
+            "solve_rate_delta_ci95": [
+              -0.0267,
+              0.0867
+            ],
+            "task_w_l_t": [
+              14,
+              12,
+              4
+            ],
+            "ci_excludes_zero_favorable": false
+          },
+          "paired_vs_ab_012s": {
+            "n_tasks": 30,
+            "par2_delta_sec": -0.00474,
+            "par2_delta_ci95": [
+              -0.016935,
+              0.006999
+            ],
+            "rel_par2_improvement_pct": 6.33,
+            "rel_par2_improv_ci95_pct": [
+              -13.0,
+              22.24
+            ],
+            "solve_rate_delta": 0.02,
+            "solve_rate_delta_ci95": [
+              -0.04,
+              0.08
+            ],
+            "task_w_l_t": [
+              14,
+              14,
+              2
+            ],
+            "ci_excludes_zero_favorable": false
+          },
+          "paired_vs_ab_20k": {
+            "n_tasks": 30,
+            "par2_delta_sec": -0.00958,
+            "par2_delta_ci95": [
+              -0.020966,
+              0.001496
+            ],
+            "rel_par2_improvement_pct": 13.75,
+            "rel_par2_improv_ci95_pct": [
+              -1.96,
+              30.28
+            ],
+            "solve_rate_delta": 0.0667,
+            "solve_rate_delta_ci95": [
+              -0.0067,
+              0.1333
+            ],
+            "task_w_l_t": [
+              16,
+              12,
+              2
+            ],
+            "ci_excludes_zero_favorable": false
+          }
+        },
+        {
+          "episode_id": "HETEROGENEOUS_EP04",
+          "status": "VALID_CANDIDATE",
+          "cost_usd": 0.217605,
+          "hooks_raw": {
+            "exploration_schedule": "min((0.22 + (0.0025 * stag_steps)), 0.6)",
+            "restart_policy": "((unsat_gap >= 5.0) and (unsat_count >= 16.0))",
+            "multi_step_escape": "((2.0 * clause_weight_gain) + log1p_pos(flip_age))"
+          },
+          "val_006s_par2": 0.04218,
+          "val_006s_sol": 0.7067,
+          "val_012s_par2": 0.06924,
+          "val_012s_sol": 0.76,
+          "val_20k_sol": 0.7533,
+          "paired_vs_ab_006s": {
+            "n_tasks": 30,
+            "par2_delta_sec": -0.002461,
+            "par2_delta_ci95": [
+              -0.00949,
+              0.004422
+            ],
+            "rel_par2_improvement_pct": 5.51,
+            "rel_par2_improv_ci95_pct": [
+              -10.87,
+              21.16
+            ],
+            "solve_rate_delta": 0.02,
+            "solve_rate_delta_ci95": [
+              -0.0533,
+              0.0933
+            ],
+            "task_w_l_t": [
+              18,
+              9,
+              3
+            ],
+            "ci_excludes_zero_favorable": false
+          },
+          "paired_vs_ab_012s": {
+            "n_tasks": 30,
+            "par2_delta_sec": -0.005657,
+            "par2_delta_ci95": [
+              -0.018414,
+              0.007875
+            ],
+            "rel_par2_improvement_pct": 7.55,
+            "rel_par2_improv_ci95_pct": [
+              -13.31,
+              24.4
+            ],
+            "solve_rate_delta": 0.0267,
+            "solve_rate_delta_ci95": [
+              -0.0333,
+              0.0867
+            ],
+            "task_w_l_t": [
+              19,
+              10,
+              1
+            ],
+            "ci_excludes_zero_favorable": false
+          },
+          "paired_vs_ab_20k": {
+            "n_tasks": 30,
+            "par2_delta_sec": -0.009621,
+            "par2_delta_ci95": [
+              -0.021182,
+              0.002189
+            ],
+            "rel_par2_improvement_pct": 13.8,
+            "rel_par2_improv_ci95_pct": [
+              -3.37,
+              30.41
+            ],
+            "solve_rate_delta": 0.0667,
+            "solve_rate_delta_ci95": [
+              -0.0,
+              0.14
+            ],
+            "task_w_l_t": [
+              21,
+              7,
+              2
+            ],
+            "ci_excludes_zero_favorable": false
+          }
+        }
+      ],
+      "dev_selected_winner_episode": "HETEROGENEOUS_EP04",
+      "dev_selected_winner_val": {
+        "episode_id": "HETEROGENEOUS_EP04",
+        "status": "VALID_CANDIDATE",
+        "cost_usd": 0.217605,
+        "hooks_raw": {
+          "exploration_schedule": "min((0.22 + (0.0025 * stag_steps)), 0.6)",
+          "restart_policy": "((unsat_gap >= 5.0) and (unsat_count >= 16.0))",
+          "multi_step_escape": "((2.0 * clause_weight_gain) + log1p_pos(flip_age))"
+        },
+        "val_006s_par2": 0.04218,
+        "val_006s_sol": 0.7067,
+        "val_012s_par2": 0.06924,
+        "val_012s_sol": 0.76,
+        "val_20k_sol": 0.7533,
+        "paired_vs_ab_006s": {
+          "n_tasks": 30,
+          "par2_delta_sec": -0.002461,
+          "par2_delta_ci95": [
+            -0.00949,
+            0.004422
+          ],
+          "rel_par2_improvement_pct": 5.51,
+          "rel_par2_improv_ci95_pct": [
+            -10.87,
+            21.16
+          ],
+          "solve_rate_delta": 0.02,
+          "solve_rate_delta_ci95": [
+            -0.0533,
+            0.0933
+          ],
+          "task_w_l_t": [
+            18,
+            9,
+            3
+          ],
+          "ci_excludes_zero_favorable": false
+        },
+        "paired_vs_ab_012s": {
+          "n_tasks": 30,
+          "par2_delta_sec": -0.005657,
+          "par2_delta_ci95": [
+            -0.018414,
+            0.007875
+          ],
+          "rel_par2_improvement_pct": 7.55,
+          "rel_par2_improv_ci95_pct": [
+            -13.31,
+            24.4
+          ],
+          "solve_rate_delta": 0.0267,
+          "solve_rate_delta_ci95": [
+            -0.0333,
+            0.0867
+          ],
+          "task_w_l_t": [
+            19,
+            10,
+            1
+          ],
+          "ci_excludes_zero_favorable": false
+        },
+        "paired_vs_ab_20k": {
+          "n_tasks": 30,
+          "par2_delta_sec": -0.009621,
+          "par2_delta_ci95": [
+            -0.021182,
+            0.002189
+          ],
+          "rel_par2_improvement_pct": 13.8,
+          "rel_par2_improv_ci95_pct": [
+            -3.37,
+            30.41
+          ],
+          "solve_rate_delta": 0.0667,
+          "solve_rate_delta_ci95": [
+            -0.0,
+            0.14
+          ],
+          "task_w_l_t": [
+            21,
+            7,
+            2
+          ],
+          "ci_excludes_zero_favorable": false
+        }
+      },
+      "mean_val_006s_par2": 0.0419,
+      "mean_val_012s_par2": 0.0701,
+      "total_cost_usd": 0.8571
+    }
+  },
+  "economic_stop_gate": {
+    "best_zero_dollar_cpu_val_006s_par2": 0.04269,
+    "best_zero_dollar_cpu_val_012s_par2": 0.06526,
+    "llm_only_vs_best_cpu_006s_pct": 0.8,
+    "llm_only_vs_best_cpu_012s_pct": -7.42,
+    "hetero_vs_best_cpu_006s_pct": 1.19,
+    "hetero_vs_best_cpu_012s_pct": -6.1,
+    "llm_or_hetero_adds_2pct_over_cpu": false
+  },
+  "elapsed_wall_sec": 761.922,
+  "elapsed_cpu_sec": 491.141
+}
