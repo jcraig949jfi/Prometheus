@@ -1,0 +1,733 @@
+{
+  "stage": "SPRINT19_P0_CLOSURE_AND_ATTRIBUTION_AUDIT",
+  "paid_llm_spend_usd": 0.0,
+  "s18_closure_and_custody": {
+    "all_s18_receipts_present": true,
+    "s18_paid_spend_usd": 0.0,
+    "s18_rcpsp_ekg_integrity_ok": true,
+    "s18_rcpsp_ekg_artifact_count": 7,
+    "s18_sat_confirm_custody_untouched": true,
+    "s18_sat_confirm_manifests": {
+      "S18_SAT_CONFIRM_ID": "1ec6b52f0155581a853abfb4304b3f9f0b98a9f2b977270f3690417f2372cfa8",
+      "S18_SAT_CONFIRM_OOD": "7d792a1768d0c036e3918d93c99268bc0eedb0df979116cc0e880a9cfb1fb848"
+    },
+    "recomputed_confirm_stats": {
+      "confirm_id_0.10s__ILS_PLUS_C_WINNER": {
+        "base_mean_mk": 129.8167,
+        "cand_mean_mk": 128.8667,
+        "recomputed_rel_mk_pct": 0.732,
+        "reported_rel_mk_pct": 0.732,
+        "recomputed_w_l_t": [
+          27,
+          6,
+          3
+        ],
+        "matches_reported": true
+      },
+      "confirm_id_0.10s__SAT_PRINCIPLES_TRANSFER_ONLY": {
+        "base_mean_mk": 129.8167,
+        "cand_mean_mk": 129.9111,
+        "recomputed_rel_mk_pct": -0.073,
+        "reported_rel_mk_pct": -0.073,
+        "recomputed_w_l_t": [
+          12,
+          21,
+          3
+        ],
+        "matches_reported": true
+      },
+      "confirm_ood_0.20s__ILS_PLUS_C_WINNER": {
+        "base_mean_mk": 172.6,
+        "cand_mean_mk": 171.7333,
+        "recomputed_rel_mk_pct": 0.502,
+        "reported_rel_mk_pct": 0.502,
+        "recomputed_w_l_t": [
+          17,
+          8,
+          5
+        ],
+        "matches_reported": true
+      },
+      "confirm_ood_0.20s__SAT_PRINCIPLES_TRANSFER_ONLY": {
+        "base_mean_mk": 172.6,
+        "cand_mean_mk": 173.04,
+        "recomputed_rel_mk_pct": -0.255,
+        "reported_rel_mk_pct": -0.255,
+        "recomputed_w_l_t": [
+          8,
+          19,
+          3
+        ],
+        "matches_reported": true
+      }
+    },
+    "holm_bonferroni_verified": true,
+    "preregistered_gates_preserved_without_weakening": true
+  },
+  "sat_transfer_failure_ablation_dev": {
+    "factorial_2x2x2": {
+      "S18_RCPSP_DEV": {
+        "wall_0.08s": {
+          "base_mean_makespan": 117.1389,
+          "contrasts_vs_base": {
+            "P_ONLY_STAG_RAMP": {
+              "mean_makespan": 116.6528,
+              "rel_makespan_improvement_pct": 0.415,
+              "ci95_pct": [
+                0.101,
+                0.726
+              ],
+              "task_w_l_t": [
+                13,
+                6,
+                5
+              ],
+              "p_perm": 0.01949
+            },
+            "R_ONLY_RESTART_30": {
+              "mean_makespan": 116.6944,
+              "rel_makespan_improvement_pct": 0.379,
+              "ci95_pct": [
+                0.045,
+                0.789
+              ],
+              "task_w_l_t": [
+                12,
+                8,
+                4
+              ],
+              "p_perm": 0.051974
+            },
+            "S_ONLY_SWAP_BIAS": {
+              "mean_makespan": 117.9861,
+              "rel_makespan_improvement_pct": -0.723,
+              "ci95_pct": [
+                -1.414,
+                -0.132
+              ],
+              "task_w_l_t": [
+                7,
+                13,
+                4
+              ],
+              "p_perm": 0.038981
+            },
+            "PR_RAMP_RESTART": {
+              "mean_makespan": 116.3472,
+              "rel_makespan_improvement_pct": 0.676,
+              "ci95_pct": [
+                0.187,
+                1.173
+              ],
+              "task_w_l_t": [
+                16,
+                5,
+                3
+              ],
+              "p_perm": 0.017491
+            },
+            "PS_RAMP_SWAP": {
+              "mean_makespan": 116.8056,
+              "rel_makespan_improvement_pct": 0.285,
+              "ci95_pct": [
+                -0.127,
+                0.636
+              ],
+              "task_w_l_t": [
+                14,
+                3,
+                7
+              ],
+              "p_perm": 0.2004
+            },
+            "RS_RESTART_SWAP": {
+              "mean_makespan": 116.8194,
+              "rel_makespan_improvement_pct": 0.273,
+              "ci95_pct": [
+                -0.169,
+                0.804
+              ],
+              "task_w_l_t": [
+                9,
+                6,
+                9
+              ],
+              "p_perm": 0.283358
+            },
+            "PRS_FULL_SAT_TRANSFER": {
+              "mean_makespan": 116.7222,
+              "rel_makespan_improvement_pct": 0.356,
+              "ci95_pct": [
+                -0.159,
+                0.89
+              ],
+              "task_w_l_t": [
+                13,
+                6,
+                5
+              ],
+              "p_perm": 0.198401
+            }
+          },
+          "factorial_main_effects_pct": {
+            "P_stagnation_ramp_main_effect": 0.4505,
+            "R_restart_30_main_effect": 0.4269,
+            "S_swap_bias_main_effect": -0.3201
+          }
+        },
+        "fixed_90_iters": {
+          "base_mean_makespan": 117.5972,
+          "contrasts_vs_base": {
+            "P_ONLY_STAG_RAMP": {
+              "mean_makespan": 117.0556,
+              "rel_makespan_improvement_pct": 0.461,
+              "ci95_pct": [
+                0.201,
+                0.718
+              ],
+              "task_w_l_t": [
+                14,
+                5,
+                5
+              ],
+              "p_perm": 0.002499
+            },
+            "R_ONLY_RESTART_30": {
+              "mean_makespan": 117.4167,
+              "rel_makespan_improvement_pct": 0.154,
+              "ci95_pct": [
+                -0.145,
+                0.477
+              ],
+              "task_w_l_t": [
+                8,
+                9,
+                7
+              ],
+              "p_perm": 0.389305
+            },
+            "S_ONLY_SWAP_BIAS": {
+              "mean_makespan": 118.4583,
+              "rel_makespan_improvement_pct": -0.732,
+              "ci95_pct": [
+                -1.364,
+                -0.215
+              ],
+              "task_w_l_t": [
+                5,
+                16,
+                3
+              ],
+              "p_perm": 0.022989
+            },
+            "PR_RAMP_RESTART": {
+              "mean_makespan": 117.1944,
+              "rel_makespan_improvement_pct": 0.343,
+              "ci95_pct": [
+                -0.105,
+                0.812
+              ],
+              "task_w_l_t": [
+                10,
+                9,
+                5
+              ],
+              "p_perm": 0.183908
+            },
+            "PS_RAMP_SWAP": {
+              "mean_makespan": 117.4306,
+              "rel_makespan_improvement_pct": 0.142,
+              "ci95_pct": [
+                -0.288,
+                0.513
+              ],
+              "task_w_l_t": [
+                11,
+                6,
+                7
+              ],
+              "p_perm": 0.582709
+            },
+            "RS_RESTART_SWAP": {
+              "mean_makespan": 117.5,
+              "rel_makespan_improvement_pct": 0.083,
+              "ci95_pct": [
+                -0.439,
+                0.603
+              ],
+              "task_w_l_t": [
+                7,
+                10,
+                7
+              ],
+              "p_perm": 0.753623
+            },
+            "PRS_FULL_SAT_TRANSFER": {
+              "mean_makespan": 117.0139,
+              "rel_makespan_improvement_pct": 0.496,
+              "ci95_pct": [
+                -0.085,
+                1.053
+              ],
+              "task_w_l_t": [
+                14,
+                6,
+                4
+              ],
+              "p_perm": 0.105947
+            }
+          },
+          "factorial_main_effects_pct": {
+            "P_stagnation_ramp_main_effect": 0.4842,
+            "R_restart_30_main_effect": 0.3012,
+            "S_swap_bias_main_effect": -0.2421
+          }
+        }
+      },
+      "S19_RCPSP_DEV": {
+        "wall_0.08s": {
+          "base_mean_makespan": 160.4306,
+          "contrasts_vs_base": {
+            "P_ONLY_STAG_RAMP": {
+              "mean_makespan": 159.25,
+              "rel_makespan_improvement_pct": 0.736,
+              "ci95_pct": [
+                0.469,
+                1.014
+              ],
+              "task_w_l_t": [
+                18,
+                2,
+                4
+              ],
+              "p_perm": 0.0005
+            },
+            "R_ONLY_RESTART_30": {
+              "mean_makespan": 159.7361,
+              "rel_makespan_improvement_pct": 0.433,
+              "ci95_pct": [
+                0.085,
+                0.89
+              ],
+              "task_w_l_t": [
+                13,
+                7,
+                4
+              ],
+              "p_perm": 0.038981
+            },
+            "S_ONLY_SWAP_BIAS": {
+              "mean_makespan": 160.6667,
+              "rel_makespan_improvement_pct": -0.147,
+              "ci95_pct": [
+                -0.611,
+                0.329
+              ],
+              "task_w_l_t": [
+                12,
+                10,
+                2
+              ],
+              "p_perm": 0.557721
+            },
+            "PR_RAMP_RESTART": {
+              "mean_makespan": 159.7639,
+              "rel_makespan_improvement_pct": 0.416,
+              "ci95_pct": [
+                -0.093,
+                1.004
+              ],
+              "task_w_l_t": [
+                10,
+                11,
+                3
+              ],
+              "p_perm": 0.190405
+            },
+            "PS_RAMP_SWAP": {
+              "mean_makespan": 159.625,
+              "rel_makespan_improvement_pct": 0.502,
+              "ci95_pct": [
+                0.147,
+                0.842
+              ],
+              "task_w_l_t": [
+                18,
+                5,
+                1
+              ],
+              "p_perm": 0.01949
+            },
+            "RS_RESTART_SWAP": {
+              "mean_makespan": 159.5278,
+              "rel_makespan_improvement_pct": 0.563,
+              "ci95_pct": [
+                0.135,
+                0.984
+              ],
+              "task_w_l_t": [
+                17,
+                3,
+                4
+              ],
+              "p_perm": 0.014993
+            },
+            "PRS_FULL_SAT_TRANSFER": {
+              "mean_makespan": 159.5972,
+              "rel_makespan_improvement_pct": 0.519,
+              "ci95_pct": [
+                0.044,
+                1.008
+              ],
+              "task_w_l_t": [
+                14,
+                5,
+                5
+              ],
+              "p_perm": 0.061969
+            }
+          },
+          "factorial_main_effects_pct": {
+            "P_stagnation_ramp_main_effect": 0.3312,
+            "R_restart_30_main_effect": 0.21,
+            "S_swap_bias_main_effect": -0.0368
+          }
+        },
+        "fixed_90_iters": {
+          "base_mean_makespan": 160.2222,
+          "contrasts_vs_base": {
+            "P_ONLY_STAG_RAMP": {
+              "mean_makespan": 158.5,
+              "rel_makespan_improvement_pct": 1.075,
+              "ci95_pct": [
+                0.621,
+                1.572
+              ],
+              "task_w_l_t": [
+                19,
+                1,
+                4
+              ],
+              "p_perm": 0.0005
+            },
+            "R_ONLY_RESTART_30": {
+              "mean_makespan": 159.5139,
+              "rel_makespan_improvement_pct": 0.442,
+              "ci95_pct": [
+                -0.09,
+                1.05
+              ],
+              "task_w_l_t": [
+                11,
+                9,
+                4
+              ],
+              "p_perm": 0.217391
+            },
+            "S_ONLY_SWAP_BIAS": {
+              "mean_makespan": 159.9306,
+              "rel_makespan_improvement_pct": 0.182,
+              "ci95_pct": [
+                -0.35,
+                0.763
+              ],
+              "task_w_l_t": [
+                11,
+                9,
+                4
+              ],
+              "p_perm": 0.572714
+            },
+            "PR_RAMP_RESTART": {
+              "mean_makespan": 159.1944,
+              "rel_makespan_improvement_pct": 0.641,
+              "ci95_pct": [
+                0.009,
+                1.387
+              ],
+              "task_w_l_t": [
+                9,
+                9,
+                6
+              ],
+              "p_perm": 0.125437
+            },
+            "PS_RAMP_SWAP": {
+              "mean_makespan": 158.6111,
+              "rel_makespan_improvement_pct": 1.006,
+              "ci95_pct": [
+                0.618,
+                1.406
+              ],
+              "task_w_l_t": [
+                20,
+                2,
+                2
+              ],
+              "p_perm": 0.0005
+            },
+            "RS_RESTART_SWAP": {
+              "mean_makespan": 159.0972,
+              "rel_makespan_improvement_pct": 0.702,
+              "ci95_pct": [
+                0.176,
+                1.184
+              ],
+              "task_w_l_t": [
+                18,
+                3,
+                3
+              ],
+              "p_perm": 0.015992
+            },
+            "PRS_FULL_SAT_TRANSFER": {
+              "mean_makespan": 158.875,
+              "rel_makespan_improvement_pct": 0.841,
+              "ci95_pct": [
+                0.239,
+                1.433
+              ],
+              "task_w_l_t": [
+                16,
+                6,
+                2
+              ],
+              "p_perm": 0.017991
+            }
+          },
+          "factorial_main_effects_pct": {
+            "P_stagnation_ramp_main_effect": 0.5591,
+            "R_restart_30_main_effect": 0.091,
+            "S_swap_bias_main_effect": 0.143
+          }
+        }
+      }
+    },
+    "restart_period_sweep_wall_0.08s": {
+      "S18_RCPSP_DEV": {
+        "no_restart": {
+          "mean_makespan": 117.4028,
+          "rel_improv_pct": 0.0
+        },
+        "period_15": {
+          "mean_makespan": 116.9583,
+          "rel_improv_pct": 0.379,
+          "ci95_pct": [
+            -0.133,
+            0.86
+          ],
+          "task_w_l_t": [
+            14,
+            7,
+            3
+          ],
+          "p_perm": 0.137908
+        },
+        "period_25": {
+          "mean_makespan": 116.9306,
+          "rel_improv_pct": 0.402,
+          "ci95_pct": [
+            -0.128,
+            0.904
+          ],
+          "task_w_l_t": [
+            14,
+            7,
+            3
+          ],
+          "p_perm": 0.123917
+        },
+        "period_30": {
+          "mean_makespan": 117.1111,
+          "rel_improv_pct": 0.248,
+          "ci95_pct": [
+            -0.094,
+            0.636
+          ],
+          "task_w_l_t": [
+            11,
+            8,
+            5
+          ],
+          "p_perm": 0.191206
+        },
+        "period_45": {
+          "mean_makespan": 117.0417,
+          "rel_improv_pct": 0.308,
+          "ci95_pct": [
+            -0.074,
+            0.64
+          ],
+          "task_w_l_t": [
+            14,
+            7,
+            3
+          ],
+          "p_perm": 0.090606
+        },
+        "period_60": {
+          "mean_makespan": 117.1944,
+          "rel_improv_pct": 0.177,
+          "ci95_pct": [
+            -0.299,
+            0.614
+          ],
+          "task_w_l_t": [
+            11,
+            6,
+            7
+          ],
+          "p_perm": 0.437042
+        },
+        "period_90": {
+          "mean_makespan": 117.4167,
+          "rel_improv_pct": -0.012,
+          "ci95_pct": [
+            -0.121,
+            0.108
+          ],
+          "task_w_l_t": [
+            5,
+            5,
+            14
+          ],
+          "p_perm": 0.98934
+        },
+        "period_120": {
+          "mean_makespan": 117.4167,
+          "rel_improv_pct": -0.012,
+          "ci95_pct": [
+            -0.07,
+            0.036
+          ],
+          "task_w_l_t": [
+            1,
+            1,
+            22
+          ],
+          "p_perm": 1.0
+        }
+      },
+      "S19_RCPSP_DEV": {
+        "no_restart": {
+          "mean_makespan": 160.5694,
+          "rel_improv_pct": 0.0
+        },
+        "period_15": {
+          "mean_makespan": 159.9861,
+          "rel_improv_pct": 0.363,
+          "ci95_pct": [
+            0.054,
+            0.69
+          ],
+          "task_w_l_t": [
+            13,
+            8,
+            3
+          ],
+          "p_perm": 0.037308
+        },
+        "period_25": {
+          "mean_makespan": 159.6667,
+          "rel_improv_pct": 0.562,
+          "ci95_pct": [
+            0.111,
+            1.143
+          ],
+          "task_w_l_t": [
+            13,
+            8,
+            3
+          ],
+          "p_perm": 0.029314
+        },
+        "period_30": {
+          "mean_makespan": 159.9028,
+          "rel_improv_pct": 0.415,
+          "ci95_pct": [
+            -0.065,
+            0.965
+          ],
+          "task_w_l_t": [
+            13,
+            9,
+            2
+          ],
+          "p_perm": 0.153897
+        },
+        "period_45": {
+          "mean_makespan": 160.4167,
+          "rel_improv_pct": 0.095,
+          "ci95_pct": [
+            -0.17,
+            0.346
+          ],
+          "task_w_l_t": [
+            11,
+            4,
+            9
+          ],
+          "p_perm": 0.538974
+        },
+        "period_60": {
+          "mean_makespan": 160.625,
+          "rel_improv_pct": -0.035,
+          "ci95_pct": [
+            -0.295,
+            0.202
+          ],
+          "task_w_l_t": [
+            8,
+            5,
+            11
+          ],
+          "p_perm": 0.758161
+        },
+        "period_90": {
+          "mean_makespan": 160.6667,
+          "rel_improv_pct": -0.061,
+          "ci95_pct": [
+            -0.254,
+            0.093
+          ],
+          "task_w_l_t": [
+            4,
+            5,
+            15
+          ],
+          "p_perm": 0.606929
+        },
+        "period_120": {
+          "mean_makespan": 160.7639,
+          "rel_improv_pct": -0.121,
+          "ci95_pct": [
+            -0.313,
+            0.008
+          ],
+          "task_w_l_t": [
+            1,
+            3,
+            20
+          ],
+          "p_perm": 0.23451
+        }
+      }
+    }
+  },
+  "attribution_taxonomy": {
+    "infrastructure_portability": {
+      "status": "CONFIRMED_IN_S18",
+      "evidence": "Shared restricted DSL, typed hook dispatch (NOOP 0.98-1.09x), exact RCPSP verifier (100% feasibility across 6,270 confirmation schedules), bit-for-bit C-removal recovery, and tamper-evident EKG transferred from SAT to RCPSP without rewriting core infrastructure."
+    },
+    "parameter_optimization": {
+      "status": "STATISTICALLY_SIGNIFICANT_BUT_BELOW_PRACTICAL_GATE",
+      "evidence": "ILS_PLUS_C_WINNER tuned a single scalar constant (rcpsp_perturbation_rate: 0.15 -> 0.30). Achieved p_Holm=0.0008 (ID +0.732%) and p_Holm=0.0168 (OOD +0.502%) on untouched S18 RCPSP, falling below the preregistered >=1.5% makespan / >=8.0% CPM gap practical threshold -> HELD."
+    },
+    "algorithmic_knowledge_transfer": {
+      "status": "FALSIFIED_IN_S18_EXPLAINED_BY_P0_ABLATION",
+      "evidence": "SAT_PRINCIPLES_TRANSFER_ONLY failed on untouched S18 CONFIRM_ID (-0.073%, p_Holm=0.757) and regressed on CONFIRM_OOD 0.10s (-0.392%, p=0.015). P0 2^3 DEV ablation isolates exact causal effects of P (stagnation ramp), R (30-iter restart), and S (swap age-count bias)."
+    }
+  },
+  "elapsed_wall_sec": 258.695,
+  "elapsed_cpu_sec": 258.297
+}

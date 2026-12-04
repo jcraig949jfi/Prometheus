@@ -1,0 +1,75 @@
+{
+  "stage": "SPRINT19_P1_BOUNDED_COMPILED_DSL_VM",
+  "paid_llm_spend_usd": 0.0,
+  "c_dll_path": "C:\\Users\\jcrai\\AppData\\Local\\Temp\\prometheus_s19_dsl_vm.dll",
+  "differential_verification": {
+    "total_random_checks": 1750,
+    "max_abs_err_python_vm_vs_interpreter": 0.0,
+    "max_abs_err_c_vm_vs_interpreter": 0.0,
+    "all_exact_parity": true,
+    "reversible_sat_deactivation_bit_identical": true
+  },
+  "isolated_microbench_10k_evals": {
+    "s17_interpreter_slots_ns_per_eval": 702.5,
+    "python_flat_vm_ns_per_eval": 2066.4,
+    "c_vm_single_ffi_ns_per_eval": 2433.5,
+    "c_vm_batch_ns_per_eval": 747.7,
+    "batch_speedup_vs_interpreter": 0.94
+  },
+  "end_to_end_sat_throughput": {
+    "python_interpreter_base_flips_per_sec": 327923.0,
+    "python_interpreter_active_hook_flips_per_sec": 269142.3,
+    "python_interpreter_modular_ratio": 0.8207,
+    "c_vm_results": {
+      "C_BASE_FROZEN": {
+        "total_flips": 288860,
+        "vm_calls": 0,
+        "elapsed_sec": 0.03336,
+        "flips_per_sec": 8659989.2,
+        "solve_rate": 0.7222,
+        "per_run_flips_sig": "243f1a50805b2a97"
+      },
+      "C_DEACTIVATED_REVERSIBLE": {
+        "total_flips": 288860,
+        "vm_calls": 0,
+        "elapsed_sec": 0.03264,
+        "flips_per_sec": 8849009.9,
+        "solve_rate": 0.7222,
+        "per_run_flips_sig": "243f1a50805b2a97"
+      },
+      "C_NOOP_VM": {
+        "total_flips": 288860,
+        "vm_calls": 300551,
+        "elapsed_sec": 0.03441,
+        "flips_per_sec": 8394384.4,
+        "solve_rate": 0.7222,
+        "per_run_flips_sig": "243f1a50805b2a97"
+      },
+      "C_ACTIVE_TIE_VM": {
+        "total_flips": 280521,
+        "vm_calls": 292967,
+        "elapsed_sec": 0.03602,
+        "flips_per_sec": 7788593.7,
+        "solve_rate": 0.7778,
+        "per_run_flips_sig": "cf59e5daf7c2d853"
+      },
+      "C_ACTIVE_TIE_AND_NOISE_VM": {
+        "total_flips": 300991,
+        "vm_calls": 514466,
+        "elapsed_sec": 0.04399,
+        "flips_per_sec": 6842212.9,
+        "solve_rate": 0.7222,
+        "per_run_flips_sig": "4bb3c118b3f446de"
+      }
+    },
+    "c_vm_noop_modular_ratio": 0.9693,
+    "c_vm_active_tie_modular_ratio": 0.8994,
+    "c_vm_active_speedup_vs_python_active": 28.94
+  },
+  "end_to_end_rcpsp_throughput": {
+    "rcpsp_base_iters_per_sec": 1262.0,
+    "rcpsp_hook_iters_per_sec": 1093.2,
+    "rcpsp_modular_ratio": 0.8662
+  },
+  "elapsed_wall_sec": 1.524
+}

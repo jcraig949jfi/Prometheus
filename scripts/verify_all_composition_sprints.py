@@ -46,6 +46,11 @@ def check_manifests() -> None:
     from comp_sprint16_transitions.s16_sat_observatory import build_s16_sat_suites
     from comp_sprint17_composition.s17_benchmarks import build_s17_sat_suites
     from comp_sprint18_plasticity.s18_benchmarks import build_s18_rcpsp_suites, build_s18_sat_suites
+    from comp_sprint19_translation.s19_benchmarks import (
+        build_s19_rcpsp_suites,
+        build_s19_sat_suites,
+        build_s19_shift_suites,
+    )
 
     def _s12_hash(suites_and_manifests):
         import hashlib, json
@@ -77,6 +82,9 @@ def check_manifests() -> None:
         ("S17 SAT Fresh", lambda: build_s17_sat_suites()[0], lambda _: _s12_hash(build_s17_sat_suites())),
         ("S18 SAT Fresh", lambda: build_s18_sat_suites()[0], lambda _: _s12_hash(build_s18_sat_suites())),
         ("S18 RCPSP Fresh", lambda: build_s18_rcpsp_suites()[0], lambda _: _s12_hash(build_s18_rcpsp_suites())),
+        ("S19 SAT Fresh", lambda: build_s19_sat_suites()[0], lambda _: _s12_hash(build_s19_sat_suites())),
+        ("S19 RCPSP Fresh", lambda: build_s19_rcpsp_suites()[0], lambda _: _s12_hash(build_s19_rcpsp_suites())),
+        ("S19 Shift Fresh", lambda: build_s19_shift_suites()[0], lambda _: _s12_hash(build_s19_shift_suites())),
     ]
     for label, builder, hasher in checks:
         s1 = builder()
@@ -112,6 +120,7 @@ def check_pytest() -> None:
         "comp_sprint16_transitions/tests",
         "comp_sprint17_composition/tests",
         "comp_sprint18_plasticity/tests",
+        "comp_sprint19_translation/tests",
     ):
         if (ROOT / opt).exists():
             test_dirs.append(opt)

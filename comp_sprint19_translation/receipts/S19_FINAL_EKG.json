@@ -1,0 +1,307 @@
+{
+  "artifacts": [
+    {
+      "artifact_id": "eka_08aade4aac85b63f740dc858",
+      "builtin_ref": "s19_structural_observables:run_structural_rcpsp_solver@p=0.15",
+      "canonical_dsl": null,
+      "claim": "Immutable S19 native RCPSP baseline (ILS + LFT + FBI, p=0.15, structural observables).",
+      "compatibility_constraints": [
+        "accepts_vm_validated_s19_hooks"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [],
+      "dsl_source": null,
+      "evidence_receipts": [],
+      "formal_preconditions": [
+        "acyclic_precedence_dag",
+        "exact_rcpsp_verifier"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_0af622f25dbd36bb1fd38420",
+      "invariants": [
+        "I_RCPSP_100pct_feasibility"
+      ],
+      "kind": "FROZEN_BASELINE_SOLVER",
+      "known_failure_regimes": [
+        "deep_bottleneck_local_minima"
+      ],
+      "lifecycle_state": "VERIFIED",
+      "name": "S19_ARM_A_NATIVE_ILS_LFT_FBI",
+      "record_digest": "rd_27150dec7a7c87935a261047633d1ece",
+      "resource_profile": {
+        "harness_seal": "47ba1ec8000ffd2e4e23dea336e8b206e01b26750dd9565e0e9d4066eb9617d7"
+      },
+      "revocation_lineage": [],
+      "scope": "rcpsp_s19_multi_topology",
+      "typed_interface": {
+        "base_perturb_rate": 0.15,
+        "harness_seal": "47ba1ec8000ffd2e4e23dea336e8b206e01b26750dd9565e0e9d4066eb9617d7",
+        "solver": "S19_STRUCTURAL_ILS"
+      },
+      "verification_certificate": null,
+      "verification_status": "FROZEN_REFERENCE"
+    },
+    {
+      "artifact_id": "eka_5be383a751211b2edfcd5dcf",
+      "builtin_ref": null,
+      "canonical_dsl": "(norm_stagnation >= 1.6) and (marginal_improvement <= 0.01) and (constraint_pressure >= 0.55)",
+      "claim": "P3 polarity-calibrated SAT->RCPSP translated hook (s19_restart_gate): (norm_stagnation >= 1.6) and (marginal_improvement <= 0.01) and (constraint_pressure >= 0.55)",
+      "compatibility_constraints": [
+        "slot:s19_restart_gate"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_08aade4aac85b63f740dc858"
+      ],
+      "dsl_source": "(norm_stagnation >= 1.6) and (marginal_improvement <= 0.01) and (constraint_pressure >= 0.55)",
+      "evidence_receipts": [],
+      "formal_preconditions": [
+        "hook:s19_restart_gate",
+        "p1_vm_validated"
+      ],
+      "hook_name": "s19_restart_gate",
+      "implementation_digest": "impl_75cf83283be56b83b3fae508",
+      "invariants": [
+        "bounds:[0.0, 1.0]"
+      ],
+      "kind": "FROZEN_PRIMITIVE",
+      "known_failure_regimes": [],
+      "lifecycle_state": "DISCOVERED",
+      "name": "S19_ARM_E_s19_restart_gate",
+      "record_digest": "rd_2925f045c0fc59fadae6e199e509748c",
+      "resource_profile": {
+        "dsl_source": "(norm_stagnation >= 1.6) and (marginal_improvement <= 0.01) and (constraint_pressure >= 0.55)"
+      },
+      "revocation_lineage": [],
+      "scope": "rcpsp_s19_multi_topology",
+      "typed_interface": {
+        "hook_name": "s19_restart_gate",
+        "input_types": {
+          "constraint_pressure": "num",
+          "cpm_gap_ratio": "num",
+          "iter_idx": "num",
+          "iters_since_restart": "num",
+          "marginal_improvement": "num",
+          "n_jobs": "num",
+          "neighborhood_mobility": "num",
+          "norm_stagnation": "num",
+          "resource_load_peak": "num",
+          "stag_iters": "num",
+          "structural_criticality": "num",
+          "structure_preservation": "num"
+        },
+        "output_bounds": [
+          0.0,
+          1.0
+        ],
+        "return_type": "bool"
+      },
+      "verification_certificate": null,
+      "verification_status": "UNVERIFIED_CANDIDATE"
+    },
+    {
+      "artifact_id": "eka_7699a1c1bdd1bb46469ddc56",
+      "builtin_ref": "s19_p5_adaptive_unlearning:run_aba_shift_experiment",
+      "canonical_dsl": null,
+      "claim": "Deterministic zero-LLM context-signature + Page-Hinkley CUSUM graceful unlearning & revival controller.",
+      "compatibility_constraints": [
+        "operates_over_StructuralKnowledgeStore"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_08aade4aac85b63f740dc858"
+      ],
+      "dsl_source": null,
+      "evidence_receipts": [
+        {
+          "artifact_id": "eka_7699a1c1bdd1bb46469ddc56",
+          "authority_id": "prometheus_s19_independent_confirm_harness",
+          "benchmark_manifest_sha256": "ed380504b66f204f+655da6920d9702c0",
+          "benchmark_split": "S19_SHIFT_CONFIRM_ABA",
+          "harness_seal_sha256": "47ba1ec8000ffd2e4e23dea336e8b206e01b26750dd9565e0e9d4066eb9617d7",
+          "hmac_signature": "9be0ba563e9b6cd10fb32f4dcd6f5f6f73a3bd891b97c636f1719b630ec3e03a",
+          "implementation_digest": "impl_2f0f0abd49fa58beb4ad3114",
+          "issued_utc": 1796379069.231,
+          "metrics": {
+            "cpu_savings_pct": 93.48,
+            "det_insts": 1,
+            "fp_rate_pct": 0.0,
+            "rec_a2_insts": 1,
+            "reg_b_red_pct": 37.35,
+            "unrelated_preserved_pct": 100.0
+          },
+          "passed_criteria": false,
+          "receipt_id": "rcpt_8e1d402577a1b27b043bdc65"
+        }
+      ],
+      "formal_preconditions": [
+        "exact_rcpsp_verifier",
+        "equalized_budget_shadow_probe"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_2f0f0abd49fa58beb4ad3114",
+      "invariants": [
+        "I_100pct_unrelated_invariant_preservation",
+        "I_no_epistemic_falsification_on_dormancy"
+      ],
+      "kind": "FROZEN_PRIMITIVE",
+      "known_failure_regimes": [
+        "gradual_unmonitored_drift_below_ctx_threshold"
+      ],
+      "lifecycle_state": "DISCOVERED",
+      "name": "S19_P5_ADAPTIVE_PLASTICITY_CONTROLLER",
+      "record_digest": "rd_8207b3ee21863c6cd8c2648a8f0b7a53",
+      "resource_profile": {
+        "paid_llm_spend_usd": 0.0
+      },
+      "revocation_lineage": [],
+      "scope": "rcpsp_s19_aba_regime_shift",
+      "typed_interface": {
+        "detector": "context_signature_plus_cusum",
+        "llm_adjudication": false
+      },
+      "verification_certificate": null,
+      "verification_status": "UNVERIFIED_CANDIDATE"
+    },
+    {
+      "artifact_id": "eka_a4a65ec108dad6dabee819a3",
+      "builtin_ref": null,
+      "canonical_dsl": null,
+      "claim": "Context-sensitive local-correspondence translated RCPSP composition (P3/P4 Arm E).",
+      "compatibility_constraints": [
+        "modular_reference_composition_only"
+      ],
+      "composed_base_id": "eka_08aade4aac85b63f740dc858",
+      "composed_hooks": {
+        "s19_perturb_strength": "eka_fd1de40a344c5b781e37275f",
+        "s19_restart_gate": "eka_5be383a751211b2edfcd5dcf"
+      },
+      "dependencies": [
+        "eka_08aade4aac85b63f740dc858",
+        "eka_5be383a751211b2edfcd5dcf",
+        "eka_fd1de40a344c5b781e37275f"
+      ],
+      "dsl_source": null,
+      "evidence_receipts": [
+        {
+          "artifact_id": "eka_a4a65ec108dad6dabee819a3",
+          "authority_id": "prometheus_s19_independent_confirm_harness",
+          "benchmark_manifest_sha256": "7d94f52bafdac4ac+ea34c80e7c22ef00",
+          "benchmark_split": "S19_RCPSP_CONFIRM_ID_AND_OOD",
+          "harness_seal_sha256": "47ba1ec8000ffd2e4e23dea336e8b206e01b26750dd9565e0e9d4066eb9617d7",
+          "hmac_signature": "199cec531d2a38d9a1fdb4cc002e30b402aa4fea6b319b92d1b67c2ef7d3d76e",
+          "implementation_digest": "impl_d3d21f267d725beff557c431",
+          "issued_utc": 1796379069.219,
+          "metrics": {
+            "claim_family_1_opt_passed": false,
+            "claim_family_2_transfer_passed": true,
+            "id_vs_base_pct": 1.14,
+            "ood_vs_base_pct": 0.842
+          },
+          "passed_criteria": false,
+          "receipt_id": "rcpt_c24abc3b7d8333d9a20099f6"
+        }
+      ],
+      "formal_preconditions": [
+        "acyclic_precedence_dag",
+        "exact_rcpsp_verifier",
+        "p2_polarity_calibrated"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_d3d21f267d725beff557c431",
+      "invariants": [
+        "I_RCPSP_100pct_feasibility",
+        "bit_for_bit_reversible_removal"
+      ],
+      "kind": "COMPOSED_EXECUTABLE",
+      "known_failure_regimes": [
+        "weaker_than_block_alns_move_operator"
+      ],
+      "lifecycle_state": "DISCOVERED",
+      "name": "S19_ARM_E_CONTEXT_TRANSLATION",
+      "record_digest": "rd_f0ad141db33ac570b41debadb8818c33",
+      "resource_profile": {
+        "n_active_hooks": 2
+      },
+      "revocation_lineage": [],
+      "scope": "rcpsp_s19_multi_topology",
+      "typed_interface": {
+        "active_hooks": [
+          "s19_perturb_strength",
+          "s19_restart_gate"
+        ],
+        "base_solver": "s19_structural_observables:run_structural_rcpsp_solver@p=0.15"
+      },
+      "verification_certificate": null,
+      "verification_status": "COMPOSED_UNVERIFIED"
+    },
+    {
+      "artifact_id": "eka_fd1de40a344c5b781e37275f",
+      "builtin_ref": null,
+      "canonical_dsl": "ite(constraint_pressure >= 0.45, clamp(0.18 + 0.15 * inv1p(marginal_improvement) + 0.05 * constraint_pressure, 0.08, 0.44), 0.10)",
+      "claim": "P3 polarity-calibrated SAT->RCPSP translated hook (s19_perturb_strength): ite(constraint_pressure >= 0.45, clamp(0.18 + 0.15 * inv1p(marginal_improvement) + 0.05 * constraint_pressure, 0.08, 0.44), 0.10)",
+      "compatibility_constraints": [
+        "slot:s19_perturb_strength"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_08aade4aac85b63f740dc858"
+      ],
+      "dsl_source": "ite(constraint_pressure >= 0.45, clamp(0.18 + 0.15 * inv1p(marginal_improvement) + 0.05 * constraint_pressure, 0.08, 0.44), 0.10)",
+      "evidence_receipts": [],
+      "formal_preconditions": [
+        "hook:s19_perturb_strength",
+        "p1_vm_validated"
+      ],
+      "hook_name": "s19_perturb_strength",
+      "implementation_digest": "impl_90ed19670d6696c16232732c",
+      "invariants": [
+        "bounds:[0.03, 0.5]"
+      ],
+      "kind": "FROZEN_PRIMITIVE",
+      "known_failure_regimes": [],
+      "lifecycle_state": "DISCOVERED",
+      "name": "S19_ARM_E_s19_perturb_strength",
+      "record_digest": "rd_187c9495091be7b5e62fea02a7f8b2ea",
+      "resource_profile": {
+        "dsl_source": "ite(constraint_pressure >= 0.45, clamp(0.18 + 0.15 * inv1p(marginal_improvement) + 0.05 * constraint_pressure, 0.08, 0.44), 0.10)"
+      },
+      "revocation_lineage": [],
+      "scope": "rcpsp_s19_multi_topology",
+      "typed_interface": {
+        "hook_name": "s19_perturb_strength",
+        "input_types": {
+          "best_gap_ratio": "num",
+          "constraint_pressure": "num",
+          "cpm_gap_ratio": "num",
+          "iter_idx": "num",
+          "iters_since_restart": "num",
+          "marginal_improvement": "num",
+          "n_jobs": "num",
+          "neighborhood_mobility": "num",
+          "norm_stagnation": "num",
+          "prec_density": "num",
+          "resource_load_peak": "num",
+          "stag_iters": "num",
+          "structural_criticality": "num",
+          "structure_preservation": "num"
+        },
+        "output_bounds": [
+          0.03,
+          0.5
+        ],
+        "return_type": "num"
+      },
+      "verification_certificate": null,
+      "verification_status": "UNVERIFIED_CANDIDATE"
+    }
+  ],
+  "count": 5,
+  "graph_digest": "65e1c21e39b7b69e2843e3cc52d19013ba60804794badd9058e143b2b1412eee",
+  "harness_seal_sha256": "5a3a628c30bdb9f80f400222daeaa51108932e207dd3c459d954a81fd6a28b27",
+  "schema_version": "prometheus_ekg_v1_executable"
+}

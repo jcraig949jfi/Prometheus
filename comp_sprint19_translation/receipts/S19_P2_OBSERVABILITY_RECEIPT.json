@@ -1,0 +1,255 @@
+{
+  "stage": "SPRINT19_P2_STRUCTURAL_OBSERVABILITY_AND_CONTROLS",
+  "paid_llm_spend_usd": 0.0,
+  "registry": [
+    {
+      "obs_id": "sat_constraint_pressure",
+      "dimension": "constraint_pressure",
+      "domain": "SAT",
+      "name": "unsat_ratio",
+      "definition": "unsat_count / n_clauses (fraction of violated constraints)",
+      "scale_invariant": true,
+      "range_hint": [
+        0.0,
+        1.0
+      ],
+      "estimated_cost_us": 0.2
+    },
+    {
+      "obs_id": "sat_structural_criticality",
+      "dimension": "structural_criticality",
+      "domain": "SAT",
+      "name": "min_break_pressure",
+      "definition": "min_break / max(1.0, avg_degree) (local conflict barrier at chosen unsat clause)",
+      "scale_invariant": true,
+      "range_hint": [
+        0.0,
+        2.0
+      ],
+      "estimated_cost_us": 0.5
+    },
+    {
+      "obs_id": "sat_search_stagnation",
+      "dimension": "search_stagnation",
+      "domain": "SAT",
+      "name": "norm_stagnation",
+      "definition": "stag_steps / max(1.0, n_vars) (scale-normalized steps without best-unsat drop)",
+      "scale_invariant": true,
+      "range_hint": [
+        0.0,
+        20.0
+      ],
+      "estimated_cost_us": 0.2
+    },
+    {
+      "obs_id": "sat_neighborhood_mobility",
+      "dimension": "neighborhood_mobility",
+      "domain": "SAT",
+      "name": "clause_mobility",
+      "definition": "mean(make_cnt / (1 + break_cnt)) across 3 literals of selected unsat clause",
+      "scale_invariant": true,
+      "range_hint": [
+        0.0,
+        5.0
+      ],
+      "estimated_cost_us": 0.6
+    },
+    {
+      "obs_id": "sat_structure_preservation",
+      "dimension": "structure_preservation",
+      "domain": "SAT",
+      "name": "assignment_stability",
+      "definition": "1 / (1 + mean_recent_flip_count_of_clause_vars) (resistance to churn)",
+      "scale_invariant": true,
+      "range_hint": [
+        0.0,
+        1.0
+      ],
+      "estimated_cost_us": 0.4
+    },
+    {
+      "obs_id": "sat_marginal_improvement",
+      "dimension": "marginal_improvement_rate",
+      "domain": "SAT",
+      "name": "marginal_drop_rate",
+      "definition": "(best_unsat_window_ago - best_unsat) / max(1.0, window_flips / 100.0)",
+      "scale_invariant": true,
+      "range_hint": [
+        0.0,
+        5.0
+      ],
+      "estimated_cost_us": 0.3
+    },
+    {
+      "obs_id": "rcpsp_constraint_pressure",
+      "dimension": "constraint_pressure",
+      "domain": "RCPSP",
+      "name": "cpm_gap_ratio",
+      "definition": "(cur_makespan - cpm_lb) / max(1.0, cpm_lb) & resource_peak_pressure",
+      "scale_invariant": true,
+      "range_hint": [
+        0.0,
+        3.0
+      ],
+      "estimated_cost_us": 1.5
+    },
+    {
+      "obs_id": "rcpsp_structural_criticality",
+      "dimension": "structural_criticality",
+      "domain": "RCPSP",
+      "name": "bottleneck_criticality",
+      "definition": "fraction of jobs on tight resource-peak intervals or zero-slack critical chain",
+      "scale_invariant": true,
+      "range_hint": [
+        0.0,
+        1.0
+      ],
+      "estimated_cost_us": 4.0
+    },
+    {
+      "obs_id": "rcpsp_search_stagnation",
+      "dimension": "search_stagnation",
+      "domain": "RCPSP",
+      "name": "norm_stagnation",
+      "definition": "stag_iters / max(1.0, 0.35 * n_jobs) (scale-normalized stagnation)",
+      "scale_invariant": true,
+      "range_hint": [
+        0.0,
+        10.0
+      ],
+      "estimated_cost_us": 0.2
+    },
+    {
+      "obs_id": "rcpsp_neighborhood_mobility",
+      "dimension": "neighborhood_mobility",
+      "domain": "RCPSP",
+      "name": "feasible_swap_density",
+      "definition": "fraction of adjacent list pairs (u, v) with u not predecessor of v",
+      "scale_invariant": true,
+      "range_hint": [
+        0.0,
+        1.0
+      ],
+      "estimated_cost_us": 3.0
+    },
+    {
+      "obs_id": "rcpsp_structure_preservation",
+      "dimension": "structure_preservation",
+      "domain": "RCPSP",
+      "name": "incumbent_retention",
+      "definition": "fraction of jobs within +-2 positions of best incumbent activity list",
+      "scale_invariant": true,
+      "range_hint": [
+        0.0,
+        1.0
+      ],
+      "estimated_cost_us": 2.5
+    },
+    {
+      "obs_id": "rcpsp_marginal_improvement",
+      "dimension": "marginal_improvement_rate",
+      "domain": "RCPSP",
+      "name": "marginal_mk_drop",
+      "definition": "(best_mk_10_iters_ago - best_mk) / max(1.0, cpm_lb * 0.01)",
+      "scale_invariant": true,
+      "range_hint": [
+        0.0,
+        10.0
+      ],
+      "estimated_cost_us": 0.3
+    }
+  ],
+  "n_sat_counterfactual_probes": 180,
+  "n_rcpsp_counterfactual_probes": 112,
+  "sat_explore_advantage_mean": -0.5333,
+  "rcpsp_explore_advantage_mean": 0.4286,
+  "observable_predictiveness_comparison": {
+    "constraint_pressure": {
+      "sat_corr_with_explore_advantage": -0.0946,
+      "rcpsp_corr_with_explore_advantage": 0.0921,
+      "same_directional_semantics": false,
+      "semantic_alignment_note": "DIVERGENT_OR_WEAK: do NOT blindly equate across domains!"
+    },
+    "structural_criticality": {
+      "sat_corr_with_explore_advantage": 0.0629,
+      "rcpsp_corr_with_explore_advantage": 0.0413,
+      "same_directional_semantics": false,
+      "semantic_alignment_note": "DIVERGENT_OR_WEAK: do NOT blindly equate across domains!"
+    },
+    "search_stagnation": {
+      "sat_corr_with_explore_advantage": 0.0476,
+      "rcpsp_corr_with_explore_advantage": -0.0753,
+      "same_directional_semantics": false,
+      "semantic_alignment_note": "DIVERGENT_OR_WEAK: do NOT blindly equate across domains!"
+    },
+    "neighborhood_mobility": {
+      "sat_corr_with_explore_advantage": 0.0201,
+      "rcpsp_corr_with_explore_advantage": -0.0089,
+      "same_directional_semantics": false,
+      "semantic_alignment_note": "DIVERGENT_OR_WEAK: do NOT blindly equate across domains!"
+    },
+    "structure_preservation": {
+      "sat_corr_with_explore_advantage": -0.0536,
+      "rcpsp_corr_with_explore_advantage": 0.0719,
+      "same_directional_semantics": false,
+      "semantic_alignment_note": "DIVERGENT_OR_WEAK: do NOT blindly equate across domains!"
+    },
+    "marginal_improvement_rate": {
+      "sat_corr_with_explore_advantage": 0.1085,
+      "rcpsp_corr_with_explore_advantage": -0.138,
+      "same_directional_semantics": false,
+      "semantic_alignment_note": "DIVERGENT_OR_WEAK: do NOT blindly equate across domains!"
+    }
+  },
+  "established_native_controls_dev_0.08s": {
+    "NATIVE_BASE_ILS_0.15": {
+      "mean_makespan": 159.3472,
+      "mean_gap_above_cpm": 94.1389,
+      "all_feasible": true,
+      "rel_vs_base_pct": 0.0,
+      "p_perm_vs_base": 1.0,
+      "w_l_t_vs_base": [
+        0,
+        0,
+        24
+      ]
+    },
+    "CONSTANT_TUNED_ILS_0.30": {
+      "mean_makespan": 158.0556,
+      "mean_gap_above_cpm": 92.8472,
+      "all_feasible": true,
+      "rel_vs_base_pct": 0.811,
+      "p_perm_vs_base": 0.035976,
+      "w_l_t_vs_base": [
+        14,
+        7,
+        3
+      ]
+    },
+    "ESTABLISHED_AOS_UCB_RCPSP": {
+      "mean_makespan": 158.6667,
+      "mean_gap_above_cpm": 93.4583,
+      "all_feasible": true,
+      "rel_vs_base_pct": 0.427,
+      "p_perm_vs_base": 0.184544,
+      "w_l_t_vs_base": [
+        12,
+        10,
+        2
+      ]
+    },
+    "ESTABLISHED_ALNS_RCPSP": {
+      "mean_makespan": 156.5833,
+      "mean_gap_above_cpm": 91.375,
+      "all_feasible": true,
+      "rel_vs_base_pct": 1.735,
+      "p_perm_vs_base": 0.003997,
+      "w_l_t_vs_base": [
+        17,
+        5,
+        2
+      ]
+    }
+  },
+  "elapsed_wall_sec": 24.692
+}
