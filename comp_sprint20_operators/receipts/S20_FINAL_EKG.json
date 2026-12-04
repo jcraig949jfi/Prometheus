@@ -1,0 +1,524 @@
+{
+  "artifacts": [
+    {
+      "artifact_id": "eka_2653edc6c39849ef0224abd9",
+      "builtin_ref": "s20_p5_cumulative_discovery:run_s20_p5_cde",
+      "canonical_dsl": null,
+      "claim": "5-generation sequential cumulative structural operator archive, retrieval & composition engine (S20-CDE-01).",
+      "compatibility_constraints": [
+        "operates_over_s20_structural_op_vm"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_9b888471286f9f80a07212a0",
+        "eka_67e5e7cda74ea06bcacfca7f",
+        "eka_85dc92caf14c07821053b4cd",
+        "eka_2c8d607dccd31829b8e48372",
+        "eka_904df59e446e42ee275f6dea",
+        "eka_762466cc899d038007f9c66b",
+        "eka_8ada57a6fff2b51590b4b5cd"
+      ],
+      "dsl_source": null,
+      "evidence_receipts": [
+        {
+          "artifact_id": "eka_2653edc6c39849ef0224abd9",
+          "authority_id": "prometheus_s20_independent_harness",
+          "benchmark_manifest_sha256": "7f85b8878b7e849871812939a27a2811",
+          "benchmark_split": "S20_CDE_G2_TO_G5",
+          "harness_seal_sha256": "be832d5782e43470ec4c2f69003c79bf827f1319bdf044a9c8f820c16e74ed9a",
+          "hmac_signature": "16d93442999f5174f59cdc6825084684e17ea1a8da753780a551675a2dada0a0",
+          "implementation_digest": "impl_7ceca3e257faa605cb1f89c4",
+          "issued_utc": 1796412811.958,
+          "metrics": {
+            "cf6_passed": false,
+            "cum_vs_mem_cpu_pct": 5.71,
+            "cum_vs_mem_evals_pct": 11.9,
+            "cum_vs_shuf_cpu_pct": 22.61,
+            "p_holm_map": {
+              "CUM_vs_MEM_amort_cpu": 1.0,
+              "CUM_vs_MEM_evals": 1.0,
+              "CUM_vs_SHUF_amort_cpu": 0.15996,
+              "CUM_vs_SHUF_evals": 0.12747,
+              "TGT_CUM_vs_MEM_evals": 1.0
+            }
+          },
+          "passed_criteria": false,
+          "receipt_id": "rcpt_d3b2dd9fb4cc1fc4aaee9ed1"
+        }
+      ],
+      "formal_preconditions": [
+        "frozen_generation_boundary_snapshots",
+        "censored_run_accounting",
+        "amortized_prior_cpu"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_7ceca3e257faa605cb1f89c4",
+      "invariants": [
+        "I_ZERO_FUTURE_LEAKAGE",
+        "I_EXACT_RCPSP_FEASIBILITY"
+      ],
+      "kind": "FROZEN_PRIMITIVE",
+      "known_failure_regimes": [
+        "requires_non_trivial_cross_generation_structural_overlap"
+      ],
+      "lifecycle_state": "DISCOVERED",
+      "name": "S20_P5_CUMULATIVE_DISCOVERY_ENGINE",
+      "record_digest": "rd_471b219ef4b815f7a6cefef652a8a07c",
+      "resource_profile": {
+        "prior_sat_acq_cpu_sec": 4.0
+      },
+      "revocation_lineage": [],
+      "scope": "rcpsp_s20_cde_5gen",
+      "typed_interface": {
+        "max_evals_per_gen": 12,
+        "n_generations": 5,
+        "n_lineages": 4
+      },
+      "verification_certificate": null,
+      "verification_status": "UNVERIFIED_CANDIDATE"
+    },
+    {
+      "artifact_id": "eka_2c8d607dccd31829b8e48372",
+      "builtin_ref": "s20_structural_op_vm:M2_CRIT_REINSERT",
+      "canonical_dsl": null,
+      "claim": "Composable structural operator M2_CRIT_REINSERT (provenance=LITERATURE_DERIVED_HARTMANN_KOLISCH).",
+      "compatibility_constraints": [
+        "composable_with_s20_portfolio"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_9b888471286f9f80a07212a0"
+      ],
+      "dsl_source": null,
+      "evidence_receipts": [],
+      "formal_preconditions": [
+        "s20_p1_vm_validated"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_8d8c17b94f7003c964fba002",
+      "invariants": [
+        "I_RCPSP_100pct_feasibility"
+      ],
+      "kind": "FROZEN_PRIMITIVE",
+      "known_failure_regimes": [
+        "antagonistic_with_M5_when_paired_with_M3"
+      ],
+      "lifecycle_state": "DISCOVERED",
+      "name": "M2_CRIT_REINSERT",
+      "record_digest": "rd_7bb7ad89e3057b42bb3d1daae222c6a0",
+      "resource_profile": {
+        "prim_work": 11
+      },
+      "revocation_lineage": [],
+      "scope": "rcpsp_s20_psplib",
+      "typed_interface": {
+        "applicability_dsl": "True",
+        "steps": [
+          [
+            "RC_SELECT_CRITICAL_BLOCK",
+            0.25
+          ],
+          [
+            "RC_CRITICAL_REINSERT",
+            5.0
+          ],
+          [
+            "RC_FBI_REPAIR",
+            1.0
+          ],
+          [
+            "RC_TX_COMMIT",
+            0.015
+          ]
+        ],
+        "work": 11
+      },
+      "verification_certificate": null,
+      "verification_status": "UNVERIFIED_CANDIDATE"
+    },
+    {
+      "artifact_id": "eka_67e5e7cda74ea06bcacfca7f",
+      "builtin_ref": "s20_structural_op_vm:M0_PEAK_WORK_REPAIR",
+      "canonical_dsl": null,
+      "claim": "Composable structural operator M0_PEAK_WORK_REPAIR (provenance=SOURCE_TRANSLATED_HOTSPOT_RECONSTRUCT).",
+      "compatibility_constraints": [
+        "composable_with_s20_portfolio"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_9b888471286f9f80a07212a0"
+      ],
+      "dsl_source": null,
+      "evidence_receipts": [],
+      "formal_preconditions": [
+        "s20_p1_vm_validated"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_3550b3c62ad2f3e6282dab0d",
+      "invariants": [
+        "I_RCPSP_100pct_feasibility"
+      ],
+      "kind": "FROZEN_PRIMITIVE",
+      "known_failure_regimes": [
+        "antagonistic_with_M5_when_paired_with_M3"
+      ],
+      "lifecycle_state": "DISCOVERED",
+      "name": "M0_PEAK_WORK_REPAIR",
+      "record_digest": "rd_ef0235e3285ee36d3c8cfc4189770f97",
+      "resource_profile": {
+        "prim_work": 13
+      },
+      "revocation_lineage": [],
+      "scope": "rcpsp_s20_psplib",
+      "typed_interface": {
+        "applicability_dsl": "True",
+        "steps": [
+          [
+            "RC_SELECT_PEAK_WINDOW",
+            0.26
+          ],
+          [
+            "RC_DESTROY_REPAIR_WORK",
+            0.22
+          ],
+          [
+            "RC_FBI_REPAIR",
+            1.0
+          ],
+          [
+            "RC_TX_COMMIT",
+            0.025
+          ]
+        ],
+        "work": 13
+      },
+      "verification_certificate": null,
+      "verification_status": "UNVERIFIED_CANDIDATE"
+    },
+    {
+      "artifact_id": "eka_762466cc899d038007f9c66b",
+      "builtin_ref": "s20_structural_op_vm:M4_STAG_ESCAPE_PEAK",
+      "canonical_dsl": null,
+      "claim": "Composable structural operator M4_STAG_ESCAPE_PEAK (provenance=SOURCE_TRANSLATED_STAGNATION_ESCAPE).",
+      "compatibility_constraints": [
+        "composable_with_s20_portfolio"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_9b888471286f9f80a07212a0"
+      ],
+      "dsl_source": null,
+      "evidence_receipts": [],
+      "formal_preconditions": [
+        "s20_p1_vm_validated"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_c2f7e0cf5c551dbb96d502c9",
+      "invariants": [
+        "I_RCPSP_100pct_feasibility"
+      ],
+      "kind": "FROZEN_PRIMITIVE",
+      "known_failure_regimes": [
+        "antagonistic_with_M5_when_paired_with_M3"
+      ],
+      "lifecycle_state": "DISCOVERED",
+      "name": "M4_STAG_ESCAPE_PEAK",
+      "record_digest": "rd_afd5e6b2b0cf50c4cf93a03833d0246c",
+      "resource_profile": {
+        "prim_work": 13
+      },
+      "revocation_lineage": [],
+      "scope": "rcpsp_s20_psplib",
+      "typed_interface": {
+        "applicability_dsl": "norm_stagnation >= 0.45",
+        "steps": [
+          [
+            "RC_SELECT_PEAK_WINDOW",
+            0.38
+          ],
+          [
+            "RC_DESTROY_REPAIR_WORK",
+            0.55
+          ],
+          [
+            "RC_FBI_REPAIR",
+            1.0
+          ],
+          [
+            "RC_TX_COMMIT",
+            0.05
+          ]
+        ],
+        "work": 13
+      },
+      "verification_certificate": null,
+      "verification_status": "UNVERIFIED_CANDIDATE"
+    },
+    {
+      "artifact_id": "eka_85dc92caf14c07821053b4cd",
+      "builtin_ref": "s20_structural_op_vm:M1_BOT_LFT_REPAIR",
+      "canonical_dsl": null,
+      "claim": "Composable structural operator M1_BOT_LFT_REPAIR (provenance=DETERMINISTIC_TARGET_SYNTHESIS).",
+      "compatibility_constraints": [
+        "composable_with_s20_portfolio"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_9b888471286f9f80a07212a0"
+      ],
+      "dsl_source": null,
+      "evidence_receipts": [],
+      "formal_preconditions": [
+        "s20_p1_vm_validated"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_c72746018a891af47639a869",
+      "invariants": [
+        "I_RCPSP_100pct_feasibility"
+      ],
+      "kind": "FROZEN_PRIMITIVE",
+      "known_failure_regimes": [
+        "antagonistic_with_M5_when_paired_with_M3"
+      ],
+      "lifecycle_state": "DISCOVERED",
+      "name": "M1_BOT_LFT_REPAIR",
+      "record_digest": "rd_140ff96f96cc640db49e07e8afa6cf7e",
+      "resource_profile": {
+        "prim_work": 13
+      },
+      "revocation_lineage": [],
+      "scope": "rcpsp_s20_psplib",
+      "typed_interface": {
+        "applicability_dsl": "True",
+        "steps": [
+          [
+            "RC_SELECT_BOTTLENECK_SUB",
+            0.24
+          ],
+          [
+            "RC_DESTROY_REPAIR_LFT",
+            0.28
+          ],
+          [
+            "RC_FBI_REPAIR",
+            1.0
+          ],
+          [
+            "RC_TX_COMMIT",
+            0.02
+          ]
+        ],
+        "work": 13
+      },
+      "verification_certificate": null,
+      "verification_status": "UNVERIFIED_CANDIDATE"
+    },
+    {
+      "artifact_id": "eka_8ada57a6fff2b51590b4b5cd",
+      "builtin_ref": "s20_structural_op_vm:M5_ADJ_LOCAL_REFINE",
+      "canonical_dsl": null,
+      "claim": "Composable structural operator M5_ADJ_LOCAL_REFINE (provenance=DETERMINISTIC_TARGET_SYNTHESIS).",
+      "compatibility_constraints": [
+        "composable_with_s20_portfolio"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_9b888471286f9f80a07212a0"
+      ],
+      "dsl_source": null,
+      "evidence_receipts": [],
+      "formal_preconditions": [
+        "s20_p1_vm_validated"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_dad9a643a8b6b8a8eeed4d8f",
+      "invariants": [
+        "I_RCPSP_100pct_feasibility"
+      ],
+      "kind": "FROZEN_PRIMITIVE",
+      "known_failure_regimes": [
+        "antagonistic_with_M5_when_paired_with_M3"
+      ],
+      "lifecycle_state": "DISCOVERED",
+      "name": "M5_ADJ_LOCAL_REFINE",
+      "record_digest": "rd_a2960fd9c5073ef106f3e2f2d6736ad3",
+      "resource_profile": {
+        "prim_work": 10
+      },
+      "revocation_lineage": [],
+      "scope": "rcpsp_s20_psplib",
+      "typed_interface": {
+        "applicability_dsl": "True",
+        "steps": [
+          [
+            "RC_SELECT_CRITICAL_BLOCK",
+            0.2
+          ],
+          [
+            "RC_ADJACENT_SHAKE",
+            0.18
+          ],
+          [
+            "RC_FBI_REPAIR",
+            1.0
+          ],
+          [
+            "RC_TX_COMMIT",
+            0.005
+          ]
+        ],
+        "work": 10
+      },
+      "verification_certificate": null,
+      "verification_status": "UNVERIFIED_CANDIDATE"
+    },
+    {
+      "artifact_id": "eka_904df59e446e42ee275f6dea",
+      "builtin_ref": "s20_structural_op_vm:M3_RAND_SLACK_REPAIR",
+      "canonical_dsl": null,
+      "claim": "Composable structural operator M3_RAND_SLACK_REPAIR (provenance=LITERATURE_DERIVED_ALNS_ROPKE).",
+      "compatibility_constraints": [
+        "composable_with_s20_portfolio"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_9b888471286f9f80a07212a0"
+      ],
+      "dsl_source": null,
+      "evidence_receipts": [],
+      "formal_preconditions": [
+        "s20_p1_vm_validated"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_e209d47e4377a83ed15e76a1",
+      "invariants": [
+        "I_RCPSP_100pct_feasibility"
+      ],
+      "kind": "FROZEN_PRIMITIVE",
+      "known_failure_regimes": [
+        "antagonistic_with_M5_when_paired_with_M3"
+      ],
+      "lifecycle_state": "DISCOVERED",
+      "name": "M3_RAND_SLACK_REPAIR",
+      "record_digest": "rd_9958dc021592b51beb98c292b4d29767",
+      "resource_profile": {
+        "prim_work": 12
+      },
+      "revocation_lineage": [],
+      "scope": "rcpsp_s20_psplib",
+      "typed_interface": {
+        "applicability_dsl": "True",
+        "steps": [
+          [
+            "RC_SELECT_RANDOM_WINDOW",
+            0.28
+          ],
+          [
+            "RC_DESTROY_REPAIR_SLACK",
+            0.24
+          ],
+          [
+            "RC_FBI_REPAIR",
+            1.0
+          ],
+          [
+            "RC_TX_COMMIT",
+            0.025
+          ]
+        ],
+        "work": 12
+      },
+      "verification_certificate": null,
+      "verification_status": "UNVERIFIED_CANDIDATE"
+    },
+    {
+      "artifact_id": "eka_9b888471286f9f80a07212a0",
+      "builtin_ref": "s20_structural_op_vm:compile_structural_operator",
+      "canonical_dsl": null,
+      "claim": "Typed, bounded, transactional structural operator DSL & VM (11 RCPSP + 6 SAT primitives, 0 differential errors).",
+      "compatibility_constraints": [
+        "preserves_s19_scalar_vm"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [],
+      "dsl_source": null,
+      "evidence_receipts": [
+        {
+          "artifact_id": "eka_9b888471286f9f80a07212a0",
+          "authority_id": "prometheus_s20_independent_harness",
+          "benchmark_manifest_sha256": "3b737c3518e6bfd175d3cb0cdb14b72b",
+          "benchmark_split": "S20_P1_DIFF_AND_FUZZ",
+          "harness_seal_sha256": "be832d5782e43470ec4c2f69003c79bf827f1319bdf044a9c8f820c16e74ed9a",
+          "hmac_signature": "645c2340a6886ec276ab5acff4222dde82e6faa7331289bfd98cfcf1de97d5bc",
+          "implementation_digest": "impl_6b96255c5dcb4f076dc4bbf1",
+          "issued_utc": 1796412811.957,
+          "metrics": {
+            "malformed_rejected": "6/6",
+            "rcpsp_diff_ok": 8,
+            "sat_diff_ok": 8
+          },
+          "passed_criteria": true,
+          "receipt_id": "rcpt_b920f053ebbb63b368a9c811"
+        }
+      ],
+      "formal_preconditions": [
+        "static_stage_type_check",
+        "exact_feasibility_and_witness_verifiers"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_6b96255c5dcb4f076dc4bbf1",
+      "invariants": [
+        "I_ZERO_DIFF_ERR",
+        "I_TX_EXACT_ROLLBACK",
+        "I_NEVER_CLAIM_UNSAT"
+      ],
+      "kind": "FROZEN_PRIMITIVE",
+      "known_failure_regimes": [],
+      "lifecycle_state": "VERIFIED",
+      "name": "S20_P1_STRUCTURAL_OPERATOR_VM",
+      "record_digest": "rd_be88c9ba7d4aa02ec20029239eeae03e",
+      "resource_profile": {
+        "paid_llm_spend_usd": 0.0
+      },
+      "revocation_lineage": [],
+      "scope": "rcpsp_and_sat_structural_operators",
+      "typed_interface": {
+        "harness_seal": "be832d5782e43470ec4c2f69003c79bf827f1319bdf044a9c8f820c16e74ed9a",
+        "max_prim_work": 24,
+        "max_seq_len": 6,
+        "rcpsp_prims": 11,
+        "sat_prims": 6
+      },
+      "verification_certificate": {
+        "artifact_id": "eka_9b888471286f9f80a07212a0",
+        "authority_id": "prometheus_s20_independent_harness",
+        "benchmark_manifest_sha256": "3b737c3518e6bfd175d3cb0cdb14b72b",
+        "benchmark_split": "S20_P1_DIFF_AND_FUZZ",
+        "harness_seal_sha256": "be832d5782e43470ec4c2f69003c79bf827f1319bdf044a9c8f820c16e74ed9a",
+        "hmac_signature": "645c2340a6886ec276ab5acff4222dde82e6faa7331289bfd98cfcf1de97d5bc",
+        "implementation_digest": "impl_6b96255c5dcb4f076dc4bbf1",
+        "issued_utc": 1796412811.957,
+        "metrics": {
+          "malformed_rejected": "6/6",
+          "rcpsp_diff_ok": 8,
+          "sat_diff_ok": 8
+        },
+        "passed_criteria": true,
+        "receipt_id": "rcpt_b920f053ebbb63b368a9c811"
+      },
+      "verification_status": "VERIFIED_AUTHENTICATED"
+    }
+  ],
+  "count": 8,
+  "graph_digest": "76affb0d58f6e53fc8ac77f70ad6487cb8d71c97dc1fecebb9e9d5d4b898833b",
+  "harness_seal_sha256": "5a3a628c30bdb9f80f400222daeaa51108932e207dd3c459d954a81fd6a28b27",
+  "schema_version": "prometheus_ekg_v1_executable"
+}

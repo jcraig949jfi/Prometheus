@@ -1,0 +1,163 @@
+{
+  "stage": "SPRINT20_P0_CLOSURE_AND_ATTRIBUTION_AUDIT",
+  "paid_llm_spend_usd": 0.0,
+  "s19_closure_and_ood_audit": {
+    "all_s19_receipts_present": true,
+    "s19_paid_spend_usd": 0.0,
+    "s19_ekg_integrity_ok": true,
+    "s19_ekg_n_artifacts": 5,
+    "s18_sat_confirm_still_untouched": true,
+    "s19_held_gates_preserved": true,
+    "ood_arm_e_vs_g16_audit": {
+      "raw_id_p_perm": 0.508898,
+      "raw_ood_p_perm": 0.038392,
+      "holm_2_split_ood_p": 0.076784,
+      "holm_6_contrast_ood_p": 0.076784,
+      "survives_multiplicity_at_0.05": false,
+      "paired_delta_mean_pct": 0.2588,
+      "paired_delta_median_pct": 0.226,
+      "paired_delta_min_max_pct": [
+        -1.068,
+        1.609
+      ],
+      "leave_largest_win_out_mean_pct": 0.2153,
+      "by_family": {
+        "": {
+          "n": 16,
+          "mean_pct": 0.096,
+          "wins": 8
+        },
+        "bimod": {
+          "n": 8,
+          "mean_pct": 0.29,
+          "wins": 7
+        },
+        "tight": {
+          "n": 8,
+          "mean_pct": 0.553,
+          "wins": 7
+        }
+      },
+      "search_space_equivalence": {
+        "arm_e_active_hooks": [
+          "s19_perturb_strength",
+          "s19_restart_gate"
+        ],
+        "arm_g16_active_hooks": [
+          "s19_perturb_strength"
+        ],
+        "exact_hook_grammar_equivalence": false,
+        "confound_identified": "In Sprint 19 P4, ARM_E's pool included `s19_restart_gate` (contributing +0.226% on VAL), whereas `_build_arm_g_target_only_pool()` sampled only `s19_perturb_strength`, `s19_accept_margin`, and `s19_swap_selector` (omitting `s19_restart_gate`). Therefore Sprint 19's +0.291% OOD edge (already non-significant after 2-split Holm p=0.0768) MUST be downgraded to EXPLORATORY_CONFOUNDED and strictly eliminated by matched grammars in Sprint 20!"
+      },
+      "honest_reclassification": "EXPLORATORY_ONLY_FAILS_MULTIPLICITY_AND_GRAMMAR_ASYMMETRY"
+    }
+  },
+  "p2_polarity_bootstrap_stability_s20_dev": {
+    "n_sat_probes": 204,
+    "n_rcpsp_probes": 112,
+    "n_boot": 2000,
+    "by_dimension": {
+      "constraint_pressure": {
+        "sat_r": -0.3486,
+        "sat_r_ci95": [
+          -0.5557,
+          -0.084
+        ],
+        "rcpsp_r": -0.0443,
+        "rcpsp_r_ci95": [
+          -0.1716,
+          0.1042
+        ],
+        "boot_prob_opposite_sign": 0.2825,
+        "stable_polarity_reversal_gt_90pct": false
+      },
+      "structural_criticality": {
+        "sat_r": 0.1385,
+        "sat_r_ci95": [
+          -0.0292,
+          0.2852
+        ],
+        "rcpsp_r": 0.0497,
+        "rcpsp_r_ci95": [
+          -0.1237,
+          0.1904
+        ],
+        "boot_prob_opposite_sign": 0.254,
+        "stable_polarity_reversal_gt_90pct": false
+      },
+      "search_stagnation": {
+        "sat_r": 0.157,
+        "sat_r_ci95": [
+          0.0597,
+          0.2521
+        ],
+        "rcpsp_r": -0.1247,
+        "rcpsp_r_ci95": [
+          -0.2432,
+          -0.0129
+        ],
+        "boot_prob_opposite_sign": 0.9845,
+        "stable_polarity_reversal_gt_90pct": true
+      },
+      "neighborhood_mobility": {
+        "sat_r": -0.2148,
+        "sat_r_ci95": [
+          -0.4143,
+          -0.0022
+        ],
+        "rcpsp_r": 0.0016,
+        "rcpsp_r_ci95": [
+          -0.1105,
+          0.1493
+        ],
+        "boot_prob_opposite_sign": 0.5025,
+        "stable_polarity_reversal_gt_90pct": false
+      },
+      "structure_preservation": {
+        "sat_r": -0.2488,
+        "sat_r_ci95": [
+          -0.4176,
+          -0.0759
+        ],
+        "rcpsp_r": 0.13,
+        "rcpsp_r_ci95": [
+          0.0301,
+          0.2068
+        ],
+        "boot_prob_opposite_sign": 0.9925,
+        "stable_polarity_reversal_gt_90pct": true
+      },
+      "marginal_improvement_rate": {
+        "sat_r": -0.2764,
+        "sat_r_ci95": [
+          -0.4694,
+          -0.0705
+        ],
+        "rcpsp_r": 0.0718,
+        "rcpsp_r_ci95": [
+          -0.1484,
+          0.3398
+        ],
+        "boot_prob_opposite_sign": 0.6965,
+        "stable_polarity_reversal_gt_90pct": false
+      }
+    }
+  },
+  "c_kernel_vs_vm_speedup_decomposition": {
+    "python_base_fps": 334482.1,
+    "python_noop_interp_fps": 305237.9,
+    "python_active_interp_fps": 280208.3,
+    "c_base_hardcoded_fps": 8568902.4,
+    "c_noop_vm_fps": 8388527.8,
+    "c_active_vm_fps": 8136933.1,
+    "factorization": {
+      "pure_c_kernel_speedup_factor": 25.62,
+      "python_interpreter_modular_retention": 0.8377,
+      "c_vm_modular_retention": 0.9496,
+      "vm_modular_efficiency_gain_factor": 1.1335,
+      "combined_active_speedup_check": 29.04,
+      "honest_attribution": "Of the 29.04x total active-hook speedup, 25.62x comes from moving the WalkSAT loop from Python to C, while 1.134x comes from the compiled C VM preserving 95.0% modular parity vs 83.8% in Python!"
+    }
+  },
+  "elapsed_wall_sec": 3.799
+}

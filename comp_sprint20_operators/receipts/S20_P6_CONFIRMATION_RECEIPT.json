@@ -1,0 +1,216 @@
+{
+  "stage": "SPRINT20_P6_GATED_CONFIRMATION_AND_FINAL_EKG",
+  "paid_llm_spend_usd": 0.0,
+  "harness_seal_sha256": "be832d5782e43470ec4c2f69003c79bf827f1319bdf044a9c8f820c16e74ed9a",
+  "s18_sat_confirm_splits_preserved_untouched": [
+    "S18_SAT_CONFIRM_ID",
+    "S18_SAT_CONFIRM_OOD"
+  ],
+  "s20_confirmation_reserves_preserved_untouched": {
+    "S20_RCPSP_CONFIRM_ID": "b76eb6f0c38fb1c010f6f29c7efbb4d6a728c05a821aa21bcbb13d7c6d0ed6e4",
+    "S20_RCPSP_CONFIRM_OOD": "d440b2776a345fe0e8f0fed551d3a3afce181a641362b1ac308c1d193edc218f",
+    "S20_SHIFT_CONFIRM_A_TIGHT_BOT": "09468ad57725fec94d742963e6709a5ae7a2d8933656bc3e6eb96096a1b4ba24",
+    "S20_SHIFT_CONFIRM_B_DEEP_SPARSE": "78fdbbd29a34532c5aa758ef5377aa8113be2f516122648d0af890d447eff478",
+    "S20_SHIFT_CONFIRM_C_BIMODAL_COUPLED": "0e7c1c6fabd250e64198f329b40b89884a1aa5639fa178226d68c843e8623479"
+  },
+  "claim_families": {
+    "claim_family_1_structural_vm_integrity": {
+      "passed": true,
+      "verdict": "VERIFIED_AUTHENTICATED",
+      "evidence": {
+        "rcpsp_instances_bit_identical": 8,
+        "sat_instances_bit_identical": 8,
+        "all_exact_parity": true
+      }
+    },
+    "claim_family_2_practical_optimization_gate": {
+      "passed": false,
+      "verdict": "HELD_RESERVE_PRESERVED",
+      "val_arm_g_vs_ils_pct": 1.087,
+      "val_arm_g_vs_alns_pct": -0.988,
+      "val_arm_b_vs_ils_pct": 1.719,
+      "val_arm_b_vs_alns_pct": -0.342,
+      "confirmation_reserves_preserved": [
+        "S20_RCPSP_CONFIRM_ID",
+        "S20_RCPSP_CONFIRM_OOD"
+      ],
+      "reason": "Composed ARM_G (+1.09%) did not clear >=1.5% on VAL and did not beat frozen S19 ALNS (+2.06%); confirmation reserves preserved untouched per P6 contract."
+    },
+    "claim_family_3_structural_composition_advantage": {
+      "passed": false,
+      "verdict": "HELD_RESERVE_PRESERVED",
+      "val_arm_g_vs_matched_aos_pct": -0.227,
+      "val_arm_g_vs_best_single_pct": -0.173,
+      "dev_64_subset_synergies_logged": [
+        {
+          "pair": [
+            "M1_BOT_LFT_REPAIR",
+            "M2_CRIT_REINSERT"
+          ],
+          "gain_i": -0.1738,
+          "gain_j": -0.3475,
+          "gain_ij": 0.2896,
+          "synergy_over_best_constituent_pct": 0.4634,
+          "superadditivity_pct": 0.8109,
+          "interaction_class": "SYNERGISTIC"
+        },
+        {
+          "pair": [
+            "M3_RAND_SLACK_REPAIR",
+            "M4_STAG_ESCAPE_PEAK"
+          ],
+          "gain_i": 1.2859,
+          "gain_j": 0.4634,
+          "gain_ij": 1.506,
+          "synergy_over_best_constituent_pct": 0.2201,
+          "superadditivity_pct": -0.2433,
+          "interaction_class": "SYNERGISTIC"
+        },
+        {
+          "pair": [
+            "M0_PEAK_WORK_REPAIR",
+            "M2_CRIT_REINSERT"
+          ],
+          "gain_i": 0.5908,
+          "gain_j": -0.3475,
+          "gain_ij": 0.7994,
+          "synergy_over_best_constituent_pct": 0.2086,
+          "superadditivity_pct": 0.5561,
+          "interaction_class": "SYNERGISTIC"
+        }
+      ],
+      "dev_64_subset_antagonisms_logged": [
+        {
+          "pair": [
+            "M2_CRIT_REINSERT",
+            "M3_RAND_SLACK_REPAIR"
+          ],
+          "gain_i": -0.3475,
+          "gain_j": 1.2859,
+          "gain_ij": 0.9731,
+          "synergy_over_best_constituent_pct": -0.3128,
+          "superadditivity_pct": 0.0347,
+          "interaction_class": "ANTAGONISTIC"
+        },
+        {
+          "pair": [
+            "M1_BOT_LFT_REPAIR",
+            "M3_RAND_SLACK_REPAIR"
+          ],
+          "gain_i": -0.1738,
+          "gain_j": 1.2859,
+          "gain_ij": 0.9384,
+          "synergy_over_best_constituent_pct": -0.3475,
+          "superadditivity_pct": -0.1737,
+          "interaction_class": "ANTAGONISTIC"
+        },
+        {
+          "pair": [
+            "M3_RAND_SLACK_REPAIR",
+            "M5_ADJ_LOCAL_REFINE"
+          ],
+          "gain_i": 1.2859,
+          "gain_j": -0.3012,
+          "gain_ij": 0.614,
+          "synergy_over_best_constituent_pct": -0.6719,
+          "superadditivity_pct": -0.3707,
+          "interaction_class": "ANTAGONISTIC"
+        }
+      ],
+      "confirmation_reserves_preserved": [
+        "S20_RCPSP_CONFIRM_ID",
+        "S20_RCPSP_CONFIRM_OOD"
+      ],
+      "reason": "64-subset factorial found real DEV synergy (M1+M2 +0.46%, M3+M4 +0.22%) and antagonism (M3+M5 -0.67%), but DEV-selected ARM_G overfit on VAL vs matched AOS (-0.23%) and fixed round-robin ARM_B (+1.72%)."
+    },
+    "claim_family_4_cross_domain_transfer_matched_primitives": {
+      "passed": false,
+      "verdict": "HELD_RESERVE_PRESERVED",
+      "val_arm_e_vs_arm_d_target_only_pct": -0.489,
+      "val_arm_e_vs_arm_d_p": 0.020993,
+      "val_arm_e_vs_arm_f_shuffled_pct": 1.054,
+      "val_arm_e_vs_arm_f_p": 0.000666,
+      "confirmation_reserves_preserved": [
+        "S20_RCPSP_CONFIRM_ID",
+        "S20_RCPSP_CONFIRM_OOD"
+      ],
+      "reason": "ARM_E beat shuffled ARM_F (+1.054%, p=0.0007) but LOST to grammar-matched target-only ARM_D (-0.489%, p=0.021) once grammar asymmetry was eliminated."
+    },
+    "claim_family_5_multi_module_selective_plasticity": {
+      "passed": false,
+      "verdict": "HELD_RESERVE_PRESERVED",
+      "dev_regret_reduction_vs_frozen_pct": -18.25,
+      "dev_selective_vs_aos_pct": -0.33,
+      "mechanical_invariants_verified": {
+        "dependency_orphan_violations": 0,
+        "incompatibility_coactivation_violations": 0,
+        "unrelated_invariant_preservation_pct": 100.0,
+        "cpu_savings_vs_rediscovery_pct": 65.28
+      },
+      "confirmation_reserves_preserved": [
+        "S20_SHIFT_CONFIRM_A_TIGHT_BOT",
+        "S20_SHIFT_CONFIRM_B_DEEP_SPARSE",
+        "S20_SHIFT_CONFIRM_C_BIMODAL_COUPLED"
+      ],
+      "reason": "Single-instance shift probing suffered 26.6% FP deactivation and lost to continuous UCB1 AOS on DEV; Regime B hit exact CPM optimality on iter 0. Confirmation shift reserves preserved untouched."
+    },
+    "claim_family_6_cumulative_discovery_s20_cde_01": {
+      "passed": false,
+      "verdict": "HELD",
+      "cum_beats_memoryless_evals": false,
+      "cum_beats_shuffled_evals": false,
+      "cum_beats_memoryless_amort_cpu": false,
+      "cum_beats_shuffled_amort_cpu": false,
+      "target_only_cum_beats_memoryless_evals": false,
+      "p_holm_map": {
+        "CUM_vs_MEM_evals": 1.0,
+        "CUM_vs_MEM_amort_cpu": 1.0,
+        "CUM_vs_SHUF_evals": 0.12747,
+        "CUM_vs_SHUF_amort_cpu": 0.15996,
+        "TGT_CUM_vs_MEM_evals": 1.0
+      },
+      "summary_by_arm": {
+        "MEMORYLESS_DISCOVERY": {
+          "reach_rate": 0.5,
+          "mean_evals": 7.875,
+          "mean_amort_cpu_sec": 12.6484,
+          "mean_gain_pct": 1.4065
+        },
+        "FROZEN_INITIAL_KNOWLEDGE": {
+          "reach_rate": 0.1875,
+          "mean_evals": 9.938,
+          "mean_amort_cpu_sec": 1.2998,
+          "mean_gain_pct": 1.1496
+        },
+        "SHUFFLED_HISTORICAL_KNOWLEDGE": {
+          "reach_rate": 0.4375,
+          "mean_evals": 9.562,
+          "mean_amort_cpu_sec": 15.4101,
+          "mean_gain_pct": 1.4105
+        },
+        "CONVENTIONAL_AOS_UCB": {
+          "reach_rate": 0.25,
+          "mean_evals": 9.25,
+          "mean_amort_cpu_sec": 1.3008,
+          "mean_gain_pct": 0.979
+        },
+        "TARGET_ONLY_CUMULATIVE": {
+          "reach_rate": 0.4375,
+          "mean_evals": 8.125,
+          "mean_amort_cpu_sec": 13.0771,
+          "mean_gain_pct": 1.4158
+        },
+        "CUMULATIVE_TRANSLATED": {
+          "reach_rate": 0.5,
+          "mean_evals": 6.938,
+          "mean_amort_cpu_sec": 11.926,
+          "mean_gain_pct": 1.4965
+        }
+      }
+    }
+  },
+  "final_ekg_path": "C:\\Users\\jcrai\\.gemini\\antigravity-cli\\brain\\0504bf4a-bea6-4a5e-a975-bebf56220986\\scratch\\S20_FINAL_EKG.json",
+  "final_ekg_digest": "76affb0d58f6e53fc8ac77f70ad6487cb8d71c97dc1fecebb9e9d5d4b898833b",
+  "final_ekg_n_artifacts": 8,
+  "elapsed_wall_sec": 0.11
+}

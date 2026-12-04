@@ -1,0 +1,483 @@
+{
+  "paid_llm_spend_usd": 0.0,
+  "zero_oracle_labels_online": true,
+  "n_modules_in_portfolio": 6,
+  "blinded_ground_truth_module_makespans": {
+    "A": {
+      "SKO_0_CORE_PEAK_WORK": 220.438,
+      "SKO_1_REGIME_A_HEAVY_BOT": 222.438,
+      "SKO_2_REGIME_B_CRIT_REINS": 219.625,
+      "SKO_3_REGIME_C_BIMODAL_SLACK": 219.438,
+      "SKO_4_IRRELEVANT_TINY_NOOP": 224.875,
+      "SKO_5_ANTAG_RANDOM_SHAKE": 219.0
+    },
+    "B": {
+      "SKO_0_CORE_PEAK_WORK": 111.125,
+      "SKO_1_REGIME_A_HEAVY_BOT": 111.125,
+      "SKO_2_REGIME_B_CRIT_REINS": 111.125,
+      "SKO_3_REGIME_C_BIMODAL_SLACK": 111.125,
+      "SKO_4_IRRELEVANT_TINY_NOOP": 111.125,
+      "SKO_5_ANTAG_RANDOM_SHAKE": 111.125
+    },
+    "C": {
+      "SKO_0_CORE_PEAK_WORK": 251.812,
+      "SKO_1_REGIME_A_HEAVY_BOT": 254.0,
+      "SKO_2_REGIME_B_CRIT_REINS": 252.938,
+      "SKO_3_REGIME_C_BIMODAL_SLACK": 253.375,
+      "SKO_4_IRRELEVANT_TINY_NOOP": 258.062,
+      "SKO_5_ANTAG_RANDOM_SHAKE": 249.688
+    }
+  },
+  "plasticity_metrics": {
+    "detection_latency_by_phase_instances": {
+      "PHASE_2_B": 1,
+      "PHASE_3_C": 1,
+      "PHASE_4_A2": 2
+    },
+    "invalidation_recall_pct": 62.5,
+    "false_positive_best_module_deactivation_pct": 26.56,
+    "revival_hits_phase_4_a2": 1,
+    "unrelated_invariant_preservation_pct": 100.0,
+    "epistemic_non_falsification_preserved": true,
+    "dependency_orphan_violations": 0,
+    "incompatibility_coactivation_violations": 0,
+    "module_activation_state_rollbacks": 1,
+    "search_state_tx_rollbacks_by_policy": {
+      "FROZEN_PORTFOLIO": 2666,
+      "GLOBAL_RESET_ADAPTATION": 3686,
+      "CONVENTIONAL_AOS_UCB": 3197,
+      "INDEPENDENT_PER_MODULE": 3409,
+      "DEPENDENCY_AWARE_SELECTIVE": 3650,
+      "MEMORYLESS_REDISCOVERY": 3622
+    },
+    "adaptation_overhead_cpu_sec": {
+      "FROZEN_PORTFOLIO": 0.0,
+      "GLOBAL_RESET_ADAPTATION": 0.3906,
+      "CONVENTIONAL_AOS_UCB": 0.0,
+      "INDEPENDENT_PER_MODULE": 0.3281,
+      "DEPENDENCY_AWARE_SELECTIVE": 0.3906,
+      "MEMORYLESS_REDISCOVERY": 1.125
+    },
+    "selective_vs_memoryless_rediscovery_cpu_savings_pct": 65.28
+  },
+  "phase_results": {
+    "PHASE_1_A1": {
+      "mean_makespan": {
+        "FROZEN_PORTFOLIO": 221.3958,
+        "GLOBAL_RESET_ADAPTATION": 221.4792,
+        "CONVENTIONAL_AOS_UCB": 220.0833,
+        "INDEPENDENT_PER_MODULE": 221.375,
+        "DEPENDENCY_AWARE_SELECTIVE": 220.9375,
+        "MEMORYLESS_REDISCOVERY": 219.8333
+      },
+      "cumulative_regret": {
+        "FROZEN_PORTFOLIO": 45.667,
+        "GLOBAL_RESET_ADAPTATION": 47.0,
+        "CONVENTIONAL_AOS_UCB": 24.667,
+        "INDEPENDENT_PER_MODULE": 45.333,
+        "DEPENDENCY_AWARE_SELECTIVE": 38.333,
+        "MEMORYLESS_REDISCOVERY": 20.667
+      },
+      "selective_regret_reduction_vs_frozen_pct": 16.06,
+      "selective_paired_contrasts": {
+        "vs_FROZEN": {
+          "rel_mk_pct": 0.207,
+          "ci95": [
+            -0.253,
+            0.668
+          ],
+          "w_l_t": [
+            11,
+            3,
+            2
+          ],
+          "p_perm": 0.450516
+        },
+        "vs_GLOBAL_RESET": {
+          "rel_mk_pct": 0.245,
+          "ci95": [
+            -0.229,
+            0.7
+          ],
+          "w_l_t": [
+            11,
+            3,
+            2
+          ],
+          "p_perm": 0.376874
+        },
+        "vs_CONVENTIONAL_AOS": {
+          "rel_mk_pct": -0.388,
+          "ci95": [
+            -0.98,
+            0.19
+          ],
+          "w_l_t": [
+            5,
+            9,
+            2
+          ],
+          "p_perm": 0.238254
+        },
+        "vs_INDEPENDENT_PER_MOD": {
+          "rel_mk_pct": 0.198,
+          "ci95": [
+            -0.265,
+            0.643
+          ],
+          "w_l_t": [
+            11,
+            3,
+            2
+          ],
+          "p_perm": 0.466178
+        }
+      }
+    },
+    "PHASE_2_B": {
+      "mean_makespan": {
+        "FROZEN_PORTFOLIO": 112.0625,
+        "GLOBAL_RESET_ADAPTATION": 112.0625,
+        "CONVENTIONAL_AOS_UCB": 112.0625,
+        "INDEPENDENT_PER_MODULE": 112.0625,
+        "DEPENDENCY_AWARE_SELECTIVE": 112.0625,
+        "MEMORYLESS_REDISCOVERY": 112.0625
+      },
+      "cumulative_regret": {
+        "FROZEN_PORTFOLIO": 0.0,
+        "GLOBAL_RESET_ADAPTATION": 0.0,
+        "CONVENTIONAL_AOS_UCB": 0.0,
+        "INDEPENDENT_PER_MODULE": 0.0,
+        "DEPENDENCY_AWARE_SELECTIVE": 0.0,
+        "MEMORYLESS_REDISCOVERY": 0.0
+      },
+      "selective_regret_reduction_vs_frozen_pct": 0.0,
+      "selective_paired_contrasts": {
+        "vs_FROZEN": {
+          "rel_mk_pct": -0.0,
+          "ci95": [
+            -0.0,
+            -0.0
+          ],
+          "w_l_t": [
+            0,
+            0,
+            16
+          ],
+          "p_perm": 1.0
+        },
+        "vs_GLOBAL_RESET": {
+          "rel_mk_pct": -0.0,
+          "ci95": [
+            -0.0,
+            -0.0
+          ],
+          "w_l_t": [
+            0,
+            0,
+            16
+          ],
+          "p_perm": 1.0
+        },
+        "vs_CONVENTIONAL_AOS": {
+          "rel_mk_pct": -0.0,
+          "ci95": [
+            -0.0,
+            -0.0
+          ],
+          "w_l_t": [
+            0,
+            0,
+            16
+          ],
+          "p_perm": 1.0
+        },
+        "vs_INDEPENDENT_PER_MOD": {
+          "rel_mk_pct": -0.0,
+          "ci95": [
+            -0.0,
+            -0.0
+          ],
+          "w_l_t": [
+            0,
+            0,
+            16
+          ],
+          "p_perm": 1.0
+        }
+      }
+    },
+    "PHASE_3_C": {
+      "mean_makespan": {
+        "FROZEN_PORTFOLIO": 243.1042,
+        "GLOBAL_RESET_ADAPTATION": 245.6875,
+        "CONVENTIONAL_AOS_UCB": 243.6042,
+        "INDEPENDENT_PER_MODULE": 242.7917,
+        "DEPENDENCY_AWARE_SELECTIVE": 245.9167,
+        "MEMORYLESS_REDISCOVERY": 245.6875
+      },
+      "cumulative_regret": {
+        "FROZEN_PORTFOLIO": 37.0,
+        "GLOBAL_RESET_ADAPTATION": 78.333,
+        "CONVENTIONAL_AOS_UCB": 45.0,
+        "INDEPENDENT_PER_MODULE": 32.0,
+        "DEPENDENCY_AWARE_SELECTIVE": 82.0,
+        "MEMORYLESS_REDISCOVERY": 78.333
+      },
+      "selective_regret_reduction_vs_frozen_pct": -121.62,
+      "selective_paired_contrasts": {
+        "vs_FROZEN": {
+          "rel_mk_pct": -1.157,
+          "ci95": [
+            -1.962,
+            -0.229
+          ],
+          "w_l_t": [
+            4,
+            11,
+            1
+          ],
+          "p_perm": 0.022659
+        },
+        "vs_GLOBAL_RESET": {
+          "rel_mk_pct": -0.093,
+          "ci95": [
+            -0.656,
+            0.46
+          ],
+          "w_l_t": [
+            7,
+            9,
+            0
+          ],
+          "p_perm": 0.750417
+        },
+        "vs_CONVENTIONAL_AOS": {
+          "rel_mk_pct": -0.949,
+          "ci95": [
+            -1.845,
+            -0.035
+          ],
+          "w_l_t": [
+            5,
+            11,
+            0
+          ],
+          "p_perm": 0.064312
+        },
+        "vs_INDEPENDENT_PER_MOD": {
+          "rel_mk_pct": -1.287,
+          "ci95": [
+            -2.204,
+            -0.318
+          ],
+          "w_l_t": [
+            3,
+            12,
+            1
+          ],
+          "p_perm": 0.019327
+        }
+      }
+    },
+    "PHASE_4_A2": {
+      "mean_makespan": {
+        "FROZEN_PORTFOLIO": 220.9375,
+        "GLOBAL_RESET_ADAPTATION": 221.1875,
+        "CONVENTIONAL_AOS_UCB": 220.5625,
+        "INDEPENDENT_PER_MODULE": 220.6667,
+        "DEPENDENCY_AWARE_SELECTIVE": 220.0208,
+        "MEMORYLESS_REDISCOVERY": 220.0833
+      },
+      "cumulative_regret": {
+        "FROZEN_PORTFOLIO": 43.333,
+        "GLOBAL_RESET_ADAPTATION": 47.333,
+        "CONVENTIONAL_AOS_UCB": 37.333,
+        "INDEPENDENT_PER_MODULE": 39.0,
+        "DEPENDENCY_AWARE_SELECTIVE": 28.667,
+        "MEMORYLESS_REDISCOVERY": 29.667
+      },
+      "selective_regret_reduction_vs_frozen_pct": 33.84,
+      "selective_paired_contrasts": {
+        "vs_FROZEN": {
+          "rel_mk_pct": 0.415,
+          "ci95": [
+            -0.122,
+            0.947
+          ],
+          "w_l_t": [
+            10,
+            6,
+            0
+          ],
+          "p_perm": 0.197268
+        },
+        "vs_GLOBAL_RESET": {
+          "rel_mk_pct": 0.527,
+          "ci95": [
+            -0.21,
+            1.246
+          ],
+          "w_l_t": [
+            11,
+            5,
+            0
+          ],
+          "p_perm": 0.199933
+        },
+        "vs_CONVENTIONAL_AOS": {
+          "rel_mk_pct": 0.246,
+          "ci95": [
+            -0.389,
+            0.971
+          ],
+          "w_l_t": [
+            7,
+            8,
+            1
+          ],
+          "p_perm": 0.532489
+        },
+        "vs_INDEPENDENT_PER_MOD": {
+          "rel_mk_pct": 0.293,
+          "ci95": [
+            -0.392,
+            1.095
+          ],
+          "w_l_t": [
+            8,
+            7,
+            1
+          ],
+          "p_perm": 0.493169
+        }
+      }
+    },
+    "FULL_ABCA_STREAM": {
+      "mean_makespan": {
+        "FROZEN_PORTFOLIO": 199.375,
+        "GLOBAL_RESET_ADAPTATION": 200.1042,
+        "CONVENTIONAL_AOS_UCB": 199.0781,
+        "INDEPENDENT_PER_MODULE": 199.224,
+        "DEPENDENCY_AWARE_SELECTIVE": 199.7344,
+        "MEMORYLESS_REDISCOVERY": 199.4167
+      },
+      "cumulative_regret": {
+        "FROZEN_PORTFOLIO": 126.0,
+        "GLOBAL_RESET_ADAPTATION": 172.667,
+        "CONVENTIONAL_AOS_UCB": 107.0,
+        "INDEPENDENT_PER_MODULE": 116.333,
+        "DEPENDENCY_AWARE_SELECTIVE": 149.0,
+        "MEMORYLESS_REDISCOVERY": 128.667
+      },
+      "selective_regret_reduction_vs_frozen_pct": -18.25,
+      "selective_paired_contrasts": {
+        "vs_FROZEN": {
+          "rel_mk_pct": -0.18,
+          "ci95": [
+            -0.561,
+            0.205
+          ],
+          "w_l_t": [
+            25,
+            20,
+            19
+          ],
+          "p_perm": 0.36088
+        },
+        "vs_GLOBAL_RESET": {
+          "rel_mk_pct": 0.185,
+          "ci95": [
+            -0.121,
+            0.507
+          ],
+          "w_l_t": [
+            29,
+            17,
+            18
+          ],
+          "p_perm": 0.252916
+        },
+        "vs_CONVENTIONAL_AOS": {
+          "rel_mk_pct": -0.33,
+          "ci95": [
+            -0.733,
+            0.069
+          ],
+          "w_l_t": [
+            17,
+            28,
+            19
+          ],
+          "p_perm": 0.118627
+        },
+        "vs_INDEPENDENT_PER_MOD": {
+          "rel_mk_pct": -0.256,
+          "ci95": [
+            -0.679,
+            0.156
+          ],
+          "w_l_t": [
+            22,
+            22,
+            20
+          ],
+          "p_perm": 0.256914
+        }
+      }
+    }
+  },
+  "selective_events_log": [
+    {
+      "step": 0,
+      "phase": "PHASE_1_A1",
+      "event": "SELECTIVE_UNLEARN_AND_ADAPT",
+      "active": [
+        "SKO_0_CORE_PEAK_WORK",
+        "SKO_1_REGIME_A_HEAVY_BOT",
+        "SKO_5_ANTAG_RANDOM_SHAKE"
+      ]
+    },
+    {
+      "step": 16,
+      "phase": "PHASE_2_B",
+      "event": "SELECTIVE_UNLEARN_AND_ADAPT",
+      "active": [
+        "SKO_0_CORE_PEAK_WORK",
+        "SKO_1_REGIME_A_HEAVY_BOT"
+      ]
+    },
+    {
+      "step": 32,
+      "phase": "PHASE_3_C",
+      "event": "SELECTIVE_UNLEARN_AND_ADAPT",
+      "active": [
+        "SKO_0_CORE_PEAK_WORK",
+        "SKO_1_REGIME_A_HEAVY_BOT"
+      ]
+    },
+    {
+      "step": 49,
+      "phase": "PHASE_4_A2",
+      "event": "FAST_REVIVAL",
+      "active": [
+        "SKO_0_CORE_PEAK_WORK",
+        "SKO_1_REGIME_A_HEAVY_BOT",
+        "SKO_5_ANTAG_RANDOM_SHAKE"
+      ]
+    }
+  ],
+  "sko_store_integrity": true,
+  "elapsed_wall_sec": 92.946,
+  "stage": "SPRINT20_P4_MULTI_MODULE_PLASTICITY_DEV",
+  "manifests_used": {
+    "S20_SHIFT_DEV_A_TIGHT_BOT": "565eceef3f07c46beab414ff49f0446c4374fbc84e252f22fecd249db73051e1",
+    "S20_SHIFT_DEV_B_DEEP_SPARSE": "9167dd5d1aae093e50a5e6bb1b466381dd9d74eaf53921368f12ec78e4acab39",
+    "S20_SHIFT_DEV_C_BIMODAL_COUPLED": "16aec4a5379810fa7ce583768ce4808a87f219de3ba624cedca4fc947b985a1b"
+  },
+  "confirm_shift_suites_untouched": [
+    "S20_SHIFT_CONFIRM_A_TIGHT_BOT",
+    "S20_SHIFT_CONFIRM_B_DEEP_SPARSE",
+    "S20_SHIFT_CONFIRM_C_BIMODAL_COUPLED"
+  ]
+}

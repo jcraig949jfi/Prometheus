@@ -51,6 +51,12 @@ def check_manifests() -> None:
         build_s19_sat_suites,
         build_s19_shift_suites,
     )
+    from comp_sprint20_operators.s20_benchmarks import (
+        build_s20_cde_5gen_suites,
+        build_s20_rcpsp_suites,
+        build_s20_sat_suites,
+        build_s20_shift_abca_suites,
+    )
 
     def _s12_hash(suites_and_manifests):
         import hashlib, json
@@ -85,6 +91,10 @@ def check_manifests() -> None:
         ("S19 SAT Fresh", lambda: build_s19_sat_suites()[0], lambda _: _s12_hash(build_s19_sat_suites())),
         ("S19 RCPSP Fresh", lambda: build_s19_rcpsp_suites()[0], lambda _: _s12_hash(build_s19_rcpsp_suites())),
         ("S19 Shift Fresh", lambda: build_s19_shift_suites()[0], lambda _: _s12_hash(build_s19_shift_suites())),
+        ("S20 SAT Fresh", lambda: build_s20_sat_suites()[0], lambda _: _s12_hash(build_s20_sat_suites())),
+        ("S20 RCPSP Fresh", lambda: build_s20_rcpsp_suites()[0], lambda _: _s12_hash(build_s20_rcpsp_suites())),
+        ("S20 Shift ABCA", lambda: build_s20_shift_abca_suites()[0], lambda _: _s12_hash(build_s20_shift_abca_suites())),
+        ("S20 CDE 5-Gen", lambda: build_s20_cde_5gen_suites()[0], lambda _: _s12_hash(build_s20_cde_5gen_suites())),
     ]
     for label, builder, hasher in checks:
         s1 = builder()
@@ -121,6 +131,7 @@ def check_pytest() -> None:
         "comp_sprint17_composition/tests",
         "comp_sprint18_plasticity/tests",
         "comp_sprint19_translation/tests",
+        "comp_sprint20_operators/tests",
     ):
         if (ROOT / opt).exists():
             test_dirs.append(opt)
