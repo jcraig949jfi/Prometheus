@@ -2,6 +2,24 @@
 
 Currency: 2026-09-11, third update (after Season II). Plain language.
 
+## OPERATOR RULING 2026-12-04: KEEP_DARK LIFTED (annotation; the text below it is left as written)
+
+The operator lifted KEEP_DARK on 2026-12-04 (verbatim:
+roles/Eos/prompts/2026-12-04_dawn_ruling/OPERATOR_PROMPT.md, hash in MANIFEST.md beside it).
+What that does and does not mean, as implemented the same day:
+- Collection restarts, but NOT through agents/eos/src/eos_daemon.py. It runs as the DAWN collector
+  of a separate program, Cognifusion (I:\Cognifusion, private repo, dawn/collect.py), as the
+  Windows task DawnCollect on M1, daily 05:13 local. Its sources are Hugging Face, GitHub, arXiv,
+  PubMed and bioRxiv; it keeps the DAWN constitution (75% rule, limits documented before first use).
+- eos_daemon.py stays unscheduled. Measured 2026-12-04 by import from the canonical checkout (no
+  writes): scan_arxiv returned 0 items for a query that returns results over https (the http
+  endpoint now 301-redirects), and scan_github searches only keywords[0]. Not fixed here.
+- DAWN writes nothing into this repository. It reads keys through keys.py (read-only).
+- The typing rule (ANCHOR / ACQUIRE / RESOURCE / REFUSED; the gate only refuses, admission is a
+  human act) is unchanged and applies to any DAWN item proposed for absorption into Prometheus.
+  The Season II condition (bounded sample before automated collection) is superseded by this ruling;
+  the inflated-PENDING finding behind it is NOT resolved and still applies to the gate.
+
 ## Seat state: ACTIVE, and recommending its own machinery stay dark
 
 SEASON II RECOMMENDATION: KEEP_DARK. No collection. The seat's own
