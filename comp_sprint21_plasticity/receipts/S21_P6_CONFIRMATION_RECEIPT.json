@@ -1,0 +1,105 @@
+{
+  "stage": "SPRINT21_P6_GATED_CONFIRMATION_CUSTODY_AND_FINAL_EKG",
+  "paid_llm_spend_usd": 0.0,
+  "harness_seal_sha256": "c878b25c982f602bedf18aa1d7cb5d2412270ee39c1f13f2c49de38eb0106869",
+  "historical_seven_confirmation_reserves_preserved_untouched": {
+    "S18_SAT_CONFIRM_ID": "UNTOUCHED_CUSTODY_VERIFIED",
+    "S18_SAT_CONFIRM_OOD": "UNTOUCHED_CUSTODY_VERIFIED",
+    "S20_RCPSP_CONFIRM_ID": "b76eb6f0c38fb1c010f6f29c7efbb4d6a728c05a821aa21bcbb13d7c6d0ed6e4",
+    "S20_RCPSP_CONFIRM_OOD": "d440b2776a345fe0e8f0fed551d3a3afce181a641362b1ac308c1d193edc218f",
+    "S20_SHIFT_CONFIRM_A_TIGHT_BOT": "09468ad57725fec94d742963e6709a5ae7a2d8933656bc3e6eb96096a1b4ba24",
+    "S20_SHIFT_CONFIRM_B_DEEP_SPARSE": "78fdbbd29a34532c5aa758ef5377aa8113be2f516122648d0af890d447eff478",
+    "S20_SHIFT_CONFIRM_C_BIMODAL_COUPLED": "0e7c1c6fabd250e64198f329b40b89884a1aa5639fa178226d68c843e8623479"
+  },
+  "s21_confirmation_reserves_status": {
+    "S21_RCPSP_CONFIRM_ID": "PRESERVED_UNTOUCHED",
+    "S21_RCPSP_CONFIRM_OOD": "PRESERVED_UNTOUCHED",
+    "S21_SHIFT_CONFIRM_ABCA": "PRESERVED_UNTOUCHED",
+    "S21_CDE_CONFIRM_G1_G5": "PRESERVED_UNTOUCHED",
+    "S21_SAT_CDE_CONFIRM_SG1_SG5": "EXPOSED_AFTER_PRIMARY_PASS"
+  },
+  "claim_families": {
+    "P0_s20_closure_and_attribution": {
+      "passed": true,
+      "verdict": "PROMOTE",
+      "preserved_historical_reserves": 7
+    },
+    "P1_soft_prior_structural_transfer": {
+      "passed": true,
+      "verdict": "VERIFIED_AUTHENTICATED",
+      "soft_vs_hard_val_pct": 1.002,
+      "soft_vs_hard_p_holm": 0.001665,
+      "hard_plus_rs_vs_hard_val_pct": 1.227,
+      "soft_vs_uniform_val_pct": 0.556,
+      "soft_vs_uniform_p_holm": 0.379872
+    },
+    "P2_executable_negative_knowledge_compression": {
+      "passed": false,
+      "verdict": "HELD",
+      "combined_vs_nomem_evals_pct": 36.36,
+      "combined_vs_nomem_evals_p_holm": 0.437504,
+      "neg_only_vs_nomem_evals_pct": 18.18,
+      "neg_only_vs_nomem_unprod_pct": 20.51,
+      "combined_vs_shuffled_evals_pct": 16.0
+    },
+    "P3_uncertainty_aware_composition_and_practical_gate": {
+      "passed_composition": false,
+      "passed_practical_gate": false,
+      "verdict": "HELD_RESERVE_PRESERVED",
+      "val_lcb_vs_ils_pct": 1.789,
+      "val_lcb_vs_alns_pct": -0.467,
+      "val_lcb_vs_aos_pct": -0.168,
+      "val_lcb_vs_best1_pct": -0.024,
+      "s21_rcpsp_confirm_reserves_untouched": true
+    },
+    "P4_continuous_rolling_evidence_plasticity": {
+      "passed_dev": false,
+      "passed_confirm": false,
+      "verdict": "HELD_RESERVE_PRESERVED",
+      "dev_fp_pct": 34.38,
+      "dev_regret_red_vs_frozen_pct": 12.22,
+      "dev_vs_aos_pct": 0.131,
+      "confirm_fp_pct": null,
+      "confirm_regret_red_vs_frozen_pct": null,
+      "s21_shift_confirm_reserves_untouched": true
+    },
+    "P5_S21_CDE_02_cumulative_discovery_EPH01": {
+      "passed_primary": false,
+      "passed_untouched_confirm": false,
+      "passed": false,
+      "verdict": "HELD_RESERVE_PRESERVED",
+      "primary_cpu_red_pct": 0.57,
+      "primary_cpu_p_holm": 1.0,
+      "primary_evals_red_pct": 8.27,
+      "primary_evals_p_holm": 0.49392,
+      "primary_reach_noninferior": true,
+      "confirm_cpu_red_pct": null,
+      "confirm_cpu_p_holm": null,
+      "confirm_evals_red_pct": null,
+      "confirm_reach_noninferior": null
+    },
+    "P6_native_cvm_sat_cumulative_replication": {
+      "passed_primary": false,
+      "passed_untouched_confirm": false,
+      "passed": false,
+      "verdict": "HELD_AFTER_CONFIRM",
+      "primary_related_evals_red_pct": 10.79,
+      "primary_related_cpu_red_pct": 7.55,
+      "primary_unrelated_posneg_evals_red_pct": 11.99,
+      "primary_unrelated_posneg_cpu_red_pct": 13.72,
+      "primary_unrelated_posneg_cpu_p_holm": 0.016998,
+      "primary_misleading_evals_red_pct": 4.45,
+      "confirm_related_evals_red_pct": 7.16,
+      "confirm_related_cpu_red_pct": -5.01,
+      "confirm_unrelated_posneg_evals_red_pct": 14.12,
+      "confirm_unrelated_posneg_cpu_red_pct": 11.29,
+      "confirm_unrelated_posneg_cpu_p_raw": 0.022663,
+      "confirm_unrelated_posneg_cpu_p_holm": 0.153972,
+      "confirm_neg_only_evals_red_pct": 14.31
+    }
+  },
+  "final_ekg_path": "C:\\Users\\jcrai\\.gemini\\antigravity-cli\\brain\\961709ef-7cb9-497f-9722-86d588f0c45d\\scratch\\S21_FINAL_EKG.json",
+  "final_ekg_digest": "24caf7dc28040a1d1ba596581cafa7087281837de2c6dd50c00f927b3c666ade",
+  "final_ekg_n_artifacts": 6,
+  "elapsed_wall_sec": 0.632
+}

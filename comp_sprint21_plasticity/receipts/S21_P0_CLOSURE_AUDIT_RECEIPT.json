@@ -1,0 +1,986 @@
+{
+  "stage": "SPRINT21_P0_S20_CLOSURE_AND_FAILURE_ATTRIBUTION_AUDIT",
+  "paid_llm_spend_usd": 0.0,
+  "s20_custody_and_ekg_audit": {
+    "all_s20_receipts_present": true,
+    "s20_paid_llm_spend_usd": 0.0,
+    "s20_ekg_integrity_ok": true,
+    "s20_ekg_n_artifacts": 8,
+    "s20_benchmarks_disjoint": true,
+    "s18_sat_confirm_untouched": true,
+    "s20_five_confirm_reserves_verified_untouched": true,
+    "total_preserved_historical_confirmation_reserves": 7,
+    "preserved_reserve_names": [
+      "S18_SAT_CONFIRM_ID",
+      "S18_SAT_CONFIRM_OOD",
+      "S20_RCPSP_CONFIRM_ID",
+      "S20_RCPSP_CONFIRM_OOD",
+      "S20_SHIFT_CONFIRM_A_TIGHT_BOT",
+      "S20_SHIFT_CONFIRM_B_DEEP_SPARSE",
+      "S20_SHIFT_CONFIRM_C_BIMODAL_COUPLED"
+    ]
+  },
+  "q1_cf3_factorial_interaction_audit": {
+    "main_effects_across_32_contexts": {
+      "M0_PEAK_WORK_REPAIR": {
+        "singleton_gain_pct": 0.5908,
+        "factorial_main_effect_pct": 0.4301,
+        "main_effect_std_across_32_contexts": 0.4307,
+        "frac_contexts_positive": 0.844
+      },
+      "M1_BOT_LFT_REPAIR": {
+        "singleton_gain_pct": -0.1738,
+        "factorial_main_effect_pct": 0.0116,
+        "main_effect_std_across_32_contexts": 0.3478,
+        "frac_contexts_positive": 0.438
+      },
+      "M2_CRIT_REINSERT": {
+        "singleton_gain_pct": -0.3475,
+        "factorial_main_effect_pct": 0.1593,
+        "main_effect_std_across_32_contexts": 0.3438,
+        "frac_contexts_positive": 0.688
+      },
+      "M3_RAND_SLACK_REPAIR": {
+        "singleton_gain_pct": 1.2859,
+        "factorial_main_effect_pct": 0.4989,
+        "main_effect_std_across_32_contexts": 0.4263,
+        "frac_contexts_positive": 0.875
+      },
+      "M4_STAG_ESCAPE_PEAK": {
+        "singleton_gain_pct": 0.4634,
+        "factorial_main_effect_pct": 0.173,
+        "main_effect_std_across_32_contexts": 0.3662,
+        "frac_contexts_positive": 0.688
+      },
+      "M5_ADJ_LOCAL_REFINE": {
+        "singleton_gain_pct": -0.3012,
+        "factorial_main_effect_pct": 0.0905,
+        "main_effect_std_across_32_contexts": 0.3993,
+        "frac_contexts_positive": 0.656
+      }
+    },
+    "pairwise_audit_all_15": [
+      {
+        "pair": [
+          "M2_CRIT_REINSERT",
+          "M5_ADJ_LOCAL_REFINE"
+        ],
+        "gain_i": -0.3475,
+        "gain_j": -0.3012,
+        "gain_ij": -0.1274,
+        "over_best_constituent_pct": 0.1738,
+        "empty_bg_superadditivity_pct": 0.5213,
+        "marginal_2pow6_interaction_pct": 0.2751,
+        "marginal_interaction_se": 0.1105,
+        "marginal_interaction_t_across_16_bg": 2.49,
+        "diagnosis": "GENUINE_SUPERADDITIVE_PAIR_AND_MARGINAL"
+      },
+      {
+        "pair": [
+          "M0_PEAK_WORK_REPAIR",
+          "M5_ADJ_LOCAL_REFINE"
+        ],
+        "gain_i": 0.5908,
+        "gain_j": -0.3012,
+        "gain_ij": 0.7183,
+        "over_best_constituent_pct": 0.1275,
+        "empty_bg_superadditivity_pct": 0.4287,
+        "marginal_2pow6_interaction_pct": 0.2462,
+        "marginal_interaction_se": 0.1137,
+        "marginal_interaction_t_across_16_bg": 2.16,
+        "diagnosis": "GENUINE_SUPERADDITIVE_PAIR_AND_MARGINAL"
+      },
+      {
+        "pair": [
+          "M1_BOT_LFT_REPAIR",
+          "M2_CRIT_REINSERT"
+        ],
+        "gain_i": -0.1738,
+        "gain_j": -0.3475,
+        "gain_ij": 0.2896,
+        "over_best_constituent_pct": 0.4634,
+        "empty_bg_superadditivity_pct": 0.8109,
+        "marginal_2pow6_interaction_pct": 0.1781,
+        "marginal_interaction_se": 0.1153,
+        "marginal_interaction_t_across_16_bg": 1.54,
+        "diagnosis": "GENUINE_SUPERADDITIVE_PAIR_AND_MARGINAL"
+      },
+      {
+        "pair": [
+          "M1_BOT_LFT_REPAIR",
+          "M5_ADJ_LOCAL_REFINE"
+        ],
+        "gain_i": -0.1738,
+        "gain_j": -0.3012,
+        "gain_ij": -0.0116,
+        "over_best_constituent_pct": 0.1622,
+        "empty_bg_superadditivity_pct": 0.4634,
+        "marginal_2pow6_interaction_pct": 0.1593,
+        "marginal_interaction_se": 0.1259,
+        "marginal_interaction_t_across_16_bg": 1.27,
+        "diagnosis": "GENUINE_SUPERADDITIVE_PAIR_AND_MARGINAL"
+      },
+      {
+        "pair": [
+          "M4_STAG_ESCAPE_PEAK",
+          "M5_ADJ_LOCAL_REFINE"
+        ],
+        "gain_i": 0.4634,
+        "gain_j": -0.3012,
+        "gain_ij": 0.2549,
+        "over_best_constituent_pct": -0.2085,
+        "empty_bg_superadditivity_pct": 0.0927,
+        "marginal_2pow6_interaction_pct": 0.1405,
+        "marginal_interaction_se": 0.0888,
+        "marginal_interaction_t_across_16_bg": 1.58,
+        "diagnosis": "NEUTRAL_OR_REDUNDANT"
+      },
+      {
+        "pair": [
+          "M0_PEAK_WORK_REPAIR",
+          "M2_CRIT_REINSERT"
+        ],
+        "gain_i": 0.5908,
+        "gain_j": -0.3475,
+        "gain_ij": 0.7994,
+        "over_best_constituent_pct": 0.2086,
+        "empty_bg_superadditivity_pct": 0.5561,
+        "marginal_2pow6_interaction_pct": 0.0796,
+        "marginal_interaction_se": 0.1106,
+        "marginal_interaction_t_across_16_bg": 0.72,
+        "diagnosis": "EMPTY_BG_SUPERADDITIVE_ONLY_DILUTED_IN_FULL_FACTORIAL"
+      },
+      {
+        "pair": [
+          "M2_CRIT_REINSERT",
+          "M4_STAG_ESCAPE_PEAK"
+        ],
+        "gain_i": -0.3475,
+        "gain_j": 0.4634,
+        "gain_ij": 0.3939,
+        "over_best_constituent_pct": -0.0695,
+        "empty_bg_superadditivity_pct": 0.278,
+        "marginal_2pow6_interaction_pct": -0.026,
+        "marginal_interaction_se": 0.1042,
+        "marginal_interaction_t_across_16_bg": -0.25,
+        "diagnosis": "EMPTY_BG_SUPERADDITIVE_ONLY_DILUTED_IN_FULL_FACTORIAL"
+      },
+      {
+        "pair": [
+          "M1_BOT_LFT_REPAIR",
+          "M3_RAND_SLACK_REPAIR"
+        ],
+        "gain_i": -0.1738,
+        "gain_j": 1.2859,
+        "gain_ij": 0.9384,
+        "over_best_constituent_pct": -0.3475,
+        "empty_bg_superadditivity_pct": -0.1737,
+        "marginal_2pow6_interaction_pct": -0.1042,
+        "marginal_interaction_se": 0.1079,
+        "marginal_interaction_t_across_16_bg": -0.97,
+        "diagnosis": "ANTAGONISTIC_INTERACTION"
+      },
+      {
+        "pair": [
+          "M0_PEAK_WORK_REPAIR",
+          "M1_BOT_LFT_REPAIR"
+        ],
+        "gain_i": 0.5908,
+        "gain_j": -0.1738,
+        "gain_ij": 0.3012,
+        "over_best_constituent_pct": -0.2896,
+        "empty_bg_superadditivity_pct": -0.1158,
+        "marginal_2pow6_interaction_pct": -0.1636,
+        "marginal_interaction_se": 0.1236,
+        "marginal_interaction_t_across_16_bg": -1.32,
+        "diagnosis": "ANTAGONISTIC_INTERACTION"
+      },
+      {
+        "pair": [
+          "M1_BOT_LFT_REPAIR",
+          "M4_STAG_ESCAPE_PEAK"
+        ],
+        "gain_i": -0.1738,
+        "gain_j": 0.4634,
+        "gain_ij": 0.3475,
+        "over_best_constituent_pct": -0.1159,
+        "empty_bg_superadditivity_pct": 0.0579,
+        "marginal_2pow6_interaction_pct": -0.1883,
+        "marginal_interaction_se": 0.0818,
+        "marginal_interaction_t_across_16_bg": -2.3,
+        "diagnosis": "NEUTRAL_OR_REDUNDANT"
+      },
+      {
+        "pair": [
+          "M2_CRIT_REINSERT",
+          "M3_RAND_SLACK_REPAIR"
+        ],
+        "gain_i": -0.3475,
+        "gain_j": 1.2859,
+        "gain_ij": 0.9731,
+        "over_best_constituent_pct": -0.3128,
+        "empty_bg_superadditivity_pct": 0.0347,
+        "marginal_2pow6_interaction_pct": -0.1883,
+        "marginal_interaction_se": 0.1037,
+        "marginal_interaction_t_across_16_bg": -1.81,
+        "diagnosis": "NEUTRAL_OR_REDUNDANT"
+      },
+      {
+        "pair": [
+          "M3_RAND_SLACK_REPAIR",
+          "M5_ADJ_LOCAL_REFINE"
+        ],
+        "gain_i": 1.2859,
+        "gain_j": -0.3012,
+        "gain_ij": 0.614,
+        "over_best_constituent_pct": -0.6719,
+        "empty_bg_superadditivity_pct": -0.3707,
+        "marginal_2pow6_interaction_pct": -0.3229,
+        "marginal_interaction_se": 0.119,
+        "marginal_interaction_t_across_16_bg": -2.71,
+        "diagnosis": "ANTAGONISTIC_INTERACTION"
+      },
+      {
+        "pair": [
+          "M3_RAND_SLACK_REPAIR",
+          "M4_STAG_ESCAPE_PEAK"
+        ],
+        "gain_i": 1.2859,
+        "gain_j": 0.4634,
+        "gain_ij": 1.506,
+        "over_best_constituent_pct": 0.2201,
+        "empty_bg_superadditivity_pct": -0.2433,
+        "marginal_2pow6_interaction_pct": -0.3316,
+        "marginal_interaction_se": 0.0855,
+        "marginal_interaction_t_across_16_bg": -3.88,
+        "diagnosis": "OVER_BEST_ONLY_ACTUALLY_SUBADDITIVE"
+      },
+      {
+        "pair": [
+          "M0_PEAK_WORK_REPAIR",
+          "M4_STAG_ESCAPE_PEAK"
+        ],
+        "gain_i": 0.5908,
+        "gain_j": 0.4634,
+        "gain_ij": 0.6719,
+        "over_best_constituent_pct": 0.0811,
+        "empty_bg_superadditivity_pct": -0.3823,
+        "marginal_2pow6_interaction_pct": -0.3823,
+        "marginal_interaction_se": 0.0954,
+        "marginal_interaction_t_across_16_bg": -4.01,
+        "diagnosis": "NEUTRAL_OR_REDUNDANT"
+      },
+      {
+        "pair": [
+          "M0_PEAK_WORK_REPAIR",
+          "M3_RAND_SLACK_REPAIR"
+        ],
+        "gain_i": 0.5908,
+        "gain_j": 1.2859,
+        "gain_ij": 1.4481,
+        "over_best_constituent_pct": 0.1622,
+        "empty_bg_superadditivity_pct": -0.4286,
+        "marginal_2pow6_interaction_pct": -0.3997,
+        "marginal_interaction_se": 0.1063,
+        "marginal_interaction_t_across_16_bg": -3.76,
+        "diagnosis": "OVER_BEST_ONLY_ACTUALLY_SUBADDITIVE"
+      }
+    ],
+    "key_finding": "Sprint 20 conflated `over_best_constituent` (`g_ij - max(g_i, g_j)`) with superadditivity (`g_ij - g_i - g_j`). Specifically, M3+M4 had +0.220% over best constituent (M3), yet its empty-bg interaction was SUBADDITIVE (-0.243%) and its full 2^6 marginal interaction across 16 background contexts was near-zero/negative! Conversely, M1+M2 (+0.811% empty-bg superadditivity) and M0+M2 (+0.556%) were genuinely superadditive at empty background (because both singletons were weak or negative individually), though their marginal 2^6 interaction across all 16 contexts must be verified with multi-seed uncertainty intervals on independent VAL before claiming stable composition synergy."
+  },
+  "q2_q3_cde01_censoring_and_lineage_audit": {
+    "q2_censoring_and_cpu_accounting": {
+      "MEMORYLESS_DISCOVERY": {
+        "g2_g5_n_cells": 16,
+        "n_reached": 8,
+        "n_censored": 8,
+        "success_only_mean_evals": 3.75,
+        "censored_capped_mean_evals": 7.875,
+        "mean_amort_cpu_sec": 12.6484,
+        "mean_censored_run_raw_cpu_sec": 19.2246,
+        "censoring_eval_vs_cpu_convention_mismatch": false
+      },
+      "FROZEN_INITIAL_KNOWLEDGE": {
+        "g2_g5_n_cells": 16,
+        "n_reached": 3,
+        "n_censored": 13,
+        "success_only_mean_evals": 1.0,
+        "censored_capped_mean_evals": 9.938,
+        "mean_amort_cpu_sec": 1.2998,
+        "mean_censored_run_raw_cpu_sec": 1.2981,
+        "censoring_eval_vs_cpu_convention_mismatch": true
+      },
+      "SHUFFLED_HISTORICAL_KNOWLEDGE": {
+        "g2_g5_n_cells": 16,
+        "n_reached": 7,
+        "n_censored": 9,
+        "success_only_mean_evals": 6.429,
+        "censored_capped_mean_evals": 9.562,
+        "mean_amort_cpu_sec": 15.4101,
+        "mean_censored_run_raw_cpu_sec": 19.3142,
+        "censoring_eval_vs_cpu_convention_mismatch": false
+      },
+      "CONVENTIONAL_AOS_UCB": {
+        "g2_g5_n_cells": 16,
+        "n_reached": 4,
+        "n_censored": 12,
+        "success_only_mean_evals": 1.0,
+        "censored_capped_mean_evals": 9.25,
+        "mean_amort_cpu_sec": 1.3008,
+        "mean_censored_run_raw_cpu_sec": 1.2995,
+        "censoring_eval_vs_cpu_convention_mismatch": true
+      },
+      "TARGET_ONLY_CUMULATIVE": {
+        "g2_g5_n_cells": 16,
+        "n_reached": 7,
+        "n_censored": 9,
+        "success_only_mean_evals": 3.143,
+        "censored_capped_mean_evals": 8.125,
+        "mean_amort_cpu_sec": 13.0771,
+        "mean_censored_run_raw_cpu_sec": 19.2604,
+        "censoring_eval_vs_cpu_convention_mismatch": false
+      },
+      "CUMULATIVE_TRANSLATED": {
+        "g2_g5_n_cells": 16,
+        "n_reached": 8,
+        "n_censored": 8,
+        "success_only_mean_evals": 1.875,
+        "censored_capped_mean_evals": 6.938,
+        "mean_amort_cpu_sec": 11.926,
+        "mean_censored_run_raw_cpu_sec": 19.1953,
+        "censoring_eval_vs_cpu_convention_mismatch": false
+      }
+    },
+    "q2_finding": "For the 4 iterative discovery arms (MEMORYLESS, SHUFFLED, TARGET_ONLY_CUMULATIVE, CUMULATIVE_TRANSLATED), censored runs genuinely charged full 12-evaluation CPU plus 0.80s amortized SAT prior CPU (for CUMULATIVE_TRANSLATED). However, FROZEN_INITIAL_KNOWLEDGE and CONVENTIONAL_AOS_UCB had a censoring-convention mismatch: failed 1-eval runs were charged censored_evals=12 while amortized_cpu remained ~1.30s (single-eval CPU, not budget-capped CPU). Sprint 21 must report budget-capped cost and reach probability cleanly without mixing single-shot and iterative censoring.",
+    "q3_independent_lineage_inference": {
+      "CUM_vs_MEM_evals": {
+        "s20_cell_level_n16_p": 0.371157,
+        "n_independent_lineages": 4,
+        "lineage_means_a": [
+          7.75,
+          6.75,
+          6.5,
+          6.75
+        ],
+        "lineage_means_b": [
+          8.5,
+          8.75,
+          6.5,
+          7.75
+        ],
+        "lineage_deltas": [
+          0.75,
+          2.0,
+          0.0,
+          1.0
+        ],
+        "mean_delta": 0.9375,
+        "lineage_sd_delta": 0.826,
+        "exact_lineage_p_two_sided": 0.25,
+        "min_achievable_two_sided_p_at_n4": 0.125
+      },
+      "CUM_vs_MEM_amort_cpu": {
+        "s20_cell_level_n16_p": 0.609598,
+        "n_independent_lineages": 4,
+        "lineage_means_a": [
+          13.2492,
+          11.6164,
+          11.2063,
+          11.632
+        ],
+        "lineage_means_b": [
+          13.6953,
+          14.1054,
+          10.3555,
+          12.4375
+        ],
+        "lineage_deltas": [
+          0.446,
+          2.489,
+          -0.8508,
+          0.8054
+        ],
+        "mean_delta": 0.7224,
+        "lineage_sd_delta": 1.3759,
+        "exact_lineage_p_two_sided": 0.5,
+        "min_achievable_two_sided_p_at_n4": 0.125
+      },
+      "CUM_vs_SHUF_evals": {
+        "s20_cell_level_n16_p": 0.025494,
+        "n_independent_lineages": 4,
+        "lineage_means_a": [
+          7.75,
+          6.75,
+          6.5,
+          6.75
+        ],
+        "lineage_means_b": [
+          11.25,
+          10.25,
+          8.0,
+          8.75
+        ],
+        "lineage_deltas": [
+          3.5,
+          3.5,
+          1.5,
+          2.0
+        ],
+        "mean_delta": 2.625,
+        "lineage_sd_delta": 1.0308,
+        "exact_lineage_p_two_sided": 0.125,
+        "min_achievable_two_sided_p_at_n4": 0.125
+      },
+      "CUM_vs_SHUF_amort_cpu": {
+        "s20_cell_level_n16_p": 0.03999,
+        "n_independent_lineages": 4,
+        "lineage_means_a": [
+          13.2492,
+          11.6164,
+          11.2063,
+          11.632
+        ],
+        "lineage_means_b": [
+          18.1523,
+          16.5508,
+          12.8711,
+          14.0664
+        ],
+        "lineage_deltas": [
+          4.9031,
+          4.9344,
+          1.6648,
+          2.4344
+        ],
+        "mean_delta": 3.4842,
+        "lineage_sd_delta": 1.6861,
+        "exact_lineage_p_two_sided": 0.125,
+        "min_achievable_two_sided_p_at_n4": 0.125
+      },
+      "CUM_vs_FROZEN_gain": {
+        "s20_cell_level_n16_p": 0.009248,
+        "n_independent_lineages": 4,
+        "lineage_means_a": [
+          1.4643,
+          1.7327,
+          1.3971,
+          1.3921
+        ],
+        "lineage_means_b": [
+          1.0727,
+          0.9938,
+          1.401,
+          1.1309
+        ],
+        "lineage_deltas": [
+          0.3915,
+          0.7389,
+          -0.0039,
+          0.2611
+        ],
+        "mean_delta": 0.3469,
+        "lineage_sd_delta": 0.3088,
+        "exact_lineage_p_two_sided": 0.25,
+        "min_achievable_two_sided_p_at_n4": 0.125
+      },
+      "CUM_vs_AOS_gain": {
+        "s20_cell_level_n16_p": 0.00075,
+        "n_independent_lineages": 4,
+        "lineage_means_a": [
+          1.4643,
+          1.7327,
+          1.3971,
+          1.3921
+        ],
+        "lineage_means_b": [
+          1.0057,
+          0.9106,
+          1.0055,
+          0.9944
+        ],
+        "lineage_deltas": [
+          0.4585,
+          0.8221,
+          0.3916,
+          0.3977
+        ],
+        "mean_delta": 0.5175,
+        "lineage_sd_delta": 0.2053,
+        "exact_lineage_p_two_sided": 0.125,
+        "min_achievable_two_sided_p_at_n4": 0.125
+      }
+    },
+    "q3_finding": "YES \u2014 Sprint 20 S20-CDE-01 treated 4 lineages x 4 generations (G2..G5) as 16 independent paired observations in `_paired_cde_contrast`, violating independence across repeated generations of the same lineage! At the true independent-lineage level (N=4), the minimum achievable two-sided exact permutation p-value is 2/16 = 0.125, meaning NO contrast in S20-CDE-01 could EVER achieve p < 0.05 at the independent-lineage level (even CUM vs SHUFFLED drops from cell-level p=0.0255 to lineage-level exact p=0.125). Sprint 21 MUST run inference at the independent-lineage level with prospectively powered N (e.g. N=16 lineages -> min exact p = 3.05e-5)."
+  },
+  "q4_q5_candidate_space_and_negative_transfer_audit": {
+    "q4_candidate_space_coverage": {
+      "ARM_D_TARGET_ONLY": {
+        "n_candidates": 16,
+        "selectors_accessed": [
+          "RC_SELECT_BOTTLENECK_SUB",
+          "RC_SELECT_CRITICAL_BLOCK",
+          "RC_SELECT_PEAK_WINDOW",
+          "RC_SELECT_RANDOM_WINDOW"
+        ],
+        "n_selectors_of_4": 4,
+        "transforms_accessed": [
+          "RC_ADJACENT_SHAKE",
+          "RC_CRITICAL_REINSERT",
+          "RC_DESTROY_REPAIR_LFT",
+          "RC_DESTROY_REPAIR_SLACK",
+          "RC_DESTROY_REPAIR_WORK"
+        ],
+        "n_transforms_of_5": 5,
+        "guards_accessed": [
+          "True",
+          "constraint_pressure >= 0.50",
+          "norm_stagnation < 0.45",
+          "norm_stagnation >= 0.45",
+          "structure_preservation < 0.65",
+          "structure_preservation >= 0.65"
+        ],
+        "n_guards_of_6": 6,
+        "candidates_containing_RANDOM_WINDOW_plus_SLACK": 5
+      },
+      "ARM_E_SOURCE_TRANSLATED": {
+        "n_candidates": 16,
+        "selectors_accessed": [
+          "RC_SELECT_BOTTLENECK_SUB",
+          "RC_SELECT_CRITICAL_BLOCK",
+          "RC_SELECT_PEAK_WINDOW"
+        ],
+        "n_selectors_of_4": 3,
+        "transforms_accessed": [
+          "RC_CRITICAL_REINSERT",
+          "RC_DESTROY_REPAIR_LFT",
+          "RC_DESTROY_REPAIR_WORK"
+        ],
+        "n_transforms_of_5": 3,
+        "guards_accessed": [
+          "True",
+          "norm_stagnation >= 0.45",
+          "structure_preservation >= 0.65"
+        ],
+        "n_guards_of_6": 3,
+        "candidates_containing_RANDOM_WINDOW_plus_SLACK": 0
+      },
+      "ARM_F_SHUFFLED_SOURCE": {
+        "n_candidates": 16,
+        "selectors_accessed": [
+          "RC_SELECT_BOTTLENECK_SUB",
+          "RC_SELECT_CRITICAL_BLOCK",
+          "RC_SELECT_PEAK_WINDOW",
+          "RC_SELECT_RANDOM_WINDOW"
+        ],
+        "n_selectors_of_4": 4,
+        "transforms_accessed": [
+          "RC_ADJACENT_SHAKE",
+          "RC_DESTROY_REPAIR_SLACK"
+        ],
+        "n_transforms_of_5": 2,
+        "guards_accessed": [
+          "True",
+          "constraint_pressure < 0.30",
+          "norm_stagnation < 0.20",
+          "structure_preservation < 0.40"
+        ],
+        "n_guards_of_6": 4,
+        "candidates_containing_RANDOM_WINDOW_plus_SLACK": 5
+      }
+    },
+    "q4_equivalent_effective_access": false,
+    "q4_finding": "NO \u2014 Arms D and E did NOT have equivalent effective candidate-space access despite sharing the same registered VM primitives. ARM_D accessed 4/4 selectors, 5/5 transforms, and 6/6 applicability guards. ARM_E was hard-coded to only 3/4 selectors (0/16 accessed RC_SELECT_RANDOM_WINDOW), 3/5 transforms (0/16 accessed RC_DESTROY_REPAIR_SLACK or RC_ADJACENT_SHAKE), and 2/6 guards. Similarly in P5 S20-CDE-01, archive mutation only jittered numeric parameters without opcode transitions, and SHUFFLED_HISTORICAL_KNOWLEDGE was hardcoded exclusively to RC_ADJACENT_SHAKE.",
+    "q5_winner_inspection": {
+      "arm_d_winner_ops": [
+        {
+          "name": "D_OP0_5",
+          "domain": "RCPSP",
+          "steps": [
+            [
+              "RC_SELECT_RANDOM_WINDOW",
+              0.36
+            ],
+            [
+              "RC_DESTROY_REPAIR_SLACK",
+              0.3
+            ],
+            [
+              "RC_FBI_REPAIR",
+              1.0
+            ],
+            [
+              "RC_TX_COMMIT",
+              0.01
+            ]
+          ],
+          "applicability_dsl": "True",
+          "provenance": "DETERMINISTIC_TARGET_SYNTHESIS",
+          "total_prim_work": 12,
+          "sha256": "5d24881ddde86ff91b1c2a1eb0d9ef0e21a9434ee5de80cf423b93b1464cff73"
+        },
+        {
+          "name": "D_OP1_5",
+          "domain": "RCPSP",
+          "steps": [
+            [
+              "RC_SELECT_CRITICAL_BLOCK",
+              0.36
+            ],
+            [
+              "RC_DESTROY_REPAIR_LFT",
+              0.45
+            ],
+            [
+              "RC_FBI_REPAIR",
+              1.0
+            ],
+            [
+              "RC_TX_COMMIT",
+              0.01
+            ]
+          ],
+          "applicability_dsl": "norm_stagnation >= 0.45",
+          "provenance": "DETERMINISTIC_TARGET_SYNTHESIS",
+          "total_prim_work": 13,
+          "sha256": "90c9b6e6264f11cfafef03dcf61a61e889d7d799d91e4abd23c919b112df6679"
+        },
+        {
+          "name": "D_OP2_5",
+          "domain": "RCPSP",
+          "steps": [
+            [
+              "RC_SELECT_CRITICAL_BLOCK",
+              0.36
+            ],
+            [
+              "RC_CRITICAL_REINSERT",
+              5.0
+            ],
+            [
+              "RC_FBI_REPAIR",
+              1.0
+            ],
+            [
+              "RC_TX_COMMIT",
+              0.025
+            ]
+          ],
+          "applicability_dsl": "norm_stagnation < 0.45",
+          "provenance": "DETERMINISTIC_TARGET_SYNTHESIS",
+          "total_prim_work": 11,
+          "sha256": "25530d9f69b7c2ee331aba305e6b37d72b9c92e6318ca67e3f1285cbe12d799e"
+        }
+      ],
+      "arm_e_winner_ops": [
+        {
+          "name": "E_OP1_5",
+          "domain": "RCPSP",
+          "steps": [
+            [
+              "RC_SELECT_PEAK_WINDOW",
+              0.22
+            ],
+            [
+              "RC_DESTROY_REPAIR_WORK",
+              0.22
+            ],
+            [
+              "RC_FBI_REPAIR",
+              1.0
+            ],
+            [
+              "RC_TX_COMMIT",
+              0.025
+            ]
+          ],
+          "applicability_dsl": "True",
+          "provenance": "SOURCE_TRANSLATED",
+          "total_prim_work": 13,
+          "sha256": "c7fa2ad67250ac4a3d623a049cb2d59a9185a05a882533825cdaba5ca7df8d3f"
+        },
+        {
+          "name": "E_OP2_5",
+          "domain": "RCPSP",
+          "steps": [
+            [
+              "RC_SELECT_BOTTLENECK_SUB",
+              0.38
+            ],
+            [
+              "RC_DESTROY_REPAIR_LFT",
+              0.55
+            ],
+            [
+              "RC_FBI_REPAIR",
+              1.0
+            ],
+            [
+              "RC_TX_COMMIT",
+              0.04
+            ]
+          ],
+          "applicability_dsl": "structure_preservation >= 0.65",
+          "provenance": "SOURCE_TRANSLATED",
+          "total_prim_work": 13,
+          "sha256": "36566c6af84054aa19c86f63ac176d64c44cb3ef6d209a0f2c72ce2fd81175a3"
+        },
+        {
+          "name": "E_OP3_5",
+          "domain": "RCPSP",
+          "steps": [
+            [
+              "RC_SELECT_CRITICAL_BLOCK",
+              0.24
+            ],
+            [
+              "RC_CRITICAL_REINSERT",
+              5.0
+            ],
+            [
+              "RC_FBI_REPAIR",
+              1.0
+            ],
+            [
+              "RC_TX_COMMIT",
+              0.015
+            ]
+          ],
+          "applicability_dsl": "True",
+          "provenance": "SOURCE_TRANSLATED",
+          "total_prim_work": 11,
+          "sha256": "3d147a75adfa4e222c8620a1c8c601a08aafba2c846e276cfc30514a6a95cd4e"
+        }
+      ],
+      "arm_d_winner_uses_RANDOM_WINDOW": true,
+      "arm_d_winner_uses_SLACK": true,
+      "arm_d_winner_uses_RANDOM_WINDOW_and_SLACK_in_same_op": true,
+      "val_arm_e_vs_arm_d_pct": -0.489,
+      "val_arm_e_vs_arm_d_p": 0.020993,
+      "causal_status_before_p1_ablation": "OBSERVATIONAL_PLAUSIBLE_REQUIRES_P1_CONTROLLED_ABLATION: ARM_E had 0% access to RANDOM_WINDOW and SLACK (and in the 64-subset factorial M3_RAND_SLACK_REPAIR was the #1 single module at +1.286% DEV / +1.26% VAL), and ARM_D's winner used RANDOM_WINDOW=True, SLACK=True. Exact causal attribution requires Sprint 21 P1's controlled ablation adding/removing RANDOM_WINDOW + SLACK under identical search budgets."
+    }
+  },
+  "q6_p4_regret_consistency_audit": {
+    "by_phase": {
+      "PHASE_1_A1": {
+        "frozen_regret": 45.667,
+        "selective_regret": 38.333,
+        "aos_regret": 24.667,
+        "reported_regret_reduction_vs_frozen_pct": 16.06,
+        "recomputed_regret_reduction_pct": 16.06,
+        "sign_consistent_with_makespan": true,
+        "zero_denominator_clamped": false
+      },
+      "PHASE_2_B": {
+        "frozen_regret": 0.0,
+        "selective_regret": 0.0,
+        "aos_regret": 0.0,
+        "reported_regret_reduction_vs_frozen_pct": 0.0,
+        "recomputed_regret_reduction_pct": 0.0,
+        "sign_consistent_with_makespan": true,
+        "zero_denominator_clamped": true
+      },
+      "PHASE_3_C": {
+        "frozen_regret": 37.0,
+        "selective_regret": 82.0,
+        "aos_regret": 45.0,
+        "reported_regret_reduction_vs_frozen_pct": -121.62,
+        "recomputed_regret_reduction_pct": -121.62,
+        "sign_consistent_with_makespan": true,
+        "zero_denominator_clamped": false
+      },
+      "PHASE_4_A2": {
+        "frozen_regret": 43.333,
+        "selective_regret": 28.667,
+        "aos_regret": 37.333,
+        "reported_regret_reduction_vs_frozen_pct": 33.84,
+        "recomputed_regret_reduction_pct": 33.84,
+        "sign_consistent_with_makespan": true,
+        "zero_denominator_clamped": false
+      },
+      "FULL_ABCA_STREAM": {
+        "frozen_regret": 126.0,
+        "selective_regret": 149.0,
+        "aos_regret": 107.0,
+        "reported_regret_reduction_vs_frozen_pct": -18.25,
+        "recomputed_regret_reduction_pct": -18.25,
+        "sign_consistent_with_makespan": true,
+        "zero_denominator_clamped": false
+      }
+    },
+    "anomalies": [
+      "PHASE_2_B: FROZEN_PORTFOLIO cumulative_regret == 0.0 (CPM-saturated phase; denominator clamped to 1e-6!)"
+    ],
+    "oracle_definition_note": "S20 P4 computed `oracle_lb[i] = min(pol_mks[p][i] for p in all_6_policies)` (a within-experiment hindsight minimum across evaluated policies rather than an independent fixed reference). Signs are arithmetically consistent where frozen_regret > 0 (positive reduction = selective has lower regret = lower makespan). However, in PHASE_2_B all 6 policies tied at exact CPM optimality (regret = 0.0), making percentage regret reduction ill-defined (0/1e-6 = 0.0). Sprint 21 P4 will define regret relative to an independent fixed best-in-regime reference AND exclude CPM-saturated regimes."
+  },
+  "q7_s19_s20_polarity_reconciliation": {
+    "reconciled_dimensions": {
+      "constraint_pressure": {
+        "s19_sat_r": -0.0946,
+        "s19_rcpsp_r": 0.0921,
+        "s19_opposite_sign": true,
+        "s20_sat_r": -0.3486,
+        "s20_sat_ci95": [
+          -0.5557,
+          -0.084
+        ],
+        "s20_rcpsp_r": -0.0443,
+        "s20_rcpsp_ci95": [
+          -0.1716,
+          0.1042
+        ],
+        "s20_boot_prob_opposite": 0.2825,
+        "s20_stable_gt_90pct": false,
+        "sat_sign_consistent_s19_vs_s20": true,
+        "rcpsp_sign_consistent_s19_vs_s20": false,
+        "reconciled_status": "INCONSISTENT_ACROSS_DISTRIBUTIONS_DO_NOT_HARD_BIND"
+      },
+      "structural_criticality": {
+        "s19_sat_r": 0.0629,
+        "s19_rcpsp_r": 0.0413,
+        "s19_opposite_sign": false,
+        "s20_sat_r": 0.1385,
+        "s20_sat_ci95": [
+          -0.0292,
+          0.2852
+        ],
+        "s20_rcpsp_r": 0.0497,
+        "s20_rcpsp_ci95": [
+          -0.1237,
+          0.1904
+        ],
+        "s20_boot_prob_opposite": 0.254,
+        "s20_stable_gt_90pct": false,
+        "sat_sign_consistent_s19_vs_s20": true,
+        "rcpsp_sign_consistent_s19_vs_s20": true,
+        "reconciled_status": "REPLICATED_SAME_SIGN_WEAK"
+      },
+      "search_stagnation": {
+        "s19_sat_r": 0.0476,
+        "s19_rcpsp_r": -0.0753,
+        "s19_opposite_sign": true,
+        "s20_sat_r": 0.157,
+        "s20_sat_ci95": [
+          0.0597,
+          0.2521
+        ],
+        "s20_rcpsp_r": -0.1247,
+        "s20_rcpsp_ci95": [
+          -0.2432,
+          -0.0129
+        ],
+        "s20_boot_prob_opposite": 0.9845,
+        "s20_stable_gt_90pct": true,
+        "sat_sign_consistent_s19_vs_s20": true,
+        "rcpsp_sign_consistent_s19_vs_s20": true,
+        "reconciled_status": "REPLICATED_STABLE_POLARITY_REVERSAL"
+      },
+      "neighborhood_mobility": {
+        "s19_sat_r": 0.0201,
+        "s19_rcpsp_r": -0.0089,
+        "s19_opposite_sign": true,
+        "s20_sat_r": -0.2148,
+        "s20_sat_ci95": [
+          -0.4143,
+          -0.0022
+        ],
+        "s20_rcpsp_r": 0.0016,
+        "s20_rcpsp_ci95": [
+          -0.1105,
+          0.1493
+        ],
+        "s20_boot_prob_opposite": 0.5025,
+        "s20_stable_gt_90pct": false,
+        "sat_sign_consistent_s19_vs_s20": false,
+        "rcpsp_sign_consistent_s19_vs_s20": false,
+        "reconciled_status": "INCONSISTENT_ACROSS_DISTRIBUTIONS_DO_NOT_HARD_BIND"
+      },
+      "structure_preservation": {
+        "s19_sat_r": -0.0536,
+        "s19_rcpsp_r": 0.0719,
+        "s19_opposite_sign": true,
+        "s20_sat_r": -0.2488,
+        "s20_sat_ci95": [
+          -0.4176,
+          -0.0759
+        ],
+        "s20_rcpsp_r": 0.13,
+        "s20_rcpsp_ci95": [
+          0.0301,
+          0.2068
+        ],
+        "s20_boot_prob_opposite": 0.9925,
+        "s20_stable_gt_90pct": true,
+        "sat_sign_consistent_s19_vs_s20": true,
+        "rcpsp_sign_consistent_s19_vs_s20": true,
+        "reconciled_status": "REPLICATED_STABLE_POLARITY_REVERSAL"
+      },
+      "marginal_improvement_rate": {
+        "s19_sat_r": 0.1085,
+        "s19_rcpsp_r": -0.138,
+        "s19_opposite_sign": true,
+        "s20_sat_r": -0.2764,
+        "s20_sat_ci95": [
+          -0.4694,
+          -0.0705
+        ],
+        "s20_rcpsp_r": 0.0718,
+        "s20_rcpsp_ci95": [
+          -0.1484,
+          0.3398
+        ],
+        "s20_boot_prob_opposite": 0.6965,
+        "s20_stable_gt_90pct": false,
+        "sat_sign_consistent_s19_vs_s20": false,
+        "rcpsp_sign_consistent_s19_vs_s20": false,
+        "reconciled_status": "INCONSISTENT_ACROSS_DISTRIBUTIONS_DO_NOT_HARD_BIND"
+      }
+    },
+    "search_stagnation_critical_discrepancy": "BOTH S19 P2 (SAT r=+0.048, RCPSP r=-0.075) AND S20 P0 (SAT r=+0.157, RCPSP r=-0.125, P_opp=98.5%) agreed on the sign of `search_stagnation`: in SAT, higher stagnation favors high-noise exploration (p=0.55 vs 0.12), whereas in RCPSP adjacent-swap rollouts, higher stagnation had NEGATIVE correlation with high adjacent-swap rate (0.34 vs 0.07)! HOWEVER, Sprint 20 P2 (`M4_STAG_ESCAPE_PEAK` and `ARM_E`) bound `norm_stagnation >= 0.45` to trigger HEAVY destroy-repair exploration WITHOUT accounting for the operator-type difference (adjacent-swap vs destroy-repair) or the negative RCPSP adjacent-swap correlation! This confirms why Sprint 21 MUST treat cross-domain polarity priors as SOFT, falsifiable priors over the full grammar rather than hard sign rules."
+  },
+  "q8_cpm_saturation_and_headroom_criterion": {
+    "historical_s20_dev_val_saturation_profiles": {
+      "S20_SHIFT_DEV_A_TIGHT_BOT": {
+        "n_instances": 16,
+        "n_iter0_cpm_saturated": 0,
+        "pct_iter0_cpm_saturated": 0.0,
+        "mean_iter0_cpm_gap_pct": 487.6,
+        "min_iter0_cpm_gap_pct": 381.4
+      },
+      "S20_SHIFT_DEV_B_DEEP_SPARSE": {
+        "n_instances": 16,
+        "n_iter0_cpm_saturated": 4,
+        "pct_iter0_cpm_saturated": 25.0,
+        "mean_iter0_cpm_gap_pct": 3.45,
+        "min_iter0_cpm_gap_pct": 0.0
+      },
+      "S20_SHIFT_DEV_C_BIMODAL_COUPLED": {
+        "n_instances": 16,
+        "n_iter0_cpm_saturated": 0,
+        "pct_iter0_cpm_saturated": 0.0,
+        "mean_iter0_cpm_gap_pct": 194.8,
+        "min_iter0_cpm_gap_pct": 124.21
+      },
+      "S20_RCPSP_DEV": {
+        "n_instances": 24,
+        "n_iter0_cpm_saturated": 0,
+        "pct_iter0_cpm_saturated": 0.0,
+        "mean_iter0_cpm_gap_pct": 178.02,
+        "min_iter0_cpm_gap_pct": 28.89
+      },
+      "S20_RCPSP_VAL": {
+        "n_instances": 30,
+        "n_iter0_cpm_saturated": 0,
+        "pct_iter0_cpm_saturated": 0.0,
+        "mean_iter0_cpm_gap_pct": 191.16,
+        "min_iter0_cpm_gap_pct": 26.79
+      }
+    },
+    "historical_confirm_suites_untouched": true,
+    "prospective_s21_preregistered_headroom_criterion": {
+      "instance_level_rule": "Exclude any candidate shift instance with iter0 LFT+FBI CPM gap < 8.0% (guarantees 0% CPM saturation).",
+      "regime_level_rule": "Every prospective S21 shift regime must exhibit 0% iter-0 CPM saturation, mean iter-0 CPM gap >= 20%, and >= 1.5% verifiable spread between best and worst single structural operator on DEV.",
+      "note": "Applied ONLY to fresh prospective Sprint 21 shift benchmarks; historical Sprint 20 benchmarks & receipts remain 100% unmodified."
+    }
+  },
+  "elapsed_wall_sec": 2.186
+}

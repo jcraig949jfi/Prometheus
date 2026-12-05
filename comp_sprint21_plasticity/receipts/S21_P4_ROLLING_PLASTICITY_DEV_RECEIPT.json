@@ -1,0 +1,498 @@
+{
+  "paid_llm_spend_usd": 0.0,
+  "zero_oracle_labels_online": true,
+  "blinded_ground_truth_module_makespans": {
+    "A": {
+      "SKO_0_CORE_PEAK_WORK": 217.5,
+      "SKO_1_REGIME_A_HEAVY_BOT": 216.25,
+      "SKO_2_REGIME_B_CRIT_REINS": 215.812,
+      "SKO_3_REGIME_C_BIMODAL_SLACK": 215.438,
+      "SKO_4_IRRELEVANT_TINY_NOOP": 218.25,
+      "SKO_5_ANTAG_RANDOM_SHAKE": 215.438
+    },
+    "B": {
+      "SKO_0_CORE_PEAK_WORK": 181.75,
+      "SKO_1_REGIME_A_HEAVY_BOT": 182.562,
+      "SKO_2_REGIME_B_CRIT_REINS": 182.625,
+      "SKO_3_REGIME_C_BIMODAL_SLACK": 182.312,
+      "SKO_4_IRRELEVANT_TINY_NOOP": 183.938,
+      "SKO_5_ANTAG_RANDOM_SHAKE": 183.062
+    },
+    "C": {
+      "SKO_0_CORE_PEAK_WORK": 240.375,
+      "SKO_1_REGIME_A_HEAVY_BOT": 244.062,
+      "SKO_2_REGIME_B_CRIT_REINS": 239.812,
+      "SKO_3_REGIME_C_BIMODAL_SLACK": 241.875,
+      "SKO_4_IRRELEVANT_TINY_NOOP": 246.562,
+      "SKO_5_ANTAG_RANDOM_SHAKE": 235.875
+    }
+  },
+  "plasticity_metrics": {
+    "distinguishable_states_observed": {
+      "ACTIVE": 243,
+      "UNCERTAIN": 41,
+      "DORMANT": 100
+    },
+    "false_positive_best_module_suspension_pct": 34.38,
+    "fp_meets_5pct_target": false,
+    "harmful_invalidation_recall_pct": 35.94,
+    "context_revivals_triggered": 1,
+    "periodic_reassessments_triggered": 17,
+    "dependency_orphan_violations": 0,
+    "incompatibility_coactivation_violations": 0,
+    "unrelated_invariant_preservation_pct": 100.0,
+    "epistemic_non_falsification_preserved": true,
+    "adaptation_overhead_cpu_sec": {
+      "FROZEN_PORTFOLIO": 0.0,
+      "CONVENTIONAL_AOS_UCB": 0.0,
+      "GLOBAL_RESET_ADAPTATION": 0.3125,
+      "INDEPENDENT_ROLLING_SUSPENSION": 0.09375,
+      "DEPENDENCY_AWARE_ROLLING_SELECTIVE": 0.09375,
+      "MEMORYLESS_REDISCOVERY": 0.82812
+    },
+    "selective_vs_memoryless_overhead_savings_pct": 88.68,
+    "search_state_tx_rollbacks_by_policy": {
+      "FROZEN_PORTFOLIO": 2125,
+      "CONVENTIONAL_AOS_UCB": 2431,
+      "GLOBAL_RESET_ADAPTATION": 2484,
+      "INDEPENDENT_ROLLING_SUSPENSION": 2928,
+      "DEPENDENCY_AWARE_ROLLING_SELECTIVE": 3102,
+      "MEMORYLESS_REDISCOVERY": 2567
+    }
+  },
+  "phase_results": {
+    "PHASE_1_A1": {
+      "mean_makespan": {
+        "FROZEN_PORTFOLIO": 208.4375,
+        "CONVENTIONAL_AOS_UCB": 207.3333,
+        "GLOBAL_RESET_ADAPTATION": 208.6875,
+        "INDEPENDENT_ROLLING_SUSPENSION": 209.6042,
+        "DEPENDENCY_AWARE_ROLLING_SELECTIVE": 210.1458,
+        "MEMORYLESS_REDISCOVERY": 211.9583
+      },
+      "fixed_ref_mean_makespan": 208.2083,
+      "cumulative_regret_vs_fixed_ref": {
+        "FROZEN_PORTFOLIO": 18.333,
+        "CONVENTIONAL_AOS_UCB": 6.667,
+        "GLOBAL_RESET_ADAPTATION": 20.333,
+        "INDEPENDENT_ROLLING_SUSPENSION": 26.333,
+        "DEPENDENCY_AWARE_ROLLING_SELECTIVE": 37.333,
+        "MEMORYLESS_REDISCOVERY": 67.333
+      },
+      "selective_regret_reduction_vs_frozen_pct": -103.64,
+      "paired_contrasts": {
+        "vs_FROZEN": {
+          "rel_mk_pct": -0.82,
+          "ci95": [
+            -1.583,
+            -0.079
+          ],
+          "p_perm": 0.068311
+        },
+        "vs_AOS_UCB": {
+          "rel_mk_pct": -1.357,
+          "ci95": [
+            -1.935,
+            -0.809
+          ],
+          "p_perm": 0.001
+        },
+        "vs_GLOBAL_RESET": {
+          "rel_mk_pct": -0.699,
+          "ci95": [
+            -1.387,
+            -0.02
+          ],
+          "p_perm": 0.089304
+        },
+        "vs_INDEPENDENT_ROLLING": {
+          "rel_mk_pct": -0.258,
+          "ci95": [
+            -0.772,
+            0.222
+          ],
+          "p_perm": 0.404199
+        }
+      }
+    },
+    "PHASE_2_B": {
+      "mean_makespan": {
+        "FROZEN_PORTFOLIO": 178.1667,
+        "CONVENTIONAL_AOS_UCB": 177.3333,
+        "GLOBAL_RESET_ADAPTATION": 177.8542,
+        "INDEPENDENT_ROLLING_SUSPENSION": 177.75,
+        "DEPENDENCY_AWARE_ROLLING_SELECTIVE": 176.8958,
+        "MEMORYLESS_REDISCOVERY": 177.8333
+      },
+      "fixed_ref_mean_makespan": 178.875,
+      "cumulative_regret_vs_fixed_ref": {
+        "FROZEN_PORTFOLIO": 10.0,
+        "CONVENTIONAL_AOS_UCB": 6.667,
+        "GLOBAL_RESET_ADAPTATION": 10.333,
+        "INDEPENDENT_ROLLING_SUSPENSION": 10.667,
+        "DEPENDENCY_AWARE_ROLLING_SELECTIVE": 9.0,
+        "MEMORYLESS_REDISCOVERY": 9.0
+      },
+      "selective_regret_reduction_vs_frozen_pct": 10.0,
+      "paired_contrasts": {
+        "vs_FROZEN": {
+          "rel_mk_pct": 0.713,
+          "ci95": [
+            0.104,
+            1.352
+          ],
+          "p_perm": 0.05998
+        },
+        "vs_AOS_UCB": {
+          "rel_mk_pct": 0.247,
+          "ci95": [
+            -0.436,
+            0.898
+          ],
+          "p_perm": 0.534822
+        },
+        "vs_GLOBAL_RESET": {
+          "rel_mk_pct": 0.539,
+          "ci95": [
+            -0.047,
+            1.098
+          ],
+          "p_perm": 0.083972
+        },
+        "vs_INDEPENDENT_ROLLING": {
+          "rel_mk_pct": 0.481,
+          "ci95": [
+            -0.023,
+            1.004
+          ],
+          "p_perm": 0.121293
+        }
+      }
+    },
+    "PHASE_3_C": {
+      "mean_makespan": {
+        "FROZEN_PORTFOLIO": 235.25,
+        "CONVENTIONAL_AOS_UCB": 235.7708,
+        "GLOBAL_RESET_ADAPTATION": 233.625,
+        "INDEPENDENT_ROLLING_SUSPENSION": 232.2292,
+        "DEPENDENCY_AWARE_ROLLING_SELECTIVE": 232.4583,
+        "MEMORYLESS_REDISCOVERY": 232.25
+      },
+      "fixed_ref_mean_makespan": 231.2292,
+      "cumulative_regret_vs_fixed_ref": {
+        "FROZEN_PORTFOLIO": 71.0,
+        "CONVENTIONAL_AOS_UCB": 85.333,
+        "GLOBAL_RESET_ADAPTATION": 50.667,
+        "INDEPENDENT_ROLLING_SUSPENSION": 34.0,
+        "DEPENDENCY_AWARE_ROLLING_SELECTIVE": 42.333,
+        "MEMORYLESS_REDISCOVERY": 34.0
+      },
+      "selective_regret_reduction_vs_frozen_pct": 40.38,
+      "paired_contrasts": {
+        "vs_FROZEN": {
+          "rel_mk_pct": 1.187,
+          "ci95": [
+            0.396,
+            1.99
+          ],
+          "p_perm": 0.011996
+        },
+        "vs_AOS_UCB": {
+          "rel_mk_pct": 1.405,
+          "ci95": [
+            0.604,
+            2.15
+          ],
+          "p_perm": 0.003999
+        },
+        "vs_GLOBAL_RESET": {
+          "rel_mk_pct": 0.499,
+          "ci95": [
+            -0.53,
+            1.324
+          ],
+          "p_perm": 0.336221
+        },
+        "vs_INDEPENDENT_ROLLING": {
+          "rel_mk_pct": -0.099,
+          "ci95": [
+            -0.995,
+            0.694
+          ],
+          "p_perm": 0.874375
+        }
+      }
+    },
+    "PHASE_4_A2": {
+      "mean_makespan": {
+        "FROZEN_PORTFOLIO": 208.25,
+        "CONVENTIONAL_AOS_UCB": 208.0417,
+        "GLOBAL_RESET_ADAPTATION": 210.3542,
+        "INDEPENDENT_ROLLING_SUSPENSION": 206.7917,
+        "DEPENDENCY_AWARE_ROLLING_SELECTIVE": 207.8958,
+        "MEMORYLESS_REDISCOVERY": 209.4792
+      },
+      "fixed_ref_mean_makespan": 209.25,
+      "cumulative_regret_vs_fixed_ref": {
+        "FROZEN_PORTFOLIO": 18.0,
+        "CONVENTIONAL_AOS_UCB": 21.0,
+        "GLOBAL_RESET_ADAPTATION": 32.0,
+        "INDEPENDENT_ROLLING_SUSPENSION": 2.667,
+        "DEPENDENCY_AWARE_ROLLING_SELECTIVE": 14.333,
+        "MEMORYLESS_REDISCOVERY": 19.333
+      },
+      "selective_regret_reduction_vs_frozen_pct": 20.37,
+      "paired_contrasts": {
+        "vs_FROZEN": {
+          "rel_mk_pct": 0.17,
+          "ci95": [
+            -0.295,
+            0.645
+          ],
+          "p_perm": 0.526824
+        },
+        "vs_AOS_UCB": {
+          "rel_mk_pct": 0.07,
+          "ci95": [
+            -0.465,
+            0.598
+          ],
+          "p_perm": 0.841053
+        },
+        "vs_GLOBAL_RESET": {
+          "rel_mk_pct": 1.169,
+          "ci95": [
+            0.632,
+            1.727
+          ],
+          "p_perm": 0.001999
+        },
+        "vs_INDEPENDENT_ROLLING": {
+          "rel_mk_pct": -0.534,
+          "ci95": [
+            -1.237,
+            0.039
+          ],
+          "p_perm": 0.146618
+        }
+      }
+    },
+    "FULL_ABCA_STREAM": {
+      "mean_makespan": {
+        "FROZEN_PORTFOLIO": 207.526,
+        "CONVENTIONAL_AOS_UCB": 207.1198,
+        "GLOBAL_RESET_ADAPTATION": 207.6302,
+        "INDEPENDENT_ROLLING_SUSPENSION": 206.5938,
+        "DEPENDENCY_AWARE_ROLLING_SELECTIVE": 206.849,
+        "MEMORYLESS_REDISCOVERY": 207.8802
+      },
+      "fixed_ref_mean_makespan": 206.8906,
+      "cumulative_regret_vs_fixed_ref": {
+        "FROZEN_PORTFOLIO": 117.333,
+        "CONVENTIONAL_AOS_UCB": 119.667,
+        "GLOBAL_RESET_ADAPTATION": 113.333,
+        "INDEPENDENT_ROLLING_SUSPENSION": 73.667,
+        "DEPENDENCY_AWARE_ROLLING_SELECTIVE": 103.0,
+        "MEMORYLESS_REDISCOVERY": 129.667
+      },
+      "selective_regret_reduction_vs_frozen_pct": 12.22,
+      "paired_contrasts": {
+        "vs_FROZEN": {
+          "rel_mk_pct": 0.326,
+          "ci95": [
+            -0.072,
+            0.741
+          ],
+          "p_perm": 0.125625
+        },
+        "vs_AOS_UCB": {
+          "rel_mk_pct": 0.131,
+          "ci95": [
+            -0.283,
+            0.555
+          ],
+          "p_perm": 0.552149
+        },
+        "vs_GLOBAL_RESET": {
+          "rel_mk_pct": 0.376,
+          "ci95": [
+            -0.034,
+            0.777
+          ],
+          "p_perm": 0.085305
+        },
+        "vs_INDEPENDENT_ROLLING": {
+          "rel_mk_pct": -0.124,
+          "ci95": [
+            -0.489,
+            0.219
+          ],
+          "p_perm": 0.494169
+        }
+      }
+    }
+  },
+  "warrants_untouched_shift_confirmation": false,
+  "n_state_transitions_logged": 69,
+  "sample_events": [
+    {
+      "mod": "SKO_5_ANTAG_RANDOM_SHAKE",
+      "from": "ACTIVE",
+      "to": "DORMANT",
+      "reason": "incompat_resolve_step_0"
+    },
+    {
+      "mod": "SKO_5_ANTAG_RANDOM_SHAKE",
+      "from": "DORMANT",
+      "to": "UNCERTAIN",
+      "reason": "periodic_reassess_step_1"
+    },
+    {
+      "mod": "SKO_5_ANTAG_RANDOM_SHAKE",
+      "from": "UNCERTAIN",
+      "to": "DORMANT",
+      "reason": "incompat_resolve_step_1"
+    },
+    {
+      "mod": "SKO_2_REGIME_B_CRIT_REINS",
+      "from": "ACTIVE",
+      "to": "UNCERTAIN",
+      "reason": "rolling_warn_step_4_m0.070"
+    },
+    {
+      "mod": "SKO_0_CORE_PEAK_WORK",
+      "from": "ACTIVE",
+      "to": "UNCERTAIN",
+      "reason": "rolling_warn_step_5_m0.083"
+    },
+    {
+      "mod": "SKO_2_REGIME_B_CRIT_REINS",
+      "from": "UNCERTAIN",
+      "to": "ACTIVE",
+      "reason": "rolling_recover_step_5_m0.147"
+    },
+    {
+      "mod": "SKO_0_CORE_PEAK_WORK",
+      "from": "UNCERTAIN",
+      "to": "ACTIVE",
+      "reason": "rolling_recover_step_6_m0.400"
+    },
+    {
+      "mod": "SKO_4_IRRELEVANT_TINY_NOOP",
+      "from": "ACTIVE",
+      "to": "UNCERTAIN",
+      "reason": "rolling_warn_step_6_m0.096"
+    },
+    {
+      "mod": "SKO_5_ANTAG_RANDOM_SHAKE",
+      "from": "DORMANT",
+      "to": "UNCERTAIN",
+      "reason": "periodic_reassess_step_7"
+    },
+    {
+      "mod": "SKO_5_ANTAG_RANDOM_SHAKE",
+      "from": "UNCERTAIN",
+      "to": "DORMANT",
+      "reason": "incompat_resolve_step_7"
+    },
+    {
+      "mod": "SKO_4_IRRELEVANT_TINY_NOOP",
+      "from": "UNCERTAIN",
+      "to": "ACTIVE",
+      "reason": "rolling_recover_step_7_m0.111"
+    },
+    {
+      "mod": "SKO_4_IRRELEVANT_TINY_NOOP",
+      "from": "ACTIVE",
+      "to": "UNCERTAIN",
+      "reason": "rolling_warn_step_8_m0.105"
+    },
+    {
+      "mod": "SKO_4_IRRELEVANT_TINY_NOOP",
+      "from": "UNCERTAIN",
+      "to": "ACTIVE",
+      "reason": "rolling_recover_step_9_m0.098"
+    },
+    {
+      "mod": "SKO_4_IRRELEVANT_TINY_NOOP",
+      "from": "ACTIVE",
+      "to": "UNCERTAIN",
+      "reason": "rolling_warn_step_10_m0.097"
+    },
+    {
+      "mod": "SKO_4_IRRELEVANT_TINY_NOOP",
+      "from": "UNCERTAIN",
+      "to": "DORMANT",
+      "reason": "rolling_suspend_step_11_ucb0.091_lt_0.138"
+    },
+    {
+      "mod": "SKO_5_ANTAG_RANDOM_SHAKE",
+      "from": "DORMANT",
+      "to": "UNCERTAIN",
+      "reason": "periodic_reassess_step_13"
+    },
+    {
+      "mod": "SKO_5_ANTAG_RANDOM_SHAKE",
+      "from": "UNCERTAIN",
+      "to": "DORMANT",
+      "reason": "incompat_resolve_step_13"
+    },
+    {
+      "mod": "SKO_3_REGIME_C_BIMODAL_SLACK",
+      "from": "ACTIVE",
+      "to": "UNCERTAIN",
+      "reason": "rolling_warn_step_14_m0.132"
+    },
+    {
+      "mod": "SKO_4_IRRELEVANT_TINY_NOOP",
+      "from": "DORMANT",
+      "to": "UNCERTAIN",
+      "reason": "novel_context_reassess_step_16"
+    },
+    {
+      "mod": "SKO_5_ANTAG_RANDOM_SHAKE",
+      "from": "DORMANT",
+      "to": "UNCERTAIN",
+      "reason": "novel_context_reassess_step_16"
+    },
+    {
+      "mod": "SKO_5_ANTAG_RANDOM_SHAKE",
+      "from": "UNCERTAIN",
+      "to": "DORMANT",
+      "reason": "incompat_resolve_step_16"
+    },
+    {
+      "mod": "SKO_5_ANTAG_RANDOM_SHAKE",
+      "from": "DORMANT",
+      "to": "UNCERTAIN",
+      "reason": "periodic_reassess_step_19"
+    },
+    {
+      "mod": "SKO_5_ANTAG_RANDOM_SHAKE",
+      "from": "UNCERTAIN",
+      "to": "DORMANT",
+      "reason": "incompat_resolve_step_19"
+    },
+    {
+      "mod": "SKO_3_REGIME_C_BIMODAL_SLACK",
+      "from": "UNCERTAIN",
+      "to": "ACTIVE",
+      "reason": "rolling_recover_step_24_m0.072"
+    }
+  ],
+  "elapsed_wall_sec": 96.492,
+  "stage": "SPRINT21_P4_CONTINUOUS_ROLLING_EVIDENCE_PLASTICITY_DEV",
+  "manifests_used": {
+    "S21_SHIFT_DEV_A_TIGHT_BOT": "dd9b49a365d4f1960e86bea616e3ed9ed61dc45f5f3b986d23a7f0a6e1b83857",
+    "S21_SHIFT_DEV_B_DEEP_COUPLED": "f2828047e1e36f960b943b4cefee2bd74e7dc3de619071a05560ee4824b1e12a",
+    "S21_SHIFT_DEV_C_BIMODAL_COUPLED": "0c951063b80403a897471a30ee05b1f18c5988deb6d6d99b700046634a3ae22c"
+  },
+  "confirm_shift_reserves_untouched": [
+    "S21_SHIFT_CONFIRM_A_TIGHT_BOT",
+    "S21_SHIFT_CONFIRM_B_DEEP_COUPLED",
+    "S21_SHIFT_CONFIRM_C_BIMODAL_COUPLED",
+    "S20_SHIFT_CONFIRM_A_TIGHT_BOT",
+    "S20_SHIFT_CONFIRM_B_DEEP_SPARSE",
+    "S20_SHIFT_CONFIRM_C_BIMODAL_COUPLED"
+  ]
+}

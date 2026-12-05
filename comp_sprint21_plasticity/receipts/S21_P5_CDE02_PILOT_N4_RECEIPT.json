@@ -1,0 +1,759 @@
+{
+  "stage": "SPRINT21_P5_S21_CDE_CUMULATIVE_DISCOVERY",
+  "paid_llm_spend_usd": 0.0,
+  "prefix": "S21_CDE",
+  "n_independent_lineages": 4,
+  "max_evals_per_gen": 12,
+  "threshold_improv_pct": 1.55,
+  "prior_sat_acquisition_cpu_sec": 4.0,
+  "manifests_used": {
+    "S21_CDE_G1_LAYERED_BOTTLENECK_DEV": "ad74a529ac481518330d710fa46d438fae1b25dda1fb967f6c27eab4628ad4f4",
+    "S21_CDE_G1_LAYERED_BOTTLENECK_EVAL": "c2045a72b7c5e8d08782bd6b1b02154c07e8ac73064bdba70266e6d897718e67",
+    "S21_CDE_CONFIRM_G1_LAYERED_BOTTLENECK_DEV": "ade3fa2fa34dd61a67919da8180ae7971d9e7ea6cd95070e667847c5201418df",
+    "S21_CDE_CONFIRM_G1_LAYERED_BOTTLENECK_EVAL": "80f14a5554dc107644f0239df3a35766cbb446c1f4e3ee5ba7cb51a5d915a319",
+    "S21_CDE_G2_COUPLED_DENSE_DEV": "ddcee834e7ca1dcc4ab6c13c865883ee1c7eb879447bdaed6cb2150f30131761",
+    "S21_CDE_G2_COUPLED_DENSE_EVAL": "fb1a01a52edaa18698ab7b283bcf99ec3b4fbb7b50b17c070dc88826f27563d6",
+    "S21_CDE_CONFIRM_G2_COUPLED_DENSE_DEV": "078e8cb56785c9d2176d286ca3a2effa4902a94b8aa2e10fd010a117ec70dbcc",
+    "S21_CDE_CONFIRM_G2_COUPLED_DENSE_EVAL": "0a4281b24fdc24999fce9d1544b87eaf78e4c84e2da52e6b8a021692b8ea14dc",
+    "S21_CDE_G3_BIMODAL_TIGHT_DEV": "3b1d87a3fe477ee009df3c2f2c5f58082e0f3dcc8e0c7609f01bb64929f151b7",
+    "S21_CDE_G3_BIMODAL_TIGHT_EVAL": "34d0f7066092b13e4a23d40bebab19d8df6a545ea75b33611ff1e75351051dc8",
+    "S21_CDE_CONFIRM_G3_BIMODAL_TIGHT_DEV": "50b23831552e388ca0e6e4210aabdef0bfc071210da559b5d796338fd4c95bda",
+    "S21_CDE_CONFIRM_G3_BIMODAL_TIGHT_EVAL": "4ff174b811e8d339a1f37c9241a10c0900b21113baf7620cdcace818d6787423",
+    "S21_CDE_G4_DEEP_COUPLED_DEV": "253b209f30125357f0348dcf2bdf2104b12b016f86637a2b76c1b2a7d9e07494",
+    "S21_CDE_G4_DEEP_COUPLED_EVAL": "4c52294211bfe2f906b0c51b8e3fa99b3c740d54fb8e87c1ae6bff4e68b90a19",
+    "S21_CDE_CONFIRM_G4_DEEP_COUPLED_DEV": "d8a7614dd42999a563568ef84c0176dfea721a1750227333564cbf97e759c9ff",
+    "S21_CDE_CONFIRM_G4_DEEP_COUPLED_EVAL": "a7fca8095fdb4fb67c5f112d6ac5c77fda7081c463f7ecd19a3a14bbc3912c8f",
+    "S21_CDE_G5_WIDE_EXTREME_OOD_DEV": "f8eec937eb91e27a2c1f927b1ef188edb0c083e8a4c59d9589cf295b42a2f1e1",
+    "S21_CDE_G5_WIDE_EXTREME_OOD_EVAL": "8ebe67b241a99b61ab54afb070bc4ee4810ac81a460cda359a76d878f4279145",
+    "S21_CDE_CONFIRM_G5_WIDE_EXTREME_OOD_DEV": "06055bef048ed4323f6ad9a971a10ef26684752d51477f8d02ca686fc63216e1",
+    "S21_CDE_CONFIRM_G5_WIDE_EXTREME_OOD_EVAL": "be1d485bc8662bfbede5a80ab84895a15efcbffe1a2c4e68bdd7040f6a9263f9"
+  },
+  "generation_calibration": {
+    "G1_LAYERED_BOTTLENECK": {
+      "base_dev_mk": 209.4,
+      "base_eval_mk": 203.6667,
+      "threshold_tau_mk": 200.5098,
+      "threshold_improv_pct": 1.55,
+      "dev_centroid": [
+        2.8072,
+        0.0798,
+        3.0903
+      ]
+    },
+    "G2_COUPLED_DENSE": {
+      "base_dev_mk": 215.6,
+      "base_eval_mk": 219.4583,
+      "threshold_tau_mk": 216.0567,
+      "threshold_improv_pct": 1.55,
+      "dev_centroid": [
+        2.336,
+        0.0881,
+        2.9682
+      ]
+    },
+    "G3_BIMODAL_TIGHT": {
+      "base_dev_mk": 301.3,
+      "base_eval_mk": 290.75,
+      "threshold_tau_mk": 286.2434,
+      "threshold_improv_pct": 1.55,
+      "dev_centroid": [
+        2.2798,
+        0.0825,
+        6.2925
+      ]
+    },
+    "G4_DEEP_COUPLED": {
+      "base_dev_mk": 209.8,
+      "base_eval_mk": 201.9583,
+      "threshold_tau_mk": 198.828,
+      "threshold_improv_pct": 1.55,
+      "dev_centroid": [
+        1.4355,
+        0.0917,
+        3.0831
+      ]
+    },
+    "G5_WIDE_EXTREME_OOD": {
+      "base_dev_mk": 360.2,
+      "base_eval_mk": 356.8333,
+      "threshold_tau_mk": 351.3024,
+      "threshold_improv_pct": 1.55,
+      "dev_centroid": [
+        3.2891,
+        0.061,
+        6.3327
+      ]
+    }
+  },
+  "summary_by_arm": {
+    "1_MEMORYLESS_DISCOVERY": {
+      "g2_g5_reach_rate": 0.0,
+      "g2_g5_censored_rate": 1.0,
+      "g2_g5_mean_capped_evals": 12.0,
+      "g2_g5_success_only_mean_evals": null,
+      "g2_g5_mean_fully_accounted_cpu_sec": 3.9815,
+      "g2_g5_mean_unprod_cands": 11.625,
+      "g2_g5_mean_best_gain_pct": 0.4717,
+      "g2_g5_mgmt_overhead_pct": 1.6679,
+      "by_generation": {
+        "G1": {
+          "reach_rate": 0.0,
+          "mean_capped_evals": 12.0,
+          "mean_fully_accounted_cpu_sec": 3.6641,
+          "mean_gain_pct": 0.653
+        },
+        "G2": {
+          "reach_rate": 0.0,
+          "mean_capped_evals": 12.0,
+          "mean_fully_accounted_cpu_sec": 4.0234,
+          "mean_gain_pct": 0.2667
+        },
+        "G3": {
+          "reach_rate": 0.0,
+          "mean_capped_evals": 12.0,
+          "mean_fully_accounted_cpu_sec": 5.5195,
+          "mean_gain_pct": 0.6359
+        },
+        "G4": {
+          "reach_rate": 0.0,
+          "mean_capped_evals": 12.0,
+          "mean_fully_accounted_cpu_sec": 1.9922,
+          "mean_gain_pct": -0.0696
+        },
+        "G5": {
+          "reach_rate": 0.0,
+          "mean_capped_evals": 12.0,
+          "mean_fully_accounted_cpu_sec": 4.3906,
+          "mean_gain_pct": 1.0538
+        }
+      }
+    },
+    "2_FROZEN_INITIAL_KNOWLEDGE": {
+      "g2_g5_reach_rate": 0.0,
+      "g2_g5_censored_rate": 1.0,
+      "g2_g5_mean_capped_evals": 1.0,
+      "g2_g5_success_only_mean_evals": null,
+      "g2_g5_mean_fully_accounted_cpu_sec": 0.582,
+      "g2_g5_mean_unprod_cands": 0.0,
+      "g2_g5_mean_best_gain_pct": 0.0607,
+      "g2_g5_mgmt_overhead_pct": 0.0,
+      "by_generation": {
+        "G1": {
+          "reach_rate": 0.0,
+          "mean_capped_evals": 12.0,
+          "mean_fully_accounted_cpu_sec": 3.6602,
+          "mean_gain_pct": 0.89
+        },
+        "G2": {
+          "reach_rate": 0.0,
+          "mean_capped_evals": 1.0,
+          "mean_fully_accounted_cpu_sec": 0.6016,
+          "mean_gain_pct": -0.2563
+        },
+        "G3": {
+          "reach_rate": 0.0,
+          "mean_capped_evals": 1.0,
+          "mean_fully_accounted_cpu_sec": 0.6055,
+          "mean_gain_pct": 0.0215
+        },
+        "G4": {
+          "reach_rate": 0.0,
+          "mean_capped_evals": 1.0,
+          "mean_fully_accounted_cpu_sec": 0.461,
+          "mean_gain_pct": -0.0567
+        },
+        "G5": {
+          "reach_rate": 0.0,
+          "mean_capped_evals": 1.0,
+          "mean_fully_accounted_cpu_sec": 0.6601,
+          "mean_gain_pct": 0.5342
+        }
+      }
+    },
+    "3_CUMULATIVE_TARGET_POS_ONLY": {
+      "g2_g5_reach_rate": 0.125,
+      "g2_g5_censored_rate": 0.875,
+      "g2_g5_mean_capped_evals": 10.938,
+      "g2_g5_success_only_mean_evals": 3.5,
+      "g2_g5_mean_fully_accounted_cpu_sec": 3.1963,
+      "g2_g5_mean_unprod_cands": 10.625,
+      "g2_g5_mean_best_gain_pct": 0.5321,
+      "g2_g5_mgmt_overhead_pct": 2.1693,
+      "by_generation": {
+        "G1": {
+          "reach_rate": 0.0,
+          "mean_capped_evals": 12.0,
+          "mean_fully_accounted_cpu_sec": 5.6992,
+          "mean_gain_pct": 0.6445
+        },
+        "G2": {
+          "reach_rate": 0.0,
+          "mean_capped_evals": 12.0,
+          "mean_fully_accounted_cpu_sec": 3.2891,
+          "mean_gain_pct": 0.1629
+        },
+        "G3": {
+          "reach_rate": 0.0,
+          "mean_capped_evals": 12.0,
+          "mean_fully_accounted_cpu_sec": 4.7149,
+          "mean_gain_pct": 0.5042
+        },
+        "G4": {
+          "reach_rate": 0.0,
+          "mean_capped_evals": 12.0,
+          "mean_fully_accounted_cpu_sec": 2.3164,
+          "mean_gain_pct": 0.063
+        },
+        "G5": {
+          "reach_rate": 0.5,
+          "mean_capped_evals": 7.75,
+          "mean_fully_accounted_cpu_sec": 2.4648,
+          "mean_gain_pct": 1.3983
+        }
+      }
+    },
+    "4_CUMULATIVE_SOURCE_POS_ONLY": {
+      "g2_g5_reach_rate": 0.1875,
+      "g2_g5_censored_rate": 0.8125,
+      "g2_g5_mean_capped_evals": 11.5,
+      "g2_g5_success_only_mean_evals": 9.333,
+      "g2_g5_mean_fully_accounted_cpu_sec": 4.4221,
+      "g2_g5_mean_unprod_cands": 11.062,
+      "g2_g5_mean_best_gain_pct": 0.7318,
+      "g2_g5_mgmt_overhead_pct": 1.7795,
+      "by_generation": {
+        "G1": {
+          "reach_rate": 0.0,
+          "mean_capped_evals": 12.0,
+          "mean_fully_accounted_cpu_sec": 3.9992,
+          "mean_gain_pct": 0.3155
+        },
+        "G2": {
+          "reach_rate": 0.0,
+          "mean_capped_evals": 12.0,
+          "mean_fully_accounted_cpu_sec": 3.6828,
+          "mean_gain_pct": 0.3015
+        },
+        "G3": {
+          "reach_rate": 0.0,
+          "mean_capped_evals": 12.0,
+          "mean_fully_accounted_cpu_sec": 6.6398,
+          "mean_gain_pct": 0.6843
+        },
+        "G4": {
+          "reach_rate": 0.0,
+          "mean_capped_evals": 12.0,
+          "mean_fully_accounted_cpu_sec": 3.3898,
+          "mean_gain_pct": 0.0935
+        },
+        "G5": {
+          "reach_rate": 0.75,
+          "mean_capped_evals": 10.0,
+          "mean_fully_accounted_cpu_sec": 3.9758,
+          "mean_gain_pct": 1.8478
+        }
+      }
+    },
+    "5_CUMULATIVE_NEG_ONLY": {
+      "g2_g5_reach_rate": 0.0,
+      "g2_g5_censored_rate": 1.0,
+      "g2_g5_mean_capped_evals": 12.0,
+      "g2_g5_success_only_mean_evals": null,
+      "g2_g5_mean_fully_accounted_cpu_sec": 3.6953,
+      "g2_g5_mean_unprod_cands": 11.75,
+      "g2_g5_mean_best_gain_pct": 0.3364,
+      "g2_g5_mgmt_overhead_pct": 2.7748,
+      "by_generation": {
+        "G1": {
+          "reach_rate": 0.0,
+          "mean_capped_evals": 12.0,
+          "mean_fully_accounted_cpu_sec": 3.9766,
+          "mean_gain_pct": 0.5763
+        },
+        "G2": {
+          "reach_rate": 0.0,
+          "mean_capped_evals": 12.0,
+          "mean_fully_accounted_cpu_sec": 3.9531,
+          "mean_gain_pct": 0.2319
+        },
+        "G3": {
+          "reach_rate": 0.0,
+          "mean_capped_evals": 12.0,
+          "mean_fully_accounted_cpu_sec": 4.75,
+          "mean_gain_pct": 0.3485
+        },
+        "G4": {
+          "reach_rate": 0.0,
+          "mean_capped_evals": 12.0,
+          "mean_fully_accounted_cpu_sec": 2.4336,
+          "mean_gain_pct": 0.0036
+        },
+        "G5": {
+          "reach_rate": 0.0,
+          "mean_capped_evals": 12.0,
+          "mean_fully_accounted_cpu_sec": 3.6445,
+          "mean_gain_pct": 0.7617
+        }
+      }
+    },
+    "6_COMBINED_POS_NEG_CUMULATIVE": {
+      "g2_g5_reach_rate": 0.0,
+      "g2_g5_censored_rate": 1.0,
+      "g2_g5_mean_capped_evals": 12.0,
+      "g2_g5_success_only_mean_evals": null,
+      "g2_g5_mean_fully_accounted_cpu_sec": 4.426,
+      "g2_g5_mean_unprod_cands": 11.625,
+      "g2_g5_mean_best_gain_pct": 0.3118,
+      "g2_g5_mgmt_overhead_pct": 3.2857,
+      "by_generation": {
+        "G1": {
+          "reach_rate": 0.0,
+          "mean_capped_evals": 12.0,
+          "mean_fully_accounted_cpu_sec": 4.7961,
+          "mean_gain_pct": 0.4536
+        },
+        "G2": {
+          "reach_rate": 0.0,
+          "mean_capped_evals": 12.0,
+          "mean_fully_accounted_cpu_sec": 3.7648,
+          "mean_gain_pct": 0.3015
+        },
+        "G3": {
+          "reach_rate": 0.0,
+          "mean_capped_evals": 12.0,
+          "mean_fully_accounted_cpu_sec": 6.093,
+          "mean_gain_pct": 0.6017
+        },
+        "G4": {
+          "reach_rate": 0.0,
+          "mean_capped_evals": 12.0,
+          "mean_fully_accounted_cpu_sec": 3.1711,
+          "mean_gain_pct": -0.4734
+        },
+        "G5": {
+          "reach_rate": 0.0,
+          "mean_capped_evals": 12.0,
+          "mean_fully_accounted_cpu_sec": 4.675,
+          "mean_gain_pct": 0.8174
+        }
+      }
+    },
+    "7_SHUFFLED_CUMULATIVE_KNOWLEDGE": {
+      "g2_g5_reach_rate": 0.1875,
+      "g2_g5_censored_rate": 0.8125,
+      "g2_g5_mean_capped_evals": 11.438,
+      "g2_g5_success_only_mean_evals": 9.0,
+      "g2_g5_mean_fully_accounted_cpu_sec": 4.5373,
+      "g2_g5_mean_unprod_cands": 11.25,
+      "g2_g5_mean_best_gain_pct": 0.5536,
+      "g2_g5_mgmt_overhead_pct": 2.8482,
+      "by_generation": {
+        "G1": {
+          "reach_rate": 0.0,
+          "mean_capped_evals": 12.0,
+          "mean_fully_accounted_cpu_sec": 4.9406,
+          "mean_gain_pct": 0.4996
+        },
+        "G2": {
+          "reach_rate": 0.0,
+          "mean_capped_evals": 12.0,
+          "mean_fully_accounted_cpu_sec": 4.1437,
+          "mean_gain_pct": 0.2087
+        },
+        "G3": {
+          "reach_rate": 0.0,
+          "mean_capped_evals": 12.0,
+          "mean_fully_accounted_cpu_sec": 6.4719,
+          "mean_gain_pct": 0.5142
+        },
+        "G4": {
+          "reach_rate": 0.0,
+          "mean_capped_evals": 12.0,
+          "mean_fully_accounted_cpu_sec": 3.257,
+          "mean_gain_pct": -0.0674
+        },
+        "G5": {
+          "reach_rate": 0.75,
+          "mean_capped_evals": 9.75,
+          "mean_fully_accounted_cpu_sec": 4.2766,
+          "mean_gain_pct": 1.5589
+        }
+      }
+    },
+    "8_CONVENTIONAL_AOS_UCB": {
+      "g2_g5_reach_rate": 0.0,
+      "g2_g5_censored_rate": 1.0,
+      "g2_g5_mean_capped_evals": 1.0,
+      "g2_g5_success_only_mean_evals": null,
+      "g2_g5_mean_fully_accounted_cpu_sec": 0.6055,
+      "g2_g5_mean_unprod_cands": 0.0,
+      "g2_g5_mean_best_gain_pct": 0.0156,
+      "g2_g5_mgmt_overhead_pct": 0.0,
+      "by_generation": {
+        "G1": {
+          "reach_rate": 0.0,
+          "mean_capped_evals": 1.0,
+          "mean_fully_accounted_cpu_sec": 0.6016,
+          "mean_gain_pct": 0.4296
+        },
+        "G2": {
+          "reach_rate": 0.0,
+          "mean_capped_evals": 1.0,
+          "mean_fully_accounted_cpu_sec": 0.6172,
+          "mean_gain_pct": -0.7784
+        },
+        "G3": {
+          "reach_rate": 0.0,
+          "mean_capped_evals": 1.0,
+          "mean_fully_accounted_cpu_sec": 0.543,
+          "mean_gain_pct": 0.0502
+        },
+        "G4": {
+          "reach_rate": 0.0,
+          "mean_capped_evals": 1.0,
+          "mean_fully_accounted_cpu_sec": 0.6094,
+          "mean_gain_pct": 0.1134
+        },
+        "G5": {
+          "reach_rate": 0.0,
+          "mean_capped_evals": 1.0,
+          "mean_fully_accounted_cpu_sec": 0.6523,
+          "mean_gain_pct": 0.6773
+        }
+      }
+    }
+  },
+  "primary_comparison_lineage_level": {
+    "COMBINED_vs_MEMORYLESS_fully_accounted_cpu": {
+      "n_independent_lineages": 4,
+      "mean_a": 4.426,
+      "mean_b": 3.9815,
+      "lineage_delta_mean": -0.4445,
+      "lineage_delta_sd": 0.3355,
+      "rel_improvement_pct": -11.16,
+      "ci95": [
+        -0.7248,
+        -0.1545
+      ],
+      "ci_excludes_zero_favorable": false,
+      "p_perm_two_sided": 0.125,
+      "p_holm": 1.0
+    },
+    "COMBINED_vs_MEMORYLESS_capped_evals": {
+      "n_independent_lineages": 4,
+      "mean_a": 12.0,
+      "mean_b": 12.0,
+      "lineage_delta_mean": 0.0,
+      "lineage_delta_sd": 0.0,
+      "rel_improvement_pct": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "ci_excludes_zero_favorable": false,
+      "p_perm_two_sided": 1.0,
+      "p_holm": 1.0
+    },
+    "COMBINED_vs_MEMORYLESS_reach_rate_noninferiority": {
+      "n_independent_lineages": 4,
+      "mean_a": 0.0,
+      "mean_b": 0.0,
+      "lineage_delta_mean": 0.0,
+      "lineage_delta_sd": 0.0,
+      "rel_improvement_pct": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "ci_excludes_zero_favorable": false,
+      "p_perm_two_sided": 1.0,
+      "noninferiority_margin": -0.05,
+      "passes_noninferiority": true
+    },
+    "clears_10pct_cpu_sig": false,
+    "clears_10pct_evals_sig": false,
+    "passes_preregistered_primary_gate": false,
+    "power_diagnostic_est_lineages_for_80pct_power_at_10pct_effect": 6
+  },
+  "secondary_contrasts_lineage_level": {
+    "POS_TARGET_vs_MEMORYLESS_cpu": {
+      "n_independent_lineages": 4,
+      "mean_a": 3.1963,
+      "mean_b": 3.9815,
+      "lineage_delta_mean": 0.7852,
+      "lineage_delta_sd": 0.393,
+      "rel_improvement_pct": 19.72,
+      "ci95": [
+        0.4727,
+        1.0977
+      ],
+      "ci_excludes_zero_favorable": true,
+      "p_perm_two_sided": 0.125,
+      "p_holm": 1.0
+    },
+    "NEG_ONLY_vs_MEMORYLESS_cpu": {
+      "n_independent_lineages": 4,
+      "mean_a": 3.6953,
+      "mean_b": 3.9815,
+      "lineage_delta_mean": 0.2861,
+      "lineage_delta_sd": 0.4933,
+      "rel_improvement_pct": 7.19,
+      "ci95": [
+        0.0098,
+        0.7891
+      ],
+      "ci_excludes_zero_favorable": true,
+      "p_perm_two_sided": 0.25,
+      "p_holm": 1.0
+    },
+    "COMBINED_vs_SOURCE_POS_ONLY_cpu": {
+      "n_independent_lineages": 4,
+      "mean_a": 4.426,
+      "mean_b": 4.4221,
+      "lineage_delta_mean": -0.0039,
+      "lineage_delta_sd": 0.1928,
+      "rel_improvement_pct": -0.09,
+      "ci95": [
+        -0.1699,
+        0.1621
+      ],
+      "ci_excludes_zero_favorable": false,
+      "p_perm_two_sided": 1.0,
+      "p_holm": 1.0
+    },
+    "SOURCE_POS_vs_TARGET_POS_cpu": {
+      "n_independent_lineages": 4,
+      "mean_a": 4.4221,
+      "mean_b": 3.1963,
+      "lineage_delta_mean": -1.2258,
+      "lineage_delta_sd": 0.2362,
+      "rel_improvement_pct": -38.35,
+      "ci95": [
+        -1.384,
+        -0.9787
+      ],
+      "ci_excludes_zero_favorable": false,
+      "p_perm_two_sided": 0.125,
+      "p_holm": 1.0
+    },
+    "COMBINED_vs_SHUFFLED_cpu": {
+      "n_independent_lineages": 4,
+      "mean_a": 4.426,
+      "mean_b": 4.5373,
+      "lineage_delta_mean": 0.1113,
+      "lineage_delta_sd": 0.5855,
+      "rel_improvement_pct": 2.45,
+      "ci95": [
+        -0.3428,
+        0.5811
+      ],
+      "ci_excludes_zero_favorable": false,
+      "p_perm_two_sided": 0.75,
+      "p_holm": 1.0
+    },
+    "COMBINED_vs_SHUFFLED_evals": {
+      "n_independent_lineages": 4,
+      "mean_a": 12.0,
+      "mean_b": 11.4375,
+      "lineage_delta_mean": -0.5625,
+      "lineage_delta_sd": 0.5543,
+      "rel_improvement_pct": -4.92,
+      "ci95": [
+        -1.0,
+        -0.125
+      ],
+      "ci_excludes_zero_favorable": false,
+      "p_perm_two_sided": 0.25,
+      "p_holm": 1.0
+    },
+    "COMBINED_vs_FROZEN_reach": {
+      "n_independent_lineages": 4,
+      "mean_a": 0.0,
+      "mean_b": 0.0,
+      "lineage_delta_mean": 0.0,
+      "lineage_delta_sd": 0.0,
+      "rel_improvement_pct": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "ci_excludes_zero_favorable": false,
+      "p_perm_two_sided": 1.0,
+      "p_holm": 1.0
+    },
+    "COMBINED_vs_AOS_reach": {
+      "n_independent_lineages": 4,
+      "mean_a": 0.0,
+      "mean_b": 0.0,
+      "lineage_delta_mean": 0.0,
+      "lineage_delta_sd": 0.0,
+      "rel_improvement_pct": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "ci_excludes_zero_favorable": false,
+      "p_perm_two_sided": 1.0,
+      "p_holm": 1.0
+    }
+  },
+  "combined_neg_registry_mean_stats": {
+    "mean_compressed_rules": 80.25,
+    "mean_contradictions": 10.0,
+    "all_digests_verified": true
+  },
+  "n_immutable_ekg_boundary_snapshots": 20,
+  "sample_boundary_snapshots": [
+    {
+      "lineage": 0,
+      "gen_idx": 1,
+      "gen_name": "G1_LAYERED_BOTTLENECK",
+      "pre_gen_digests": {
+        "1_MEMORYLESS_DISCOVERY": "c1b9acebbe65ee14",
+        "2_FROZEN_INITIAL_KNOWLEDGE": "eb8a42087ab2d271",
+        "3_CUMULATIVE_TARGET_POS_ONLY": "74711e71fdccb235",
+        "4_CUMULATIVE_SOURCE_POS_ONLY": "d54687de65ef59a3",
+        "5_CUMULATIVE_NEG_ONLY": "c221bd2fdf37d579",
+        "6_COMBINED_POS_NEG_CUMULATIVE": "13f6f07821129ce5",
+        "7_SHUFFLED_CUMULATIVE_KNOWLEDGE": "db4c33f1defcf435",
+        "8_CONVENTIONAL_AOS_UCB": "abe4d052aa810d49"
+      }
+    },
+    {
+      "lineage": 0,
+      "gen_idx": 2,
+      "gen_name": "G2_COUPLED_DENSE",
+      "pre_gen_digests": {
+        "1_MEMORYLESS_DISCOVERY": "54b2ca76be2e5b1a",
+        "2_FROZEN_INITIAL_KNOWLEDGE": "0d9ce14618778ec9",
+        "3_CUMULATIVE_TARGET_POS_ONLY": "e413501a63593efb",
+        "4_CUMULATIVE_SOURCE_POS_ONLY": "c1e8851023a483f6",
+        "5_CUMULATIVE_NEG_ONLY": "e3bd8bf1fd4e45b4",
+        "6_COMBINED_POS_NEG_CUMULATIVE": "cf183beea64d5d90",
+        "7_SHUFFLED_CUMULATIVE_KNOWLEDGE": "c009be0c5d339945",
+        "8_CONVENTIONAL_AOS_UCB": "ab6c6c69a44c5d0a"
+      }
+    },
+    {
+      "lineage": 0,
+      "gen_idx": 3,
+      "gen_name": "G3_BIMODAL_TIGHT",
+      "pre_gen_digests": {
+        "1_MEMORYLESS_DISCOVERY": "fd6ea43defae2d7c",
+        "2_FROZEN_INITIAL_KNOWLEDGE": "e651eac26a22daee",
+        "3_CUMULATIVE_TARGET_POS_ONLY": "1506d94665e7060d",
+        "4_CUMULATIVE_SOURCE_POS_ONLY": "71deffc773bb32fb",
+        "5_CUMULATIVE_NEG_ONLY": "402039fff17effe0",
+        "6_COMBINED_POS_NEG_CUMULATIVE": "1a12ab9b85155fc8",
+        "7_SHUFFLED_CUMULATIVE_KNOWLEDGE": "55c541cad864c369",
+        "8_CONVENTIONAL_AOS_UCB": "1086afaaf0120598"
+      }
+    },
+    {
+      "lineage": 0,
+      "gen_idx": 4,
+      "gen_name": "G4_DEEP_COUPLED",
+      "pre_gen_digests": {
+        "1_MEMORYLESS_DISCOVERY": "93ff3966537ead3f",
+        "2_FROZEN_INITIAL_KNOWLEDGE": "2c5f292ecb22f32d",
+        "3_CUMULATIVE_TARGET_POS_ONLY": "8f6f83d6a2a33c68",
+        "4_CUMULATIVE_SOURCE_POS_ONLY": "acb67ba543190763",
+        "5_CUMULATIVE_NEG_ONLY": "c6194f31e1190b11",
+        "6_COMBINED_POS_NEG_CUMULATIVE": "6d2cb399e88f4fac",
+        "7_SHUFFLED_CUMULATIVE_KNOWLEDGE": "ce3f65d5b2554a17",
+        "8_CONVENTIONAL_AOS_UCB": "7d87bee4562eff81"
+      }
+    },
+    {
+      "lineage": 0,
+      "gen_idx": 5,
+      "gen_name": "G5_WIDE_EXTREME_OOD",
+      "pre_gen_digests": {
+        "1_MEMORYLESS_DISCOVERY": "217c0f34dcae5830",
+        "2_FROZEN_INITIAL_KNOWLEDGE": "8fec93d4ca518a0f",
+        "3_CUMULATIVE_TARGET_POS_ONLY": "08b3dc15739c8bc2",
+        "4_CUMULATIVE_SOURCE_POS_ONLY": "2f0b7621a6d95604",
+        "5_CUMULATIVE_NEG_ONLY": "9de47ecd51d6a4a6",
+        "6_COMBINED_POS_NEG_CUMULATIVE": "d34c1b256aefe2f8",
+        "7_SHUFFLED_CUMULATIVE_KNOWLEDGE": "e419836cef398218",
+        "8_CONVENTIONAL_AOS_UCB": "a62f6243ffacb347"
+      }
+    },
+    {
+      "lineage": 1,
+      "gen_idx": 1,
+      "gen_name": "G1_LAYERED_BOTTLENECK",
+      "pre_gen_digests": {
+        "1_MEMORYLESS_DISCOVERY": "4aa8ba5a25db3f40",
+        "2_FROZEN_INITIAL_KNOWLEDGE": "44a9bcaf8dea8d8e",
+        "3_CUMULATIVE_TARGET_POS_ONLY": "f5037c16e6799de0",
+        "4_CUMULATIVE_SOURCE_POS_ONLY": "b15ce33ffb2219f5",
+        "5_CUMULATIVE_NEG_ONLY": "57a7fadaa9a7cd40",
+        "6_COMBINED_POS_NEG_CUMULATIVE": "9b6e0775e92e26b3",
+        "7_SHUFFLED_CUMULATIVE_KNOWLEDGE": "5eabc35565cd45bd",
+        "8_CONVENTIONAL_AOS_UCB": "a8fe3253fff779bb"
+      }
+    },
+    {
+      "lineage": 1,
+      "gen_idx": 2,
+      "gen_name": "G2_COUPLED_DENSE",
+      "pre_gen_digests": {
+        "1_MEMORYLESS_DISCOVERY": "5e7a33ad54b94808",
+        "2_FROZEN_INITIAL_KNOWLEDGE": "493f6bf132a368f7",
+        "3_CUMULATIVE_TARGET_POS_ONLY": "70a0c59ffd39ea82",
+        "4_CUMULATIVE_SOURCE_POS_ONLY": "0285108851d997bc",
+        "5_CUMULATIVE_NEG_ONLY": "64439f39b2b9152d",
+        "6_COMBINED_POS_NEG_CUMULATIVE": "856bff0a92487bf1",
+        "7_SHUFFLED_CUMULATIVE_KNOWLEDGE": "48f90d395a4d8c19",
+        "8_CONVENTIONAL_AOS_UCB": "e4ba3c1085309800"
+      }
+    },
+    {
+      "lineage": 1,
+      "gen_idx": 3,
+      "gen_name": "G3_BIMODAL_TIGHT",
+      "pre_gen_digests": {
+        "1_MEMORYLESS_DISCOVERY": "69e5d42ce39078df",
+        "2_FROZEN_INITIAL_KNOWLEDGE": "cd90f333f320c87f",
+        "3_CUMULATIVE_TARGET_POS_ONLY": "ce452dca59102bd1",
+        "4_CUMULATIVE_SOURCE_POS_ONLY": "293a800aad53a7f0",
+        "5_CUMULATIVE_NEG_ONLY": "75f520397e3c093c",
+        "6_COMBINED_POS_NEG_CUMULATIVE": "3b617a8d1f52b9ad",
+        "7_SHUFFLED_CUMULATIVE_KNOWLEDGE": "3fac578d58989741",
+        "8_CONVENTIONAL_AOS_UCB": "5e33f686c783a4c5"
+      }
+    },
+    {
+      "lineage": 1,
+      "gen_idx": 4,
+      "gen_name": "G4_DEEP_COUPLED",
+      "pre_gen_digests": {
+        "1_MEMORYLESS_DISCOVERY": "fe4c94ddda53fe3d",
+        "2_FROZEN_INITIAL_KNOWLEDGE": "36179a2614c11425",
+        "3_CUMULATIVE_TARGET_POS_ONLY": "0d03eac967ea09e0",
+        "4_CUMULATIVE_SOURCE_POS_ONLY": "420d07f4a1c5d63b",
+        "5_CUMULATIVE_NEG_ONLY": "09555e8c9c7b313f",
+        "6_COMBINED_POS_NEG_CUMULATIVE": "27099e1ff3cf9045",
+        "7_SHUFFLED_CUMULATIVE_KNOWLEDGE": "20af04214dd632fd",
+        "8_CONVENTIONAL_AOS_UCB": "d7c7950246bafc79"
+      }
+    },
+    {
+      "lineage": 1,
+      "gen_idx": 5,
+      "gen_name": "G5_WIDE_EXTREME_OOD",
+      "pre_gen_digests": {
+        "1_MEMORYLESS_DISCOVERY": "b84a6a28521cad74",
+        "2_FROZEN_INITIAL_KNOWLEDGE": "8f3f2a8e7e5372e5",
+        "3_CUMULATIVE_TARGET_POS_ONLY": "2a339b030893fd0d",
+        "4_CUMULATIVE_SOURCE_POS_ONLY": "b21b165dc3326812",
+        "5_CUMULATIVE_NEG_ONLY": "733f374a85409923",
+        "6_COMBINED_POS_NEG_CUMULATIVE": "334e101277374e03",
+        "7_SHUFFLED_CUMULATIVE_KNOWLEDGE": "27ab1be62c1dca25",
+        "8_CONVENTIONAL_AOS_UCB": "a9d17f0505c1f62d"
+      }
+    }
+  ],
+  "elapsed_wall_sec": 152.112
+}
