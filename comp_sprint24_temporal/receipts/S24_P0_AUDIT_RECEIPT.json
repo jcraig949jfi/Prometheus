@@ -1,0 +1,184 @@
+{
+  "stage": "SPRINT24_P0_CUSTODY_ARITHMETIC_AND_DISJOINT_LOCK",
+  "paid_llm_spend_usd": 0.0,
+  "s23_custody_and_19_reserves": {
+    "git_custody": {
+      "parent_21db70c7a_is_ancestor": true,
+      "current_head": "21db70c7a",
+      "frozen_rso_and_s16_s23_modified_files": [],
+      "frozen_bytes_modified_zero": true
+    },
+    "s23_ekg_integrity_ok": true,
+    "s23_ekg_digest": "3e23ab97aa2391cdac1aa038aed063fa7d23f4e089daed0cbcf48e4d74e1e0e8",
+    "s23_ekg_n_artifacts": 6,
+    "preserved_19_untouched_reserves_count": 19,
+    "preserved_19_untouched_reserves": {
+      "01_S18_SAT_CONFIRM_ID": "UNTOUCHED",
+      "02_S18_SAT_CONFIRM_OOD": "UNTOUCHED",
+      "03_S20_RCPSP_CONFIRM_ID": "b76eb6f0c38fb1c010f6f29c7efbb4d6a728c05a821aa21bcbb13d7c6d0ed6e4",
+      "04_S20_RCPSP_CONFIRM_OOD": "d440b2776a345fe0e8f0fed551d3a3afce181a641362b1ac308c1d193edc218f",
+      "05_S20_SHIFT_CONFIRM_A_TIGHT_BOT": "09468ad57725fec94d742963e6709a5ae7a2d8933656bc3e6eb96096a1b4ba24",
+      "06_S20_SHIFT_CONFIRM_B_DEEP_SPARSE": "78fdbbd29a34532c5aa758ef5377aa8113be2f516122648d0af890d447eff478",
+      "07_S20_SHIFT_CONFIRM_C_BIMODAL_COUPLED": "0e7c1c6fabd250e64198f329b40b89884a1aa5639fa178226d68c843e8623479",
+      "08_S21_RCPSP_CONFIRM_ID": "bc0428db823d1885e0efd4530aad48204fac1a008dacac0a980b0985d207cd9f",
+      "09_S21_RCPSP_CONFIRM_OOD": "1a2ee5ff93c8c3f50634269288de7d738a960085847f4bdf95c2b01988ace8db",
+      "10_S21_SHIFT_CONFIRM_A_TIGHT_BOT": "afe5f3c6f40ffc5656d6bdc12aec50e6dcf75ae28a778d770ed0a71c3904813c",
+      "11_S21_SHIFT_CONFIRM_B_DEEP_COUPLED": "20bd6e4a99d8c121ec74ccec21f568f7e8d57da32f870a33780b661549672e8f",
+      "12_S21_SHIFT_CONFIRM_C_BIMODAL_COUPLED": "1e9567480e0d16027567ae9815f5b294064841af641c92b5e7ca7df58c6ba5af",
+      "13_S21_CDE_CONFIRM_G1_G5": "be1d485bc8662bfbede5a80ab84895a15efcbffe1a2c4e68bdd7040f6a9263f9",
+      "14_S22_RCPSP_CONFIRM_ID_OOD": "7f36704e8763fc7b|c42a35ad12739189",
+      "15_S22_SHIFT_CONFIRM_A_B_C": "88effb635e31|bf19677e858a|8ba05ec6c7b6",
+      "16_S22_CDE_RCPSP_CONFIRM_G1_G5": "92520043ea47c6703574c0c4eca6941efeea12b2350ccc5dce2e2164b418b4df",
+      "17_S22_CDE_SAT_CONFIRM_SG1_SG5": "cbf0d3d6caee30177288424f128dd2a8d6f7f9904e55bb8d371dd3ac236e4f17",
+      "18_S23_SAT_CONFIRM_LINEAGES_AND_PROBES": "1158ae2e33747633|edd7de53a91dd798",
+      "19_S23_RCPSP_CONFIRM_ID_OOD": "9efbb043de1c9d96|63a587de814172fe"
+    },
+    "consumed_historical_reserves_ledger": {
+      "S23_SHIFT_CONFIRM_A_B_C": {
+        "status": "CONSUMED_AFTER_GATE",
+        "original_verdict_preserved": "HELD",
+        "confirm_regret_vs_frozen_pct": 6.47,
+        "reopened_in_s24": false
+      }
+    }
+  },
+  "s23_reconciliations_and_f10_audit": {
+    "item6_p5_factorial_reconciliation": {
+      "all_8_cell_mean_regrets": {
+        "CTX0_UNC0_REV0": 103.823,
+        "CTX0_UNC0_REV1": 98.2,
+        "CTX0_UNC1_REV0": 91.959,
+        "CTX0_UNC1_REV1": 48.195,
+        "CTX1_UNC0_REV0": 99.34,
+        "CTX1_UNC0_REV1": 99.139,
+        "CTX1_UNC1_REV0": 53.871,
+        "CTX1_UNC1_REV1": 9.472
+      },
+      "all_8_cell_gains_vs_000": {
+        "CTX0_UNC0_REV0": 0.0,
+        "CTX0_UNC0_REV1": 5.623,
+        "CTX0_UNC1_REV0": 11.864,
+        "CTX0_UNC1_REV1": 55.628,
+        "CTX1_UNC0_REV0": 4.483,
+        "CTX1_UNC0_REV1": 4.684,
+        "CTX1_UNC1_REV0": 49.952,
+        "CTX1_UNC1_REV1": 94.351
+      },
+      "marginal_main_effects": {
+        "M_CTX": 20.089,
+        "M_UNC": 49.251,
+        "M_REV": 23.497
+      },
+      "marginal_2way_interactions": {
+        "I_CTX_x_UNC_marginal": 36.633,
+        "I_UNC_x_REV_marginal": 41.169,
+        "I_CTX_x_REV_marginal": -2.393
+      },
+      "exact_decomposition_of_G111": {
+        "singleton_additive_null": 21.97,
+        "I_CTX_x_UNC_at_REV0": 33.605,
+        "I_CTX_x_REV_at_UNC0": -5.422,
+        "I_UNC_x_REV_at_CTX0": 38.141,
+        "I_3WAY": 6.057,
+        "reconstructed_G111": 94.351,
+        "observed_G111": 94.351,
+        "excess_over_additive_null": 72.381,
+        "excess_pct_over_additive_null": 329.45,
+        "multiplier_over_additive_null": 4.2945
+      },
+      "s23_bugs_reconciled": [
+        "S23 reported INT_CTX_x_REV = +0.318, which was 0.5 * I_CTX_x_REV_at_UNC1 (+0.635), omitting the UNC=0 stratum (-5.422); true marginal I_CTX_x_REV = -2.394, while dominant positive 2-way interactions are I_CTX_x_UNC (+36.634) and I_UNC_x_REV (+41.170).",
+        "S23 paired_perm_ci_explicit divided by max(1e-9, abs(0.0)) when contrasting interactions against 0, producing spurious 3e10% relative percentages; S24 reports strictly absolute units when null baseline is 0."
+      ]
+    },
+    "item7_narrowed_compression_claim": {
+      "narrowed_claim": "INCREMENTAL_RIDGE_SUFF_STATS (32,072 bytes vs 845,560 bytes FULL_HISTORY = 26.4x compression) exactly preserves the fitted L2-regularized linear ridge coefficient vector theta_hat and posterior precision inverse A_inv (max_abs_diff < 1e-10) STRICTLY under the specified 87-dim linear Gaussian model. It does NOT losslessly preserve raw trajectories for nonlinear refitting or scientific audit custody.",
+      "verified_max_theta_diff": 0.0,
+      "compression_ratio": 26.36
+    },
+    "item8_sat_learning_denominator_audit": {
+      "s23_aos_ucb_ckpt0_gain_pct": 4.50993,
+      "s23_aos_ucb_ckpt64_gain_pct": 22.61204,
+      "absolute_improvement_percentage_points_pp": 18.10212,
+      "abs_ci95_pp": [
+        15.56689,
+        20.43918
+      ],
+      "p_holm": 0.0018,
+      "denominator_clarification": "S23 reported rel_improvement_pct_over_B = +401.38% because it divided +18.102 pp by the small baseline gain +4.510%. In Sprint 24, fixed-budget quality improvements are reported directly in percentage points (pp) of flips reduction, while ratio metrics (EIRA) are reserved strictly for equal-quality compute ratios C_RESET / C_EXPERIENCED(n)."
+    },
+    "item9_f10_rcpsp_local_vs_end_to_end_audit": {
+      "local_1step_additive_var_explained_pct": 0.859,
+      "local_1step_interaction_var_explained_pct": 0.403,
+      "local_1step_unexplained_noise_pct": 98.738,
+      "local_1step_preferred_transform_3_of_4_selectors": "RC_ADJACENT_SHAKE",
+      "end_to_end_val_id_makespan_memoryless": 202.656,
+      "end_to_end_val_id_makespan_interaction_ucb": 204.031,
+      "end_to_end_val_id_mgmt_overhead_pct": 13.62,
+      "causal_mechanisms_of_f10_divergence": [
+        "1. Work-denominator bias: S23's 1-step reward divided by primitive work (`10 / wk`), giving cheap `RC_ADJACENT_SHAKE` (wk=10) a 1.30x multiplier over deeper `RC_DESTROY_REPAIR_*` (wk=13) moves.",
+        "2. Incumbent sparsity at H=1: On post-FBI states, immediate single-step `best_mk` drops are rare; 98.74% of 1-step reward variance was move-level stochastic noise rather than operator structure.",
+        "3. Blindness to delayed escape (VNS shake-then-descent): Moves that temporarily worsen `cur_mk` to escape a local basin score negatively at H=1 even when they unlock downstream improvements at H=4..16.",
+        "4. Runtime overhead tax: Updating an 87-dim matrix every single move added 11-14% CPU overhead without improving verified makespan."
+      ]
+    }
+  },
+  "s24_fresh_disjoint_summary": {
+    "sat_total_s24_instances": 6216,
+    "sat_overlap_with_s16_s23": 0,
+    "sat_internal_unique": true,
+    "rcpsp_total_s24_instances": 108,
+    "rcpsp_overlap_with_s18_s23": 0,
+    "rcpsp_internal_unique": true,
+    "rcpsp_min_cpm_gap_pct": 68.32,
+    "all_disjoint_and_non_saturated": true,
+    "n_manifests": 9
+  },
+  "s24_locked_manifest_sha256": {
+    "S24_RCPSP_DEV": "705a231eaa3d3bba766da16bbcd52d4234ec116eade25c609250bb6d15d5e704",
+    "S24_RCPSP_VAL_ID": "7d272341c2c86b5ad2d157c2c27fb45eac9edbb92b9ce0d87e82230e206c7939",
+    "S24_RCPSP_VAL_OOD": "d698bb432092012f0c34a786313f13805b0144ec3c1ae19628182ac6751bb34b",
+    "S24_RCPSP_CONFIRM_ID": "a39af5f03400151e307487d8be6e564ec65da2152ad2f260c2836285a8017da5",
+    "S24_RCPSP_CONFIRM_OOD": "1b2335a0c47384cdc0382119e3db1091fc73f5e8983d2e780a7deb443530a911",
+    "S24_SAT_DEV": "4a3305707aebf209b3254f90ee4ccae5f51d309a5c744b0ddcaec231a7db00a2",
+    "S24_SAT_CONFIRM_PROBE_ID": "0dd662466594cd5102fcf50ce3430c0ae21295b503d31c8f37f000f14c965346",
+    "S24_SAT_CONFIRM_PROBE_SHIFT": "84a7f8b2b0a015518759e2741c9d0e76135f63da470686338f312c6be66cf56a",
+    "S24_SAT_CONFIRM_LINEAGES_K24_T256": "52822fa5338d9b42a807aba1b8b89e65fb4e5926c44e2907a6c8977234e31c96"
+  },
+  "s24_dev_calibration": {
+    "n_s24_sat_dev": 24,
+    "dev_mean_base_flips": 5999.9,
+    "locked_sat_target_flips_red_pct": 10.0,
+    "preregistered_sample_sizes": {
+      "P1_rcpsp_dev_instances": 20,
+      "P1_rcpsp_val_id_instances": 20,
+      "P1_rcpsp_val_ood_instances": 20,
+      "P1_horizons": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "P1_continuation_policies": [
+        "UNIFORM_RANDOM",
+        "AOS_UCB"
+      ],
+      "P2_sat_independent_lineages_K": 24,
+      "P2_sat_stream_problems_T": 256,
+      "P2_sat_checkpoints": [
+        0,
+        1,
+        4,
+        16,
+        64,
+        256
+      ],
+      "P2_sat_probe_id_instances": 24,
+      "P2_sat_probe_shift_instances": 24
+    }
+  },
+  "verdict": "VERIFIED_P0_CUSTODY_AND_AUDIT",
+  "elapsed_wall_sec": 30.012
+}

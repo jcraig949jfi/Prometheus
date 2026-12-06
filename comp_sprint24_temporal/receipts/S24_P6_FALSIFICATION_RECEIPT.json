@@ -1,0 +1,125 @@
+{
+  "stage": "SPRINT24_P6_ADVERSARIAL_FALSIFICATION_SUITE_F1_TO_F12",
+  "paid_llm_spend_usd": 0.0,
+  "n_attacks": 12,
+  "attacks": [
+    {
+      "attack": "F1_HORIZON_ILLUSION",
+      "q_best_h1_to_h32_pct": [
+        0.3241,
+        3.4771
+      ],
+      "work_h1_to_h32": [
+        11.8,
+        375.7
+      ],
+      "action_snr_h1_to_h16": [
+        0.0502,
+        0.008
+      ],
+      "cross_policy_spearman_h32": 0.0436,
+      "verdict": "EXPOSED_HORIZON_ILLUSION_LONGER_ROLLOUTS_ADD_WORK_WHILE_WASHING_OUT_ACTION_SNR"
+    },
+    {
+      "attack": "F2_REWARD_PROXY_FAILURE",
+      "s23_1step_var_explained_pct": 1.262,
+      "s24_p1_ood_h1_auc": 0.4949,
+      "s24_p1_ood_h16_auc": 0.4883,
+      "s24_p1_ood_h16_regret_vs_shuffled": [
+        2.0059,
+        1.923
+      ],
+      "verdict": "EXPOSED_BOTH_IMMEDIATE_AND_DELAYED_RCPSP_PROXIES_FAIL_TO_BEAT_SHUFFLED_OOD"
+    },
+    {
+      "attack": "F3_SEQUENCE_PERMUTATION",
+      "mean_mk_AB_600work": 207.375,
+      "mean_mk_BA_600work": 207.75,
+      "rel_diff_pct": 0.18,
+      "p_perm_two_sided": 0.797041,
+      "p3_p5_terminated_by_p1_gate": true,
+      "verdict": "CONFIRMED_SEQUENCE_ORDER_IRRELEVANT_UNDER_EQUALIZED_RCPSP_WORK"
+    },
+    {
+      "attack": "F4_RANDOM_MACRO_SUBSTITUTION",
+      "mean_mk_random_3op_macro_600work": 208.5625,
+      "mean_mk_aos_ucb_20op_600work": 205.8125,
+      "rel_diff_pct": -1.34,
+      "p_perm_two_sided": 0.080784,
+      "verdict": "CONFIRMED_RANDOM_MACRO_INDISTINGUISHABLE_FROM_AOS_UCB_UNDER_EQUALIZED_WORK"
+    },
+    {
+      "attack": "F5_DISCOVERY_ATTRIBUTION",
+      "p2_confirmed_mechanism": "Established UCB1 Adaptive Operator Selection (Auer et al. 2002 / Fialho et al. 2010) over pre-existing 36 SAT motifs.",
+      "autonomous_discovery_claimed": false,
+      "p3_p5_status": "NOT_EXECUTED_GATE_FAILED",
+      "verdict": "PASSED_ESTABLISHED_BASELINE_ATTRIBUTED_ZERO_OVERCLAIM"
+    },
+    {
+      "attack": "F6_MEMORY_DESTRUCTION",
+      "aos256_gain_pp": 32.84746,
+      "reset_gain_pp": 14.68319,
+      "shuffled_gain_pp": 18.32715,
+      "delta_vs_reset_pp": 18.16426,
+      "p_holm_vs_reset": 0.0018,
+      "delta_vs_shuffled_pp": 14.52031,
+      "p_holm_vs_shuffled": 0.0018,
+      "verdict": "PASSED_DESTROYING_OR_RESETTING_EXPERIENCE_COLLAPSES_SAT_QUALITY"
+    },
+    {
+      "attack": "F7_TRANSFER_CONTAMINATION",
+      "s24_sat_overlap_with_s16_s23": 0,
+      "s24_rcpsp_overlap_with_s18_s23": 0,
+      "aos256_vs_exact_memo_id_pp": 11.30226,
+      "aos256_vs_exact_memo_id_p_holm": 0.0018,
+      "aos256_vs_reset_shift_pp": 15.89808,
+      "aos256_vs_reset_shift_p_holm": 0.0016,
+      "verdict": "PASSED_ZERO_OVERLAP_AND_SURVIVES_FAMILY_SHIFT_OVER_EXACT_MEMO"
+    },
+    {
+      "attack": "F8_SATURATION",
+      "rcpsp_min_cpm_gap_pct": 68.32,
+      "sat_id_reach_aos_vs_reset": [
+        0.6545,
+        0.5503
+      ],
+      "sat_shift_reach_aos": 0.5035,
+      "discriminative_non_saturated": true,
+      "verdict": "PASSED_NON_SATURATED_DISCRIMINATIVE_REGIMES"
+    },
+    {
+      "attack": "F9_ACQUISITION_OVERHEAD",
+      "n64_eira_equal_quality": 3.2321,
+      "n64_breakeven_m_byproduct": 0.25,
+      "n64_breakeven_m_dedicated_training": 68.5,
+      "n256_breakeven_m_dedicated_training": 248.2,
+      "verdict": "BOUNDARY_MAPPED_BYPRODUCT_IMMEDIATELY_POSITIVE_DEDICATED_TRAINING_REQUIRES_M_STAR_REUSE"
+    },
+    {
+      "attack": "F10_CONVENTIONAL_SUBSTITUTION",
+      "aos256_vs_dev_best_fixed_id_pp": -2.07,
+      "aos256_vs_dev_best_fixed_id_p_holm": 0.094182,
+      "aos256_vs_dev_best_fixed_shift_pp": 2.68284,
+      "aos256_vs_dev_best_fixed_shift_p_holm": 0.023996,
+      "aos256_vs_s22_ridge13_id_pp": 0.22364,
+      "aos256_vs_s22_ridge13_id_p_holm": 0.914417,
+      "verdict": "EXPOSED_DEV_FIXED_OPERATOR_RANKING_MATCHES_OR_BEATS_ONLINE_AOS_UCB"
+    },
+    {
+      "attack": "F11_HIERARCHY_INFLATION",
+      "p5_executed": false,
+      "p5_verdict": "NOT_EXECUTED_GATE_FAILED",
+      "equalized_work_enforced_in_all_rcpsp_evals": true,
+      "verdict": "PASSED_NO_HIERARCHY_INFLATION_P5_TERMINATED_AT_GATE"
+    },
+    {
+      "attack": "F12_NOISE_HALLUCINATION",
+      "n_trials": 20,
+      "mean_held_out_reward_on_pure_noise": 0.0311,
+      "se_held_out_reward": 0.0367,
+      "no_hallucinated_gain_within_2se_of_zero": true,
+      "verdict": "PASSED_ZERO_HALLUCINATED_OUT_OF_SAMPLE_GAIN_ON_PURE_NOISE"
+    }
+  ],
+  "elapsed_wall_sec": 4.575
+}

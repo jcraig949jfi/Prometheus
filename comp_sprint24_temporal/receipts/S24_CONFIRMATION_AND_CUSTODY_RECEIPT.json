@@ -1,0 +1,100 @@
+{
+  "stage": "SPRINT24_FINAL_CONFIRMATION_CUSTODY_AND_EKG",
+  "paid_llm_spend_usd": 0.0,
+  "harness_seal_sha256": "9e5759337c7ae0bf984d6724ab3d480d7e1d452741b47f6112d9ce83365a3bcc",
+  "git_custody": {
+    "parent_21db70c7a_is_ancestor": true,
+    "current_head": "21db70c7a",
+    "frozen_rso_and_s16_s23_modified_files": [],
+    "frozen_bytes_modified_zero": true
+  },
+  "historical_19_untouched_reserves": {
+    "01_S18_SAT_CONFIRM_ID": "UNTOUCHED",
+    "02_S18_SAT_CONFIRM_OOD": "UNTOUCHED",
+    "03_S20_RCPSP_CONFIRM_ID": "b76eb6f0c38fb1c010f6f29c7efbb4d6a728c05a821aa21bcbb13d7c6d0ed6e4",
+    "04_S20_RCPSP_CONFIRM_OOD": "d440b2776a345fe0e8f0fed551d3a3afce181a641362b1ac308c1d193edc218f",
+    "05_S20_SHIFT_CONFIRM_A_TIGHT_BOT": "09468ad57725fec94d742963e6709a5ae7a2d8933656bc3e6eb96096a1b4ba24",
+    "06_S20_SHIFT_CONFIRM_B_DEEP_SPARSE": "78fdbbd29a34532c5aa758ef5377aa8113be2f516122648d0af890d447eff478",
+    "07_S20_SHIFT_CONFIRM_C_BIMODAL_COUPLED": "0e7c1c6fabd250e64198f329b40b89884a1aa5639fa178226d68c843e8623479",
+    "08_S21_RCPSP_CONFIRM_ID": "bc0428db823d1885e0efd4530aad48204fac1a008dacac0a980b0985d207cd9f",
+    "09_S21_RCPSP_CONFIRM_OOD": "1a2ee5ff93c8c3f50634269288de7d738a960085847f4bdf95c2b01988ace8db",
+    "10_S21_SHIFT_CONFIRM_A_TIGHT_BOT": "afe5f3c6f40ffc5656d6bdc12aec50e6dcf75ae28a778d770ed0a71c3904813c",
+    "11_S21_SHIFT_CONFIRM_B_DEEP_COUPLED": "20bd6e4a99d8c121ec74ccec21f568f7e8d57da32f870a33780b661549672e8f",
+    "12_S21_SHIFT_CONFIRM_C_BIMODAL_COUPLED": "1e9567480e0d16027567ae9815f5b294064841af641c92b5e7ca7df58c6ba5af",
+    "13_S21_CDE_CONFIRM_G1_G5": "be1d485bc8662bfbede5a80ab84895a15efcbffe1a2c4e68bdd7040f6a9263f9",
+    "14_S22_RCPSP_CONFIRM_ID_OOD": "7f36704e8763fc7b|c42a35ad12739189",
+    "15_S22_SHIFT_CONFIRM_A_B_C": "88effb635e31|bf19677e858a|8ba05ec6c7b6",
+    "16_S22_CDE_RCPSP_CONFIRM_G1_G5": "92520043ea47c6703574c0c4eca6941efeea12b2350ccc5dce2e2164b418b4df",
+    "17_S22_CDE_SAT_CONFIRM_SG1_SG5": "cbf0d3d6caee30177288424f128dd2a8d6f7f9904e55bb8d371dd3ac236e4f17",
+    "18_S23_SAT_CONFIRM_LINEAGES_AND_PROBES": "1158ae2e33747633|edd7de53a91dd798",
+    "19_S23_RCPSP_CONFIRM_ID_OOD": "9efbb043de1c9d96|63a587de814172fe"
+  },
+  "consumed_historical_reserves": {
+    "S23_SHIFT_CONFIRM_A_B_C": {
+      "status": "CONSUMED_AFTER_GATE",
+      "original_verdict_preserved": "HELD",
+      "confirm_regret_vs_frozen_pct": 6.47,
+      "reopened_in_s24": false
+    }
+  },
+  "s24_fresh_reserves_status": {
+    "S24_RCPSP_CONFIRM_ID": "PRESERVED_UNTOUCHED",
+    "S24_RCPSP_CONFIRM_OOD": "PRESERVED_UNTOUCHED",
+    "S24_SAT_CONFIRM_LINEAGES_AND_PROBES": "CONSUMED_IN_PREREGISTERED_P2_CONFIRMATION"
+  },
+  "total_untouched_confirmation_reserves_preserved": 21,
+  "claim_families": {
+    "P1_S24_TAH_01_rcpsp_delayed_utility": {
+      "verdict": "FALSIFIED",
+      "executed": true,
+      "uniform_snr_h1_vs_h16": [
+        0.0502,
+        0.008
+      ],
+      "cross_policy_spearman_h8_h32": [
+        -0.1654,
+        0.0436
+      ],
+      "passes_p1_gate": false
+    },
+    "P2_conventional_cumulative_sat_quality": {
+      "verdict": "VERIFIED_BASELINE_CUMULATIVE_LEARNING",
+      "executed": true,
+      "aos256_id_gain_pp": 32.847,
+      "reset_id_gain_pp": 14.683,
+      "delta_vs_reset_id_pp": 18.16426,
+      "p_holm_vs_reset_id": 0.0018,
+      "delta_vs_reset_shift_pp": 15.89808,
+      "p_holm_vs_reset_shift": 0.0016
+    },
+    "P2_conventional_cumulative_sat_eira": {
+      "verdict": "VERIFIED_BASELINE_CUMULATIVE_LEARNING",
+      "executed": true,
+      "eira_n64_at_reset_q": 3.2321,
+      "eira_n256_at_reset_q": 3.8542,
+      "breakeven_m_byproduct_n64": 0.25,
+      "breakeven_m_dedicated_n64": 68.5,
+      "breakeven_m_dedicated_n256": 248.2,
+      "amortized_economic_summary": "VERIFIED_BYPRODUCT_POSITIVE_DEDICATED_BREAKEVEN_M=68.5"
+    },
+    "P3_S24_TAH_02_03_strategy_discovery": {
+      "verdict": "NOT_EXECUTED_GATE_FAILED",
+      "executed": false,
+      "reason": "Terminated by preregistered P1 staged gate: counterfactual multi-horizon RCPSP audit (H=1..32 across 2 continuation policies) falsified predictable delayed operator utility (SNR dropped 6x from H=1 to H=16, cross-policy agreement vanished at H=8/32, and delayed models failed to beat H=1 or SHUFFLED on unseen VAL_ID/VAL_OOD)."
+    },
+    "P4_S24_TAH_04_strategy_transfer": {
+      "verdict": "NOT_EXECUTED_GATE_FAILED",
+      "executed": false,
+      "reason": "Terminated by preregistered P1/P3 staged gate: no verified delayed-utility substrate or discovered strategy library cleared P1/P3; S24_RCPSP_CONFIRM_ID/OOD preserved 100% untouched."
+    },
+    "P5_S24_TAH_05_hierarchical_composition": {
+      "verdict": "NOT_EXECUTED_GATE_FAILED",
+      "executed": false,
+      "reason": "Terminated by preregistered P1/P3/P4 staged gate: hierarchy development strictly prohibited unless flat discovered strategies outperform resource-matched random and conventional baselines."
+    }
+  },
+  "final_ekg_digest": "5e6597c4ca52ad24ff7e8ab73acaa5aa497c4840e78e2d32e1a53f3f14d18eb6",
+  "final_ekg_n_artifacts": 4,
+  "final_ekg_integrity_ok": true,
+  "elapsed_wall_sec": 7.261
+}

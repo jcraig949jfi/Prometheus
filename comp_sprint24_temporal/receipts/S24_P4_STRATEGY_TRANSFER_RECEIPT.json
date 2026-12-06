@@ -1,0 +1,28 @@
+{
+  "stage": "SPRINT24_P4_STRATEGY_TRANSFER_AND_DELAYED_CREDIT_ATTRIBUTION",
+  "paid_llm_spend_usd": 0.0,
+  "executed": false,
+  "verdict": "NOT_EXECUTED_GATE_FAILED",
+  "termination_reason": "Terminated by preregistered P1/P3 staged gate: no verified delayed-utility substrate or discovered strategy library cleared P1/P3; S24_RCPSP_CONFIRM_ID/OOD preserved 100% untouched.",
+  "gating_evidence_from_p1": {
+    "p1_verdict": "FALSIFIED",
+    "p1_gate_passed": false,
+    "uniform_snr_h1_vs_h16": [
+      0.0502,
+      0.008
+    ],
+    "cross_policy_spearman_h8_h16_h32": {
+      "8": -0.1654,
+      "16": 0.3949,
+      "32": 0.0436
+    },
+    "uniform_val_id_h16_vs_h1_regret_pct": 0.0,
+    "uniform_val_id_h16_vs_h1_p_holm": 1.0,
+    "aos_val_ood_h1_vs_h16_regrets": [
+      1.6497,
+      2.0059
+    ],
+    "s24_rcpsp_confirm_reserves_preserved_untouched": true
+  },
+  "elapsed_wall_sec": 0.0058
+}

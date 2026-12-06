@@ -1,0 +1,342 @@
+{
+  "artifacts": [
+    {
+      "artifact_id": "eka_3f5caf17f96c1080f4acfa5a",
+      "builtin_ref": "s24_gated_p3_p4_p5:emit_gated_termination_receipts",
+      "canonical_dsl": null,
+      "claim": "Preregistered staged termination of P3-P5 after P1 falsified delayed RCPSP utility; S24_RCPSP_CONFIRM preserved.",
+      "compatibility_constraints": [
+        "preserves_19_historical_reserves"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_bd98c2b1f9dcbd4626b72f78"
+      ],
+      "dsl_source": null,
+      "evidence_receipts": [
+        {
+          "artifact_id": "eka_3f5caf17f96c1080f4acfa5a",
+          "authority_id": "prometheus_s24_independent_harness",
+          "benchmark_manifest_sha256": "d698bb432092012f0c34a786313f1380",
+          "benchmark_split": "S24_RCPSP_VAL_OOD",
+          "harness_seal_sha256": "9e5759337c7ae0bf984d6724ab3d480d7e1d452741b47f6112d9ce83365a3bcc",
+          "hmac_signature": "9dddff12487405eaf7bdb38e9569fd56ced77b4f9bf87185e67d195531301b1c",
+          "implementation_digest": "impl_91cbee2b6b67802121065268",
+          "issued_utc": 1796591050.925,
+          "metrics": {
+            "P3": "NOT_EXECUTED_GATE_FAILED",
+            "P4": "NOT_EXECUTED_GATE_FAILED",
+            "P5": "NOT_EXECUTED_GATE_FAILED"
+          },
+          "passed_criteria": false,
+          "receipt_id": "rcpt_ca5f0201175ff7c985655142"
+        }
+      ],
+      "formal_preconditions": [
+        "zero_llm_adjudication",
+        "equalized_work_budgets",
+        "staged_termination_discipline"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_91cbee2b6b67802121065268",
+      "invariants": [
+        "I_NO_UNJUSTIFIED_BRANCH_EXECUTION"
+      ],
+      "kind": "FROZEN_PRIMITIVE",
+      "known_failure_regimes": [
+        "horizon_illusion_F1",
+        "rcpsp_proxy_failure_F2"
+      ],
+      "lifecycle_state": "DISCOVERED",
+      "name": "S24_P3_P4_P5_STAGED_GATE_TERMINATION",
+      "record_digest": "rd_680f5521bd9f042c4589c7a170a848de",
+      "resource_profile": {
+        "paid_llm_spend_usd": 0.0
+      },
+      "revocation_lineage": [],
+      "scope": "rcpsp_s24_gated",
+      "typed_interface": {
+        "sprint": 24
+      },
+      "verification_certificate": null,
+      "verification_status": "UNVERIFIED_CANDIDATE"
+    },
+    {
+      "artifact_id": "eka_bb0121e78ead67350061f7dd",
+      "builtin_ref": "s24_p2_cumulative_sat:run_s24_p2_cumulative_sat",
+      "canonical_dsl": null,
+      "claim": "Independent fresh confirmation of conventional AOS_UCB cumulative SAT learning across 0..256 problems with EIRA.",
+      "compatibility_constraints": [
+        "preserves_19_historical_reserves"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [],
+      "dsl_source": null,
+      "evidence_receipts": [
+        {
+          "artifact_id": "eka_bb0121e78ead67350061f7dd",
+          "authority_id": "prometheus_s24_independent_harness",
+          "benchmark_manifest_sha256": "0dd662466594cd5102fcf50ce3430c0a",
+          "benchmark_split": "S24_SAT_CONFIRM_PROBE_ID",
+          "harness_seal_sha256": "9e5759337c7ae0bf984d6724ab3d480d7e1d452741b47f6112d9ce83365a3bcc",
+          "hmac_signature": "72723ba56eb61c502ce8368a1167e509cce2d3481159e191fbb435e98b85213e",
+          "implementation_digest": "impl_7e0793c129bc74e25ef535cd",
+          "issued_utc": 1796591050.925,
+          "metrics": {
+            "amortized_economic_summary": "VERIFIED_BYPRODUCT_POSITIVE_DEDICATED_BREAKEVEN_M=68.5",
+            "aos256_id_gain_pp": 32.847,
+            "breakeven_m_byproduct_n64": 0.25,
+            "breakeven_m_dedicated_n256": 248.2,
+            "breakeven_m_dedicated_n64": 68.5,
+            "delta_vs_reset_id_pp": 18.16426,
+            "delta_vs_reset_shift_pp": 15.89808,
+            "eira_n256_at_reset_q": 3.8542,
+            "eira_n64_at_reset_q": 3.2321,
+            "executed": true,
+            "p_holm_vs_reset_id": 0.0018,
+            "p_holm_vs_reset_shift": 0.0016,
+            "reset_id_gain_pp": 14.683,
+            "verdict": "VERIFIED_BASELINE_CUMULATIVE_LEARNING"
+          },
+          "passed_criteria": true,
+          "receipt_id": "rcpt_a928395c1bdb58653d9f1c2f"
+        }
+      ],
+      "formal_preconditions": [
+        "zero_llm_adjudication",
+        "equalized_work_budgets",
+        "staged_termination_discipline"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_7e0793c129bc74e25ef535cd",
+      "invariants": [
+        "I_EXACT_SAT_WITNESS",
+        "I_EQUAL_QUALITY_EIRA",
+        "I_ZERO_S23_CONFIRM_TOUCH"
+      ],
+      "kind": "FROZEN_PRIMITIVE",
+      "known_failure_regimes": [
+        "horizon_illusion_F1",
+        "rcpsp_proxy_failure_F2"
+      ],
+      "lifecycle_state": "VERIFIED",
+      "name": "S24_P2_CUMULATIVE_SAT_CONFIRMATION",
+      "record_digest": "rd_e4edd6b1510e8b30bc76f7887fab4186",
+      "resource_profile": {
+        "paid_llm_spend_usd": 0.0
+      },
+      "revocation_lineage": [],
+      "scope": "sat_s24_p2_confirm",
+      "typed_interface": {
+        "sprint": 24
+      },
+      "verification_certificate": {
+        "artifact_id": "eka_bb0121e78ead67350061f7dd",
+        "authority_id": "prometheus_s24_independent_harness",
+        "benchmark_manifest_sha256": "0dd662466594cd5102fcf50ce3430c0a",
+        "benchmark_split": "S24_SAT_CONFIRM_PROBE_ID",
+        "harness_seal_sha256": "9e5759337c7ae0bf984d6724ab3d480d7e1d452741b47f6112d9ce83365a3bcc",
+        "hmac_signature": "72723ba56eb61c502ce8368a1167e509cce2d3481159e191fbb435e98b85213e",
+        "implementation_digest": "impl_7e0793c129bc74e25ef535cd",
+        "issued_utc": 1796591050.925,
+        "metrics": {
+          "amortized_economic_summary": "VERIFIED_BYPRODUCT_POSITIVE_DEDICATED_BREAKEVEN_M=68.5",
+          "aos256_id_gain_pp": 32.847,
+          "breakeven_m_byproduct_n64": 0.25,
+          "breakeven_m_dedicated_n256": 248.2,
+          "breakeven_m_dedicated_n64": 68.5,
+          "delta_vs_reset_id_pp": 18.16426,
+          "delta_vs_reset_shift_pp": 15.89808,
+          "eira_n256_at_reset_q": 3.8542,
+          "eira_n64_at_reset_q": 3.2321,
+          "executed": true,
+          "p_holm_vs_reset_id": 0.0018,
+          "p_holm_vs_reset_shift": 0.0016,
+          "reset_id_gain_pp": 14.683,
+          "verdict": "VERIFIED_BASELINE_CUMULATIVE_LEARNING"
+        },
+        "passed_criteria": true,
+        "receipt_id": "rcpt_a928395c1bdb58653d9f1c2f"
+      },
+      "verification_status": "VERIFIED_AUTHENTICATED"
+    },
+    {
+      "artifact_id": "eka_bd98c2b1f9dcbd4626b72f78",
+      "builtin_ref": "s24_p1_temporal_utility:run_s24_p1_temporal_utility",
+      "canonical_dsl": null,
+      "claim": "Counterfactual multi-horizon RCPSP utility audit across H=1..32 and 2 continuation policies.",
+      "compatibility_constraints": [
+        "preserves_19_historical_reserves"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [],
+      "dsl_source": null,
+      "evidence_receipts": [
+        {
+          "artifact_id": "eka_bd98c2b1f9dcbd4626b72f78",
+          "authority_id": "prometheus_s24_independent_harness",
+          "benchmark_manifest_sha256": "d698bb432092012f0c34a786313f1380",
+          "benchmark_split": "S24_RCPSP_VAL_OOD",
+          "harness_seal_sha256": "9e5759337c7ae0bf984d6724ab3d480d7e1d452741b47f6112d9ce83365a3bcc",
+          "hmac_signature": "7b84d6c14e4ea5328315ae862f1141ed0b1f71694159ca6ad59803e64448ba75",
+          "implementation_digest": "impl_b7de7ca3ac445dec555aff28",
+          "issued_utc": 1796591050.925,
+          "metrics": {
+            "cross_policy_spearman_h8_h32": [
+              -0.1654,
+              0.0436
+            ],
+            "executed": true,
+            "passes_p1_gate": false,
+            "uniform_snr_h1_vs_h16": [
+              0.0502,
+              0.008
+            ],
+            "verdict": "FALSIFIED"
+          },
+          "passed_criteria": false,
+          "receipt_id": "rcpt_754dbb14a4bdfc7b5763d4b5"
+        }
+      ],
+      "formal_preconditions": [
+        "zero_llm_adjudication",
+        "equalized_work_budgets",
+        "staged_termination_discipline"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_b7de7ca3ac445dec555aff28",
+      "invariants": [
+        "I_CLONED_STATE_CRN",
+        "I_ANTI_SMOOTHING_HELD_OUT_TARGET"
+      ],
+      "kind": "FROZEN_PRIMITIVE",
+      "known_failure_regimes": [
+        "horizon_illusion_F1",
+        "rcpsp_proxy_failure_F2"
+      ],
+      "lifecycle_state": "DISCOVERED",
+      "name": "S24_P1_RCPSP_TEMPORAL_HORIZON_AUDIT",
+      "record_digest": "rd_21bdeb4403651f8dfec6acb089ddbfc1",
+      "resource_profile": {
+        "paid_llm_spend_usd": 0.0
+      },
+      "revocation_lineage": [],
+      "scope": "rcpsp_s24_p1",
+      "typed_interface": {
+        "sprint": 24
+      },
+      "verification_certificate": null,
+      "verification_status": "UNVERIFIED_CANDIDATE"
+    },
+    {
+      "artifact_id": "eka_f77b6acfe90bc8df7c617ebe",
+      "builtin_ref": "s24_p6_falsification:run_s24_p6_falsification_suite",
+      "canonical_dsl": null,
+      "claim": "Deterministic 12-attack adversarial falsification suite (F1-F12).",
+      "compatibility_constraints": [
+        "preserves_19_historical_reserves"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_bd98c2b1f9dcbd4626b72f78",
+        "eka_bb0121e78ead67350061f7dd"
+      ],
+      "dsl_source": null,
+      "evidence_receipts": [
+        {
+          "artifact_id": "eka_f77b6acfe90bc8df7c617ebe",
+          "authority_id": "prometheus_s24_independent_harness",
+          "benchmark_manifest_sha256": "9e5759337c7ae0bf984d6724ab3d480d",
+          "benchmark_split": "S24_FALSIFICATION_12",
+          "harness_seal_sha256": "9e5759337c7ae0bf984d6724ab3d480d7e1d452741b47f6112d9ce83365a3bcc",
+          "hmac_signature": "92d4a58e8624fd21f6632ff71f07bdba5ad6b518855e86df0409e00653d6cc9f",
+          "implementation_digest": "impl_b263b09f86c9389131f5b620",
+          "issued_utc": 1796591050.925,
+          "metrics": {
+            "n_attacks": 12,
+            "verdicts": {
+              "F10_CONVENTIONAL_SUBSTITUTION": "EXPOSED_DEV_FIXED_OPERATOR_RANKING_MATCHES_OR_BEATS_ONLINE_AOS_UCB",
+              "F11_HIERARCHY_INFLATION": "PASSED_NO_HIERARCHY_INFLATION_P5_TERMINATED_AT_GATE",
+              "F12_NOISE_HALLUCINATION": "PASSED_ZERO_HALLUCINATED_OUT_OF_SAMPLE_GAIN_ON_PURE_NOISE",
+              "F1_HORIZON_ILLUSION": "EXPOSED_HORIZON_ILLUSION_LONGER_ROLLOUTS_ADD_WORK_WHILE_WASHING_OUT_ACTION_SNR",
+              "F2_REWARD_PROXY_FAILURE": "EXPOSED_BOTH_IMMEDIATE_AND_DELAYED_RCPSP_PROXIES_FAIL_TO_BEAT_SHUFFLED_OOD",
+              "F3_SEQUENCE_PERMUTATION": "CONFIRMED_SEQUENCE_ORDER_IRRELEVANT_UNDER_EQUALIZED_RCPSP_WORK",
+              "F4_RANDOM_MACRO_SUBSTITUTION": "CONFIRMED_RANDOM_MACRO_INDISTINGUISHABLE_FROM_AOS_UCB_UNDER_EQUALIZED_WORK",
+              "F5_DISCOVERY_ATTRIBUTION": "PASSED_ESTABLISHED_BASELINE_ATTRIBUTED_ZERO_OVERCLAIM",
+              "F6_MEMORY_DESTRUCTION": "PASSED_DESTROYING_OR_RESETTING_EXPERIENCE_COLLAPSES_SAT_QUALITY",
+              "F7_TRANSFER_CONTAMINATION": "PASSED_ZERO_OVERLAP_AND_SURVIVES_FAMILY_SHIFT_OVER_EXACT_MEMO",
+              "F8_SATURATION": "PASSED_NON_SATURATED_DISCRIMINATIVE_REGIMES",
+              "F9_ACQUISITION_OVERHEAD": "BOUNDARY_MAPPED_BYPRODUCT_IMMEDIATELY_POSITIVE_DEDICATED_TRAINING_REQUIRES_M_STAR_REUSE"
+            }
+          },
+          "passed_criteria": true,
+          "receipt_id": "rcpt_e0e1401e6574df947dc80336"
+        }
+      ],
+      "formal_preconditions": [
+        "zero_llm_adjudication",
+        "equalized_work_budgets",
+        "staged_termination_discipline"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_b263b09f86c9389131f5b620",
+      "invariants": [
+        "I_ALLOWS_ARCHITECTURE_FAILURE"
+      ],
+      "kind": "FROZEN_PRIMITIVE",
+      "known_failure_regimes": [
+        "horizon_illusion_F1",
+        "rcpsp_proxy_failure_F2"
+      ],
+      "lifecycle_state": "VERIFIED",
+      "name": "S24_P6_FALSIFICATION_SUITE_F1_F12",
+      "record_digest": "rd_a44be26fe3069eb026991a3fe66f1676",
+      "resource_profile": {
+        "paid_llm_spend_usd": 0.0
+      },
+      "revocation_lineage": [],
+      "scope": "falsification_s24_p6",
+      "typed_interface": {
+        "sprint": 24
+      },
+      "verification_certificate": {
+        "artifact_id": "eka_f77b6acfe90bc8df7c617ebe",
+        "authority_id": "prometheus_s24_independent_harness",
+        "benchmark_manifest_sha256": "9e5759337c7ae0bf984d6724ab3d480d",
+        "benchmark_split": "S24_FALSIFICATION_12",
+        "harness_seal_sha256": "9e5759337c7ae0bf984d6724ab3d480d7e1d452741b47f6112d9ce83365a3bcc",
+        "hmac_signature": "92d4a58e8624fd21f6632ff71f07bdba5ad6b518855e86df0409e00653d6cc9f",
+        "implementation_digest": "impl_b263b09f86c9389131f5b620",
+        "issued_utc": 1796591050.925,
+        "metrics": {
+          "n_attacks": 12,
+          "verdicts": {
+            "F10_CONVENTIONAL_SUBSTITUTION": "EXPOSED_DEV_FIXED_OPERATOR_RANKING_MATCHES_OR_BEATS_ONLINE_AOS_UCB",
+            "F11_HIERARCHY_INFLATION": "PASSED_NO_HIERARCHY_INFLATION_P5_TERMINATED_AT_GATE",
+            "F12_NOISE_HALLUCINATION": "PASSED_ZERO_HALLUCINATED_OUT_OF_SAMPLE_GAIN_ON_PURE_NOISE",
+            "F1_HORIZON_ILLUSION": "EXPOSED_HORIZON_ILLUSION_LONGER_ROLLOUTS_ADD_WORK_WHILE_WASHING_OUT_ACTION_SNR",
+            "F2_REWARD_PROXY_FAILURE": "EXPOSED_BOTH_IMMEDIATE_AND_DELAYED_RCPSP_PROXIES_FAIL_TO_BEAT_SHUFFLED_OOD",
+            "F3_SEQUENCE_PERMUTATION": "CONFIRMED_SEQUENCE_ORDER_IRRELEVANT_UNDER_EQUALIZED_RCPSP_WORK",
+            "F4_RANDOM_MACRO_SUBSTITUTION": "CONFIRMED_RANDOM_MACRO_INDISTINGUISHABLE_FROM_AOS_UCB_UNDER_EQUALIZED_WORK",
+            "F5_DISCOVERY_ATTRIBUTION": "PASSED_ESTABLISHED_BASELINE_ATTRIBUTED_ZERO_OVERCLAIM",
+            "F6_MEMORY_DESTRUCTION": "PASSED_DESTROYING_OR_RESETTING_EXPERIENCE_COLLAPSES_SAT_QUALITY",
+            "F7_TRANSFER_CONTAMINATION": "PASSED_ZERO_OVERLAP_AND_SURVIVES_FAMILY_SHIFT_OVER_EXACT_MEMO",
+            "F8_SATURATION": "PASSED_NON_SATURATED_DISCRIMINATIVE_REGIMES",
+            "F9_ACQUISITION_OVERHEAD": "BOUNDARY_MAPPED_BYPRODUCT_IMMEDIATELY_POSITIVE_DEDICATED_TRAINING_REQUIRES_M_STAR_REUSE"
+          }
+        },
+        "passed_criteria": true,
+        "receipt_id": "rcpt_e0e1401e6574df947dc80336"
+      },
+      "verification_status": "VERIFIED_AUTHENTICATED"
+    }
+  ],
+  "count": 4,
+  "graph_digest": "5e6597c4ca52ad24ff7e8ab73acaa5aa497c4840e78e2d32e1a53f3f14d18eb6",
+  "harness_seal_sha256": "5a3a628c30bdb9f80f400222daeaa51108932e207dd3c459d954a81fd6a28b27",
+  "schema_version": "prometheus_ekg_v1_executable"
+}
