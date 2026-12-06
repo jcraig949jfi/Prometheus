@@ -1,0 +1,582 @@
+{
+  "stage": "SPRINT25_DISCOVERED_ARTIFACTS_REGISTRY",
+  "source_manifest": "S25_STRUCT_DEV",
+  "source_manifest_sha256": "24cd6a429987018b1c1e44c50c2aaf52c65c9ef8bda3c8650230c07bb4539013",
+  "paid_llm_spend_usd": 0.0,
+  "total_schemas": 8,
+  "total_serialized_bytes": 6184,
+  "schemas": [
+    {
+      "schema_id": "S25_SCH_K3_TOTAL_0e9836b6",
+      "canonical_sha256": "0e9836b657769b9ffe31e5249a17615a8ef00b41057aa680e8ec1470854d60d2",
+      "arity_k": 3,
+      "clause_lengths_signature": [
+        2,
+        2,
+        3
+      ],
+      "relation_class": "TOTAL_FUNCTIONAL",
+      "canonical_clauses": [
+        [
+          -2,
+          -3
+        ],
+        [
+          -1,
+          -3
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "eliminable_specs": [
+        {
+          "elim_var_local": 3,
+          "input_vars_local": [
+            1,
+            2
+          ],
+          "depends_on_input_positions": [
+            0,
+            1
+          ],
+          "truth_table_bits": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "cnf_replace_pos": [
+            [
+              -2
+            ],
+            [
+              -1
+            ]
+          ],
+          "cnf_replace_neg": [
+            [
+              1,
+              2
+            ]
+          ],
+          "is_constant": false
+        }
+      ],
+      "lifecycle_state": "EMPIRICALLY_BENEFICIAL",
+      "verification_certificate": {
+        "method": "exhaustive_2k_truth_table_and_prime_implicate_check",
+        "rows_checked": 8,
+        "soundness": 1.0
+      },
+      "discovery_support_count": 40,
+      "first_discovered_task_index": 1,
+      "complexity_bound": {
+        "arity_k": 3,
+        "n_clauses": 3,
+        "truth_table_rows": 8
+      },
+      "serialized_bytes": 781
+    },
+    {
+      "schema_id": "S25_SCH_COMP_1e49d93a",
+      "canonical_sha256": "1e49d93a3b787784174a619b02431965bf739bcc5ff93df6d36c3d3665f469bc",
+      "arity_k": 0,
+      "clause_lengths_signature": [],
+      "relation_class": "INDEP_COMPONENTS",
+      "canonical_clauses": [],
+      "eliminable_specs": [],
+      "lifecycle_state": "EMPIRICALLY_BENEFICIAL",
+      "verification_certificate": {
+        "method": "zero_crossing_clauses_graph_partition",
+        "soundness": 1.0
+      },
+      "discovery_support_count": 12,
+      "first_discovered_task_index": 0,
+      "complexity_bound": {
+        "time_order": "O(V+E)",
+        "max_vars": 0
+      },
+      "serialized_bytes": 521
+    },
+    {
+      "schema_id": "S25_SCH_K3_LOCAL_2a0b7de2",
+      "canonical_sha256": "2a0b7de2398d1dd5a114cbb2684b21fc272bbf56b26cdb313a4bce5f39714a00",
+      "arity_k": 3,
+      "clause_lengths_signature": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "relation_class": "LOCAL_UNSAT",
+      "canonical_clauses": [
+        [
+          -2,
+          -3
+        ],
+        [
+          -2,
+          3
+        ],
+        [
+          -1,
+          -3
+        ],
+        [
+          2,
+          -3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "eliminable_specs": [],
+      "lifecycle_state": "EXECUTABLY_COMPILED",
+      "verification_certificate": {
+        "method": "exhaustive_2k_truth_table_and_prime_implicate_check",
+        "rows_checked": 8,
+        "soundness": 1.0
+      },
+      "discovery_support_count": 4,
+      "first_discovered_task_index": 11,
+      "complexity_bound": {
+        "arity_k": 3,
+        "n_clauses": 5,
+        "truth_table_rows": 8
+      },
+      "serialized_bytes": 608
+    },
+    {
+      "schema_id": "S25_SCH_K3_TOTAL_4bb3083d",
+      "canonical_sha256": "4bb3083db8f338ce37bac688b59916c972705c3c5efd7e961c468451dc3c10fe",
+      "arity_k": 3,
+      "clause_lengths_signature": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "relation_class": "TOTAL_FUNCTIONAL",
+      "canonical_clauses": [
+        [
+          -1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -3
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "eliminable_specs": [
+        {
+          "elim_var_local": 1,
+          "input_vars_local": [
+            2,
+            3
+          ],
+          "depends_on_input_positions": [
+            0,
+            1
+          ],
+          "truth_table_bits": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "cnf_replace_pos": [
+            [
+              -2
+            ],
+            [
+              -1
+            ]
+          ],
+          "cnf_replace_neg": [
+            [
+              1,
+              2
+            ]
+          ],
+          "is_constant": false
+        }
+      ],
+      "lifecycle_state": "EXECUTABLY_COMPILED",
+      "verification_certificate": {
+        "method": "exhaustive_2k_truth_table_and_prime_implicate_check",
+        "rows_checked": 8,
+        "soundness": 1.0
+      },
+      "discovery_support_count": 1,
+      "first_discovered_task_index": 7,
+      "complexity_bound": {
+        "arity_k": 3,
+        "n_clauses": 4,
+        "truth_table_rows": 8
+      },
+      "serialized_bytes": 798
+    },
+    {
+      "schema_id": "S25_SCH_K3_TOTAL_5a7a1349",
+      "canonical_sha256": "5a7a134956f62aeb671937793648d07f6bb321d6cc5a70222a6b11d6a403cf7c",
+      "arity_k": 3,
+      "clause_lengths_signature": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "relation_class": "TOTAL_FUNCTIONAL",
+      "canonical_clauses": [
+        [
+          -1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ]
+      ],
+      "eliminable_specs": [
+        {
+          "elim_var_local": 1,
+          "input_vars_local": [
+            2,
+            3
+          ],
+          "depends_on_input_positions": [
+            0,
+            1
+          ],
+          "truth_table_bits": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "cnf_replace_pos": [
+            [
+              -1,
+              -2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "cnf_replace_neg": [
+            [
+              -1,
+              2
+            ],
+            [
+              1,
+              -2
+            ]
+          ],
+          "is_constant": false
+        },
+        {
+          "elim_var_local": 2,
+          "input_vars_local": [
+            1,
+            3
+          ],
+          "depends_on_input_positions": [
+            0,
+            1
+          ],
+          "truth_table_bits": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "cnf_replace_pos": [
+            [
+              -1,
+              -2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "cnf_replace_neg": [
+            [
+              -1,
+              2
+            ],
+            [
+              1,
+              -2
+            ]
+          ],
+          "is_constant": false
+        },
+        {
+          "elim_var_local": 3,
+          "input_vars_local": [
+            1,
+            2
+          ],
+          "depends_on_input_positions": [
+            0,
+            1
+          ],
+          "truth_table_bits": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "cnf_replace_pos": [
+            [
+              -1,
+              -2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "cnf_replace_neg": [
+            [
+              -1,
+              2
+            ],
+            [
+              1,
+              -2
+            ]
+          ],
+          "is_constant": false
+        }
+      ],
+      "lifecycle_state": "EMPIRICALLY_BENEFICIAL",
+      "verification_certificate": {
+        "method": "exhaustive_2k_truth_table_and_prime_implicate_check",
+        "rows_checked": 8,
+        "soundness": 1.0
+      },
+      "discovery_support_count": 124,
+      "first_discovered_task_index": 2,
+      "complexity_bound": {
+        "arity_k": 3,
+        "n_clauses": 4,
+        "truth_table_rows": 8
+      },
+      "serialized_bytes": 1205
+    },
+    {
+      "schema_id": "S25_SCH_K2_TOTAL_799a7e57",
+      "canonical_sha256": "799a7e57196541d04971a6a98dd15faf4108c1f2a944a65451eb0ce7c1c91dbf",
+      "arity_k": 2,
+      "clause_lengths_signature": [
+        2,
+        2
+      ],
+      "relation_class": "TOTAL_FUNCTIONAL",
+      "canonical_clauses": [
+        [
+          -1,
+          -2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "eliminable_specs": [
+        {
+          "elim_var_local": 1,
+          "input_vars_local": [
+            2
+          ],
+          "depends_on_input_positions": [
+            0
+          ],
+          "truth_table_bits": [
+            1,
+            0
+          ],
+          "cnf_replace_pos": [
+            [
+              -1
+            ]
+          ],
+          "cnf_replace_neg": [
+            [
+              1
+            ]
+          ],
+          "is_constant": false
+        },
+        {
+          "elim_var_local": 2,
+          "input_vars_local": [
+            1
+          ],
+          "depends_on_input_positions": [
+            0
+          ],
+          "truth_table_bits": [
+            1,
+            0
+          ],
+          "cnf_replace_pos": [
+            [
+              -1
+            ]
+          ],
+          "cnf_replace_neg": [
+            [
+              1
+            ]
+          ],
+          "is_constant": false
+        }
+      ],
+      "lifecycle_state": "EMPIRICALLY_BENEFICIAL",
+      "verification_certificate": {
+        "method": "exhaustive_2k_truth_table_and_prime_implicate_check",
+        "rows_checked": 4,
+        "soundness": 1.0
+      },
+      "discovery_support_count": 82,
+      "first_discovered_task_index": 1,
+      "complexity_bound": {
+        "arity_k": 2,
+        "n_clauses": 2,
+        "truth_table_rows": 4
+      },
+      "serialized_bytes": 925
+    },
+    {
+      "schema_id": "S25_SCH_K2_TOTAL_ad9c903c",
+      "canonical_sha256": "ad9c903ca119ced4b634317bc04b7def360cdd8342b198318de1a77378e86bc4",
+      "arity_k": 2,
+      "clause_lengths_signature": [
+        2,
+        2
+      ],
+      "relation_class": "TOTAL_FUNCTIONAL",
+      "canonical_clauses": [
+        [
+          -1,
+          -2
+        ],
+        [
+          -1,
+          2
+        ]
+      ],
+      "eliminable_specs": [
+        {
+          "elim_var_local": 1,
+          "input_vars_local": [
+            2
+          ],
+          "depends_on_input_positions": [],
+          "truth_table_bits": [
+            0,
+            0
+          ],
+          "cnf_replace_pos": [
+            []
+          ],
+          "cnf_replace_neg": [],
+          "is_constant": true
+        }
+      ],
+      "lifecycle_state": "EXECUTABLY_COMPILED",
+      "verification_certificate": {
+        "method": "exhaustive_2k_truth_table_and_prime_implicate_check",
+        "rows_checked": 4,
+        "soundness": 1.0
+      },
+      "discovery_support_count": 8,
+      "first_discovered_task_index": 1,
+      "complexity_bound": {
+        "arity_k": 2,
+        "n_clauses": 2,
+        "truth_table_rows": 4
+      },
+      "serialized_bytes": 748
+    },
+    {
+      "schema_id": "S25_SCH_K2_LOCAL_cbaf54d8",
+      "canonical_sha256": "cbaf54d887fded3f690dabcfcd3fc9bb84d7c063a20d96e8c674646f63604660",
+      "arity_k": 2,
+      "clause_lengths_signature": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "relation_class": "LOCAL_UNSAT",
+      "canonical_clauses": [
+        [
+          -1,
+          -2
+        ],
+        [
+          -1,
+          2
+        ],
+        [
+          1,
+          -2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "eliminable_specs": [],
+      "lifecycle_state": "EMPIRICALLY_BENEFICIAL",
+      "verification_certificate": {
+        "method": "exhaustive_2k_truth_table_and_prime_implicate_check",
+        "rows_checked": 4,
+        "soundness": 1.0
+      },
+      "discovery_support_count": 2,
+      "first_discovered_task_index": 11,
+      "complexity_bound": {
+        "arity_k": 2,
+        "n_clauses": 4,
+        "truth_table_rows": 4
+      },
+      "serialized_bytes": 598
+    }
+  ]
+}

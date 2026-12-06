@@ -1,0 +1,245 @@
+{
+  "stage": "SPRINT25_P2_AUTONOMOUS_STRUCTURAL_DISCOVERY",
+  "paid_llm_spend_usd": 0.0,
+  "source_manifest": "S25_STRUCT_DEV",
+  "source_manifest_sha256": "24cd6a429987018b1c1e44c50c2aaf52c65c9ef8bda3c8650230c07bb4539013",
+  "n_dev_instances": 40,
+  "strict_metadata_stripped": true,
+  "supplied_domain_primitives_count": 0,
+  "arm_i_autonomous_persistent_library": {
+    "candidates_proposed": 581,
+    "candidates_verified_hits": 273,
+    "candidates_rejected": 308,
+    "unique_verified_schemas": 8,
+    "all_schemas_100pct_sound": true,
+    "total_serialized_bytes": 6184,
+    "prim_ops": 61593,
+    "cpu_sec": 0.07812,
+    "discovery_curve": [
+      {
+        "task_index": 0,
+        "task_id": "s25_struct_dev_a00",
+        "new_schemas": [
+          "S25_SCH_COMP_1e49d93a"
+        ],
+        "cumulative_unique_schemas": 1
+      },
+      {
+        "task_index": 1,
+        "task_id": "s25_struct_dev_b00",
+        "new_schemas": [
+          "S25_SCH_K2_TOTAL_799a7e57",
+          "S25_SCH_K2_TOTAL_ad9c903c",
+          "S25_SCH_K3_TOTAL_0e9836b6"
+        ],
+        "cumulative_unique_schemas": 4
+      },
+      {
+        "task_index": 2,
+        "task_id": "s25_struct_dev_c00",
+        "new_schemas": [
+          "S25_SCH_K3_TOTAL_5a7a1349"
+        ],
+        "cumulative_unique_schemas": 5
+      },
+      {
+        "task_index": 7,
+        "task_id": "s25_struct_dev_c01",
+        "new_schemas": [
+          "S25_SCH_K3_TOTAL_4bb3083d"
+        ],
+        "cumulative_unique_schemas": 6
+      },
+      {
+        "task_index": 11,
+        "task_id": "s25_struct_dev_b02",
+        "new_schemas": [
+          "S25_SCH_K2_LOCAL_cbaf54d8",
+          "S25_SCH_K3_LOCAL_2a0b7de2"
+        ],
+        "cumulative_unique_schemas": 8
+      }
+    ]
+  },
+  "arm_h_autonomous_no_persistent_library": {
+    "candidates_proposed": 581,
+    "candidates_verified_hits": 273,
+    "repeated_rediscoveries_across_40_tasks": 73,
+    "prim_ops": 61593,
+    "cpu_sec": 0.07812
+  },
+  "arm_e_random_candidate_generation": {
+    "arm": "E_RANDOM_CANDIDATE_GENERATION",
+    "proposals": 560,
+    "verified_hits": 0,
+    "rejected": 560,
+    "unique_verified_schemas": 0,
+    "schema_shas": [],
+    "prim_ops": 0,
+    "cpu_sec": 0.0
+  },
+  "arm_f_enumerative_brute_search": {
+    "arm": "F_ENUMERATIVE_BRUTE_SEARCH",
+    "proposals": 94168,
+    "verified_hits": 213,
+    "unique_verified_schemas": 7,
+    "schema_shas": [
+      "0e9836b657769b9ffe31e5249a17615a8ef00b41057aa680e8ec1470854d60d2",
+      "2a0b7de2398d1dd5a114cbb2684b21fc272bbf56b26cdb313a4bce5f39714a00",
+      "4bb3083db8f338ce37bac688b59916c972705c3c5efd7e961c468451dc3c10fe",
+      "5a7a134956f62aeb671937793648d07f6bb321d6cc5a70222a6b11d6a403cf7c",
+      "799a7e57196541d04971a6a98dd15faf4108c1f2a944a65451eb0ce7c1c91dbf",
+      "ad9c903ca119ced4b634317bc04b7def360cdd8342b198318de1a77378e86bc4",
+      "cbaf54d887fded3f690dabcfcd3fc9bb84d7c063a20d96e8c674646f63604660"
+    ],
+    "prim_ops": 36149,
+    "cpu_sec": 0.10938
+  },
+  "attribution_baseline_notes": {
+    "A_NO_DISCOVERY": "Evaluated end-to-end in P3/P4 as PLAIN_SOLVER",
+    "B_CONVENTIONAL_AOS_UCB": "Frozen S24 AOS_UCB audited in P0 (616 B learned state; operator-selection only, no structural schema discovery)",
+    "C_CONVENTIONAL_BVE": "SatELite-style hand BVE evaluated in P1/P3/P4",
+    "D_EXACT_SOLVER_PLAIN": "Complete DPLL+BCP+JW evaluated in P1/P3/P4",
+    "G_ORACLE_GF2": "CryptoMiniSat-style explicit XOR+GF(2) oracle evaluated in P1/P3/P4"
+  },
+  "discovered_schemas_summary": [
+    {
+      "schema_id": "S25_SCH_K3_TOTAL_0e9836b6",
+      "canonical_sha256": "0e9836b657769b9ffe31e5249a17615a8ef00b41057aa680e8ec1470854d60d2",
+      "arity_k": 3,
+      "relation_class": "TOTAL_FUNCTIONAL",
+      "clause_lengths_signature": [
+        2,
+        2,
+        3
+      ],
+      "support_count_on_dev": 40,
+      "first_discovered_task_index": 1,
+      "serialized_bytes": 781,
+      "independent_verification_passed": true,
+      "verification_reason": "exact_2k_truth_table_verified",
+      "posthoc_mathematical_interpretation": "3-variable Boolean AND/OR/NOR gate functional elimination (v_out = gate(a, b))"
+    },
+    {
+      "schema_id": "S25_SCH_COMP_1e49d93a",
+      "canonical_sha256": "1e49d93a3b787784174a619b02431965bf739bcc5ff93df6d36c3d3665f469bc",
+      "arity_k": 0,
+      "relation_class": "INDEP_COMPONENTS",
+      "clause_lengths_signature": [],
+      "support_count_on_dev": 12,
+      "first_discovered_task_index": 0,
+      "serialized_bytes": 521,
+      "independent_verification_passed": true,
+      "verification_reason": "graph_component_separability_exact",
+      "posthoc_mathematical_interpretation": "Independent variable-clause connected component decomposition (0 crossing clauses)"
+    },
+    {
+      "schema_id": "S25_SCH_K3_LOCAL_2a0b7de2",
+      "canonical_sha256": "2a0b7de2398d1dd5a114cbb2684b21fc272bbf56b26cdb313a4bce5f39714a00",
+      "arity_k": 3,
+      "relation_class": "LOCAL_UNSAT",
+      "clause_lengths_signature": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "support_count_on_dev": 4,
+      "first_discovered_task_index": 11,
+      "serialized_bytes": 608,
+      "independent_verification_passed": true,
+      "verification_reason": "exact_2k_truth_table_verified",
+      "posthoc_mathematical_interpretation": "Local 3-variable UNSAT contradiction schema (5 clauses)"
+    },
+    {
+      "schema_id": "S25_SCH_K3_TOTAL_4bb3083d",
+      "canonical_sha256": "4bb3083db8f338ce37bac688b59916c972705c3c5efd7e961c468451dc3c10fe",
+      "arity_k": 3,
+      "relation_class": "TOTAL_FUNCTIONAL",
+      "clause_lengths_signature": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "support_count_on_dev": 1,
+      "first_discovered_task_index": 7,
+      "serialized_bytes": 798,
+      "independent_verification_passed": true,
+      "verification_reason": "exact_2k_truth_table_verified",
+      "posthoc_mathematical_interpretation": "3-variable 4-clause non-parity Boolean gate functional elimination (1 eliminable var)"
+    },
+    {
+      "schema_id": "S25_SCH_K3_TOTAL_5a7a1349",
+      "canonical_sha256": "5a7a134956f62aeb671937793648d07f6bb321d6cc5a70222a6b11d6a403cf7c",
+      "arity_k": 3,
+      "relation_class": "TOTAL_FUNCTIONAL",
+      "clause_lengths_signature": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "support_count_on_dev": 124,
+      "first_discovered_task_index": 2,
+      "serialized_bytes": 1205,
+      "independent_verification_passed": true,
+      "verification_reason": "exact_2k_truth_table_verified",
+      "posthoc_mathematical_interpretation": "3-variable hidden parity (XOR/XNOR) functional elimination (all 3 vars mutually determined)"
+    },
+    {
+      "schema_id": "S25_SCH_K2_TOTAL_799a7e57",
+      "canonical_sha256": "799a7e57196541d04971a6a98dd15faf4108c1f2a944a65451eb0ce7c1c91dbf",
+      "arity_k": 2,
+      "relation_class": "TOTAL_FUNCTIONAL",
+      "clause_lengths_signature": [
+        2,
+        2
+      ],
+      "support_count_on_dev": 82,
+      "first_discovered_task_index": 1,
+      "serialized_bytes": 925,
+      "independent_verification_passed": true,
+      "verification_reason": "exact_2k_truth_table_verified",
+      "posthoc_mathematical_interpretation": "Boolean equivalence / anti-equivalence substitution (v1 = +/- v2)"
+    },
+    {
+      "schema_id": "S25_SCH_K2_TOTAL_ad9c903c",
+      "canonical_sha256": "ad9c903ca119ced4b634317bc04b7def360cdd8342b198318de1a77378e86bc4",
+      "arity_k": 2,
+      "relation_class": "TOTAL_FUNCTIONAL",
+      "clause_lengths_signature": [
+        2,
+        2
+      ],
+      "support_count_on_dev": 8,
+      "first_discovered_task_index": 1,
+      "serialized_bytes": 748,
+      "independent_verification_passed": true,
+      "verification_reason": "exact_2k_truth_table_verified",
+      "posthoc_mathematical_interpretation": "Forced-literal diamond elimination (v1 = const from (v1 v v2) & (v1 v -v2))"
+    },
+    {
+      "schema_id": "S25_SCH_K2_LOCAL_cbaf54d8",
+      "canonical_sha256": "cbaf54d887fded3f690dabcfcd3fc9bb84d7c063a20d96e8c674646f63604660",
+      "arity_k": 2,
+      "relation_class": "LOCAL_UNSAT",
+      "clause_lengths_signature": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "support_count_on_dev": 2,
+      "first_discovered_task_index": 11,
+      "serialized_bytes": 598,
+      "independent_verification_passed": true,
+      "verification_reason": "exact_2k_truth_table_verified",
+      "posthoc_mathematical_interpretation": "Local 2-variable UNSAT contradiction schema (4 clauses)"
+    }
+  ],
+  "p2_gate_pass": true,
+  "verdict": "VERIFIED_AUTONOMOUS_REDISCOVERY",
+  "elapsed_wall_sec": 0.377
+}

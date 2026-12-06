@@ -1,0 +1,143 @@
+{
+  "stage": "SPRINT25_FINAL_CONFIRMATION_AND_CUSTODY",
+  "paid_llm_spend_usd": 0.0,
+  "git_custody": {
+    "parent_08985de8a_is_ancestor": true,
+    "current_head": "08985de8a",
+    "frozen_rso_and_s16_s24_modified_files": [],
+    "frozen_bytes_modified_zero": true
+  },
+  "preserved_21_historical_reserves_count": 21,
+  "preserved_21_historical_reserves": {
+    "01_S18_SAT_CONFIRM_ID": "UNTOUCHED",
+    "02_S18_SAT_CONFIRM_OOD": "UNTOUCHED",
+    "03_S20_RCPSP_CONFIRM_ID": "b76eb6f0c38fb1c010f6f29c7efbb4d6a728c05a821aa21bcbb13d7c6d0ed6e4",
+    "04_S20_RCPSP_CONFIRM_OOD": "d440b2776a345fe0e8f0fed551d3a3afce181a641362b1ac308c1d193edc218f",
+    "05_S20_SHIFT_CONFIRM_A_TIGHT_BOT": "09468ad57725fec94d742963e6709a5ae7a2d8933656bc3e6eb96096a1b4ba24",
+    "06_S20_SHIFT_CONFIRM_B_DEEP_SPARSE": "78fdbbd29a34532c5aa758ef5377aa8113be2f516122648d0af890d447eff478",
+    "07_S20_SHIFT_CONFIRM_C_BIMODAL_COUPLED": "0e7c1c6fabd250e64198f329b40b89884a1aa5639fa178226d68c843e8623479",
+    "08_S21_RCPSP_CONFIRM_ID": "bc0428db823d1885e0efd4530aad48204fac1a008dacac0a980b0985d207cd9f",
+    "09_S21_RCPSP_CONFIRM_OOD": "1a2ee5ff93c8c3f50634269288de7d738a960085847f4bdf95c2b01988ace8db",
+    "10_S21_SHIFT_CONFIRM_A_TIGHT_BOT": "afe5f3c6f40ffc5656d6bdc12aec50e6dcf75ae28a778d770ed0a71c3904813c",
+    "11_S21_SHIFT_CONFIRM_B_DEEP_COUPLED": "20bd6e4a99d8c121ec74ccec21f568f7e8d57da32f870a33780b661549672e8f",
+    "12_S21_SHIFT_CONFIRM_C_BIMODAL_COUPLED": "1e9567480e0d16027567ae9815f5b294064841af641c92b5e7ca7df58c6ba5af",
+    "13_S21_CDE_CONFIRM_G1_G5": "be1d485bc8662bfbede5a80ab84895a15efcbffe1a2c4e68bdd7040f6a9263f9",
+    "14_S22_RCPSP_CONFIRM_ID_OOD": "7f36704e8763fc7b|c42a35ad12739189",
+    "15_S22_SHIFT_CONFIRM_A_B_C": "88effb635e31|bf19677e858a|8ba05ec6c7b6",
+    "16_S22_CDE_RCPSP_CONFIRM_G1_G5": "92520043ea47c6703574c0c4eca6941efeea12b2350ccc5dce2e2164b418b4df",
+    "17_S22_CDE_SAT_CONFIRM_SG1_SG5": "cbf0d3d6caee30177288424f128dd2a8d6f7f9904e55bb8d371dd3ac236e4f17",
+    "18_S23_SAT_CONFIRM_LINEAGES_AND_PROBES": "1158ae2e33747633|edd7de53a91dd798",
+    "19_S23_RCPSP_CONFIRM_ID_OOD": "9efbb043de1c9d96|63a587de814172fe",
+    "20_S24_RCPSP_CONFIRM_ID": "a39af5f03400151e307487d8be6e564ec65da2152ad2f260c2836285a8017da5",
+    "21_S24_RCPSP_CONFIRM_OOD": "1b2335a0c47384cdc0382119e3db1091fc73f5e8983d2e780a7deb443530a911"
+  },
+  "historical_consumed_reserves_unchanged": {
+    "S23_SHIFT_CONFIRM_A_B_C": {
+      "status": "CONSUMED_AFTER_GATE",
+      "original_verdict": "HELD",
+      "reopened": false
+    },
+    "S24_SAT_CONFIRM_LINEAGES_AND_PROBES": {
+      "status": "CONSUMED_IN_PREREGISTERED_P2_CONFIRMATION",
+      "original_verdict": "VERIFIED_BASELINE_CUMULATIVE_LEARNING",
+      "reopened": false
+    }
+  },
+  "fresh_s25_confirmation_reserves_consumed_once": {
+    "S25_STRUCT_CONFIRM": {
+      "manifest_sha256": "2693d34b993992c9ad7e9ef40f26fd1b409fcb2f5fe041ebca255574236ae857",
+      "verdict": "VERIFIED_STRUCTURAL_TRANSFER"
+    },
+    "S25_KADA_STAGE2_CONFIRM": {
+      "manifest_sha256": "bb07e7a8d7fa0d9626e3d600e522579299b3210e91d4b367653727c957fc71bb",
+      "verdict": "VERIFIED_KNOWLEDGE_ASSISTED_DISCOVERY"
+    }
+  },
+  "claim_families": {
+    "P1_substrate_and_conventional_baselines": {
+      "verdict": "VERIFIED_CONVENTIONAL_BASELINE",
+      "n_manifests": 12,
+      "total_instances": 308,
+      "dev_disagreements": 0
+    },
+    "P2_S25_SDH_01_autonomous_structural_discovery": {
+      "verdict": "VERIFIED_AUTONOMOUS_REDISCOVERY",
+      "unique_verified_schemas": 8,
+      "all_100pct_sound": true,
+      "random_baseline_unique_schemas": 0,
+      "serialized_bytes": 6184
+    },
+    "P3_S25_SDH_02_executable_abstraction": {
+      "verdict": "VERIFIED_EXECUTABLE_ABSTRACTION",
+      "zero_exec_or_eval": true,
+      "val_soundness_errors": 0,
+      "val_nodes_reduction_vs_disabled_pct": 84.33,
+      "val_prim_ops_reduction_vs_disabled_pct": 74.55,
+      "val_wall_reduction_vs_disabled_pct": 9.92,
+      "val_nodes_p_holm": 0.0008,
+      "val_nodes_reduction_vs_bve_pct": 86.89
+    },
+    "P4_S25_SDH_03_05_structural_transfer_and_compression": {
+      "verdict": "VERIFIED_STRUCTURAL_TRANSFER",
+      "total_transfer_instances": 140,
+      "soundness_errors": 0,
+      "exact_memo_hits": 0,
+      "t2_vs_t1_invariance_100pct": true,
+      "t6_false_eliminations_beyond_true": 0,
+      "t4_scaled_nodes_reduction_pct": 95.0,
+      "t4_scaled_wall_reduction_pct": 70.36,
+      "compression_ratio_vs_raw_dev_archive": 9.063
+    },
+    "P5_S25_SDH_04_knowledge_assisted_discovery_primary": {
+      "verdict": "VERIFIED_KNOWLEDGE_ASSISTED_DISCOVERY",
+      "f12_matched_expressivity": true,
+      "f13_strictly_novel_non_membership": true,
+      "kada_prim_ops_vs_reset": 1.647,
+      "kada_wall_vs_reset": 1.281,
+      "kada_candidates_vs_reset": 77.042,
+      "prim_ops_p_holm": 0.001,
+      "breakeven_tasks_m_star_prim_ops": 99.42
+    },
+    "CONFIRM_S25_STRUCT_CONFIRM_untouched": {
+      "verdict": "VERIFIED_STRUCTURAL_TRANSFER",
+      "n": 40,
+      "soundness_errors": 0,
+      "nodes_reduction_vs_disabled_pct": 84.01,
+      "nodes_p_holm_vs_disabled": 0.0032,
+      "prim_ops_reduction_vs_disabled_pct": 84.31,
+      "wall_reduction_vs_disabled_pct": 52.5,
+      "wall_p_perm_vs_disabled": 0.036496,
+      "nodes_reduction_vs_bve_pct": 81.77,
+      "wall_reduction_vs_bve_pct": 45.96
+    },
+    "CONFIRM_S25_KADA_STAGE2_CONFIRM_untouched": {
+      "verdict": "VERIFIED_KNOWLEDGE_ASSISTED_DISCOVERY",
+      "n_tasks": 24,
+      "discovery_rate": 1.0,
+      "f12_agree": true,
+      "f13_novel": true,
+      "kada_ops_vs_reset": 1.484,
+      "prim_ops_reduction_pct": 32.62,
+      "prim_ops_p_holm": 0.001,
+      "kada_wall_vs_reset": 1.241,
+      "wall_reduction_pct": 19.41,
+      "kada_candidates_vs_reset": 76.708,
+      "kada_ops_vs_no_composition": 1.497,
+      "breakeven_tasks_m_star_prim_ops": 132.03
+    }
+  },
+  "p6_adversarial_falsification": {
+    "attacks_passed": 14,
+    "attacks_total": 14,
+    "all_14_attacks_passed": true
+  },
+  "final_ekg": {
+    "path": "comp_sprint25_structural/receipts/S25_FINAL_EKG.json",
+    "n_artifacts": 7,
+    "integrity_ok": true,
+    "integrity_errors": [],
+    "file_sha256": "aaa6154870a2d1bf2be22f52e58312ad9d59d71ea186b81aeb1da6bb3031e1db",
+    "harness_seal_sha256": "64433d8ef3b8b4d1b3cb6455aae4a8f63cbf7c979d595973212a8a497d7b4e17"
+  },
+  "elapsed_wall_sec": 7.147
+}

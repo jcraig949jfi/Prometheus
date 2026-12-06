@@ -1,0 +1,107 @@
+{
+  "stage": "SPRINT25_P0_CUSTODY_AUDIT_AND_CONSOLIDATION",
+  "paid_llm_spend_usd": 0.0,
+  "s24_custody_and_21_reserves": {
+    "git_custody": {
+      "parent_08985de8a_is_ancestor": true,
+      "current_head": "08985de8a",
+      "frozen_rso_and_s16_s24_modified_files": [],
+      "frozen_bytes_modified_zero": true
+    },
+    "s24_ekg_integrity_ok": true,
+    "s24_ekg_digest": "5e6597c4ca52ad24ff7e8ab73acaa5aa497c4840e78e2d32e1a53f3f14d18eb6",
+    "s24_ekg_n_artifacts": 4,
+    "preserved_21_untouched_reserves_count": 21,
+    "preserved_21_untouched_reserves": {
+      "01_S18_SAT_CONFIRM_ID": "UNTOUCHED",
+      "02_S18_SAT_CONFIRM_OOD": "UNTOUCHED",
+      "03_S20_RCPSP_CONFIRM_ID": "b76eb6f0c38fb1c010f6f29c7efbb4d6a728c05a821aa21bcbb13d7c6d0ed6e4",
+      "04_S20_RCPSP_CONFIRM_OOD": "d440b2776a345fe0e8f0fed551d3a3afce181a641362b1ac308c1d193edc218f",
+      "05_S20_SHIFT_CONFIRM_A_TIGHT_BOT": "09468ad57725fec94d742963e6709a5ae7a2d8933656bc3e6eb96096a1b4ba24",
+      "06_S20_SHIFT_CONFIRM_B_DEEP_SPARSE": "78fdbbd29a34532c5aa758ef5377aa8113be2f516122648d0af890d447eff478",
+      "07_S20_SHIFT_CONFIRM_C_BIMODAL_COUPLED": "0e7c1c6fabd250e64198f329b40b89884a1aa5639fa178226d68c843e8623479",
+      "08_S21_RCPSP_CONFIRM_ID": "bc0428db823d1885e0efd4530aad48204fac1a008dacac0a980b0985d207cd9f",
+      "09_S21_RCPSP_CONFIRM_OOD": "1a2ee5ff93c8c3f50634269288de7d738a960085847f4bdf95c2b01988ace8db",
+      "10_S21_SHIFT_CONFIRM_A_TIGHT_BOT": "afe5f3c6f40ffc5656d6bdc12aec50e6dcf75ae28a778d770ed0a71c3904813c",
+      "11_S21_SHIFT_CONFIRM_B_DEEP_COUPLED": "20bd6e4a99d8c121ec74ccec21f568f7e8d57da32f870a33780b661549672e8f",
+      "12_S21_SHIFT_CONFIRM_C_BIMODAL_COUPLED": "1e9567480e0d16027567ae9815f5b294064841af641c92b5e7ca7df58c6ba5af",
+      "13_S21_CDE_CONFIRM_G1_G5": "be1d485bc8662bfbede5a80ab84895a15efcbffe1a2c4e68bdd7040f6a9263f9",
+      "14_S22_RCPSP_CONFIRM_ID_OOD": "7f36704e8763fc7b|c42a35ad12739189",
+      "15_S22_SHIFT_CONFIRM_A_B_C": "88effb635e31|bf19677e858a|8ba05ec6c7b6",
+      "16_S22_CDE_RCPSP_CONFIRM_G1_G5": "92520043ea47c6703574c0c4eca6941efeea12b2350ccc5dce2e2164b418b4df",
+      "17_S22_CDE_SAT_CONFIRM_SG1_SG5": "cbf0d3d6caee30177288424f128dd2a8d6f7f9904e55bb8d371dd3ac236e4f17",
+      "18_S23_SAT_CONFIRM_LINEAGES_AND_PROBES": "1158ae2e33747633|edd7de53a91dd798",
+      "19_S23_RCPSP_CONFIRM_ID_OOD": "9efbb043de1c9d96|63a587de814172fe",
+      "20_S24_RCPSP_CONFIRM_ID": "a39af5f03400151e307487d8be6e564ec65da2152ad2f260c2836285a8017da5",
+      "21_S24_RCPSP_CONFIRM_OOD": "1b2335a0c47384cdc0382119e3db1091fc73f5e8983d2e780a7deb443530a911"
+    },
+    "consumed_reserves_ledger": {
+      "S23_SHIFT_CONFIRM_A_B_C": {
+        "status": "CONSUMED_AFTER_GATE",
+        "original_verdict": "HELD",
+        "reopened": false
+      },
+      "S24_SAT_CONFIRM_LINEAGES_AND_PROBES": {
+        "status": "CONSUMED_IN_PREREGISTERED_P2_CONFIRMATION",
+        "original_verdict": "VERIFIED_BASELINE_CUMULATIVE_LEARNING",
+        "reopened": false
+      }
+    },
+    "s24_temporal_abstraction_verdicts_recorded": {
+      "P1_S24_TAH_01_rcpsp_delayed_utility": "FALSIFIED_AS_TESTED",
+      "P3_S24_TAH_02_03_strategy_discovery": "NOT_EXECUTED_GATE_FAILED",
+      "P4_S24_TAH_04_strategy_transfer": "NOT_EXECUTED_GATE_FAILED",
+      "P5_S24_TAH_05_hierarchical_composition": "NOT_EXECUTED_GATE_FAILED"
+    }
+  },
+  "s24_and_s23_audits": {
+    "s24_616b_state_audit": {
+      "frozen_baseline_preserved": "comp_sprint24_temporal.s24_p2_cumulative_sat:S24SATAgent('AOS_UCB_PERSISTENT')",
+      "learned_persistent_state_bytes": 616,
+      "learned_state_breakdown": "36 float64 arm pull counts (288B) + 36 float64 arm reward sums (288B) + 1 float64 total_pulls (8B) + 32B header = 616B.",
+      "separation_from_code_and_runtime": "616 bytes measures ONLY the serializable learned parameter state required to restore between-problem experience; it excludes Python interpreter memory, C-VM shared library (~100 KB), and the 36 compiled SAT motif bytecode structs."
+    },
+    "s24_eira_censoring_and_amortization_audit": {
+      "n64_eira_at_reset_q_verified": 3.2323,
+      "n64_interpolation_audit": "RESET at k=6 achieves 16.413 pp in 0.023004s. AOS_UCB(64) linearly crosses 16.413 pp at k=2.24 (0.007117s) -> EIRA=3.2323x. Conservative discrete ceiling k=3 gives EIRA ~ 2.4x; linear interpolation is valid for expected randomized budget.",
+      "censoring_audit": {
+        "aos256_reach_rate": 0.6545,
+        "aos256_right_censored_rate": 0.3455,
+        "reset256_reach_rate": 0.5503,
+        "reset256_right_censored_rate": 0.4497,
+        "censoring_handling_verified": "Failed reaches (34.5% AOS vs 45.0% RESET at k=6) were right-censored at max_evals=6 and charged full 6-eval CPU. Because AOS had +10.42 pp higher reach (p_Holm=0.0008), right-censoring conservatively understates uncensored TTT speedup; equal-quality EIRA avoided censoring altogether by evaluating full k=1..18 curves."
+      },
+      "amortization_audit": {
+        "feature_extraction_cpu_sec": 0.0,
+        "feature_extraction_note": "AOS_UCB_PERSISTENT is context-free and performs zero instance feature extraction at runtime.",
+        "n64_dedicated_acq_cpu_sec": 1.084,
+        "n64_maint_train_cpu_sec": 0.00391,
+        "n64_breakeven_m_byproduct": 0.25,
+        "n64_breakeven_m_dedicated": 68.5,
+        "n256_breakeven_m_dedicated": 248.2,
+        "audit_note": "S24 deployment maintenance CPU per probe rounded to 0.000000s (sub-microsecond dict/list lookup vs 7ms C-VM eval). Byproduct experience (C_acq_inc=0) is immediately net-positive; dedicated offline pretraining requires m >= 68.5 reuse problems (n=64)."
+      }
+    },
+    "s23_p5_gain_vs_regret_scale_reconciliation": {
+      "gain_scale_estimand": {
+        "definition": "G(c) = Regret(000) - Regret(c) [regret saved vs baseline cell 000]",
+        "singleton_additive_null_gain": 21.97,
+        "observed_G111_gain": 94.351,
+        "absolute_excess_superadditivity": 72.381,
+        "relative_pct_excess_over_null_gain": 329.45
+      },
+      "regret_scale_estimand": {
+        "definition": "R(c) = Cumulative Regret of cell c [lower is better]",
+        "baseline_R000": 103.823,
+        "additive_null_predicted_R111": 81.853,
+        "observed_R111": 9.472,
+        "absolute_excess_regret_reduction": 72.381,
+        "relative_pct_regret_reduction_vs_additive_null_R111": 88.43,
+        "relative_pct_regret_reduction_vs_R000": 90.88
+      },
+      "reconciliation_conclusion": "Both scales yield the EXACT SAME absolute interaction excess (+72.381 regret units), while relative percentages differ by denominator: +329.45% excess on the small singleton-gain denominator (21.970) corresponds to an 88.43% regret reduction relative to the additive-null predicted regret (81.853 -> 9.472)."
+    }
+  },
+  "verdict": "VERIFIED_CONVENTIONAL_BASELINE",
+  "elapsed_wall_sec": 7.223
+}

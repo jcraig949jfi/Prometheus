@@ -1,0 +1,71 @@
+{
+  "stage": "SPRINT25_P1_STRUCTURAL_SUBSTRATE_VERIFICATION",
+  "paid_llm_spend_usd": 0.0,
+  "n_manifests": 12,
+  "total_s25_instances": 308,
+  "all_non_t2_instances_unique": true,
+  "dev_exact_solver_disagreements": 0,
+  "dev_family_baseline_profile": {
+    "FAM_A_INDEP_COMP": {
+      "n": 8,
+      "n_sat": 4,
+      "n_unsat": 4,
+      "plain_mean_nodes": 19.8,
+      "bve_mean_nodes": 54.1,
+      "gf2_oracle_mean_nodes": 8.4,
+      "plain_timeouts": 0
+    },
+    "FAM_B_BOOL_REL": {
+      "n": 8,
+      "n_sat": 6,
+      "n_unsat": 2,
+      "plain_mean_nodes": 6.2,
+      "bve_mean_nodes": 3.8,
+      "gf2_oracle_mean_nodes": 6.2,
+      "plain_timeouts": 0
+    },
+    "FAM_C_HIDDEN_PARITY": {
+      "n": 8,
+      "n_sat": 4,
+      "n_unsat": 4,
+      "plain_mean_nodes": 356.0,
+      "bve_mean_nodes": 291.8,
+      "gf2_oracle_mean_nodes": 3.6,
+      "plain_timeouts": 0
+    },
+    "FAM_M_MIXED": {
+      "n": 8,
+      "n_sat": 8,
+      "n_unsat": 0,
+      "plain_mean_nodes": 5.8,
+      "bve_mean_nodes": 5.5,
+      "gf2_oracle_mean_nodes": 5.8,
+      "plain_timeouts": 0
+    },
+    "FAM_D_NEG_CONTROL": {
+      "n": 8,
+      "n_sat": 8,
+      "n_unsat": 0,
+      "plain_mean_nodes": 8.6,
+      "bve_mean_nodes": 8.8,
+      "gf2_oracle_mean_nodes": 8.6,
+      "plain_timeouts": 0
+    }
+  },
+  "s25_locked_manifest_sha256": {
+    "S25_STRUCT_DEV": "24cd6a429987018b1c1e44c50c2aaf52c65c9ef8bda3c8650230c07bb4539013",
+    "S25_STRUCT_VAL": "f8acb2cf6f84178a4e9e38dddc9ea517b612b1b8eb5291312b634c90cbf41497",
+    "S25_T1_UNSEEN_FAMILIAR": "7e5f2179830936e105909e10ec35b5584b638c11e8553c6d389f517a0885bf4d",
+    "S25_T2_RELABELED_ISOMORPHIC": "f2ec792afb5cbba689ef1ca85fbf7c58a8af62cc4977e7d83a08cedafaf2ef9a",
+    "S25_T3_UNSEEN_COMBINATIONS": "a072f7243b92906be22f2344a759d6aa64c43291247bc02df3efd26d771130b3",
+    "S25_T4_SCALED_LARGER": "f65a17a572035e272c9fdde95dee9acab7f690d77d30c36ce8d835b43cf39751",
+    "S25_T5_MIXED_RELEVANT_IRRELEVANT": "21b3dcf660cf148732babc9e4627f4be8e37dd1c604cf408b32cbe3f4492ad14",
+    "S25_T6_NEGATIVE_CONTROLS": "a3d20fb582e32fd627f87c0f21bc41e34c118da1c78a885cfa3387b81b992c1e",
+    "S25_T7_UNFAMILIAR_FAMILY": "2454da68eb102de6b771b7986dcc453fd52ad572836b89b25e4dc1c9cda94e59",
+    "S25_KADA_STAGE2_PRIMARY": "d0a588e5ba6f8ae2f6ffb3e34d3c8a3055f4a59444b2e2da42414d5b335c7a88",
+    "S25_KADA_STAGE2_CONFIRM": "bb07e7a8d7fa0d9626e3d600e522579299b3210e91d4b367653727c957fc71bb",
+    "S25_STRUCT_CONFIRM": "2693d34b993992c9ad7e9ef40f26fd1b409fcb2f5fe041ebca255574236ae857"
+  },
+  "verdict": "VERIFIED_CONVENTIONAL_BASELINE",
+  "elapsed_wall_sec": 0.443
+}

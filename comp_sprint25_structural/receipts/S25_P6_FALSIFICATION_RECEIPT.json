@@ -1,0 +1,143 @@
+{
+  "stage": "SPRINT25_P6_ADVERSARIAL_FALSIFICATION",
+  "paid_llm_spend_usd": 0.0,
+  "attacks_passed": 14,
+  "attacks_total": 14,
+  "all_14_attacks_passed": true,
+  "attacks": {
+    "F1_METADATA_LEAKAGE": {
+      "passed": true,
+      "raw_cnf_fields": [
+        "n_vars",
+        "clauses"
+      ],
+      "evidence": "RawCNF exposes strictly (n_vars, clauses); zero labels, family tags, or witnesses passed to P2-P5."
+    },
+    "F2_SUPPLIED_DISCOVERY": {
+      "passed": true,
+      "forbidden_primitive_hits_in_p2": [],
+      "evidence": "AST scan of s25_p2_discovery.py confirms 0 hardcoded XOR/equiv/AND/GF(2)/BVE detectors."
+    },
+    "F3_LLM_AND_SPEND_AUDIT": {
+      "passed": true,
+      "paid_llm_spend_usd": 0.0,
+      "network_import_hits": []
+    },
+    "F4_ZERO_EXEC_EVAL_SAFETY": {
+      "passed": true,
+      "exec_eval_hits": [],
+      "runtime_subprocess_hits": [],
+      "audit_only_git_subprocess_imports": [
+        "s25_p0_audit.py:19:subprocess"
+      ],
+      "evidence": "Zero exec(), eval(), compile(), or __import__() anywhere in comp_sprint25_structural; zero subprocess in discovery/compile/solver/transfer/KADA runtime (read-only git subprocess exists solely in P0 custody audit script)."
+    },
+    "F5_INVALID_CANDIDATE_REJECTION": {
+      "passed": true,
+      "rejected": 5,
+      "total_injected": 5,
+      "details": [
+        {
+          "id": "BAD_BROKEN_PARITY",
+          "accepted": false,
+          "reason": "relation_class_mismatch:NONE!=TOTAL_FUNCTIONAL"
+        },
+        {
+          "id": "BAD_TT_BIT",
+          "accepted": false,
+          "reason": "truth_table_soundness_violation"
+        },
+        {
+          "id": "BAD_PRIME_IMP",
+          "accepted": false,
+          "reason": "prime_implicate_replacement_unsound"
+        },
+        {
+          "id": "BAD_SHA",
+          "accepted": false,
+          "reason": "sha256_mismatch"
+        },
+        {
+          "id": "BAD_FALSE_UNSAT",
+          "accepted": false,
+          "reason": "relation_class_mismatch:TOTAL_FUNCTIONAL!=LOCAL_UNSAT"
+        }
+      ]
+    },
+    "F6_WITNESS_RECONSTRUCTION_AND_VERIFIER": {
+      "passed": true,
+      "bitflip_corruptions_caught": 12,
+      "bitflip_trials": 12,
+      "p3_val_soundness_errors": 0,
+      "p4_transfer_soundness_errors": 0
+    },
+    "F7_REPRESENTATION_INVARIANCE": {
+      "passed": true,
+      "scrambled_trials": 50,
+      "exact_discovered_schema_set_matches": 50,
+      "exact_solve_status_matches": 50,
+      "p4_t2_vs_t1_invariance_100pct": true
+    },
+    "F8_LIBRARY_POISONING_RESILIENCE": {
+      "passed": true,
+      "poisoned_schemas_injected": 10,
+      "poisoned_schemas_rejected_at_compile": 10,
+      "valid_schemas_retained": 8,
+      "soundness_errors_under_poisoning": 0
+    },
+    "F9_REVERSIBLE_ABLATION_ATTRIBUTION": {
+      "passed": true,
+      "plain_nodes": 2501,
+      "disabled_nodes": 2501,
+      "enabled_nodes": 392,
+      "causal_reduction_pct": 84.33
+    },
+    "F10_NEGATIVE_CONTROL_ABSTENTION": {
+      "passed": true,
+      "guaranteed_broken_parity_instances_tested": 20,
+      "false_eliminations": 0,
+      "soundness_errors": 0,
+      "p4_t6_audit": {
+        "n_instances": 18,
+        "raw_eliminations_total": 1,
+        "incidental_true_complete_relations_in_t6": 1,
+        "false_eliminations_beyond_true": 0,
+        "soundness_errors": 0,
+        "overhead_wall_sec_total": 0.00997
+      }
+    },
+    "F11_FULL_COST_AND_AMORTIZATION_AUDIT": {
+      "passed": true,
+      "caveat_explicitly_reported": true,
+      "p3_all_costs_charged": true,
+      "p4_t4_scaled_wall_saved_sec": 0.33649,
+      "p5_stage1_acquisition_prim_ops": 61593,
+      "p5_breakeven_tasks_m_star_prim_ops": 99.42,
+      "p5_breakeven_tasks_m_star_wall": 135.05,
+      "p5_amortized_kada_at_m24_prim_ops": 0.447,
+      "note": "Marginal KADA is strongly positive (1.65x ops, 1.28x wall), while standalone P5 acquisition-inclusive amortization crosses 1.0x at m*=100 Stage-2 tasks (or immediately when Stage-1 cost is shared with P3/P4 operational solving)."
+    },
+    "F12_KADA_EXPRESSIVITY_PARITY": {
+      "passed": true,
+      "primitive_only_discovery_rate": 1.0,
+      "library_reset_discovery_rate": 1.0,
+      "exact_canonical_schema_agreement": true
+    },
+    "F13_KADA_ANTI_RECALL_NON_MEMBERSHIP": {
+      "passed": true,
+      "stage1_stage2_sha_overlap_count": 0,
+      "novel_stage2_schemas_discovered": 3,
+      "kada_ops_vs_library_no_composition_arm_g": 1.66
+    },
+    "F14_STRONG_CONVENTIONAL_ORACLE_HONESTY": {
+      "passed": true,
+      "beats_conventional_bve_on_val": true,
+      "val_vs_bve_nodes_pct": 86.89,
+      "val_vs_gf2_oracle_nodes_pct": -36.59,
+      "val_vs_gf2_oracle_wall_pct": -337.32,
+      "honest_finding": "Hand-authored domain-specific GF(2) Gaussian elimination oracle still beats the general autonomously discovered local rewrite engine on parity-dominated suites, whereas the discovered abstraction beats SatELite-style BVE overall (-86.89% nodes on VAL) and beats GF(2) oracle on FAM_B Boolean gates/equivalences and T7 unfamiliar parity-adder circuits."
+    }
+  },
+  "verdict": "VERIFIED_EXECUTABLE_ABSTRACTION",
+  "elapsed_wall_sec": 0.621
+}
