@@ -1,0 +1,285 @@
+{
+  "stage": "SPRINT22_P0_S21_CLOSURE_AND_ATTRIBUTION_AUDIT",
+  "paid_llm_spend_usd": 0.0,
+  "s21_custody_and_verdicts": {
+    "all_s21_receipts_present": true,
+    "s21_paid_llm_spend_usd": 0.0,
+    "s21_ekg_integrity_ok": true,
+    "s21_ekg_n_artifacts": 6,
+    "s21_benchmarks_disjoint": true,
+    "preserved_historical_untouched_reserves_count": 13,
+    "preserved_historical_reserves": {
+      "S18_SAT_CONFIRM_ID": "UNTOUCHED",
+      "S18_SAT_CONFIRM_OOD": "UNTOUCHED",
+      "S20_RCPSP_CONFIRM_ID": "b76eb6f0c38fb1c010f6f29c7efbb4d6a728c05a821aa21bcbb13d7c6d0ed6e4",
+      "S20_RCPSP_CONFIRM_OOD": "d440b2776a345fe0e8f0fed551d3a3afce181a641362b1ac308c1d193edc218f",
+      "S20_SHIFT_CONFIRM_A_TIGHT_BOT": "09468ad57725fec94d742963e6709a5ae7a2d8933656bc3e6eb96096a1b4ba24",
+      "S20_SHIFT_CONFIRM_B_DEEP_SPARSE": "78fdbbd29a34532c5aa758ef5377aa8113be2f516122648d0af890d447eff478",
+      "S20_SHIFT_CONFIRM_C_BIMODAL_COUPLED": "0e7c1c6fabd250e64198f329b40b89884a1aa5639fa178226d68c843e8623479",
+      "S21_RCPSP_CONFIRM_ID": "bc0428db823d1885e0efd4530aad48204fac1a008dacac0a980b0985d207cd9f",
+      "S21_RCPSP_CONFIRM_OOD": "1a2ee5ff93c8c3f50634269288de7d738a960085847f4bdf95c2b01988ace8db",
+      "S21_SHIFT_CONFIRM_A_TIGHT_BOT": "afe5f3c6f40ffc5656d6bdc12aec50e6dcf75ae28a778d770ed0a71c3904813c",
+      "S21_SHIFT_CONFIRM_B_DEEP_COUPLED": "20bd6e4a99d8c121ec74ccec21f568f7e8d57da32f870a33780b661549672e8f",
+      "S21_SHIFT_CONFIRM_C_BIMODAL_COUPLED": "1e9567480e0d16027567ae9815f5b294064841af641c92b5e7ca7df58c6ba5af",
+      "S21_CDE_CONFIRM_G1_G5": "be1d485bc8662bfbede5a80ab84895a15efcbffe1a2c4e68bdd7040f6a9263f9"
+    },
+    "s21_held_verdicts_preserved_without_retroactive_promotion": {
+      "P2_executable_negative_knowledge_compression": "HELD",
+      "P3_uncertainty_aware_composition_and_practical_gate": "HELD_RESERVE_PRESERVED",
+      "P4_continuous_rolling_evidence_plasticity": "HELD_RESERVE_PRESERVED",
+      "P5_S21_CDE_02_cumulative_discovery_EPH01": "HELD_RESERVE_PRESERVED",
+      "P6_native_cvm_sat_cumulative_replication": "HELD_AFTER_CONFIRM"
+    }
+  },
+  "item1_cross_domain_claim_reconciliation": {
+    "rcpsp_s21_cde02_arms": {
+      "TARGET_POS_ONLY_vs_MEM_cpu": {
+        "delta_pct": 16.58,
+        "p_raw": 0.006332,
+        "p_holm": 0.050656
+      },
+      "TARGET_NEG_ONLY_vs_MEM_cpu": {
+        "delta_pct": 11.22,
+        "p_raw": 0.084153,
+        "p_holm": 0.49392
+      },
+      "BUNDLED_SOURCE_POS_NEG_vs_MEM_cpu": {
+        "delta_pct": 0.57,
+        "p_raw": 0.912348,
+        "p_holm": 1.0
+      },
+      "CLEAN_TARGET_COMBINED_POS_NEG_TESTED_IN_S21_CDE02": false
+    },
+    "sat_s21_p6_arms": {
+      "POS_ONLY_vs_MEM_evals_primary_vs_confirm": [
+        -1.54,
+        -0.39
+      ],
+      "NEG_ONLY_vs_MEM_evals_primary_vs_confirm": [
+        7.19,
+        14.31
+      ],
+      "UNRELATED_POS_NEG_vs_MEM_cpu_primary_vs_confirm": [
+        {
+          "delta_pct": 13.72,
+          "p_raw": 0.002833,
+          "p_holm": 0.016998
+        },
+        {
+          "delta_pct": 11.29,
+          "p_raw": 0.022663,
+          "p_holm": 0.153972
+        }
+      ]
+    },
+    "honest_reconciliation": "RETRACTED_PREMATURE_CROSS_DOMAIN_LAW: Sprint 21 did NOT establish a unified cross-domain Pos+Neg law. In RCPSP S21-CDE-02, a clean unbundled TARGET_COMBINED_POS_NEG arm was never even run \u2014 TARGET_POS_ONLY (+16.58% CPU, p_raw=0.0063, p_holm=0.0507) was strongest, TARGET_NEG_ONLY was non-significant (+11.22%, p_raw=0.084), and the bundled SOURCE+POS+NEG primary arm failed (+0.57%, p_holm=1.0). Conversely in SAT, POS_ONLY was completely null (-1.54% primary, -0.39% confirm) while NEG_ONLY (+7.19% primary, +14.31% confirm) and UNRELATED_POS_NEG (+13.72% primary p_holm=0.017, +11.29% confirm p_raw=0.023 but p_holm=0.154) drove gains. Thus RCPSP and SAT showed DIFFERENT dominant memory mechanisms in S21, requiring Sprint 22's clean unbundled 2x2 factorial and independent domain adjudication."
+  },
+  "item2_external_prior_real_vs_imposed_costs": {
+    "rcpsp_s21_cde02": {
+      "imposed_prior_charge_per_gen_sec": 0.4,
+      "memoryless_real_cpu_sec": 4.0439,
+      "target_pos_real_cpu_sec": 3.3735,
+      "source_pos_real_cpu_excl_charge_sec": 3.6252,
+      "source_pos_total_incl_charge_sec": 4.0252,
+      "combined_real_cpu_excl_charge_sec": 3.6209,
+      "combined_total_incl_charge_sec": 4.0209,
+      "combined_vs_mem_real_cpu_pct": 10.46,
+      "combined_vs_target_pos_real_cpu_pct": -7.33,
+      "finding": "Even AFTER removing the imposed 0.40s/gen prior accounting charge, RCPSP 6_COMBINED (3.62s real) was STILL 7.3% SLOWER than 3_TARGET_POS_ONLY (3.37s real) and used 0.76 more evals/gen (8.84 vs 8.08), proving the non-decaying SAT prior actively biased search away from native RCPSP winners in addition to the accounting tax."
+    },
+    "sat_s21_confirm": {
+      "imposed_prior_charge_per_gen_sec": 0.04,
+      "memoryless_real_cpu_sec": 0.37427,
+      "related_combined_real_cpu_excl_charge_sec": 0.35303,
+      "related_combined_total_incl_charge_sec": 0.39303,
+      "unrelated_combined_real_cpu_sec": 0.33203,
+      "related_vs_mem_real_cpu_pct": 5.68,
+      "related_vs_mem_total_cpu_pct": -5.01,
+      "finding": "In SAT confirm, the imposed 0.04s/gen charge flipped RELATED_COMBINED from +5.7% real CPU savings to -5.0% total CPU, yet even on real CPU RELATED_COMBINED (0.353s) trailed UNRELATED_COMBINED (0.332s, +11.3%)."
+    }
+  },
+  "item3_lineage_inference_and_censoring": {
+    "rcpsp_p5_n_independent_lineages": 16,
+    "rcpsp_p5_max_evals_budget_cap": 12,
+    "rcpsp_p5_noninferiority_margin": -0.05,
+    "rcpsp_p5_single_shot_arms_separated_from_iterative_censoring": true,
+    "sat_primary_n_independent_lineages": 16,
+    "sat_confirm_n_independent_lineages": 16,
+    "verified_no_pseudoreplication": true,
+    "remaining_gap_for_s22": "Add fixed-horizon total discovery cost and verified discoveries per compute unit alongside budget-capped threshold cost."
+  },
+  "item4_m0_m5_interaction_audit": {
+    "pair": [
+      "M0_PEAK_WORK_REPAIR",
+      "M5_ADJ_LOCAL_REFINE"
+    ],
+    "selection_provenance": "Post-hoc top-1 of 15 DEV 2^6 marginal pairwise interactions, replicated on independent N=30 VAL split.",
+    "dev_marginal_2pow6_interaction_pct": 0.318,
+    "val_singletons_vs_ils_pct": [
+      -0.3221,
+      -0.6261
+    ],
+    "val_pair_vs_ils_pct": 0.2847,
+    "val_empty_bg_interaction_pct": 1.2328,
+    "val_interaction_se_pct": 0.392,
+    "val_interaction_t_stat": 3.14,
+    "val_approx_two_sided_p": 0.001689,
+    "val_2test_bonferroni_p": 0.003378,
+    "critical_caveat": "While M0+M5 showed genuine superadditive interaction (+1.233%, t=+3.14 on unseen VAL), BOTH constituents were individually negative vs ILS (-0.32%, -0.63%), so their pair (+0.28%) remained far below M3 alone (+1.81%) and ALNS (+2.25%). Furthermore, VAL tested only the empty-background pair contrast (not the full 2^6 marginal interaction) and M4+M5 (top negative DEV pair) actually flipped positive on VAL (+0.736%, t=+2.53), proving DEV factorial interaction signs can still be noisy!"
+  },
+  "item5_p4_static_incompat_fp_mechanism": {
+    "ground_truth_makespans_by_regime": {
+      "A": {
+        "SKO_0_CORE_PEAK_WORK": 217.5,
+        "SKO_1_REGIME_A_HEAVY_BOT": 216.25,
+        "SKO_2_REGIME_B_CRIT_REINS": 215.812,
+        "SKO_3_REGIME_C_BIMODAL_SLACK": 215.438,
+        "SKO_4_IRRELEVANT_TINY_NOOP": 218.25,
+        "SKO_5_ANTAG_RANDOM_SHAKE": 215.438
+      },
+      "B": {
+        "SKO_0_CORE_PEAK_WORK": 181.75,
+        "SKO_1_REGIME_A_HEAVY_BOT": 182.562,
+        "SKO_2_REGIME_B_CRIT_REINS": 182.625,
+        "SKO_3_REGIME_C_BIMODAL_SLACK": 182.312,
+        "SKO_4_IRRELEVANT_TINY_NOOP": 183.938,
+        "SKO_5_ANTAG_RANDOM_SHAKE": 183.062
+      },
+      "C": {
+        "SKO_0_CORE_PEAK_WORK": 240.375,
+        "SKO_1_REGIME_A_HEAVY_BOT": 244.062,
+        "SKO_2_REGIME_B_CRIT_REINS": 239.812,
+        "SKO_3_REGIME_C_BIMODAL_SLACK": 241.875,
+        "SKO_4_IRRELEVANT_TINY_NOOP": 246.562,
+        "SKO_5_ANTAG_RANDOM_SHAKE": 235.875
+      }
+    },
+    "sko5_empirical_rank": {
+      "Regime_A": "Tied #1 (215.438 mk, equal to SKO_3)",
+      "Regime_B": "#5 (183.062 mk)",
+      "Regime_C": "Clear #1 (235.875 mk, beating #2 SKO_2 by 3.94 mk!)"
+    },
+    "first_logged_events": [
+      {
+        "mod": "SKO_5_ANTAG_RANDOM_SHAKE",
+        "from": "ACTIVE",
+        "to": "DORMANT",
+        "reason": "incompat_resolve_step_0"
+      },
+      {
+        "mod": "SKO_5_ANTAG_RANDOM_SHAKE",
+        "from": "DORMANT",
+        "to": "UNCERTAIN",
+        "reason": "periodic_reassess_step_1"
+      },
+      {
+        "mod": "SKO_5_ANTAG_RANDOM_SHAKE",
+        "from": "UNCERTAIN",
+        "to": "DORMANT",
+        "reason": "incompat_resolve_step_1"
+      },
+      {
+        "mod": "SKO_2_REGIME_B_CRIT_REINS",
+        "from": "ACTIVE",
+        "to": "UNCERTAIN",
+        "reason": "rolling_warn_step_4_m0.070"
+      }
+    ],
+    "reported_fp_pct": 34.38,
+    "independent_rolling_regret": 73.667,
+    "dep_aware_rolling_regret": 103.0,
+    "isolated_causal_mechanism": "Static hand-declared `SKO_5.incompatible_with = ('SKO_2',)` forced `_enforce_graph_invariants` to suspend SKO_5 at step 0 (`incompat_resolve_step_0`, tie-breaking by lower index 2 < 5 before ANY empirical evidence!) and repeatedly suppressed SKO_5 whenever SKO_2 was active or SKO_1 was dormant \u2014 despite SKO_5 being the true #1 best module in Regimes A & C! Removing that mis-specified static edge in INDEPENDENT_ROLLING cut cumulative regret from 103.0 to 73.67 (-37.2% vs Frozen, -38.4% vs AOS_UCB)."
+  },
+  "item6_p1_candidate_space_and_causal_rs": {
+    "coverage_by_mode": {
+      "SOURCE_HARD": {
+        "theoretically_all_reachable": false,
+        "empirical_sel": "3/4",
+        "empirical_trans": "3/5",
+        "empirical_guard": "3/6"
+      },
+      "SOURCE_HARD_PLUS_RS": {
+        "theoretically_all_reachable": false,
+        "empirical_sel": "4/4",
+        "empirical_trans": "4/5",
+        "empirical_guard": "3/6"
+      },
+      "SOURCE_SOFT": {
+        "theoretically_all_reachable": true,
+        "empirical_sel": "4/4",
+        "empirical_trans": "5/5",
+        "empirical_guard": "6/6"
+      },
+      "TARGET_UNIFORM": {
+        "theoretically_all_reachable": true,
+        "empirical_sel": "4/4",
+        "empirical_trans": "5/5",
+        "empirical_guard": "6/6"
+      },
+      "SHUFFLED_SOFT": {
+        "theoretically_all_reachable": true,
+        "empirical_sel": "4/4",
+        "empirical_trans": "5/5",
+        "empirical_guard": "6/6"
+      }
+    },
+    "causal_ablation_HARD_PLUS_RS_vs_HARD": {
+      "rel_mk_pct": 1.227,
+      "ci95": [
+        0.863,
+        1.579
+      ],
+      "w_l_t": [
+        25,
+        4,
+        1
+      ],
+      "p_perm": 0.000333,
+      "p_holm": 0.001665
+    },
+    "soft_vs_hard": {
+      "rel_mk_pct": 1.002,
+      "ci95": [
+        0.584,
+        1.449
+      ],
+      "w_l_t": [
+        25,
+        4,
+        1
+      ],
+      "p_perm": 0.000333,
+      "p_holm": 0.001665
+    },
+    "soft_vs_uniform": {
+      "rel_mk_pct": 0.556,
+      "ci95": [
+        -0.101,
+        1.217
+      ],
+      "w_l_t": [
+        16,
+        11,
+        3
+      ],
+      "p_perm": 0.126624,
+      "p_holm": 0.379872
+    },
+    "soft_vs_shuffled": {
+      "rel_mk_pct": -0.389,
+      "ci95": [
+        -0.883,
+        0.12
+      ],
+      "w_l_t": [
+        11,
+        18,
+        1
+      ],
+      "p_perm": 0.146285,
+      "p_holm": 0.379872
+    },
+    "verified_conclusion": "Verified: unblocking ONLY RANDOM_WINDOW + SLACK accounted for +1.227% (p_Holm=0.0017), causally attributing Sprint 20's negative transfer to hard primitive exclusion. Soft priors restored 100% grammar support (+1.002% vs hard, p_Holm=0.0017), but did NOT outperform TARGET_UNIFORM (+0.556%, p=0.127) or SHUFFLED_SOFT (-0.389%, p=0.146)."
+  },
+  "elapsed_wall_sec": 4.042
+}

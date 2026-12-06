@@ -1,0 +1,133 @@
+{
+  "paid_llm_spend_usd": 0.0,
+  "zero_oracle_labels_online": true,
+  "blinded_ground_truth": {
+    "A": {
+      "SKO_0_CORE_PEAK_WORK": 216.625,
+      "SKO_1_REGIME_A_HEAVY_BOT": 221.812,
+      "SKO_2_REGIME_B_CRIT_REINS": 216.375,
+      "SKO_3_REGIME_C_BIMODAL_SLACK": 217.0,
+      "SKO_4_IRRELEVANT_TINY_NOOP": 218.312,
+      "SKO_5_ANTAG_RANDOM_SHAKE": 214.875
+    },
+    "B": {
+      "SKO_0_CORE_PEAK_WORK": 174.625,
+      "SKO_1_REGIME_A_HEAVY_BOT": 178.812,
+      "SKO_2_REGIME_B_CRIT_REINS": 176.562,
+      "SKO_3_REGIME_C_BIMODAL_SLACK": 175.688,
+      "SKO_4_IRRELEVANT_TINY_NOOP": 177.062,
+      "SKO_5_ANTAG_RANDOM_SHAKE": 176.0
+    },
+    "C": {
+      "SKO_0_CORE_PEAK_WORK": 255.062,
+      "SKO_1_REGIME_A_HEAVY_BOT": 260.625,
+      "SKO_2_REGIME_B_CRIT_REINS": 260.0,
+      "SKO_3_REGIME_C_BIMODAL_SLACK": 257.125,
+      "SKO_4_IRRELEVANT_TINY_NOOP": 259.812,
+      "SKO_5_ANTAG_RANDOM_SHAKE": 254.625
+    }
+  },
+  "mean_makespan": {
+    "NO_GRAPH_FROZEN_PORTFOLIO": 215.9479,
+    "FROZEN_STATIC_GRAPH": 215.5156,
+    "INDEPENDENT_ROLLING_EVIDENCE": 215.276,
+    "LEARNED_REVOCABLE_GRAPH": 215.2396,
+    "CONVENTIONAL_AOS_UCB": 215.0312,
+    "MEMORYLESS_REDISCOVERY": 215.974
+  },
+  "cumulative_regret_vs_fixed_ref": {
+    "NO_GRAPH_FROZEN_PORTFOLIO": 88.0,
+    "FROZEN_STATIC_GRAPH": 76.333,
+    "INDEPENDENT_ROLLING_EVIDENCE": 52.667,
+    "LEARNED_REVOCABLE_GRAPH": 48.333,
+    "CONVENTIONAL_AOS_UCB": 56.667,
+    "MEMORYLESS_REDISCOVERY": 39.0
+  },
+  "regret_reduction_vs_frozen_portfolio_pct": {
+    "NO_GRAPH_FROZEN_PORTFOLIO": 0.0,
+    "FROZEN_STATIC_GRAPH": 13.26,
+    "INDEPENDENT_ROLLING_EVIDENCE": 40.15,
+    "LEARNED_REVOCABLE_GRAPH": 45.08,
+    "CONVENTIONAL_AOS_UCB": 35.61,
+    "MEMORYLESS_REDISCOVERY": 55.68
+  },
+  "false_positive_best_module_suspension_pct": {
+    "FROZEN_STATIC_GRAPH": 75.0,
+    "INDEPENDENT_ROLLING_EVIDENCE": 0.0,
+    "LEARNED_REVOCABLE_GRAPH": 0.0
+  },
+  "harmful_invalidation_recall_pct": {
+    "FROZEN_STATIC_GRAPH": 5.47,
+    "INDEPENDENT_ROLLING_EVIDENCE": 0.0,
+    "LEARNED_REVOCABLE_GRAPH": 0.0
+  },
+  "learned_controller_diagnostics": {
+    "formal_dependency_violations": 0,
+    "empirical_edges_final": [
+      {
+        "a": "SKO_2_REGIME_B_CRIT_REINS",
+        "b": "SKO_5_ANTAG_RANDOM_SHAKE",
+        "state": "REVOKED_BY_CONTRADICTION",
+        "eff": 0.0163,
+        "n": 64,
+        "n_contra": 12,
+        "digest": "43d5b5254437c353a7ae"
+      }
+    ],
+    "revoked_edges_count": 1,
+    "revivals_triggered": 1,
+    "unrelated_invariant_preservation_pct": 100.0,
+    "epistemic_non_falsification_preserved": true,
+    "overhead_savings_vs_memoryless_pct": 90.76,
+    "overhead_cpu_sec": {
+      "NO_GRAPH_FROZEN_PORTFOLIO": 0.0,
+      "FROZEN_STATIC_GRAPH": 0.07812,
+      "INDEPENDENT_ROLLING_EVIDENCE": 0.17188,
+      "LEARNED_REVOCABLE_GRAPH": 0.17188,
+      "CONVENTIONAL_AOS_UCB": 0.0,
+      "MEMORYLESS_REDISCOVERY": 1.85938
+    }
+  },
+  "learned_paired_contrasts": {
+    "vs_NO_GRAPH_FROZEN": {
+      "rel_mk_pct": 0.328,
+      "ci95": [
+        0.067,
+        0.581
+      ],
+      "p_perm": 0.016661
+    },
+    "vs_FROZEN_STATIC_GRAPH": {
+      "rel_mk_pct": 0.128,
+      "ci95": [
+        -0.169,
+        0.393
+      ],
+      "p_perm": 0.383872
+    },
+    "vs_AOS_UCB": {
+      "rel_mk_pct": -0.097,
+      "ci95": [
+        -0.45,
+        0.213
+      ],
+      "p_perm": 0.573142
+    },
+    "vs_INDEPENDENT_ROLLING": {
+      "rel_mk_pct": 0.017,
+      "ci95": [
+        -0.039,
+        0.103
+      ],
+      "p_perm": 0.942353
+    }
+  },
+  "warrants_untouched_shift_confirm": false,
+  "elapsed_wall_sec": 172.705,
+  "stage": "SPRINT22_P4_REVOCABLE_INTERACTION_GRAPHS_DEV",
+  "manifests_used": {
+    "S22_SHIFT_DEV_A_TIGHT_BOT": "9183e96ccf3be55e7acc080fe3bf0f59bf34d995fdd4d24aab193578707695a7",
+    "S22_SHIFT_DEV_B_DEEP_COUPLED": "801a130b81016f2dfb67c7150a755498dd5a421925b33f78914c67e93e6654fc",
+    "S22_SHIFT_DEV_C_BIMODAL_COUPLED": "2edc836eb83872ef0c852182227e4c8b171b5a17859c9183188fa60bc57a307f"
+  }
+}

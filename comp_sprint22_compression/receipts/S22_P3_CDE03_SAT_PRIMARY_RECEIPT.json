@@ -1,0 +1,395 @@
+{
+  "stage": "SPRINT22_P3_CDE03_SAT_S22_CDE_SAT_PRIMARY",
+  "domain": "SAT",
+  "history_condition": "RELATED_AND_MISLEADING",
+  "paid_llm_spend_usd": 0.0,
+  "n_independent_lineages": 24,
+  "max_evals_per_gen": 10,
+  "manifests_used": {
+    "S22_CDE_SAT_SG1_UNIFORM_DEV": "91516e60eefdd76e1bad9ba438777e7bee0aae39f3a44e05abaa01cc4fe57736",
+    "S22_CDE_SAT_SG1_UNIFORM_EVAL": "4d12a35912b8e575128fc21e70678a24754b9f31f904f264dc3c3454cb16a45a",
+    "S22_CDE_SAT_SG2_COMMUNITY_DEV": "4acc69f204745e53e671aa6fa2c8c050b178f743e940dab17e775622be5fbd8a",
+    "S22_CDE_SAT_SG2_COMMUNITY_EVAL": "7cb01786c55fa708bcea8187b13762327efddaa37f3327ea744805d2163630b6",
+    "S22_CDE_SAT_SG3_BACKBONE_DEV": "03337347a96c6c9a88f26814b88654615c9a83dbda872e7e0b1f29750fdc2e65",
+    "S22_CDE_SAT_SG3_BACKBONE_EVAL": "8056d6e0d75a257c7d92ec64f26921464fab69179361eb54084e72ec6e6152df",
+    "S22_CDE_SAT_SG4_MIXED_HARD_DEV": "668250a4a1699a779af599ce61b835635a62c1e1865ecc69b324a49f432b864b",
+    "S22_CDE_SAT_SG4_MIXED_HARD_EVAL": "16dd1deea1190958678a3f553c48f08583dcd7eaee602b13d34270f9cf5c2cb3",
+    "S22_CDE_SAT_SG5_OOD_LARGE_DEV": "98c686e3d79c62e1b5fc0e84f694dee646e3814adaf9e0cf3ecb50fae1f7b601",
+    "S22_CDE_SAT_SG5_OOD_LARGE_EVAL": "1c3ca8de16bef381c5728a177a51e2f2f96f12ca0394d4376d2089fbfc53e304"
+  },
+  "generation_calibration": {
+    "SG1_UNIFORM": {
+      "base_solve_rate": 0.75,
+      "base_mean_flips": 5771.3,
+      "threshold_tau_flips": 5425.1
+    },
+    "SG2_COMMUNITY": {
+      "base_solve_rate": 0.7917,
+      "base_mean_flips": 4842.6,
+      "threshold_tau_flips": 4552.0
+    },
+    "SG3_BACKBONE": {
+      "base_solve_rate": 0.625,
+      "base_mean_flips": 6652.8,
+      "threshold_tau_flips": 6253.6
+    },
+    "SG4_MIXED_HARD": {
+      "base_solve_rate": 0.7083,
+      "base_mean_flips": 6057.5,
+      "threshold_tau_flips": 5694.1
+    },
+    "SG5_OOD_LARGE": {
+      "base_solve_rate": 0.5417,
+      "base_mean_flips": 7992.8,
+      "threshold_tau_flips": 7513.2
+    }
+  },
+  "cost_ledger_by_arm": {
+    "A_SAT_MEMORYLESS": {
+      "initial_g1_acquisition_cpu_sec": 0.57878,
+      "subsequent_g2_g5_mean_cpu_sec": 0.48356,
+      "subsequent_g2_g5_mgmt_cpu_sec": 0.0,
+      "mgmt_pct_of_subsequent_cpu": 0.0
+    },
+    "B_SAT_POS_ONLY": {
+      "initial_g1_acquisition_cpu_sec": 0.58724,
+      "subsequent_g2_g5_mean_cpu_sec": 0.42497,
+      "subsequent_g2_g5_mgmt_cpu_sec": 0.00033,
+      "mgmt_pct_of_subsequent_cpu": 0.077
+    },
+    "C_SAT_NEG_ONLY": {
+      "initial_g1_acquisition_cpu_sec": 0.58919,
+      "subsequent_g2_g5_mean_cpu_sec": 0.45312,
+      "subsequent_g2_g5_mgmt_cpu_sec": 0.00114,
+      "mgmt_pct_of_subsequent_cpu": 0.251
+    },
+    "D_SAT_COMBINED_POS_NEG": {
+      "initial_g1_acquisition_cpu_sec": 0.58919,
+      "subsequent_g2_g5_mean_cpu_sec": 0.45638,
+      "subsequent_g2_g5_mgmt_cpu_sec": 0.00033,
+      "mgmt_pct_of_subsequent_cpu": 0.071
+    },
+    "F_SAT_EXACT_MEMOIZATION": {
+      "initial_g1_acquisition_cpu_sec": 0.625,
+      "subsequent_g2_g5_mean_cpu_sec": 0.46566,
+      "subsequent_g2_g5_mgmt_cpu_sec": 0.0,
+      "mgmt_pct_of_subsequent_cpu": 0.0
+    },
+    "I_SAT_STD_UTILITY_MODEL": {
+      "initial_g1_acquisition_cpu_sec": 0.61654,
+      "subsequent_g2_g5_mean_cpu_sec": 0.34847,
+      "subsequent_g2_g5_mgmt_cpu_sec": 0.00277,
+      "mgmt_pct_of_subsequent_cpu": 0.794
+    },
+    "E_SAT_SHUFFLED_MEMORY": {
+      "initial_g1_acquisition_cpu_sec": 0.62174,
+      "subsequent_g2_g5_mean_cpu_sec": 0.49544,
+      "subsequent_g2_g5_mgmt_cpu_sec": 0.00163,
+      "mgmt_pct_of_subsequent_cpu": 0.328
+    },
+    "G_SAT_FROZEN_SG1": {
+      "initial_g1_acquisition_cpu_sec": 0.61523,
+      "subsequent_g2_g5_mean_cpu_sec": 0.05908,
+      "subsequent_g2_g5_mgmt_cpu_sec": 0.0,
+      "mgmt_pct_of_subsequent_cpu": 0.0
+    },
+    "M_SAT_MISLEADING_HISTORY": {
+      "initial_g1_acquisition_cpu_sec": 0.62174,
+      "subsequent_g2_g5_mean_cpu_sec": 0.43132,
+      "subsequent_g2_g5_mgmt_cpu_sec": 0.00098,
+      "mgmt_pct_of_subsequent_cpu": 0.226
+    }
+  },
+  "summary_by_arm": {
+    "A_SAT_MEMORYLESS": {
+      "g2_g5_reach_rate": 0.4062,
+      "g2_g5_mean_capped_evals": 7.75,
+      "g2_g5_mean_fully_accounted_cpu_sec": 0.48356,
+      "g2_g5_mean_discoveries_per_cpu": 1.7718,
+      "g2_g5_mean_best_gain_pct": 0.3541
+    },
+    "B_SAT_POS_ONLY": {
+      "g2_g5_reach_rate": 0.5417,
+      "g2_g5_mean_capped_evals": 6.917,
+      "g2_g5_mean_fully_accounted_cpu_sec": 0.42497,
+      "g2_g5_mean_discoveries_per_cpu": 3.1537,
+      "g2_g5_mean_best_gain_pct": 3.8672
+    },
+    "C_SAT_NEG_ONLY": {
+      "g2_g5_reach_rate": 0.4792,
+      "g2_g5_mean_capped_evals": 7.354,
+      "g2_g5_mean_fully_accounted_cpu_sec": 0.45312,
+      "g2_g5_mean_discoveries_per_cpu": 2.2738,
+      "g2_g5_mean_best_gain_pct": 2.5433
+    },
+    "D_SAT_COMBINED_POS_NEG": {
+      "g2_g5_reach_rate": 0.4688,
+      "g2_g5_mean_capped_evals": 7.427,
+      "g2_g5_mean_fully_accounted_cpu_sec": 0.45638,
+      "g2_g5_mean_discoveries_per_cpu": 2.092,
+      "g2_g5_mean_best_gain_pct": 3.0595
+    },
+    "F_SAT_EXACT_MEMOIZATION": {
+      "g2_g5_reach_rate": 0.4375,
+      "g2_g5_mean_capped_evals": 7.531,
+      "g2_g5_mean_fully_accounted_cpu_sec": 0.46566,
+      "g2_g5_mean_discoveries_per_cpu": 1.8862,
+      "g2_g5_mean_best_gain_pct": 1.4977
+    },
+    "I_SAT_STD_UTILITY_MODEL": {
+      "g2_g5_reach_rate": 0.625,
+      "g2_g5_mean_capped_evals": 5.844,
+      "g2_g5_mean_fully_accounted_cpu_sec": 0.34847,
+      "g2_g5_mean_discoveries_per_cpu": 3.3892,
+      "g2_g5_mean_best_gain_pct": 5.0351
+    },
+    "E_SAT_SHUFFLED_MEMORY": {
+      "g2_g5_reach_rate": 0.3958,
+      "g2_g5_mean_capped_evals": 8.0,
+      "g2_g5_mean_fully_accounted_cpu_sec": 0.49544,
+      "g2_g5_mean_discoveries_per_cpu": 1.6585,
+      "g2_g5_mean_best_gain_pct": 0.6951
+    },
+    "G_SAT_FROZEN_SG1": {
+      "g2_g5_reach_rate": 0.0625,
+      "g2_g5_mean_capped_evals": 1.0,
+      "g2_g5_mean_fully_accounted_cpu_sec": 0.05908,
+      "g2_g5_mean_discoveries_per_cpu": 0.8222,
+      "g2_g5_mean_best_gain_pct": -8.3747
+    },
+    "M_SAT_MISLEADING_HISTORY": {
+      "g2_g5_reach_rate": 0.5625,
+      "g2_g5_mean_capped_evals": 6.958,
+      "g2_g5_mean_fully_accounted_cpu_sec": 0.43132,
+      "g2_g5_mean_discoveries_per_cpu": 2.7127,
+      "g2_g5_mean_best_gain_pct": 2.1696
+    }
+  },
+  "primary_comparison": {
+    "COMBINED_vs_MEM_cpu": {
+      "n_independent_lineages": 24,
+      "mean_a": 0.4564,
+      "mean_b": 0.4836,
+      "delta_mean": 0.0272,
+      "delta_sd": 0.1205,
+      "rel_improvement_pct": 5.62,
+      "abs_ci95": [
+        -0.0223,
+        0.0737
+      ],
+      "rel_ci95_pct": [
+        -4.77,
+        14.49
+      ],
+      "establishes_positive_effect_ci_gt_0": false,
+      "establishes_min_meaningful_10pct_effect": false,
+      "p_perm_two_sided": 0.284286,
+      "p_holm": 0.852858
+    },
+    "COMBINED_vs_MEM_evals": {
+      "n_independent_lineages": 24,
+      "mean_a": 7.4271,
+      "mean_b": 7.75,
+      "delta_mean": 0.3229,
+      "delta_sd": 1.8817,
+      "rel_improvement_pct": 4.17,
+      "abs_ci95": [
+        -0.4479,
+        1.0417
+      ],
+      "rel_ci95_pct": [
+        -6.25,
+        12.95
+      ],
+      "establishes_positive_effect_ci_gt_0": false,
+      "establishes_min_meaningful_10pct_effect": false,
+      "p_perm_two_sided": 0.424596,
+      "p_holm": 0.852858
+    },
+    "COMBINED_vs_MEM_discoveries_per_cpu": {
+      "n_independent_lineages": 24,
+      "mean_a": 2.092,
+      "mean_b": 1.7718,
+      "delta_mean": 0.3202,
+      "delta_sd": 2.3494,
+      "rel_improvement_pct": 18.07,
+      "abs_ci95": [
+        -0.5715,
+        1.2348
+      ],
+      "rel_ci95_pct": [
+        -26.45,
+        97.24
+      ],
+      "establishes_positive_effect_ci_gt_0": false,
+      "establishes_min_meaningful_10pct_effect": false,
+      "p_perm_two_sided": 0.510248,
+      "p_holm": 0.852858
+    },
+    "COMBINED_vs_MEM_reach_noninferiority": {
+      "n_independent_lineages": 24,
+      "mean_a": 0.4688,
+      "mean_b": 0.4062,
+      "delta_mean": 0.0625,
+      "delta_sd": 0.3477,
+      "rel_improvement_pct": 15.38,
+      "abs_ci95": [
+        -0.0729,
+        0.1979
+      ],
+      "rel_ci95_pct": [
+        -15.56,
+        58.62
+      ],
+      "establishes_positive_effect_ci_gt_0": false,
+      "establishes_min_meaningful_10pct_effect": false,
+      "p_perm_two_sided": 0.478254,
+      "noninferiority_margin": -0.05,
+      "passes_noninferiority": false
+    },
+    "passes_preregistered_domain_gate": false
+  },
+  "secondary_attribution_contrasts": {
+    "POS_ONLY_vs_MEM_cpu": {
+      "n_independent_lineages": 24,
+      "mean_a": 0.425,
+      "mean_b": 0.4836,
+      "delta_mean": 0.0586,
+      "delta_sd": 0.1324,
+      "rel_improvement_pct": 12.12,
+      "abs_ci95": [
+        0.0059,
+        0.1069
+      ],
+      "rel_ci95_pct": [
+        1.27,
+        21.32
+      ],
+      "establishes_positive_effect_ci_gt_0": true,
+      "establishes_min_meaningful_10pct_effect": false,
+      "p_perm_two_sided": 0.039993,
+      "p_holm": 0.239958
+    },
+    "NEG_ONLY_vs_MEM_cpu": {
+      "n_independent_lineages": 24,
+      "mean_a": 0.4531,
+      "mean_b": 0.4836,
+      "delta_mean": 0.0304,
+      "delta_sd": 0.1295,
+      "rel_improvement_pct": 6.29,
+      "abs_ci95": [
+        -0.0184,
+        0.0812
+      ],
+      "rel_ci95_pct": [
+        -3.99,
+        16.15
+      ],
+      "establishes_positive_effect_ci_gt_0": false,
+      "establishes_min_meaningful_10pct_effect": false,
+      "p_perm_two_sided": 0.264456,
+      "p_holm": 0.528912
+    },
+    "COMBINED_vs_EXACT_MEMO_cpu": {
+      "n_independent_lineages": 24,
+      "mean_a": 0.4564,
+      "mean_b": 0.4657,
+      "delta_mean": 0.0093,
+      "delta_sd": 0.125,
+      "rel_improvement_pct": 1.99,
+      "abs_ci95": [
+        -0.0384,
+        0.0576
+      ],
+      "rel_ci95_pct": [
+        -8.45,
+        11.98
+      ],
+      "establishes_positive_effect_ci_gt_0": false,
+      "establishes_min_meaningful_10pct_effect": false,
+      "p_perm_two_sided": 0.718714,
+      "p_holm": 0.718714
+    },
+    "COMBINED_vs_STD_UTILITY_RIDGE_cpu": {
+      "n_independent_lineages": 24,
+      "mean_a": 0.4564,
+      "mean_b": 0.3485,
+      "delta_mean": -0.1079,
+      "delta_sd": 0.1128,
+      "rel_improvement_pct": -30.97,
+      "abs_ci95": [
+        -0.153,
+        -0.0656
+      ],
+      "rel_ci95_pct": [
+        -46.18,
+        -18.01
+      ],
+      "establishes_positive_effect_ci_gt_0": false,
+      "establishes_min_meaningful_10pct_effect": false,
+      "p_perm_two_sided": 0.000167,
+      "p_holm": 0.001169
+    },
+    "COMBINED_vs_SHUFFLED_cpu": {
+      "n_independent_lineages": 24,
+      "mean_a": 0.4564,
+      "mean_b": 0.4954,
+      "delta_mean": 0.0391,
+      "delta_sd": 0.1001,
+      "rel_improvement_pct": 7.88,
+      "abs_ci95": [
+        -0.0003,
+        0.0773
+      ],
+      "rel_ci95_pct": [
+        -0.07,
+        15.07
+      ],
+      "establishes_positive_effect_ci_gt_0": false,
+      "establishes_min_meaningful_10pct_effect": false,
+      "p_perm_two_sided": 0.070488,
+      "p_holm": 0.35244
+    },
+    "COMBINED_vs_POS_ONLY_cpu": {
+      "n_independent_lineages": 24,
+      "mean_a": 0.4564,
+      "mean_b": 0.425,
+      "delta_mean": -0.0314,
+      "delta_sd": 0.0899,
+      "rel_improvement_pct": -7.39,
+      "abs_ci95": [
+        -0.0661,
+        0.0042
+      ],
+      "rel_ci95_pct": [
+        -16.19,
+        0.9
+      ],
+      "establishes_positive_effect_ci_gt_0": false,
+      "establishes_min_meaningful_10pct_effect": false,
+      "p_perm_two_sided": 0.09915,
+      "p_holm": 0.3966
+    },
+    "MISLEADING_vs_MEM_cpu": {
+      "n_independent_lineages": 24,
+      "mean_a": 0.4313,
+      "mean_b": 0.4836,
+      "delta_mean": 0.0522,
+      "delta_sd": 0.1656,
+      "rel_improvement_pct": 10.8,
+      "abs_ci95": [
+        -0.0132,
+        0.1164
+      ],
+      "rel_ci95_pct": [
+        -2.96,
+        22.89
+      ],
+      "establishes_positive_effect_ci_gt_0": false,
+      "establishes_min_meaningful_10pct_effect": false,
+      "p_perm_two_sided": 0.129978,
+      "p_holm": 0.3966
+    }
+  },
+  "elapsed_wall_sec": 66.121
+}

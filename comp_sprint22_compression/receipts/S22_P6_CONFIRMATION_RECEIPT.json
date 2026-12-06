@@ -1,0 +1,125 @@
+{
+  "stage": "SPRINT22_P6_FINAL_ADJUDICATION_CUSTODY_AND_EKG",
+  "paid_llm_spend_usd": 0.0,
+  "harness_seal_sha256": "33eaeeb0db378ca0a63296e9c2e890a647d3f98e1ebfac684227dc89dcfe3ebb",
+  "historical_13_reserves_preserved_untouched": {
+    "S18_SAT_CONFIRM_ID": "UNTOUCHED",
+    "S18_SAT_CONFIRM_OOD": "UNTOUCHED",
+    "S20_RCPSP_CONFIRM_ID": "b76eb6f0c38fb1c010f6f29c7efbb4d6a728c05a821aa21bcbb13d7c6d0ed6e4",
+    "S20_RCPSP_CONFIRM_OOD": "d440b2776a345fe0e8f0fed551d3a3afce181a641362b1ac308c1d193edc218f",
+    "S20_SHIFT_CONFIRM_A_TIGHT_BOT": "09468ad57725fec94d742963e6709a5ae7a2d8933656bc3e6eb96096a1b4ba24",
+    "S20_SHIFT_CONFIRM_B_DEEP_SPARSE": "78fdbbd29a34532c5aa758ef5377aa8113be2f516122648d0af890d447eff478",
+    "S20_SHIFT_CONFIRM_C_BIMODAL_COUPLED": "0e7c1c6fabd250e64198f329b40b89884a1aa5639fa178226d68c843e8623479",
+    "S21_RCPSP_CONFIRM_ID": "bc0428db823d1885e0efd4530aad48204fac1a008dacac0a980b0985d207cd9f",
+    "S21_RCPSP_CONFIRM_OOD": "1a2ee5ff93c8c3f50634269288de7d738a960085847f4bdf95c2b01988ace8db",
+    "S21_SHIFT_CONFIRM_A_TIGHT_BOT": "afe5f3c6f40ffc5656d6bdc12aec50e6dcf75ae28a778d770ed0a71c3904813c",
+    "S21_SHIFT_CONFIRM_B_DEEP_COUPLED": "20bd6e4a99d8c121ec74ccec21f568f7e8d57da32f870a33780b661549672e8f",
+    "S21_SHIFT_CONFIRM_C_BIMODAL_COUPLED": "1e9567480e0d16027567ae9815f5b294064841af641c92b5e7ca7df58c6ba5af",
+    "S21_CDE_CONFIRM_G1_G5": "be1d485bc8662bfbede5a80ab84895a15efcbffe1a2c4e68bdd7040f6a9263f9"
+  },
+  "s22_fresh_reserves_status": {
+    "S22_RCPSP_CONFIRM_ID_OOD": "PRESERVED_UNTOUCHED",
+    "S22_SHIFT_CONFIRM_ABCA": "PRESERVED_UNTOUCHED",
+    "S22_CDE_RCPSP_CONFIRM_G1_G5": "PRESERVED_UNTOUCHED",
+    "S22_CDE_SAT_CONFIRM_SG1_SG5": "PRESERVED_UNTOUCHED"
+  },
+  "claim_families": {
+    "P0_s21_closure_and_attribution": {
+      "passed": true,
+      "verdict": "PROMOTE",
+      "preserved_historical_reserves": 13
+    },
+    "P1_clean_target_domain_2x2_factorial": {
+      "passed": false,
+      "verdict": "HELD",
+      "combined_vs_mem_cpu_pct": 12.34,
+      "combined_vs_mem_cpu_p": 0.506499,
+      "combined_vs_exact_memo_cpu_pct": 0.78,
+      "combined_vs_ridge_cpu_pct": 4.52
+    },
+    "P2_L1_exact_failure_recall": {
+      "passed": true,
+      "verdict": "VERIFIED_BASELINE_CACHING",
+      "repeat_hit_pct": 100.0,
+      "unseen_hit_pct": 0.0
+    },
+    "P2_L2_structural_failure_generalization": {
+      "passed": false,
+      "verdict": "HELD",
+      "neg_reg_auc_unseen": 0.3051,
+      "ridge_auc_unseen": 0.2574,
+      "shuffled_auc_unseen": 0.5312,
+      "beats_elementary_ridge_on_auc": true
+    },
+    "P2_L3_constructive_failure_knowledge": {
+      "passed": false,
+      "verdict": "HELD",
+      "pct_strictly_novel": 100.0,
+      "delta_vs_reversible_ablation_pct": 0.1794,
+      "p_vs_reversible_ablation": 0.515297
+    },
+    "P3_CDE03_RCPSP_independent_adjudication": {
+      "passed_primary": false,
+      "passed_confirm": false,
+      "passed": false,
+      "verdict": "HELD_RESERVE_PRESERVED",
+      "primary_cpu_pct": 3.89,
+      "primary_cpu_ci95_pct": [
+        -18.78,
+        21.93
+      ],
+      "primary_cpu_p_holm": 1.0,
+      "confirm_cpu_pct": null,
+      "confirm_cpu_ci95_pct": null,
+      "confirm_cpu_p_holm": null
+    },
+    "P3_CDE03_SAT_independent_adjudication": {
+      "passed_primary": false,
+      "passed_confirm": false,
+      "passed": false,
+      "verdict": "HELD_RESERVE_PRESERVED",
+      "primary_cpu_pct": 5.62,
+      "primary_cpu_ci95_pct": [
+        -4.77,
+        14.49
+      ],
+      "primary_cpu_p_holm": 0.852858,
+      "confirm_cpu_pct": null,
+      "confirm_cpu_ci95_pct": null,
+      "confirm_cpu_p_holm": null
+    },
+    "P4_revocable_learned_interaction_graphs": {
+      "passed_dev": false,
+      "passed_confirm": false,
+      "passed": false,
+      "verdict": "HELD_RESERVE_PRESERVED",
+      "dev_fp_pct": 0.0,
+      "dev_regret_red_pct": 45.08,
+      "confirm_fp_pct": null,
+      "confirm_regret_red_pct": null
+    },
+    "P5_adaptive_motif_composition": {
+      "passed": false,
+      "verdict": "HELD_RESERVE_PRESERVED",
+      "pre_eval_interaction_r": 0.2412,
+      "val_adaptive_vs_ils_pct": 1.832,
+      "val_adaptive_vs_alns_pct": -0.21
+    },
+    "P6_falsification_challenge_suite": {
+      "passed": true,
+      "verdict": "VERIFIED_BOUNDARIES_EXPOSED",
+      "n_scenarios": 6,
+      "scenario_verdicts": {
+        "F1_REPEATED_IDENTICAL_FAILURES": "COMPARABLE",
+        "F2_STRUCTURALLY_NOVEL_FAILURES": "GENERALIZATION_SEPARATES_NOVEL_BAD_FROM_GOOD",
+        "F3_RANDOMIZED_UNINFORMATIVE_HISTORY": "SOFT_GRACEFUL_DEGRADATION_WHILE_HARD_PRUNE_BANS_SPURIOUSLY",
+        "F4_HISTORICAL_EVIDENCE_BECOMES_MISLEADING": "SOFT_CONTRADICTION_RECOVERY_SUCCEEDS_HARD_PRUNE_TRAPPED",
+        "F5_OVERHEAD_EXCEEDS_UTILITY_MICRO_BUDGET": "EXPECTED_BOUNDARY_FAILURE_EXPOSED_MEMORY_OVERHEAD_TOO_HIGH_FOR_MICRO_SOLVES",
+        "F6_BEST_CANDIDATE_WAS_HISTORICALLY_UNSUCCESSFUL": "SOFT_STILL_DISCOVERS_WITH_HONEST_LATENCY_COST_HARD_PRUNE_FAILS_0PCT"
+      }
+    }
+  },
+  "final_ekg_digest": "12a14438a0b265c43a0dc1becab9a27d73040b6648bb8e68424be8a60feb9664",
+  "final_ekg_n_artifacts": 6,
+  "elapsed_wall_sec": 0.035
+}

@@ -1,0 +1,126 @@
+{
+  "stage": "SPRINT22_P2_THREE_LEVEL_FAILURE_COMPRESSION_STUDY",
+  "paid_llm_spend_usd": 0.0,
+  "manifests_used": {
+    "S22_RCPSP_DEV": "6fe0d821a093a1af01639477e470d1bde50cbeee3f4fad1f6bb4e90133146973",
+    "S22_RCPSP_VAL": "d81c610d0cd0563cdce494705a8ae5f271a866f8e0792a5ef9f099cea0aba48d"
+  },
+  "strict_disjointness_verified": {
+    "train_problem_families": [
+      "s22_tight_bot",
+      "s22_coupled_mid"
+    ],
+    "unseen_problem_families": [
+      "s22_deep_coupled",
+      "s22_bimodal_mix"
+    ],
+    "train_selector_families": [
+      "RC_SELECT_PEAK_WINDOW",
+      "RC_SELECT_BOTTLENECK_SUB"
+    ],
+    "unseen_selector_families": [
+      "RC_SELECT_CRITICAL_BLOCK",
+      "RC_SELECT_RANDOM_WINDOW"
+    ],
+    "exact_candidate_overlap_train_vs_test": 0
+  },
+  "level_1_exact_failure_recall": {
+    "n_failed_train_candidates": 28,
+    "exact_memo_hit_rate_on_repeats_pct": 100.0,
+    "neg_registry_recall_on_repeats_pct": 92.86,
+    "exact_memo_hit_rate_on_unseen_families_pct": 0.0,
+    "finding": "Exact memoization achieves 100% recall on exact repeats but 0.0% hit rate on unseen operator/problem families."
+  },
+  "level_2_structural_failure_generalization": {
+    "n_unseen_candidates": 40,
+    "n_true_failures_in_unseen": 28,
+    "compressed_rules_count": 25,
+    "raw_records_count": 40,
+    "compressed_vs_raw_bytes": {
+      "compressed": 2695,
+      "uncompressed": 16365,
+      "size_ratio": 0.165
+    },
+    "predictors": {
+      "COMPRESSED_NEGATIVE_REGISTRY": {
+        "auc_unseen": 0.3051,
+        "brier_score": 0.3139,
+        "ece_5bin": 0.2668,
+        "failure_recall_pct": 21.43,
+        "false_exclusion_rate_pct": 58.33,
+        "top10_selected_mean_gain_pct": -0.1295,
+        "random_baseline_mean_gain_pct": -0.239,
+        "top10_lift_over_random_pct": 0.1095,
+        "scoring_latency_ms_for_40": 0.534
+      },
+      "STD_UTILITY_RIDGE_MODEL": {
+        "auc_unseen": 0.2574,
+        "brier_score": 0.2537,
+        "ece_5bin": 0.2113,
+        "failure_recall_pct": 100.0,
+        "false_exclusion_rate_pct": 100.0,
+        "top10_selected_mean_gain_pct": -0.0457,
+        "random_baseline_mean_gain_pct": -0.239,
+        "top10_lift_over_random_pct": 0.1933,
+        "scoring_latency_ms_for_40": 0.263
+      },
+      "UNCOMPRESSED_KNN_STORAGE": {
+        "auc_unseen": 0.4836,
+        "brier_score": 0.2135,
+        "ece_5bin": 0.0078,
+        "failure_recall_pct": 100.0,
+        "false_exclusion_rate_pct": 100.0,
+        "top10_selected_mean_gain_pct": 0.1829,
+        "random_baseline_mean_gain_pct": -0.239,
+        "top10_lift_over_random_pct": 0.4219,
+        "scoring_latency_ms_for_40": 1.534
+      },
+      "SHUFFLED_MOTIF_LABELS": {
+        "auc_unseen": 0.5312,
+        "brier_score": 0.2623,
+        "ece_5bin": 0.2401,
+        "failure_recall_pct": 39.29,
+        "false_exclusion_rate_pct": 33.33,
+        "top10_selected_mean_gain_pct": -0.4038,
+        "random_baseline_mean_gain_pct": -0.239,
+        "top10_lift_over_random_pct": -0.1648,
+        "scoring_latency_ms_for_40": 0.534
+      }
+    }
+  },
+  "level_3_constructive_failure_knowledge": {
+    "n_failed_seed_operators": 24,
+    "pct_constructed_strictly_novel_not_in_memory": 100.0,
+    "mean_gain_constructive_with_fail_mem_pct": -0.2286,
+    "mean_gain_reversible_ablation_no_fail_mem_pct": -0.4079,
+    "mean_gain_target_only_uniform_pct": 0.2619,
+    "constructive_vs_reversible_ablation": {
+      "n_pairs": 24,
+      "mean_a": -0.2286,
+      "mean_b": -0.4079,
+      "paired_delta": 0.1794,
+      "rel_improvement_pct": 43.97,
+      "ci95": [
+        -0.3302,
+        0.6762
+      ],
+      "ci_excludes_zero_favorable": false,
+      "p_perm_two_sided": 0.515297
+    },
+    "constructive_vs_target_only_uniform": {
+      "n_pairs": 24,
+      "mean_a": -0.2286,
+      "mean_b": 0.2619,
+      "paired_delta": -0.4905,
+      "rel_improvement_pct": -187.27,
+      "ci95": [
+        -0.9063,
+        -0.1016
+      ],
+      "ci_excludes_zero_favorable": false,
+      "p_perm_two_sided": 0.022795
+    },
+    "total_diagnosis_cpu_sec": 0.01562
+  },
+  "elapsed_wall_sec": 124.494
+}

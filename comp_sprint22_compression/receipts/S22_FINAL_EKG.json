@@ -1,0 +1,448 @@
+{
+  "artifacts": [
+    {
+      "artifact_id": "eka_0d2f14f8de148be431c0f037",
+      "builtin_ref": "s22_p4_revocable_graphs:run_s22_p4_revocable_graphs",
+      "canonical_dsl": null,
+      "claim": "Rolling-evidence plasticity with strictly separated formal dependencies and revocable empirical interaction edges.",
+      "compatibility_constraints": [
+        "preserves_13_historical_reserves"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_ef2d51f71f116f1f73e3b88d"
+      ],
+      "dsl_source": null,
+      "evidence_receipts": [
+        {
+          "artifact_id": "eka_0d2f14f8de148be431c0f037",
+          "authority_id": "prometheus_s22_independent_harness",
+          "benchmark_manifest_sha256": "9183e96ccf3be55e7acc080fe3bf0f59",
+          "benchmark_split": "S22_SHIFT_DEV",
+          "harness_seal_sha256": "33eaeeb0db378ca0a63296e9c2e890a647d3f98e1ebfac684227dc89dcfe3ebb",
+          "hmac_signature": "068cfa3b8f74123d4c93a7d01dbefb06875b4a3c29fb2d6aaa506de73166bdd2",
+          "implementation_digest": "impl_4e2591af1a7db2e8ba8337bb",
+          "issued_utc": 1796523604.983,
+          "metrics": {
+            "confirm_fp_pct": null,
+            "confirm_regret_red_pct": null,
+            "dev_fp_pct": 0.0,
+            "dev_regret_red_pct": 45.08,
+            "passed": false,
+            "passed_confirm": false,
+            "passed_dev": false,
+            "verdict": "HELD_RESERVE_PRESERVED"
+          },
+          "passed_criteria": false,
+          "receipt_id": "rcpt_be0d742365115510c46d0443"
+        }
+      ],
+      "formal_preconditions": [
+        "zero_llm_adjudication",
+        "equalized_work_budgets"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_4e2591af1a7db2e8ba8337bb",
+      "invariants": [
+        "I_ZERO_FORMAL_DEP_VIOL",
+        "I_100PCT_UNRELATED_INV"
+      ],
+      "kind": "FROZEN_PRIMITIVE",
+      "known_failure_regimes": [
+        "micro_solve_overhead_boundary_F5",
+        "latency_cost_on_inverted_history_F6"
+      ],
+      "lifecycle_state": "DISCOVERED",
+      "name": "S22_P4_REVOCABLE_INTERACTION_GRAPHS",
+      "record_digest": "rd_a7e55c61e5139dc233e3ea3d33dcd1a0",
+      "resource_profile": {
+        "paid_llm_spend_usd": 0.0
+      },
+      "revocation_lineage": [],
+      "scope": "rcpsp_s22_shift",
+      "typed_interface": {
+        "fp_target_pct": 5.0
+      },
+      "verification_certificate": null,
+      "verification_status": "UNVERIFIED_CANDIDATE"
+    },
+    {
+      "artifact_id": "eka_5d5a56f309aa40db246fcf99",
+      "builtin_ref": "s22_p1_clean_factorial:run_s22_p1_clean_factorial",
+      "canonical_dsl": null,
+      "claim": "Unconfounded target-domain 2x2 Pos/Neg memory factorial with exact caching and ridge controls.",
+      "compatibility_constraints": [
+        "preserves_13_historical_reserves"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [],
+      "dsl_source": null,
+      "evidence_receipts": [
+        {
+          "artifact_id": "eka_5d5a56f309aa40db246fcf99",
+          "authority_id": "prometheus_s22_independent_harness",
+          "benchmark_manifest_sha256": "d81c610d0cd0563cdce494705a8ae5f2",
+          "benchmark_split": "S22_RCPSP_VAL",
+          "harness_seal_sha256": "33eaeeb0db378ca0a63296e9c2e890a647d3f98e1ebfac684227dc89dcfe3ebb",
+          "hmac_signature": "7233edad6f89f8a1e4d2f6b5be26fa1d37f76de6147b5d346c4548a845b19162",
+          "implementation_digest": "impl_c0e14efa1f0b2127f9800380",
+          "issued_utc": 1796523604.983,
+          "metrics": {
+            "combined_vs_exact_memo_cpu_pct": 0.78,
+            "combined_vs_mem_cpu_p": 0.506499,
+            "combined_vs_mem_cpu_pct": 12.34,
+            "combined_vs_ridge_cpu_pct": 4.52,
+            "passed": false,
+            "verdict": "HELD"
+          },
+          "passed_criteria": false,
+          "receipt_id": "rcpt_d14e842c058c6fbc366ff828"
+        }
+      ],
+      "formal_preconditions": [
+        "zero_llm_adjudication",
+        "equalized_work_budgets"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_c0e14efa1f0b2127f9800380",
+      "invariants": [
+        "I_EQUALIZED_WORK_BUDGET"
+      ],
+      "kind": "FROZEN_PRIMITIVE",
+      "known_failure_regimes": [
+        "micro_solve_overhead_boundary_F5",
+        "latency_cost_on_inverted_history_F6"
+      ],
+      "lifecycle_state": "DISCOVERED",
+      "name": "S22_P1_TARGET_2X2_MEMORY_FACTORIAL",
+      "record_digest": "rd_4b79aa3a7a6e47499e2c8aad586e6324",
+      "resource_profile": {
+        "paid_llm_spend_usd": 0.0
+      },
+      "revocation_lineage": [],
+      "scope": "rcpsp_s22_p1",
+      "typed_interface": {
+        "n_arms": 10,
+        "n_seeds": 16
+      },
+      "verification_certificate": null,
+      "verification_status": "UNVERIFIED_CANDIDATE"
+    },
+    {
+      "artifact_id": "eka_886d2bf19fa6973586a92612",
+      "builtin_ref": "s22_p3_cde03_rcpsp_and_sat:run_s22_cde03_rcpsp",
+      "canonical_dsl": null,
+      "claim": "S22-CDE-03 independent RCPSP cumulative discovery replication (K lineages x 5 gens).",
+      "compatibility_constraints": [
+        "preserves_13_historical_reserves"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_5d5a56f309aa40db246fcf99",
+        "eka_ef2d51f71f116f1f73e3b88d"
+      ],
+      "dsl_source": null,
+      "evidence_receipts": [
+        {
+          "artifact_id": "eka_886d2bf19fa6973586a92612",
+          "authority_id": "prometheus_s22_independent_harness",
+          "benchmark_manifest_sha256": "ab838d43e05f9ea73e4342f3d72e49d3",
+          "benchmark_split": "S22_CDE_RCPSP",
+          "harness_seal_sha256": "33eaeeb0db378ca0a63296e9c2e890a647d3f98e1ebfac684227dc89dcfe3ebb",
+          "hmac_signature": "02275dff2cdbbf6f6fe3edf6c0870d7a8ca55156fab47dff288c158e8e192923",
+          "implementation_digest": "impl_87e4090f9c7101793700e2bc",
+          "issued_utc": 1796523604.983,
+          "metrics": {
+            "confirm_cpu_ci95_pct": null,
+            "confirm_cpu_p_holm": null,
+            "confirm_cpu_pct": null,
+            "passed": false,
+            "passed_confirm": false,
+            "passed_primary": false,
+            "primary_cpu_ci95_pct": [
+              -18.78,
+              21.93
+            ],
+            "primary_cpu_p_holm": 1.0,
+            "primary_cpu_pct": 3.89,
+            "verdict": "HELD_RESERVE_PRESERVED"
+          },
+          "passed_criteria": false,
+          "receipt_id": "rcpt_b2b1106e0cca03637280b5b9"
+        }
+      ],
+      "formal_preconditions": [
+        "zero_llm_adjudication",
+        "equalized_work_budgets"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_87e4090f9c7101793700e2bc",
+      "invariants": [
+        "I_LINEAGE_LEVEL_INFERENCE",
+        "I_BOUNDARY_SNAPSHOTS"
+      ],
+      "kind": "FROZEN_PRIMITIVE",
+      "known_failure_regimes": [
+        "micro_solve_overhead_boundary_F5",
+        "latency_cost_on_inverted_history_F6"
+      ],
+      "lifecycle_state": "DISCOVERED",
+      "name": "S22_P3_CDE03_RCPSP_ENGINE",
+      "record_digest": "rd_1ac5f7c84dde0764726089c554323cb2",
+      "resource_profile": {
+        "paid_llm_spend_usd": 0.0
+      },
+      "revocation_lineage": [],
+      "scope": "rcpsp_s22_cde03",
+      "typed_interface": {
+        "n_gens": 5,
+        "n_lineages": 24
+      },
+      "verification_certificate": null,
+      "verification_status": "UNVERIFIED_CANDIDATE"
+    },
+    {
+      "artifact_id": "eka_a69948cce288023d0422cf4b",
+      "builtin_ref": "s22_p6_falsification_and_ekg:run_s22_falsification_suite",
+      "canonical_dsl": null,
+      "claim": "Deterministic 6-scenario falsification challenge suite probing exact caching, generalization, noise, misleading history, overhead, and inverted optima.",
+      "compatibility_constraints": [
+        "preserves_13_historical_reserves"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_886d2bf19fa6973586a92612",
+        "eka_c25f8576da30e16794cff57b",
+        "eka_0d2f14f8de148be431c0f037"
+      ],
+      "dsl_source": null,
+      "evidence_receipts": [
+        {
+          "artifact_id": "eka_a69948cce288023d0422cf4b",
+          "authority_id": "prometheus_s22_independent_harness",
+          "benchmark_manifest_sha256": "6fe0d821a093a1af01639477e470d1bd",
+          "benchmark_split": "S22_FALSIFICATION_6",
+          "harness_seal_sha256": "33eaeeb0db378ca0a63296e9c2e890a647d3f98e1ebfac684227dc89dcfe3ebb",
+          "hmac_signature": "b6bceb32668543053b889d36733452f20bf2c8eda465511c07cdf4e3f365ceea",
+          "implementation_digest": "impl_5b59ad7c8f34e6073621f896",
+          "issued_utc": 1796523604.983,
+          "metrics": {
+            "n_scenarios": 6,
+            "passed": true,
+            "scenario_verdicts": {
+              "F1_REPEATED_IDENTICAL_FAILURES": "COMPARABLE",
+              "F2_STRUCTURALLY_NOVEL_FAILURES": "GENERALIZATION_SEPARATES_NOVEL_BAD_FROM_GOOD",
+              "F3_RANDOMIZED_UNINFORMATIVE_HISTORY": "SOFT_GRACEFUL_DEGRADATION_WHILE_HARD_PRUNE_BANS_SPURIOUSLY",
+              "F4_HISTORICAL_EVIDENCE_BECOMES_MISLEADING": "SOFT_CONTRADICTION_RECOVERY_SUCCEEDS_HARD_PRUNE_TRAPPED",
+              "F5_OVERHEAD_EXCEEDS_UTILITY_MICRO_BUDGET": "EXPECTED_BOUNDARY_FAILURE_EXPOSED_MEMORY_OVERHEAD_TOO_HIGH_FOR_MICRO_SOLVES",
+              "F6_BEST_CANDIDATE_WAS_HISTORICALLY_UNSUCCESSFUL": "SOFT_STILL_DISCOVERS_WITH_HONEST_LATENCY_COST_HARD_PRUNE_FAILS_0PCT"
+            },
+            "verdict": "VERIFIED_BOUNDARIES_EXPOSED"
+          },
+          "passed_criteria": true,
+          "receipt_id": "rcpt_935ed4d5e9975c9a4cacfced"
+        }
+      ],
+      "formal_preconditions": [
+        "zero_llm_adjudication",
+        "equalized_work_budgets"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_5b59ad7c8f34e6073621f896",
+      "invariants": [
+        "I_ALLOWS_ARCHITECTURE_FAILURE"
+      ],
+      "kind": "FROZEN_PRIMITIVE",
+      "known_failure_regimes": [
+        "micro_solve_overhead_boundary_F5",
+        "latency_cost_on_inverted_history_F6"
+      ],
+      "lifecycle_state": "VERIFIED",
+      "name": "S22_P6_FALSIFICATION_SUITE",
+      "record_digest": "rd_e9cd39d8964b2ca39aedcfa7820b022b",
+      "resource_profile": {
+        "paid_llm_spend_usd": 0.0
+      },
+      "revocation_lineage": [],
+      "scope": "s22_falsification",
+      "typed_interface": {
+        "n_scenarios": 6
+      },
+      "verification_certificate": {
+        "artifact_id": "eka_a69948cce288023d0422cf4b",
+        "authority_id": "prometheus_s22_independent_harness",
+        "benchmark_manifest_sha256": "6fe0d821a093a1af01639477e470d1bd",
+        "benchmark_split": "S22_FALSIFICATION_6",
+        "harness_seal_sha256": "33eaeeb0db378ca0a63296e9c2e890a647d3f98e1ebfac684227dc89dcfe3ebb",
+        "hmac_signature": "b6bceb32668543053b889d36733452f20bf2c8eda465511c07cdf4e3f365ceea",
+        "implementation_digest": "impl_5b59ad7c8f34e6073621f896",
+        "issued_utc": 1796523604.983,
+        "metrics": {
+          "n_scenarios": 6,
+          "passed": true,
+          "scenario_verdicts": {
+            "F1_REPEATED_IDENTICAL_FAILURES": "COMPARABLE",
+            "F2_STRUCTURALLY_NOVEL_FAILURES": "GENERALIZATION_SEPARATES_NOVEL_BAD_FROM_GOOD",
+            "F3_RANDOMIZED_UNINFORMATIVE_HISTORY": "SOFT_GRACEFUL_DEGRADATION_WHILE_HARD_PRUNE_BANS_SPURIOUSLY",
+            "F4_HISTORICAL_EVIDENCE_BECOMES_MISLEADING": "SOFT_CONTRADICTION_RECOVERY_SUCCEEDS_HARD_PRUNE_TRAPPED",
+            "F5_OVERHEAD_EXCEEDS_UTILITY_MICRO_BUDGET": "EXPECTED_BOUNDARY_FAILURE_EXPOSED_MEMORY_OVERHEAD_TOO_HIGH_FOR_MICRO_SOLVES",
+            "F6_BEST_CANDIDATE_WAS_HISTORICALLY_UNSUCCESSFUL": "SOFT_STILL_DISCOVERS_WITH_HONEST_LATENCY_COST_HARD_PRUNE_FAILS_0PCT"
+          },
+          "verdict": "VERIFIED_BOUNDARIES_EXPOSED"
+        },
+        "passed_criteria": true,
+        "receipt_id": "rcpt_935ed4d5e9975c9a4cacfced"
+      },
+      "verification_status": "VERIFIED_AUTHENTICATED"
+    },
+    {
+      "artifact_id": "eka_c25f8576da30e16794cff57b",
+      "builtin_ref": "s22_p3_cde03_rcpsp_and_sat:run_s22_cde03_sat",
+      "canonical_dsl": null,
+      "claim": "S22-CDE-03 independent Native C-VM SAT cumulative discovery replication (K lineages x 5 gens).",
+      "compatibility_constraints": [
+        "preserves_13_historical_reserves"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_ef2d51f71f116f1f73e3b88d"
+      ],
+      "dsl_source": null,
+      "evidence_receipts": [
+        {
+          "artifact_id": "eka_c25f8576da30e16794cff57b",
+          "authority_id": "prometheus_s22_independent_harness",
+          "benchmark_manifest_sha256": "91516e60eefdd76e1bad9ba438777e7b",
+          "benchmark_split": "S22_CDE_SAT",
+          "harness_seal_sha256": "33eaeeb0db378ca0a63296e9c2e890a647d3f98e1ebfac684227dc89dcfe3ebb",
+          "hmac_signature": "d18423f11b9b3b4ec0d7f64af9011a950730308c15d5e9807186b6258cdc0bbd",
+          "implementation_digest": "impl_93a8c5622ff8717b263ecfff",
+          "issued_utc": 1796523604.983,
+          "metrics": {
+            "confirm_cpu_ci95_pct": null,
+            "confirm_cpu_p_holm": null,
+            "confirm_cpu_pct": null,
+            "passed": false,
+            "passed_confirm": false,
+            "passed_primary": false,
+            "primary_cpu_ci95_pct": [
+              -4.77,
+              14.49
+            ],
+            "primary_cpu_p_holm": 0.852858,
+            "primary_cpu_pct": 5.62,
+            "verdict": "HELD_RESERVE_PRESERVED"
+          },
+          "passed_criteria": false,
+          "receipt_id": "rcpt_04e97ce11edb75ad66a40904"
+        }
+      ],
+      "formal_preconditions": [
+        "zero_llm_adjudication",
+        "equalized_work_budgets"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_93a8c5622ff8717b263ecfff",
+      "invariants": [
+        "I_EXACT_SAT_WITNESS",
+        "I_NEVER_CLAIM_UNSAT"
+      ],
+      "kind": "FROZEN_PRIMITIVE",
+      "known_failure_regimes": [
+        "micro_solve_overhead_boundary_F5",
+        "latency_cost_on_inverted_history_F6"
+      ],
+      "lifecycle_state": "DISCOVERED",
+      "name": "S22_P3_CDE03_SAT_CVM_ENGINE",
+      "record_digest": "rd_c0e95261d1d807862f907988837eaffa",
+      "resource_profile": {
+        "paid_llm_spend_usd": 0.0
+      },
+      "revocation_lineage": [],
+      "scope": "sat_s22_cde03",
+      "typed_interface": {
+        "n_gens": 5,
+        "n_lineages": 24
+      },
+      "verification_certificate": null,
+      "verification_status": "UNVERIFIED_CANDIDATE"
+    },
+    {
+      "artifact_id": "eka_ef2d51f71f116f1f73e3b88d",
+      "builtin_ref": "s22_p2_failure_levels:run_s22_p2_three_level_study",
+      "canonical_dsl": null,
+      "claim": "Three-level failure attribution: L1 exact recall, L2 unseen generalization, L3 constructive synthesis.",
+      "compatibility_constraints": [
+        "preserves_13_historical_reserves"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_5d5a56f309aa40db246fcf99"
+      ],
+      "dsl_source": null,
+      "evidence_receipts": [
+        {
+          "artifact_id": "eka_ef2d51f71f116f1f73e3b88d",
+          "authority_id": "prometheus_s22_independent_harness",
+          "benchmark_manifest_sha256": "d81c610d0cd0563cdce494705a8ae5f2",
+          "benchmark_split": "S22_RCPSP_VAL",
+          "harness_seal_sha256": "33eaeeb0db378ca0a63296e9c2e890a647d3f98e1ebfac684227dc89dcfe3ebb",
+          "hmac_signature": "6ffd3f6987cf8fcf221fd02322a8c915e47d02eac40d39a18035276d8e1347c2",
+          "implementation_digest": "impl_2e759ed330713dc2474a5ed8",
+          "issued_utc": 1796523604.983,
+          "metrics": {
+            "beats_elementary_ridge_on_auc": true,
+            "delta_vs_reversible_ablation_pct": 0.1794,
+            "neg_reg_auc_unseen": 0.3051,
+            "p_vs_reversible_ablation": 0.515297,
+            "passed": false,
+            "pct_strictly_novel": 100.0,
+            "ridge_auc_unseen": 0.2574,
+            "shuffled_auc_unseen": 0.5312,
+            "verdict": "HELD"
+          },
+          "passed_criteria": false,
+          "receipt_id": "rcpt_b758124780bc95cae7fde2ad"
+        }
+      ],
+      "formal_preconditions": [
+        "zero_llm_adjudication",
+        "equalized_work_budgets"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_2e759ed330713dc2474a5ed8",
+      "invariants": [
+        "I_ZERO_TEST_LEAKAGE"
+      ],
+      "kind": "FROZEN_PRIMITIVE",
+      "known_failure_regimes": [
+        "micro_solve_overhead_boundary_F5",
+        "latency_cost_on_inverted_history_F6"
+      ],
+      "lifecycle_state": "DISCOVERED",
+      "name": "S22_P2_FAILURE_COMPRESSION_L1_L2_L3",
+      "record_digest": "rd_45ce7837c7e9e34d3ec98c300e1e627f",
+      "resource_profile": {
+        "paid_llm_spend_usd": 0.0
+      },
+      "revocation_lineage": [],
+      "scope": "rcpsp_s22_p2",
+      "typed_interface": {
+        "levels": 3,
+        "zero_overlap_unseen": true
+      },
+      "verification_certificate": null,
+      "verification_status": "UNVERIFIED_CANDIDATE"
+    }
+  ],
+  "count": 6,
+  "graph_digest": "12a14438a0b265c43a0dc1becab9a27d73040b6648bb8e68424be8a60feb9664",
+  "harness_seal_sha256": "5a3a628c30bdb9f80f400222daeaa51108932e207dd3c459d954a81fd6a28b27",
+  "schema_version": "prometheus_ekg_v1_executable"
+}

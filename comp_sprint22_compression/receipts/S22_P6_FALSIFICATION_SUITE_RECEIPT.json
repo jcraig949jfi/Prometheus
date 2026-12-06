@@ -1,0 +1,64 @@
+{
+  "stage": "SPRINT22_P6_FALSIFICATION_CHALLENGE_SUITE",
+  "paid_llm_spend_usd": 0.0,
+  "scenarios": [
+    {
+      "scenario": "F1_REPEATED_IDENTICAL_FAILURES",
+      "exact_memo_hits_of_200": 200,
+      "neg_reg_hits_of_200": 200,
+      "exact_memo_ms": 1.429,
+      "neg_reg_ms": 1.305,
+      "memo_faster_factor": 0.91,
+      "verdict": "COMPARABLE"
+    },
+    {
+      "scenario": "F2_STRUCTURALLY_NOVEL_FAILURES",
+      "exact_memo_hit_on_novel": false,
+      "neg_reg_penalty_on_novel_bad": 0.35,
+      "neg_reg_penalty_on_unrelated_good": 0.1167,
+      "verdict": "GENERALIZATION_SEPARATES_NOVEL_BAD_FROM_GOOD"
+    },
+    {
+      "scenario": "F3_RANDOMIZED_UNINFORMATIVE_HISTORY",
+      "n_compressed_rules_on_noise": 10,
+      "mean_soft_penalty_on_noise": 0.1146,
+      "spurious_hard_bans_under_hard_prune": 2,
+      "soft_architecture_all_reachable": true,
+      "verdict": "SOFT_GRACEFUL_DEGRADATION_WHILE_HARD_PRUNE_BANS_SPURIOUSLY"
+    },
+    {
+      "scenario": "F4_HISTORICAL_EVIDENCE_BECOMES_MISLEADING",
+      "penalty_under_misleading_history": 2.05,
+      "hard_prune_permanently_blocks_winner": true,
+      "penalty_after_3_contradictory_successes": 0.1407,
+      "penalty_reduction_pct": 93.14,
+      "verdict": "SOFT_CONTRADICTION_RECOVERY_SUCCEEDS_HARD_PRUNE_TRAPPED"
+    },
+    {
+      "scenario": "F5_OVERHEAD_EXCEEDS_UTILITY_MICRO_BUDGET",
+      "micro_solve_2step_ms": 3.512,
+      "memory_proposal_24pool_ms": 2.045,
+      "overhead_pct_of_micro_solve": 58.2,
+      "expected_failure_boundary_exposed": true,
+      "verdict": "EXPECTED_BOUNDARY_FAILURE_EXPOSED_MEMORY_OVERHEAD_TOO_HIGH_FOR_MICRO_SOLVES"
+    },
+    {
+      "scenario": "F6_BEST_CANDIDATE_WAS_HISTORICALLY_UNSUCCESSFUL",
+      "memoryless_find_rate_and_evals": {
+        "find_rate_pct": 100.0,
+        "mean_evals": 6.73
+      },
+      "soft_neg_find_rate_and_evals": {
+        "find_rate_pct": 100.0,
+        "mean_evals": 10.31
+      },
+      "hard_prune_find_rate_and_evals": {
+        "find_rate_pct": 0.0,
+        "mean_evals": 12.0
+      },
+      "soft_neg_latency_penalty_vs_memoryless_evals": 3.58,
+      "verdict": "SOFT_STILL_DISCOVERS_WITH_HONEST_LATENCY_COST_HARD_PRUNE_FAILS_0PCT"
+    }
+  ],
+  "elapsed_wall_sec": 0.487
+}
