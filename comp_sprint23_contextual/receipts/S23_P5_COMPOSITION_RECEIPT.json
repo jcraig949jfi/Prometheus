@@ -1,0 +1,158 @@
+{
+  "stage": "SPRINT23_P5_INTEGRATED_COGNITIVE_COMPOSITION",
+  "paid_llm_spend_usd": 0.0,
+  "executed": true,
+  "gating_justification": {
+    "p3_synth_ok": true,
+    "p3_nat_ok": true,
+    "p1_gain_ok": true
+  },
+  "n_independent_seeds": 24,
+  "factorial_cell_mean_regrets": {
+    "CTX0_UNC0_REV0": 103.823,
+    "CTX0_UNC0_REV1": 98.2,
+    "CTX0_UNC1_REV0": 91.959,
+    "CTX0_UNC1_REV1": 48.195,
+    "CTX1_UNC0_REV0": 99.34,
+    "CTX1_UNC0_REV1": 99.139,
+    "CTX1_UNC1_REV0": 53.871,
+    "CTX1_UNC1_REV1": 9.472
+  },
+  "conventional_baseline_mean_regrets": {
+    "AOS_UCB": 60.813,
+    "SW_UCB": 76.383,
+    "D_UCB": 91.03,
+    "PH_RESET_UCB": 68.575
+  },
+  "strongest_single_constituent": "CTX0_UNC1_REV0",
+  "strongest_pair_constituent": "CTX0_UNC1_REV1",
+  "strongest_conventional_baseline": "AOS_UCB",
+  "marginal_main_effects_regret_saved": {
+    "M_CTX": 20.089,
+    "M_UNC": 49.251,
+    "M_REV": 23.497,
+    "INT_CTX_x_REV": 0.318,
+    "INT_3WAY": 6.057,
+    "ADDITIVE_NULL_PREDICTED_GAIN": 21.969,
+    "OBSERVED_FULL_111_GAIN": 94.351
+  },
+  "contrasts": {
+    "FULL_111_vs_STRONGEST_SINGLE_regret": {
+      "n_units": 24,
+      "mean_A": 9.47208,
+      "mean_B_baseline": 91.95917,
+      "delta_mean_favorable": 82.48708,
+      "delta_sd": 9.82352,
+      "rel_improvement_pct_over_B": 89.7,
+      "abs_ci95": [
+        78.78667,
+        86.60375
+      ],
+      "rel_ci95_pct_over_B": [
+        88.78,
+        90.62
+      ],
+      "p_perm_two_sided": 0.0002,
+      "speedup_factor_B_over_A": 9.7084,
+      "p_holm": 0.0012
+    },
+    "FULL_111_vs_STRONGEST_PAIR_regret": {
+      "n_units": 24,
+      "mean_A": 9.47208,
+      "mean_B_baseline": 48.19542,
+      "delta_mean_favorable": 38.72333,
+      "delta_sd": 7.73005,
+      "rel_improvement_pct_over_B": 80.35,
+      "abs_ci95": [
+        36.05625,
+        42.08125
+      ],
+      "rel_ci95_pct_over_B": [
+        78.24,
+        82.65
+      ],
+      "p_perm_two_sided": 0.0002,
+      "speedup_factor_B_over_A": 5.0882,
+      "p_holm": 0.0012
+    },
+    "FULL_111_vs_STRONGEST_CONVENTIONAL_regret": {
+      "n_units": 24,
+      "mean_A": 9.47208,
+      "mean_B_baseline": 60.81333,
+      "delta_mean_favorable": 51.34125,
+      "delta_sd": 3.8444,
+      "rel_improvement_pct_over_B": 84.42,
+      "abs_ci95": [
+        49.85917,
+        52.83917
+      ],
+      "rel_ci95_pct_over_B": [
+        83.21,
+        85.83
+      ],
+      "p_perm_two_sided": 0.0002,
+      "speedup_factor_B_over_A": 6.4203,
+      "p_holm": 0.0012
+    },
+    "FULL_111_vs_ADDITIVE_NULL_gain": {
+      "n_units": 24,
+      "mean_A": 94.35083,
+      "mean_B_baseline": 21.96917,
+      "delta_mean_favorable": 72.38167,
+      "delta_sd": 46.87409,
+      "rel_improvement_pct_over_B": 329.47,
+      "abs_ci95": [
+        53.70417,
+        90.90417
+      ],
+      "rel_ci95_pct_over_B": [
+        119.38,
+        5444.25
+      ],
+      "p_perm_two_sided": 0.0002,
+      "p_holm": 0.0012
+    },
+    "INTERACTION_CTX_x_REV_vs_zero": {
+      "n_units": 24,
+      "mean_A": 0.31771,
+      "mean_B_baseline": 0.0,
+      "delta_mean_favorable": 0.31771,
+      "delta_sd": 6.43105,
+      "rel_improvement_pct_over_B": 31770833333.33,
+      "abs_ci95": [
+        -2.23833,
+        2.80292
+      ],
+      "rel_ci95_pct_over_B": [
+        -223833333333.33,
+        280291666666.67
+      ],
+      "p_perm_two_sided": 0.805839,
+      "p_holm": 1.0
+    },
+    "INTERACTION_3WAY_vs_zero": {
+      "n_units": 24,
+      "mean_A": 6.05708,
+      "mean_B_baseline": 0.0,
+      "delta_mean_favorable": 6.05708,
+      "delta_sd": 44.5697,
+      "rel_improvement_pct_over_B": 605708333333.33,
+      "abs_ci95": [
+        -10.96042,
+        23.86542
+      ],
+      "rel_ci95_pct_over_B": [
+        -1096041666666.67,
+        2386541666666.66
+      ],
+      "p_perm_two_sided": 0.510298,
+      "p_holm": 1.0
+    }
+  },
+  "gates": {
+    "beats_strongest_single_and_conventional": true,
+    "establishes_superadditive_interaction_over_additive_null": true
+  },
+  "verdict": "PROMOTE",
+  "elapsed_wall_sec": 1.416
+}

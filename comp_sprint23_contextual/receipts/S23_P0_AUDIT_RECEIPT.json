@@ -1,0 +1,360 @@
+{
+  "stage": "SPRINT23_P0_CUSTODY_STATISTICAL_AUDIT_AND_POWER_PILOT",
+  "paid_llm_spend_usd": 0.0,
+  "cost_accounting_separation": {
+    "marginal_paid_llm_api_usd": 0.0,
+    "runtime_llm_adjudication_calls": 0,
+    "subscription_equivalent_orchestration": "Interactive Antigravity coding/research session (tracked separately from $0.00 runtime/API spend).",
+    "p0_wall_sec": 82.252
+  },
+  "s22_custody_and_17_reserves": {
+    "git_custody": {
+      "parent_ca8b540d7_is_ancestor": true,
+      "current_head": "ca8b540d7",
+      "frozen_rso_and_s16_s22_modified_files": [],
+      "frozen_bytes_modified_zero": true
+    },
+    "s22_ekg_integrity_ok": true,
+    "s22_ekg_digest": "12a14438a0b265c43a0dc1becab9a27d73040b6648bb8e68424be8a60feb9664",
+    "s22_ekg_n_artifacts": 6,
+    "s22_50_manifests_disjoint": true,
+    "s22_n_manifests": 50,
+    "preserved_17_historical_reserve_groups_count": 17,
+    "preserved_17_historical_reserve_groups": {
+      "01_S18_SAT_CONFIRM_ID": "UNTOUCHED",
+      "02_S18_SAT_CONFIRM_OOD": "UNTOUCHED",
+      "03_S20_RCPSP_CONFIRM_ID": "b76eb6f0c38fb1c010f6f29c7efbb4d6a728c05a821aa21bcbb13d7c6d0ed6e4",
+      "04_S20_RCPSP_CONFIRM_OOD": "d440b2776a345fe0e8f0fed551d3a3afce181a641362b1ac308c1d193edc218f",
+      "05_S20_SHIFT_CONFIRM_A_TIGHT_BOT": "09468ad57725fec94d742963e6709a5ae7a2d8933656bc3e6eb96096a1b4ba24",
+      "06_S20_SHIFT_CONFIRM_B_DEEP_SPARSE": "78fdbbd29a34532c5aa758ef5377aa8113be2f516122648d0af890d447eff478",
+      "07_S20_SHIFT_CONFIRM_C_BIMODAL_COUPLED": "0e7c1c6fabd250e64198f329b40b89884a1aa5639fa178226d68c843e8623479",
+      "08_S21_RCPSP_CONFIRM_ID": "bc0428db823d1885e0efd4530aad48204fac1a008dacac0a980b0985d207cd9f",
+      "09_S21_RCPSP_CONFIRM_OOD": "1a2ee5ff93c8c3f50634269288de7d738a960085847f4bdf95c2b01988ace8db",
+      "10_S21_SHIFT_CONFIRM_A_TIGHT_BOT": "afe5f3c6f40ffc5656d6bdc12aec50e6dcf75ae28a778d770ed0a71c3904813c",
+      "11_S21_SHIFT_CONFIRM_B_DEEP_COUPLED": "20bd6e4a99d8c121ec74ccec21f568f7e8d57da32f870a33780b661549672e8f",
+      "12_S21_SHIFT_CONFIRM_C_BIMODAL_COUPLED": "1e9567480e0d16027567ae9815f5b294064841af641c92b5e7ca7df58c6ba5af",
+      "13_S21_CDE_CONFIRM_G1_G5": "be1d485bc8662bfbede5a80ab84895a15efcbffe1a2c4e68bdd7040f6a9263f9",
+      "14_S22_RCPSP_CONFIRM_ID_OOD": "7f36704e8763fc7b|c42a35ad12739189",
+      "15_S22_SHIFT_CONFIRM_A_B_C": "88effb635e31|bf19677e858a|8ba05ec6c7b6",
+      "16_S22_CDE_RCPSP_CONFIRM_G1_G5": "92520043ea47c6703574c0c4eca6941efeea12b2350ccc5dce2e2164b418b4df",
+      "17_S22_CDE_SAT_CONFIRM_SG1_SG5": "cbf0d3d6caee30177288424f128dd2a8d6f7f9904e55bb8d371dd3ac236e4f17"
+    }
+  },
+  "s22_sat_ridge_reproduction_and_audit": {
+    "repro_wall_sec": 61.215,
+    "repro_main_proc_cpu_sec": 0.734,
+    "denominator_audit_s22_archived": {
+      "archived_s22_means_sec": {
+        "A_SAT_MEMORYLESS": 0.48356,
+        "D_SAT_COMBINED_POS_NEG": 0.45638,
+        "F_SAT_EXACT_MEMOIZATION": 0.46566,
+        "I_SAT_STD_UTILITY_MODEL": 0.34847
+      },
+      "I_RIDGE_vs_A_MEMORYLESS": {
+        "cpu_reduction_pct_over_baseline": 27.94,
+        "speedup_factor_baseline_over_ridge": 1.3877,
+        "baseline_excess_pct_over_ridge": 38.77
+      },
+      "I_RIDGE_vs_D_COMBINED": {
+        "cpu_reduction_pct_over_combined": 23.64,
+        "speedup_factor_combined_over_ridge": 1.3097,
+        "s22_reported_denominator_note": "S22 receipt computed COMBINED_vs_RIDGE = 100*(0.34847 - 0.45638)/0.34847 = -30.97% using RIDGE as denominator (i.e., COMBINED used +30.97% more CPU = 1.3097x slower than RIDGE). Relative to COMBINED as baseline denominator, RIDGE achieved a 23.64% CPU reduction."
+      },
+      "I_RIDGE_vs_F_EXACT_MEMO": {
+        "cpu_reduction_pct_over_exact_memo": 25.17,
+        "speedup_factor_exact_memo_over_ridge": 1.3363
+      }
+    },
+    "live_reproduction_s22_primary": {
+      "A_SAT_MEMORYLESS": {
+        "reach_rate": 0.4062,
+        "mean_capped_evals": 7.75,
+        "mean_cpu_sec": 0.44759,
+        "mean_best_gain_pct": 0.3541
+      },
+      "D_SAT_COMBINED_POS_NEG": {
+        "reach_rate": 0.4688,
+        "mean_capped_evals": 7.427,
+        "mean_cpu_sec": 0.42334,
+        "mean_best_gain_pct": 3.0595
+      },
+      "F_SAT_EXACT_MEMOIZATION": {
+        "reach_rate": 0.4375,
+        "mean_capped_evals": 7.531,
+        "mean_cpu_sec": 0.42773,
+        "mean_best_gain_pct": 1.4977
+      },
+      "I_SAT_STD_UTILITY_MODEL": {
+        "reach_rate": 0.625,
+        "mean_capped_evals": 5.844,
+        "mean_cpu_sec": 0.32324,
+        "mean_best_gain_pct": 5.0351
+      },
+      "E_SAT_SHUFFLED_MEMORY": {
+        "reach_rate": 0.3958,
+        "mean_capped_evals": 8.0,
+        "mean_cpu_sec": 0.45394,
+        "mean_best_gain_pct": 0.6951
+      }
+    },
+    "live_reproduction_exact_match_reach_and_evals": true,
+    "censoring_audit": {
+      "A_SAT_MEMORYLESS": {
+        "n_gen_runs_g2_g5": 96,
+        "n_reached": 39,
+        "n_right_censored_at_cap10": 57,
+        "right_censored_pct": 59.38
+      },
+      "D_SAT_COMBINED_POS_NEG": {
+        "n_gen_runs_g2_g5": 96,
+        "n_reached": 45,
+        "n_right_censored_at_cap10": 51,
+        "right_censored_pct": 53.12
+      },
+      "F_SAT_EXACT_MEMOIZATION": {
+        "n_gen_runs_g2_g5": 96,
+        "n_reached": 42,
+        "n_right_censored_at_cap10": 54,
+        "right_censored_pct": 56.25
+      },
+      "I_SAT_STD_UTILITY_MODEL": {
+        "n_gen_runs_g2_g5": 96,
+        "n_reached": 60,
+        "n_right_censored_at_cap10": 36,
+        "right_censored_pct": 37.5
+      },
+      "E_SAT_SHUFFLED_MEMORY": {
+        "n_gen_runs_g2_g5": 96,
+        "n_reached": 38,
+        "n_right_censored_at_cap10": 58,
+        "right_censored_pct": 60.42
+      }
+    },
+    "formal_lineage_contrasts_reproduced": {
+      "I_RIDGE_vs_A_MEMORYLESS_cpu": {
+        "n_independent_lineages": 24,
+        "mean_a": 0.3232,
+        "mean_b": 0.4476,
+        "delta_mean": 0.1243,
+        "delta_sd": 0.0812,
+        "rel_improvement_pct": 27.78,
+        "abs_ci95": [
+          0.0928,
+          0.1559
+        ],
+        "rel_ci95_pct": [
+          22.05,
+          33.16
+        ],
+        "establishes_positive_effect_ci_gt_0": true,
+        "establishes_min_meaningful_10pct_effect": true,
+        "p_perm_two_sided": 0.000167,
+        "speedup_factor_b_over_a": 1.3849
+      },
+      "I_RIDGE_vs_A_MEMORYLESS_evals": {
+        "n_independent_lineages": 24,
+        "mean_a": 5.8438,
+        "mean_b": 7.75,
+        "delta_mean": 1.9062,
+        "delta_sd": 1.353,
+        "rel_improvement_pct": 24.6,
+        "abs_ci95": [
+          1.375,
+          2.4167
+        ],
+        "rel_ci95_pct": [
+          18.79,
+          29.67
+        ],
+        "establishes_positive_effect_ci_gt_0": true,
+        "establishes_min_meaningful_10pct_effect": true,
+        "p_perm_two_sided": 0.000167
+      },
+      "I_RIDGE_vs_A_MEMORYLESS_reach": {
+        "n_independent_lineages": 24,
+        "mean_a": 0.625,
+        "mean_b": 0.4062,
+        "delta_mean": 0.2188,
+        "delta_sd": 0.225,
+        "rel_improvement_pct": 53.85,
+        "abs_ci95": [
+          0.125,
+          0.3021
+        ],
+        "rel_ci95_pct": [
+          27.66,
+          93.55
+        ],
+        "establishes_positive_effect_ci_gt_0": true,
+        "establishes_min_meaningful_10pct_effect": true,
+        "p_perm_two_sided": 0.000167
+      },
+      "I_RIDGE_vs_A_MEMORYLESS_gain": {
+        "n_independent_lineages": 24,
+        "mean_a": 5.0351,
+        "mean_b": 0.3541,
+        "delta_mean": 4.681,
+        "delta_sd": 3.8492,
+        "rel_improvement_pct": 1322.04,
+        "abs_ci95": [
+          3.2732,
+          6.2655
+        ],
+        "rel_ci95_pct": [
+          202.41,
+          17427.87
+        ],
+        "establishes_positive_effect_ci_gt_0": true,
+        "establishes_min_meaningful_10pct_effect": true,
+        "p_perm_two_sided": 0.000167
+      },
+      "I_RIDGE_vs_F_EXACT_MEMO_cpu": {
+        "n_independent_lineages": 24,
+        "mean_a": 0.3232,
+        "mean_b": 0.4277,
+        "delta_mean": 0.1045,
+        "delta_sd": 0.0836,
+        "rel_improvement_pct": 24.43,
+        "abs_ci95": [
+          0.0718,
+          0.1364
+        ],
+        "rel_ci95_pct": [
+          17.71,
+          30.55
+        ],
+        "establishes_positive_effect_ci_gt_0": true,
+        "establishes_min_meaningful_10pct_effect": true,
+        "p_perm_two_sided": 0.000167,
+        "speedup_factor_b_over_a": 1.3233
+      },
+      "I_RIDGE_vs_D_COMBINED_cpu": {
+        "n_independent_lineages": 24,
+        "mean_a": 0.3232,
+        "mean_b": 0.4233,
+        "delta_mean": 0.1001,
+        "delta_sd": 0.1009,
+        "rel_improvement_pct": 23.64,
+        "abs_ci95": [
+          0.062,
+          0.14
+        ],
+        "rel_ci95_pct": [
+          15.53,
+          31.23
+        ],
+        "establishes_positive_effect_ci_gt_0": true,
+        "establishes_min_meaningful_10pct_effect": true,
+        "p_perm_two_sided": 0.000167,
+        "speedup_factor_b_over_a": 1.3097
+      },
+      "I_RIDGE_vs_E_SHUFFLED_cpu": {
+        "n_independent_lineages": 24,
+        "mean_a": 0.3232,
+        "mean_b": 0.4539,
+        "delta_mean": 0.1307,
+        "delta_sd": 0.0988,
+        "rel_improvement_pct": 28.79,
+        "abs_ci95": [
+          0.0916,
+          0.1715
+        ],
+        "rel_ci95_pct": [
+          21.45,
+          35.87
+        ],
+        "establishes_positive_effect_ci_gt_0": true,
+        "establishes_min_meaningful_10pct_effect": true,
+        "p_perm_two_sided": 0.000167,
+        "speedup_factor_b_over_a": 1.4044
+      }
+    },
+    "methodology_and_leakage_audit": {
+      "zero_future_feature_leakage_in_s22_ridge": true,
+      "s22_ridge_feature_description": "13-dim context-free additive indicator vector [bias=1, 6 tie_motif one-hots, 6 noise_motif one-hots]. ZERO instance/context features and ZERO post-action/future features entered _sat_feat(). Weights ridge_w were updated strictly at generation boundaries from prior generations G1..G{t-1}.",
+      "retrospective_findings_flagged": [
+        "S22 flips_red_thr_pct was lowered retrospectively from 14.0% to 6.0% after 0.0% reach at 14.0% on S22_CDE_SAT primary (disclosed in S22 Provenance Ledger Section 2).",
+        "S22 base_mean_flips calibration ran on S22_CDE_SAT_*_EVAL rather than *_DEV (applied identically across all arms and not fed as a policy feature, but Sprint 23 locks thresholds strictly on DEV).",
+        "S22 I_SAT_STD_UTILITY_MODEL was a secondary attribution control, not a pre-registered primary arm, so S23 treats S22's -27.9% finding as hypothesis-generating and tests fresh disjoint S23 data prospectively.",
+        "All K=24 S22 lineages shared the same 5 fixed generation SAT suites (varying stochastic search seeds); Sprint 23 generates truly independent SAT problem streams per lineage plus paired held-out probes."
+      ],
+      "censoring_interpretation": "Failed reaches are right-censored at max_evals=10 and charged full CPU. Because I_SAT_STD_UTILITY_MODEL reached the target far more often (62.5% vs 40.6% for MEMORYLESS), right-censoring conservatively understates uncensored time-to-target savings; Sprint 23 reports BOTH fixed-budget quality and time-to-target with explicit censoring rates."
+    }
+  },
+  "s23_fresh_disjoint_manifests": {
+    "sat_total_s23_instances": 2716,
+    "sat_overlap_with_s16_s22": 0,
+    "sat_internal_unique": true,
+    "rcpsp_total_s23_instances": 200,
+    "rcpsp_overlap_with_s18_s22": 0,
+    "rcpsp_internal_unique": true,
+    "rcpsp_min_cpm_gap_pct": 86.44,
+    "shift_dev_headroom": {
+      "S23_SHIFT_DEV_A_TIGHT_BOT": {
+        "n": 16,
+        "min_gap_pct": 300.0,
+        "mean_gap_pct": 415.08
+      },
+      "S23_SHIFT_DEV_B_DEEP_COUPLED": {
+        "n": 16,
+        "min_gap_pct": 102.41,
+        "mean_gap_pct": 139.42
+      },
+      "S23_SHIFT_DEV_C_BIMODAL_COUPLED": {
+        "n": 16,
+        "min_gap_pct": 188.51,
+        "mean_gap_pct": 233.4
+      }
+    },
+    "all_disjoint_and_non_saturated": true,
+    "n_manifests": 19
+  },
+  "s23_locked_manifest_sha256": {
+    "S23_SAT_DEV": "334721b47c52b671a139e200ad802eaac9f25e4ea52344121aff08e52fb4ed43",
+    "S23_SAT_PHASE_A_TRAIN": "e2aab23e9f220d0d28b04081c94a8ced735e397bcc6cb80913353133b8750677",
+    "S23_SAT_PHASE_A_TEST_ID": "015ba26b564a0b6ab1c435d0ae1b43f428bbcd2d339dddee131c5fb444b7a3dd",
+    "S23_SAT_PHASE_A_TEST_OOD": "601d709863f7f06b55f55ec07ad47eee23cfe0ae3f3f5769f50ad482b38875ab",
+    "S23_SAT_PROBE_PRIMARY": "7c05cfd0cc2e0615326783aa00c215823e0f48cb34ff006c953362096c1445dc",
+    "S23_SAT_PROBE_CONFIRM": "edd7de53a91dd7989b2e15f920794ca0843cc0f7097b85b4f8edaf795e656829",
+    "S23_SAT_LINEAGES_PRIMARY_K20_T64": "1bafb333185aedcfcfa20b3798caf359ee9ab54224cf9c419eb3a06ac61e7b80",
+    "S23_SAT_LINEAGES_CONFIRM_K20_T64": "1158ae2e3374763383858294303cfc223223d9f6e491c69cb5094a8c579f2b45",
+    "S23_RCPSP_DEV": "37dfd3a22e839a7a35be54aecf50ff796effec60ca6e800faeace310c407f598",
+    "S23_RCPSP_VAL_ID": "d7bd2570f3ea7fb4c8b902c2cad569f5323dd3a10fe340e37f8c9af9d40d9ab0",
+    "S23_RCPSP_VAL_OOD": "a42ab06eed119bab9e41e7197e4a184ada3fbc4d322a8960ffc26c3bad0f30ca",
+    "S23_RCPSP_CONFIRM_ID": "9efbb043de1c9d965a8712fd7a20249784343ed80d1c0338a5dbe3e05cf7e0c4",
+    "S23_RCPSP_CONFIRM_OOD": "63a587de814172fe386033b106a2be03adf25b62b9786a9f2ec02f128a46a6ae",
+    "S23_SHIFT_DEV_A_TIGHT_BOT": "7fb3ef909db8d7ba1f00539da8d8f0692503943858428ecbcf0e872027f14a78",
+    "S23_SHIFT_DEV_B_DEEP_COUPLED": "eb57e8c4bdf4daf711fd64dac9527165519509da94dc1bd01698bb27be79da10",
+    "S23_SHIFT_DEV_C_BIMODAL_COUPLED": "5ea2d2ad3f8f5d1de176591a77a66b65f0e4eb119d782ff1aa7604a90d69ad84",
+    "S23_SHIFT_CONFIRM_A_TIGHT_BOT": "3e1e6111fd2e5f60cc398bfb0548cc232a048f55fc76093ab09802d04da9451f",
+    "S23_SHIFT_CONFIRM_B_DEEP_COUPLED": "f98fe0ab094d40858e2e4b0da88bfa54740409c483bdffd07634e30a3ca17352",
+    "S23_SHIFT_CONFIRM_C_BIMODAL_COUPLED": "4689acfb2151cdf1956216ec6b6722a0ba0dc0241ac6bdec95627f60ae611ced"
+  },
+  "s23_dev_power_pilot": {
+    "n_dev_instances": 24,
+    "dev_mean_base_flips": 9361.3,
+    "dev_mean_single_inst_2seed_eval_ms": 4.286,
+    "dev_gain_mean_pct": -62.509,
+    "dev_gain_best6_mean_pct": 25.103,
+    "dev_best_minus_mean_sd_pct": 146.617,
+    "dev_calibrated_target_flips_red_pct": 10.0,
+    "preregistered_sample_sizes": {
+      "P1_sat_independent_lineages_K": 20,
+      "P1_sat_stream_problems_per_lineage": 64,
+      "P1_sat_experience_checkpoints": [
+        0,
+        1,
+        4,
+        16,
+        64
+      ],
+      "P1_sat_paired_probe_instances": 24,
+      "P2_rcpsp_val_id_instances": 16,
+      "P2_rcpsp_val_ood_instances": 16,
+      "P3_shift_dev_instances_per_regime": 16
+    },
+    "elapsed_wall_sec": 1.663
+  },
+  "verdict": "PROMOTE",
+  "elapsed_wall_sec": 82.252
+}

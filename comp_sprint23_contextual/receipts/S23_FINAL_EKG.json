@@ -1,0 +1,463 @@
+{
+  "artifacts": [
+    {
+      "artifact_id": "eka_2422abc8ca92ec27deb2137a",
+      "builtin_ref": "s23_p4_compression:run_s23_p4_compression_study",
+      "canonical_dsl": null,
+      "claim": "Exact sufficient-statistic and low-rank bilinear representation compression Pareto analysis.",
+      "compatibility_constraints": [
+        "preserves_17_historical_reserves"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_617e870efc8d03b2f0740345"
+      ],
+      "dsl_source": null,
+      "evidence_receipts": [
+        {
+          "artifact_id": "eka_2422abc8ca92ec27deb2137a",
+          "authority_id": "prometheus_s23_independent_harness",
+          "benchmark_manifest_sha256": "a42ab06eed119bab9e41e7197e4a184a",
+          "benchmark_split": "S23_RCPSP_VAL_OOD",
+          "harness_seal_sha256": "f048a2f25c6190d93f95ff5cdcf133f029cbc4c9fad64ffbd1d592f017e1a237",
+          "hmac_signature": "38531c88b60f468e8230cbac147581558abc8f0784e1199240b9e5b7148ec20f",
+          "implementation_digest": "impl_45d629504202b1ed3ec8d32e",
+          "issued_utc": 1796551047.563,
+          "metrics": {
+            "pareto_frontier": [
+              "LOW_RANK_BILINEAR"
+            ],
+            "passing_representations": [
+              "INCREMENTAL_RIDGE_SUFF_STATS",
+              "LOW_RANK_BILINEAR",
+              "REVOCABLE_GRAPH_PLUS_COMPRESSED_UTILITY"
+            ],
+            "verdict": "PROMOTE"
+          },
+          "passed_criteria": true,
+          "receipt_id": "rcpt_895a1a57103575f89fb2b8eb"
+        }
+      ],
+      "formal_preconditions": [
+        "zero_llm_adjudication",
+        "strict_preaction_features",
+        "relabeling_invariance"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_45d629504202b1ed3ec8d32e",
+      "invariants": [
+        "I_EXACT_SHERMAN_MORRISON_EQUIV",
+        "I_DEPLOYABLE_BYTES_ACCOUNTED"
+      ],
+      "kind": "FROZEN_PRIMITIVE",
+      "known_failure_regimes": [
+        "high_dim_rcpsp_overhead_F6",
+        "local_1step_proxy_failure_F10"
+      ],
+      "lifecycle_state": "VERIFIED",
+      "name": "S23_P4_SUFFICIENT_STAT_AND_BILINEAR_COMPRESSION",
+      "record_digest": "rd_745591e461e1c6fd2d5e6080fc155d55",
+      "resource_profile": {
+        "paid_llm_spend_usd": 0.0
+      },
+      "revocation_lineage": [],
+      "scope": "compression_s23_p4",
+      "typed_interface": {
+        "sprint": 23
+      },
+      "verification_certificate": {
+        "artifact_id": "eka_2422abc8ca92ec27deb2137a",
+        "authority_id": "prometheus_s23_independent_harness",
+        "benchmark_manifest_sha256": "a42ab06eed119bab9e41e7197e4a184a",
+        "benchmark_split": "S23_RCPSP_VAL_OOD",
+        "harness_seal_sha256": "f048a2f25c6190d93f95ff5cdcf133f029cbc4c9fad64ffbd1d592f017e1a237",
+        "hmac_signature": "38531c88b60f468e8230cbac147581558abc8f0784e1199240b9e5b7148ec20f",
+        "implementation_digest": "impl_45d629504202b1ed3ec8d32e",
+        "issued_utc": 1796551047.563,
+        "metrics": {
+          "pareto_frontier": [
+            "LOW_RANK_BILINEAR"
+          ],
+          "passing_representations": [
+            "INCREMENTAL_RIDGE_SUFF_STATS",
+            "LOW_RANK_BILINEAR",
+            "REVOCABLE_GRAPH_PLUS_COMPRESSED_UTILITY"
+          ],
+          "verdict": "PROMOTE"
+        },
+        "passed_criteria": true,
+        "receipt_id": "rcpt_895a1a57103575f89fb2b8eb"
+      },
+      "verification_status": "VERIFIED_AUTHENTICATED"
+    },
+    {
+      "artifact_id": "eka_26c5438edea27d53471ea31b",
+      "builtin_ref": "s23_p6_falsification:run_s23_p6_falsification_suite",
+      "canonical_dsl": null,
+      "claim": "Deterministic 10-attack adversarial falsification suite (F1-F10).",
+      "compatibility_constraints": [
+        "preserves_17_historical_reserves"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_99c1d44d2f62b0a324aa1e2e",
+        "eka_617e870efc8d03b2f0740345",
+        "eka_b5e8d0e0e95cc200b476d6c7",
+        "eka_2422abc8ca92ec27deb2137a",
+        "eka_6bd184715647cb81c9304eec"
+      ],
+      "dsl_source": null,
+      "evidence_receipts": [
+        {
+          "artifact_id": "eka_26c5438edea27d53471ea31b",
+          "authority_id": "prometheus_s23_independent_harness",
+          "benchmark_manifest_sha256": "f048a2f25c6190d93f95ff5cdcf133f0",
+          "benchmark_split": "S23_FALSIFICATION_10",
+          "harness_seal_sha256": "f048a2f25c6190d93f95ff5cdcf133f029cbc4c9fad64ffbd1d592f017e1a237",
+          "hmac_signature": "23c0fd7da352ced332b3bc81a528b83b7c5d8cd50e788481000a0db840c2c461",
+          "implementation_digest": "impl_1166afc60607d53706ddf5f2",
+          "issued_utc": 1796551047.563,
+          "metrics": {
+            "n_attacks": 10,
+            "verdict": "PROMOTE"
+          },
+          "passed_criteria": true,
+          "receipt_id": "rcpt_8968825908b363de401a30fd"
+        }
+      ],
+      "formal_preconditions": [
+        "zero_llm_adjudication",
+        "strict_preaction_features",
+        "relabeling_invariance"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_1166afc60607d53706ddf5f2",
+      "invariants": [
+        "I_ALLOWS_ARCHITECTURE_FAILURE",
+        "I_F9_EXACT_INVARIANCE"
+      ],
+      "kind": "FROZEN_PRIMITIVE",
+      "known_failure_regimes": [
+        "high_dim_rcpsp_overhead_F6",
+        "local_1step_proxy_failure_F10"
+      ],
+      "lifecycle_state": "VERIFIED",
+      "name": "S23_P6_FALSIFICATION_SUITE_F1_F10",
+      "record_digest": "rd_c8c20a0b5fcd9d7ff084baba39e85281",
+      "resource_profile": {
+        "paid_llm_spend_usd": 0.0
+      },
+      "revocation_lineage": [],
+      "scope": "falsification_s23_p6",
+      "typed_interface": {
+        "sprint": 23
+      },
+      "verification_certificate": {
+        "artifact_id": "eka_26c5438edea27d53471ea31b",
+        "authority_id": "prometheus_s23_independent_harness",
+        "benchmark_manifest_sha256": "f048a2f25c6190d93f95ff5cdcf133f0",
+        "benchmark_split": "S23_FALSIFICATION_10",
+        "harness_seal_sha256": "f048a2f25c6190d93f95ff5cdcf133f029cbc4c9fad64ffbd1d592f017e1a237",
+        "hmac_signature": "23c0fd7da352ced332b3bc81a528b83b7c5d8cd50e788481000a0db840c2c461",
+        "implementation_digest": "impl_1166afc60607d53706ddf5f2",
+        "issued_utc": 1796551047.563,
+        "metrics": {
+          "n_attacks": 10,
+          "verdict": "PROMOTE"
+        },
+        "passed_criteria": true,
+        "receipt_id": "rcpt_8968825908b363de401a30fd"
+      },
+      "verification_status": "VERIFIED_AUTHENTICATED"
+    },
+    {
+      "artifact_id": "eka_617e870efc8d03b2f0740345",
+      "builtin_ref": "s23_p2_contextual_rcpsp:run_s23_p2_rcpsp_study",
+      "canonical_dsl": null,
+      "claim": "Counterfactual cloned-state & 5-regime RCPSP contextual transformation utility investigation.",
+      "compatibility_constraints": [
+        "preserves_17_historical_reserves"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [],
+      "dsl_source": null,
+      "evidence_receipts": [
+        {
+          "artifact_id": "eka_617e870efc8d03b2f0740345",
+          "authority_id": "prometheus_s23_independent_harness",
+          "benchmark_manifest_sha256": "a42ab06eed119bab9e41e7197e4a184a",
+          "benchmark_split": "S23_RCPSP_VAL_OOD",
+          "harness_seal_sha256": "f048a2f25c6190d93f95ff5cdcf133f029cbc4c9fad64ffbd1d592f017e1a237",
+          "hmac_signature": "2a5179474e001d425f5b9b61e7057c868141144cd13b34598d3d2faeed251421",
+          "implementation_digest": "impl_56b206954d82547c3d92b2b3",
+          "issued_utc": 1796551047.563,
+          "metrics": {
+            "counterfactual_additive_var_pct": 0.859,
+            "counterfactual_interaction_var_pct": 0.403,
+            "r1_std_additive_auc": 0.6572,
+            "r5_interaction_auc": 0.5281,
+            "s23_rcpsp_confirm_executed": false,
+            "val_ood_int_ucb_vs_aos_mk_pct": 0.04,
+            "verdict": "FALSIFIED"
+          },
+          "passed_criteria": false,
+          "receipt_id": "rcpt_c7bcf9ae5b2e8dc083dece6b"
+        }
+      ],
+      "formal_preconditions": [
+        "zero_llm_adjudication",
+        "strict_preaction_features",
+        "relabeling_invariance"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_56b206954d82547c3d92b2b3",
+      "invariants": [
+        "I_EXACT_RCPSP_VERIFIER",
+        "I_EQUALIZED_WORK_BUDGET"
+      ],
+      "kind": "FROZEN_PRIMITIVE",
+      "known_failure_regimes": [
+        "high_dim_rcpsp_overhead_F6",
+        "local_1step_proxy_failure_F10"
+      ],
+      "lifecycle_state": "DISCOVERED",
+      "name": "S23_P2_CONTEXTUAL_RCPSP_STUDY",
+      "record_digest": "rd_3ef071fe73f57295028cbe1c11c578aa",
+      "resource_profile": {
+        "paid_llm_spend_usd": 0.0
+      },
+      "revocation_lineage": [],
+      "scope": "rcpsp_s23_p2",
+      "typed_interface": {
+        "sprint": 23
+      },
+      "verification_certificate": null,
+      "verification_status": "UNVERIFIED_CANDIDATE"
+    },
+    {
+      "artifact_id": "eka_6bd184715647cb81c9304eec",
+      "builtin_ref": "s23_p5_composition:run_s23_p5_composition",
+      "canonical_dsl": null,
+      "claim": "Gated 2x2x2 factorial adjudication of contextual utility x uncertainty acquisition x revocable edges.",
+      "compatibility_constraints": [
+        "preserves_17_historical_reserves"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_99c1d44d2f62b0a324aa1e2e",
+        "eka_b5e8d0e0e95cc200b476d6c7"
+      ],
+      "dsl_source": null,
+      "evidence_receipts": [
+        {
+          "artifact_id": "eka_6bd184715647cb81c9304eec",
+          "authority_id": "prometheus_s23_independent_harness",
+          "benchmark_manifest_sha256": "f048a2f25c6190d93f95ff5cdcf133f0",
+          "benchmark_split": "S23_SHIFT_FACTORIAL",
+          "harness_seal_sha256": "f048a2f25c6190d93f95ff5cdcf133f029cbc4c9fad64ffbd1d592f017e1a237",
+          "hmac_signature": "715c80c5bae2318e0420c6ae573e85fc9ef57b9d88820b2e973ea421be7ab4f6",
+          "implementation_digest": "impl_34f95bcbd043442961210507",
+          "issued_utc": 1796551047.563,
+          "metrics": {
+            "beats_constituents_and_conventional": true,
+            "executed": true,
+            "superadditive_over_additive_null": true,
+            "verdict": "PROMOTE"
+          },
+          "passed_criteria": true,
+          "receipt_id": "rcpt_a2094bc4fff6d209951d66c5"
+        }
+      ],
+      "formal_preconditions": [
+        "zero_llm_adjudication",
+        "strict_preaction_features",
+        "relabeling_invariance"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_34f95bcbd043442961210507",
+      "invariants": [
+        "I_ADDITIVE_NULL_TEST",
+        "I_CONVENTIONAL_BASELINES_INCLUDED"
+      ],
+      "kind": "FROZEN_PRIMITIVE",
+      "known_failure_regimes": [
+        "high_dim_rcpsp_overhead_F6",
+        "local_1step_proxy_failure_F10"
+      ],
+      "lifecycle_state": "VERIFIED",
+      "name": "S23_P5_COGNITIVE_COMPOSITION_FACTORIAL",
+      "record_digest": "rd_a1001d4c4bacc4e5e3f34ae6f30fd7be",
+      "resource_profile": {
+        "paid_llm_spend_usd": 0.0
+      },
+      "revocation_lineage": [],
+      "scope": "composition_s23_p5",
+      "typed_interface": {
+        "sprint": 23
+      },
+      "verification_certificate": {
+        "artifact_id": "eka_6bd184715647cb81c9304eec",
+        "authority_id": "prometheus_s23_independent_harness",
+        "benchmark_manifest_sha256": "f048a2f25c6190d93f95ff5cdcf133f0",
+        "benchmark_split": "S23_SHIFT_FACTORIAL",
+        "harness_seal_sha256": "f048a2f25c6190d93f95ff5cdcf133f029cbc4c9fad64ffbd1d592f017e1a237",
+        "hmac_signature": "715c80c5bae2318e0420c6ae573e85fc9ef57b9d88820b2e973ea421be7ab4f6",
+        "implementation_digest": "impl_34f95bcbd043442961210507",
+        "issued_utc": 1796551047.563,
+        "metrics": {
+          "beats_constituents_and_conventional": true,
+          "executed": true,
+          "superadditive_over_additive_null": true,
+          "verdict": "PROMOTE"
+        },
+        "passed_criteria": true,
+        "receipt_id": "rcpt_a2094bc4fff6d209951d66c5"
+      },
+      "verification_status": "VERIFIED_AUTHENTICATED"
+    },
+    {
+      "artifact_id": "eka_99c1d44d2f62b0a324aa1e2e",
+      "builtin_ref": "s23_p1_cumulative_sat:run_s23_p1_sat_study",
+      "canonical_dsl": null,
+      "claim": "SAT cumulative experience study across 11 arms, K=20 lineages x 64 problems, and 24 paired probes.",
+      "compatibility_constraints": [
+        "preserves_17_historical_reserves"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [],
+      "dsl_source": null,
+      "evidence_receipts": [
+        {
+          "artifact_id": "eka_99c1d44d2f62b0a324aa1e2e",
+          "authority_id": "prometheus_s23_independent_harness",
+          "benchmark_manifest_sha256": "7c05cfd0cc2e0615326783aa00c21582",
+          "benchmark_split": "S23_SAT_PROBE_PRIMARY",
+          "harness_seal_sha256": "f048a2f25c6190d93f95ff5cdcf133f029cbc4c9fad64ffbd1d592f017e1a237",
+          "hmac_signature": "d5b2a5b0e5fd371a3c7537bc8dbd8429257e262d2bf2385f7059ee47ad5c2466",
+          "implementation_digest": "impl_65ed2c830f865866a82ae0e1",
+          "issued_utc": 1796551047.563,
+          "metrics": {
+            "aos_ucb_ckpt64_vs_ckpt0_gain_delta_pct": 18.10212,
+            "aos_ucb_ckpt64_vs_ckpt0_gain_p_holm": 0.0018,
+            "probe64_vs_memoryless_cpu_pct": 2.08,
+            "probe64_vs_reset_gain_delta_pct": 12.64807,
+            "probe64_vs_reset_gain_p_holm": 0.0018,
+            "s23_sat_confirm_executed": false,
+            "verdict": "VERIFIED_BASELINE_ONLY"
+          },
+          "passed_criteria": false,
+          "receipt_id": "rcpt_eab6272369b9ce5f30578ad2"
+        }
+      ],
+      "formal_preconditions": [
+        "zero_llm_adjudication",
+        "strict_preaction_features",
+        "relabeling_invariance"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_65ed2c830f865866a82ae0e1",
+      "invariants": [
+        "I_EXACT_SAT_WITNESS",
+        "I_ZERO_FEATURE_LEAKAGE",
+        "I_RELABELING_INVARIANT"
+      ],
+      "kind": "FROZEN_PRIMITIVE",
+      "known_failure_regimes": [
+        "high_dim_rcpsp_overhead_F6",
+        "local_1step_proxy_failure_F10"
+      ],
+      "lifecycle_state": "DISCOVERED",
+      "name": "S23_P1_CUMULATIVE_SAT_STUDY",
+      "record_digest": "rd_df4c08852571c94c14f5753c985494fa",
+      "resource_profile": {
+        "paid_llm_spend_usd": 0.0
+      },
+      "revocation_lineage": [],
+      "scope": "sat_s23_cde04",
+      "typed_interface": {
+        "sprint": 23
+      },
+      "verification_certificate": null,
+      "verification_status": "UNVERIFIED_CANDIDATE"
+    },
+    {
+      "artifact_id": "eka_b5e8d0e0e95cc200b476d6c7",
+      "builtin_ref": "s23_p3_selective_unlearning:run_s23_p3_selective_unlearning",
+      "canonical_dsl": null,
+      "claim": "Context-local revocable empirical interaction graphs & selective unlearning across synthetic + natural shifts.",
+      "compatibility_constraints": [
+        "preserves_17_historical_reserves"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [],
+      "dsl_source": null,
+      "evidence_receipts": [
+        {
+          "artifact_id": "eka_b5e8d0e0e95cc200b476d6c7",
+          "authority_id": "prometheus_s23_independent_harness",
+          "benchmark_manifest_sha256": "7fb3ef909db8d7ba1f00539da8d8f069",
+          "benchmark_split": "S23_SHIFT_DEV_ABCA",
+          "harness_seal_sha256": "f048a2f25c6190d93f95ff5cdcf133f029cbc4c9fad64ffbd1d592f017e1a237",
+          "hmac_signature": "ffdbcbe465e91d1214a9a7ee7ed153720e22dd93d6d97f537e9f317dc26df155",
+          "implementation_digest": "impl_c57642c48b0025f75cbbfd4d",
+          "issued_utc": 1796551047.563,
+          "metrics": {
+            "natural_confirm_fp_pct": 8.75,
+            "natural_confirm_vs_frozen_regret_red_pct": 6.47,
+            "natural_dev_best_revocable": "CONTEXT_LOCAL_REVOCABLE_CONTEXTUAL_UCB",
+            "natural_dev_fp_pct": 0.0,
+            "natural_dev_vs_aos_p_holm": 0.783044,
+            "natural_dev_vs_aos_regret_red_pct": 30.15,
+            "natural_dev_vs_frozen_p_holm": 0.019593,
+            "natural_dev_vs_frozen_regret_red_pct": 52.59,
+            "s23_shift_confirm_executed": true,
+            "synthetic_s5_vs_ph_reset_p_holm": 0.001,
+            "synthetic_s5_vs_ph_reset_regret_red_pct": 90.01,
+            "verdict": "HELD"
+          },
+          "passed_criteria": false,
+          "receipt_id": "rcpt_c1ff091358796dfd77f37a3f"
+        }
+      ],
+      "formal_preconditions": [
+        "zero_llm_adjudication",
+        "strict_preaction_features",
+        "relabeling_invariance"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_c57642c48b0025f75cbbfd4d",
+      "invariants": [
+        "I_ZERO_FORMAL_DEP_VIOL",
+        "I_PROVENANCE_REINSTATEMENT"
+      ],
+      "kind": "FROZEN_PRIMITIVE",
+      "known_failure_regimes": [
+        "high_dim_rcpsp_overhead_F6",
+        "local_1step_proxy_failure_F10"
+      ],
+      "lifecycle_state": "DISCOVERED",
+      "name": "S23_P3_SELECTIVE_UNLEARNING_ENGINE",
+      "record_digest": "rd_f6df856647822bd8dc8e3f4fe7fb009a",
+      "resource_profile": {
+        "paid_llm_spend_usd": 0.0
+      },
+      "revocation_lineage": [],
+      "scope": "shift_s23_p3",
+      "typed_interface": {
+        "sprint": 23
+      },
+      "verification_certificate": null,
+      "verification_status": "UNVERIFIED_CANDIDATE"
+    }
+  ],
+  "count": 6,
+  "graph_digest": "3e23ab97aa2391cdac1aa038aed063fa7d23f4e089daed0cbcf48e4d74e1e0e8",
+  "harness_seal_sha256": "5a3a628c30bdb9f80f400222daeaa51108932e207dd3c459d954a81fd6a28b27",
+  "schema_version": "prometheus_ekg_v1_executable"
+}

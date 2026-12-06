@@ -1,0 +1,99 @@
+{
+  "stage": "SPRINT23_P6_ADVERSARIAL_FALSIFICATION_SUITE_F1_TO_F10",
+  "paid_llm_spend_usd": 0.0,
+  "n_attacks": 10,
+  "attacks": [
+    {
+      "attack": "F1_EXACT_REPEAT_CONTAMINATION",
+      "s23_sat_overlap_with_s16_s22": 0,
+      "s23_rcpsp_overlap_with_s18_s22": 0,
+      "exact_memo_hit_rate_on_test_ood_pct": 0.0,
+      "exact_memo_spearman_on_test_ood": 0.0,
+      "ridge13_spearman_on_test_ood": 0.2618,
+      "probe64_gain_vs_exact_memo_pct": 12.9737,
+      "verdict": "PASSED_TRANSFER_NOT_EXPLAINED_BY_EXACT_REPEATS"
+    },
+    {
+      "attack": "F2_FEATURE_LEAKAGE",
+      "max_feature_diff_after_stripping_ids_family_witness": 0.0,
+      "zero_future_or_id_leakage_verified": true,
+      "verdict": "PASSED_ZERO_FEATURE_LEAKAGE"
+    },
+    {
+      "attack": "F3_EXPERIENCE_DESTRUCTION",
+      "persistent_gain_pct": 18.55736,
+      "shuffled_experience_gain_pct": -0.78818,
+      "reset_each_problem_gain_pct": 5.90929,
+      "delta_vs_shuffled_pct": 19.34554,
+      "p_holm_vs_shuffled": 0.0024,
+      "verdict": "PASSED_DESTROYING_EXPERIENCE_COLLAPSES_PERFORMANCE"
+    },
+    {
+      "attack": "F4_CONTEXT_INVERSION_SUBSPACE_LOCAL",
+      "cl_revocable_cum_regret": 4.893,
+      "cl_revocable_unaffected_retention_pct": 100.0,
+      "ph_reset_cum_regret": 48.96,
+      "ph_reset_unaffected_retention_pct": 33.33,
+      "sw_ucb_cum_regret": 46.429,
+      "vs_ph_reset_regret_red_pct": 90.01,
+      "vs_ph_reset_p_holm": 0.001,
+      "verdict": "PASSED_SELECTIVE_INVERSION_RETAINS_UNAFFECTED_CONTEXT"
+    },
+    {
+      "attack": "F5_RANDOM_WHITE_NOISE_ENVIRONMENT",
+      "mean_noise_reward_memoryless": 0.094,
+      "mean_noise_reward_ridge_ucb": -0.0814,
+      "mean_noise_reward_cl_revocable": 0.207,
+      "spurious_permanent_suppressions_on_noise": 0,
+      "verdict": "PASSED_GRACEFUL_DEGRADATION_ON_PURE_NOISE"
+    },
+    {
+      "attack": "F6_OVERHEAD_DOMINANCE",
+      "micro_solve_24work_ms": 3.133,
+      "linucb_87dim_select_plus_update_ms": 0.039,
+      "overhead_pct_of_micro_solve": 1.26,
+      "p2_full_900work_rcpsp_mgmt_overhead_pct": 13.62,
+      "verdict": "EXPECTED_BOUNDARY_EXPOSED_HIGH_DIM_MODEL_OVERHEAD_EXCEEDS_UTILITY_IN_RCPSP"
+    },
+    {
+      "attack": "F7_CATASTROPHIC_FORGETTING_ABCA",
+      "a2_reacquisition_regret_cl_revocable": 0.0,
+      "a2_reacquisition_regret_sw_ucb": 7.632,
+      "a2_reacquisition_regret_d_ucb": 8.738,
+      "a2_reacquisition_regret_ph_reset": 4.67,
+      "verdict": "PASSED_ZERO_FORGETTING_ON_A_RECURRENCE"
+    },
+    {
+      "attack": "F8_STRONG_BASELINE_SUBSTITUTION",
+      "P1_SAT_verdict_vs_conventional": "CONVENTIONAL_WINS_OR_TIES: Context-free AOS_UCB (+22.61% probe gain, 0.01755s CPU) and S22_RIDGE_13 (+18.24% gain, 0.01725s CPU) matched/beat all 55-dim contextual learners (CONTINUOUS_RIDGE_GREEDY: 0.01842s CPU).",
+      "P2_RCPSP_verdict_vs_conventional": "CONVENTIONAL_WINS: Simple STD_ADDITIVE_RIDGE beat 87-dim INTERACTION_RIDGE & LOW_RANK_BILINEAR on AUC across regimes, and MEMORYLESS/AOS_UCB/ALNS beat or matched INTERACTION_CONTEXTUAL_UCB at 0-0.8% vs 11-14% overhead.",
+      "P3_SHIFT_verdict_vs_conventional": {
+        "synthetic_S5_vs_SW_UCB_pct": 89.46,
+        "synthetic_S5_vs_PH_RESET_pct": 90.01,
+        "natural_shift_best_revocable": "CONTEXT_LOCAL_REVOCABLE_CONTEXTUAL_UCB",
+        "natural_shift_vs_AOS_UCB_regret_pct": 30.15,
+        "natural_shift_vs_AOS_UCB_p_holm": 0.783044
+      },
+      "verdict": "HONEST_DISCRIMINATION_CONVENTIONAL_BASELINES_DOMINATE_P1_CONTEXTUAL_AND_P2_RCPSP"
+    },
+    {
+      "attack": "F9_REPRESENTATION_INVARIANCE",
+      "max_sat_feature_diff_under_var_polarity_clause_perm": 2.220446049250313e-16,
+      "max_sat_prediction_diff_under_isomorphism": 4.440892098500626e-16,
+      "max_rcpsp_feature_diff_under_interior_job_perm": 0.0,
+      "strictly_invariant_lt_1e12": true,
+      "verdict": "PASSED_EXACT_REPRESENTATION_INVARIANCE"
+    },
+    {
+      "attack": "F10_REWARD_PROXY_FAILURE",
+      "rcpsp_local_1step_surrogate_auc_r1": 0.6572,
+      "rcpsp_variance_explained_by_local_features_pct": 1.262,
+      "rcpsp_closed_loop_val_id_gain_memoryless_pct": 2.031,
+      "rcpsp_closed_loop_val_id_gain_additive_ucb_pct": 1.196,
+      "rcpsp_closed_loop_val_id_gain_interaction_ucb_pct": 1.233,
+      "verdict": "EXPOSED_LOCAL_1STEP_REWARD_PROXY_FAILS_TO_IMPROVE_END_TO_END_RCPSP_MAKESPAN"
+    }
+  ],
+  "verdict": "PROMOTE",
+  "elapsed_wall_sec": 0.632
+}

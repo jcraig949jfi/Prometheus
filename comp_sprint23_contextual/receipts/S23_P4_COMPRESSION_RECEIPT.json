@@ -1,0 +1,160 @@
+{
+  "stage": "SPRINT23_P4_COMPRESSION_PARETO_ANALYSIS",
+  "paid_llm_spend_usd": 0.0,
+  "custody_separation_note": "Deployable runtime bytes include all model weights, precision/index state, uncertainty covariance, and active edge provenance; immutable scientific custody receipts are stored separately.",
+  "manifests_used": {
+    "S23_RCPSP_DEV": "37dfd3a22e839a7a35be54aecf50ff796effec60ca6e800faeace310c407f598",
+    "S23_RCPSP_VAL_ID": "d7bd2570f3ea7fb4c8b902c2cad569f5323dd3a10fe340e37f8c9af9d40d9ab0",
+    "S23_RCPSP_VAL_OOD": "a42ab06eed119bab9e41e7197e4a184ada3fbc4d322a8960ffc26c3bad0f30ca"
+  },
+  "n_train_observations": 1200,
+  "n_unseen_eval_observations": 1920,
+  "feature_dim_full": 87,
+  "representations": [
+    {
+      "name": "FULL_HISTORY",
+      "serialized_bytes": 845560,
+      "parameter_count": 105687,
+      "update_cost_us": 0.0,
+      "infer_cost_us": 0.0,
+      "predictive_rmse": 1.8406,
+      "predictive_auc": 0.5413,
+      "downstream_top1_regret": 2.8884,
+      "compression_ratio_vs_full_history": 1.0,
+      "rmse_loss_vs_full_history_pct": -0.0,
+      "regret_loss_vs_full_history_pct": 0.0,
+      "contradiction_recovery_steps": 31
+    },
+    {
+      "name": "EXACT_MEMOIZATION",
+      "serialized_bytes": 11584,
+      "parameter_count": 240,
+      "update_cost_us": 0.0,
+      "infer_cost_us": 0.0,
+      "predictive_rmse": 1.9698,
+      "predictive_auc": 0.5485,
+      "downstream_top1_regret": 3.0812,
+      "compression_ratio_vs_full_history": 72.99,
+      "rmse_loss_vs_full_history_pct": 7.019,
+      "regret_loss_vs_full_history_pct": 6.675,
+      "contradiction_recovery_steps": 1
+    },
+    {
+      "name": "INCREMENTAL_RIDGE_SUFF_STATS",
+      "serialized_bytes": 32072,
+      "parameter_count": 4005,
+      "update_cost_us": 26.042,
+      "infer_cost_us": 0.0,
+      "predictive_rmse": 1.8406,
+      "predictive_auc": 0.5413,
+      "downstream_top1_regret": 2.8884,
+      "max_theta_diff_vs_full_history": 0.0,
+      "compression_ratio_vs_full_history": 26.36,
+      "rmse_loss_vs_full_history_pct": -0.0,
+      "regret_loss_vs_full_history_pct": 0.0,
+      "contradiction_recovery_steps": 31
+    },
+    {
+      "name": "REPLAY_BUFFER_FIFO",
+      "serialized_bytes": 122184,
+      "parameter_count": 15269,
+      "update_cost_us": 0.0,
+      "infer_cost_us": 0.0,
+      "predictive_rmse": 2.018,
+      "predictive_auc": 0.5145,
+      "downstream_top1_regret": 2.8037,
+      "compression_ratio_vs_full_history": 6.92,
+      "rmse_loss_vs_full_history_pct": 9.638,
+      "regret_loss_vs_full_history_pct": -2.932,
+      "contradiction_recovery_steps": 14
+    },
+    {
+      "name": "RESERVOIR_SAMPLING",
+      "serialized_bytes": 122184,
+      "parameter_count": 15269,
+      "update_cost_us": 0.0,
+      "infer_cost_us": 0.0,
+      "predictive_rmse": 1.9139,
+      "predictive_auc": 0.5611,
+      "downstream_top1_regret": 2.9589,
+      "compression_ratio_vs_full_history": 6.92,
+      "rmse_loss_vs_full_history_pct": 3.982,
+      "regret_loss_vs_full_history_pct": 2.441,
+      "contradiction_recovery_steps": 37
+    },
+    {
+      "name": "CONTEXT_LOCAL_COMPRESSED_STATS",
+      "serialized_bytes": 4928,
+      "parameter_count": 600,
+      "update_cost_us": 13.021,
+      "infer_cost_us": 8.138,
+      "predictive_rmse": 1.9038,
+      "predictive_auc": 0.521,
+      "downstream_top1_regret": 2.8309,
+      "compression_ratio_vs_full_history": 171.58,
+      "rmse_loss_vs_full_history_pct": 3.433,
+      "regret_loss_vs_full_history_pct": -1.99,
+      "contradiction_recovery_steps": 3
+    },
+    {
+      "name": "LOW_RANK_BILINEAR",
+      "serialized_bytes": 544,
+      "parameter_count": 64,
+      "update_cost_us": 13.021,
+      "infer_cost_us": 0.0,
+      "predictive_rmse": 1.8253,
+      "predictive_auc": 0.5349,
+      "downstream_top1_regret": 2.7811,
+      "compression_ratio_vs_full_history": 1554.34,
+      "rmse_loss_vs_full_history_pct": -0.831,
+      "regret_loss_vs_full_history_pct": -3.714,
+      "contradiction_recovery_steps": 31
+    },
+    {
+      "name": "REVOCABLE_GRAPH_PLUS_COMPRESSED_UTILITY",
+      "serialized_bytes": 1056,
+      "parameter_count": 80,
+      "update_cost_us": 13.821,
+      "infer_cost_us": 0.3,
+      "predictive_rmse": 1.8253,
+      "predictive_auc": 0.5349,
+      "downstream_top1_regret": 2.7811,
+      "compression_ratio_vs_full_history": 800.72,
+      "rmse_loss_vs_full_history_pct": -0.831,
+      "regret_loss_vs_full_history_pct": -3.714,
+      "contradiction_recovery_steps": 1
+    }
+  ],
+  "pareto_frontier": [
+    "LOW_RANK_BILINEAR"
+  ],
+  "storage_scaling_bytes_by_N": {
+    "100": {
+      "FULL_HISTORY": 71160,
+      "INCREMENTAL_RIDGE_SUFF_STATS": 32072,
+      "REPLAY_BUFFER_FIFO_128": 102472,
+      "LOW_RANK_BILINEAR": 544
+    },
+    "1200": {
+      "FULL_HISTORY": 845560,
+      "INCREMENTAL_RIDGE_SUFF_STATS": 32072,
+      "REPLAY_BUFFER_FIFO_128": 122184,
+      "LOW_RANK_BILINEAR": 544
+    },
+    "10000": {
+      "FULL_HISTORY": 7040760,
+      "INCREMENTAL_RIDGE_SUFF_STATS": 32072,
+      "REPLAY_BUFFER_FIFO_128": 122184,
+      "LOW_RANK_BILINEAR": 544
+    }
+  },
+  "gates": {
+    "representations_clearing_2x_and_1pct_loss_gate": [
+      "INCREMENTAL_RIDGE_SUFF_STATS",
+      "LOW_RANK_BILINEAR",
+      "REVOCABLE_GRAPH_PLUS_COMPRESSED_UTILITY"
+    ],
+    "passes_preregistered_compression_gate": true
+  },
+  "elapsed_wall_sec": 4.525
+}

@@ -1,0 +1,109 @@
+{
+  "stage": "SPRINT23_FINAL_CONFIRMATION_CUSTODY_AND_EKG",
+  "paid_llm_spend_usd": 0.0,
+  "harness_seal_sha256": "f048a2f25c6190d93f95ff5cdcf133f029cbc4c9fad64ffbd1d592f017e1a237",
+  "git_custody": {
+    "parent_ca8b540d7_is_ancestor": true,
+    "current_head": "ca8b540d7",
+    "frozen_rso_and_s16_s22_modified_files": [],
+    "frozen_bytes_modified_zero": true
+  },
+  "historical_17_reserves_preserved_untouched": {
+    "01_S18_SAT_CONFIRM_ID": "UNTOUCHED",
+    "02_S18_SAT_CONFIRM_OOD": "UNTOUCHED",
+    "03_S20_RCPSP_CONFIRM_ID": "b76eb6f0c38fb1c010f6f29c7efbb4d6a728c05a821aa21bcbb13d7c6d0ed6e4",
+    "04_S20_RCPSP_CONFIRM_OOD": "d440b2776a345fe0e8f0fed551d3a3afce181a641362b1ac308c1d193edc218f",
+    "05_S20_SHIFT_CONFIRM_A_TIGHT_BOT": "09468ad57725fec94d742963e6709a5ae7a2d8933656bc3e6eb96096a1b4ba24",
+    "06_S20_SHIFT_CONFIRM_B_DEEP_SPARSE": "78fdbbd29a34532c5aa758ef5377aa8113be2f516122648d0af890d447eff478",
+    "07_S20_SHIFT_CONFIRM_C_BIMODAL_COUPLED": "0e7c1c6fabd250e64198f329b40b89884a1aa5639fa178226d68c843e8623479",
+    "08_S21_RCPSP_CONFIRM_ID": "bc0428db823d1885e0efd4530aad48204fac1a008dacac0a980b0985d207cd9f",
+    "09_S21_RCPSP_CONFIRM_OOD": "1a2ee5ff93c8c3f50634269288de7d738a960085847f4bdf95c2b01988ace8db",
+    "10_S21_SHIFT_CONFIRM_A_TIGHT_BOT": "afe5f3c6f40ffc5656d6bdc12aec50e6dcf75ae28a778d770ed0a71c3904813c",
+    "11_S21_SHIFT_CONFIRM_B_DEEP_COUPLED": "20bd6e4a99d8c121ec74ccec21f568f7e8d57da32f870a33780b661549672e8f",
+    "12_S21_SHIFT_CONFIRM_C_BIMODAL_COUPLED": "1e9567480e0d16027567ae9815f5b294064841af641c92b5e7ca7df58c6ba5af",
+    "13_S21_CDE_CONFIRM_G1_G5": "be1d485bc8662bfbede5a80ab84895a15efcbffe1a2c4e68bdd7040f6a9263f9",
+    "14_S22_RCPSP_CONFIRM_ID_OOD": "7f36704e8763fc7b|c42a35ad12739189",
+    "15_S22_SHIFT_CONFIRM_A_B_C": "88effb635e31|bf19677e858a|8ba05ec6c7b6",
+    "16_S22_CDE_RCPSP_CONFIRM_G1_G5": "92520043ea47c6703574c0c4eca6941efeea12b2350ccc5dce2e2164b418b4df",
+    "17_S22_CDE_SAT_CONFIRM_SG1_SG5": "cbf0d3d6caee30177288424f128dd2a8d6f7f9904e55bb8d371dd3ac236e4f17"
+  },
+  "s23_fresh_reserves_status": {
+    "S23_SAT_CONFIRM_LINEAGES_AND_PROBES": "PRESERVED_UNTOUCHED",
+    "S23_RCPSP_CONFIRM_ID_OOD": "PRESERVED_UNTOUCHED",
+    "S23_SHIFT_CONFIRM_A_B_C": "CONSUMED_AFTER_GATE"
+  },
+  "claim_families": {
+    "P0_custody_audit_and_s22_repro": {
+      "verdict": "PROMOTE",
+      "preserved_17_historical_reserves": 17,
+      "s22_sat_ridge_repro_exact_match": true,
+      "s22_ridge_vs_mem_cpu_red_pct": 27.78,
+      "s22_ridge_vs_mem_speedup": 1.3849
+    },
+    "P1_CKH01_contextual_sat_over_context_free": {
+      "verdict": "VERIFIED_BASELINE_ONLY",
+      "best_contextual_arm": "CONTINUOUS_RIDGE_GREEDY",
+      "probe64_vs_s22_ridge13_cpu_pct": -6.79,
+      "probe64_vs_aos_ucb_cpu_pct": -5.01,
+      "probe64_vs_aos_ucb_gain_delta_pct": -4.05468,
+      "s23_sat_confirm_executed": false
+    },
+    "P1_CKH02_cumulative_sat_experience": {
+      "verdict": "VERIFIED_BASELINE_ONLY",
+      "probe64_vs_memoryless_cpu_pct": 2.08,
+      "probe64_vs_reset_gain_delta_pct": 12.64807,
+      "probe64_vs_reset_gain_p_holm": 0.0018,
+      "aos_ucb_ckpt64_vs_ckpt0_gain_delta_pct": 18.10212,
+      "aos_ucb_ckpt64_vs_ckpt0_gain_p_holm": 0.0018,
+      "s23_sat_confirm_executed": false
+    },
+    "P2_contextual_rcpsp_interaction_utility": {
+      "verdict": "FALSIFIED",
+      "counterfactual_additive_var_pct": 0.859,
+      "counterfactual_interaction_var_pct": 0.403,
+      "r1_std_additive_auc": 0.6572,
+      "r5_interaction_auc": 0.5281,
+      "val_ood_int_ucb_vs_aos_mk_pct": 0.04,
+      "s23_rcpsp_confirm_executed": false
+    },
+    "P3_selective_unlearning_and_revocation": {
+      "verdict": "HELD",
+      "synthetic_s5_vs_ph_reset_regret_red_pct": 90.01,
+      "synthetic_s5_vs_ph_reset_p_holm": 0.001,
+      "natural_dev_best_revocable": "CONTEXT_LOCAL_REVOCABLE_CONTEXTUAL_UCB",
+      "natural_dev_vs_frozen_regret_red_pct": 52.59,
+      "natural_dev_vs_frozen_p_holm": 0.019593,
+      "natural_dev_fp_pct": 0.0,
+      "natural_dev_vs_aos_regret_red_pct": 30.15,
+      "natural_dev_vs_aos_p_holm": 0.783044,
+      "s23_shift_confirm_executed": true,
+      "natural_confirm_vs_frozen_regret_red_pct": 6.47,
+      "natural_confirm_fp_pct": 8.75
+    },
+    "P4_compression_pareto_efficiency": {
+      "verdict": "PROMOTE",
+      "passing_representations": [
+        "INCREMENTAL_RIDGE_SUFF_STATS",
+        "LOW_RANK_BILINEAR",
+        "REVOCABLE_GRAPH_PLUS_COMPRESSED_UTILITY"
+      ],
+      "pareto_frontier": [
+        "LOW_RANK_BILINEAR"
+      ]
+    },
+    "P5_integrated_cognitive_composition": {
+      "verdict": "PROMOTE",
+      "executed": true,
+      "beats_constituents_and_conventional": true,
+      "superadditive_over_additive_null": true
+    },
+    "P6_adversarial_falsification_f1_f10": {
+      "verdict": "PROMOTE",
+      "n_attacks": 10
+    }
+  },
+  "final_ekg_digest": "3e23ab97aa2391cdac1aa038aed063fa7d23f4e089daed0cbcf48e4d74e1e0e8",
+  "final_ekg_n_artifacts": 6,
+  "final_ekg_integrity_ok": true,
+  "elapsed_wall_sec": 8.361
+}
