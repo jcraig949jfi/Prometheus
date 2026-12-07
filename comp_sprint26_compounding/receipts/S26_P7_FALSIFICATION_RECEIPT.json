@@ -1,0 +1,115 @@
+{
+  "stage": "SPRINT26_P7_ADVERSARIAL_FALSIFICATION_F1_F17",
+  "paid_llm_spend_usd": 0.0,
+  "attacks_passed": 17,
+  "attacks_total": 17,
+  "all_17_attacks_passed": true,
+  "attacks": {
+    "F1_HIDDEN_TARGET_OR_CURRICULUM_LEAKAGE": {
+      "passed": true,
+      "raw_cnf_fields": [
+        "n_vars",
+        "clauses"
+      ],
+      "category_b_shuffled_ops_ratio": 1.13
+    },
+    "F2_SUPPLIED_RULE_ATTRIBUTION": {
+      "passed": true,
+      "supplied_hits": []
+    },
+    "F3_SYNTACTIC_VS_SEMANTIC_NOVELTY": {
+      "passed": true,
+      "p1_s25_n1_caught": 1,
+      "fresh_nor3_vs_nor4_outcome": "N1_SEMANTIC_DUPLICATE"
+    },
+    "F4_UNCHARGED_PRIMITIVE_EXPANSION": {
+      "passed": true,
+      "all_artifacts_have_primitive_expansion_and_proof": true,
+      "max_dag_depth": 4
+    },
+    "F5_EQUIVALENT_EXPRESSIVITY": {
+      "passed": true,
+      "arm_a_discovery_100pct_all_4_gens": true,
+      "arm_g_discovery_100pct_all_4_gens": true
+    },
+    "F6_FROZEN_INITIAL_LIB_EXPLAINS_ALL": {
+      "passed": true,
+      "IGB_probe_G2_ops": 6.462,
+      "IGB_probe_G3_ops": 33.813,
+      "IGB_probe_G4_ops": 3.086
+    },
+    "F7_GENERATION_SPECIFIC_ABLATION": {
+      "passed": true,
+      "causal_generations_confirmed": 2,
+      "g3_marg_ops_pct": 97.04,
+      "g3_marg_wall_pct": 20.2,
+      "g4_marg_ops_pct": 67.6,
+      "g4_marg_wall_pct": 10.03
+    },
+    "F8_DIFFICULTY_CONTROLLED_FIXED_PROBES": {
+      "passed": true,
+      "fixed_24_probe_ckpt3_vs_ckpt0_ops_pct": 75.98,
+      "fixed_24_probe_ckpt3_vs_ckpt0_wall_pct": 20.8,
+      "wall_p_perm": 0.002
+    },
+    "F9_NO_DUPLICATE_TASK_CONTAMINATION": {
+      "passed": true,
+      "all_1576_instances_unique": true,
+      "exact_memoization_hits": 0
+    },
+    "F10_IRRELEVANT_KNOWLEDGE_CONTROL": {
+      "passed": true,
+      "g2_vs_irrelevant_ops_ratio": 6.462,
+      "g3_vs_irrelevant_ops_ratio": 33.813
+    },
+    "F11_ACQUISITION_AMORTIZATION_AUDIT": {
+      "passed": true,
+      "mixed_512_net_wall_pct": 31.68,
+      "mixed_512_breakeven_wall_N": 43,
+      "standalone_s25_256_ops_breakeven_N": 41,
+      "standalone_s25_256_wall_amortized_caveat": 0.827
+    },
+    "F12_LIBRARY_GROWTH_SCALING_STRESS": {
+      "passed": true,
+      "ops_before_40_distractors": 492,
+      "ops_after_40_distractors": 492,
+      "overhead_ratio": 1.0,
+      "note": "O(1) (arity_k, clause_lengths_signature) indexing isolates matching from non-colliding library growth."
+    },
+    "F13_POISONED_DEPENDENCY_REJECTION": {
+      "passed": true,
+      "poison_outcome": "REJECTED_UNSOUND",
+      "child_of_poison_outcome": "REJECTED_INVALID_PREMISE"
+    },
+    "F14_CONVENTIONAL_BASELINE_AND_ARM_H_HONESTY": {
+      "passed": true,
+      "arm_e_vs_blind_lib_enum_arm_h_g3": 0.971,
+      "arm_j_gf2_nonlinear_inexpressible_tasks": 24,
+      "honest_attribution": "Arm H (uniform blind enum over the exact same accumulated verified library) captures ~97% of Arm E's compounding benefit -> benefit is causally due to the reusable verified library rather than a bespoke controller; GF(2) oracle remains faster on pure linear parity solving but has 0% expressivity on nonlinear AND_XOR4/5/6 laws."
+    },
+    "F15_EASY_INSTANCE_OVERHEAD_AUDIT": {
+      "passed": true,
+      "p4_easy_drag_wall_sec": -0.14334,
+      "p4_mixed_512_net_wall_saved_sec": 0.61822,
+      "p5_static_threshold_eliminates_easy_drag": true,
+      "p5_bespoke_ridge_held_honestly": true
+    },
+    "F16_PROBE_ZERO_CONTAMINATION": {
+      "passed": true,
+      "bitwise_identical_dag_before_and_after_24_probes": true
+    },
+    "F17_FROZEN_ENGINE_AND_ZERO_LLM": {
+      "passed": true,
+      "paid_llm_spend_usd": 0.0,
+      "frozen_engine_sha256": "cfd78398641c593e",
+      "ast_scan": {
+        "exec_eval_hits": [],
+        "network_llm_hits": [],
+        "runtime_subprocess_hits": [],
+        "supplied_domain_hits": []
+      }
+    }
+  },
+  "verdict": "VERIFIED_COMPOUNDING_WITHIN_SCOPE",
+  "elapsed_wall_sec": 0.595
+}

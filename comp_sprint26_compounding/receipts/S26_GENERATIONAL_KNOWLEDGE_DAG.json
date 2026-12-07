@@ -1,0 +1,6540 @@
+{
+  "total_artifacts": 17,
+  "max_dag_depth": 4,
+  "total_serialized_bytes": 28206,
+  "n0_syntactic_dupes_rejected": 37,
+  "n1_semantic_dupes_rejected": 0,
+  "invalid_or_poisoned_rejected": 0,
+  "nodes": [
+    {
+      "artifact_id": "S26_G0_INDEP_COMP",
+      "canonical_sha256": "1e49d93a3b787784174a619b02431965bf739bcc5ff93df6d36c3d3665f469bc",
+      "generation": 0,
+      "novelty_class": "N3_NEW_BASE_SCHEMA",
+      "arity_k": 0,
+      "relation_class": "INDEP_COMPONENTS",
+      "clause_lengths_signature": [],
+      "var_color_profile": [],
+      "canonical_clauses": [],
+      "eliminable_specs": [],
+      "sat_row_count": -1,
+      "required_premises": [],
+      "dag_depth": 0,
+      "primitive_expansion_clauses_count": 0,
+      "verification_certificate": {
+        "method": "zero_crossing_clauses_graph_partition"
+      },
+      "acquisition_prim_ops": 170,
+      "acquisition_wall_sec": 0.0,
+      "mathematical_validity": "VERIFIED_EXACT",
+      "deployment_eligible": true,
+      "dependency_retention_required": false,
+      "runtime_uses": 0,
+      "runtime_ops_saved": 0,
+      "serialized_bytes": 711
+    },
+    {
+      "artifact_id": "S26_G0_K2_TOTAL_799a7e57",
+      "canonical_sha256": "799a7e57196541d04971a6a98dd15faf4108c1f2a944a65451eb0ce7c1c91dbf",
+      "generation": 0,
+      "novelty_class": "N3_NEW_BASE_SCHEMA",
+      "arity_k": 2,
+      "relation_class": "TOTAL_FUNCTIONAL",
+      "clause_lengths_signature": [
+        2,
+        2
+      ],
+      "var_color_profile": [
+        [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      ],
+      "canonical_clauses": [
+        [
+          -1,
+          -2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "eliminable_specs": [
+        {
+          "elim_var_local": 1,
+          "input_vars_local": [
+            2
+          ],
+          "depends_on_input_positions": [
+            0
+          ],
+          "truth_table_bits": [
+            1,
+            0
+          ],
+          "cnf_replace_pos": [
+            [
+              -1
+            ]
+          ],
+          "cnf_replace_neg": [
+            [
+              1
+            ]
+          ],
+          "is_constant": false
+        },
+        {
+          "elim_var_local": 2,
+          "input_vars_local": [
+            1
+          ],
+          "depends_on_input_positions": [
+            0
+          ],
+          "truth_table_bits": [
+            1,
+            0
+          ],
+          "cnf_replace_pos": [
+            [
+              -1
+            ]
+          ],
+          "cnf_replace_neg": [
+            [
+              1
+            ]
+          ],
+          "is_constant": false
+        }
+      ],
+      "sat_row_count": 2,
+      "required_premises": [],
+      "dag_depth": 0,
+      "primitive_expansion_clauses_count": 2,
+      "verification_certificate": {
+        "method": "exact_2k_truth_table_and_prime_implicate",
+        "rows_checked": 4
+      },
+      "acquisition_prim_ops": 23,
+      "acquisition_wall_sec": 0.0,
+      "mathematical_validity": "VERIFIED_EXACT",
+      "deployment_eligible": true,
+      "dependency_retention_required": true,
+      "runtime_uses": 4,
+      "runtime_ops_saved": 0,
+      "serialized_bytes": 1112
+    },
+    {
+      "artifact_id": "S26_G0_K2_TOTAL_ad9c903c",
+      "canonical_sha256": "ad9c903ca119ced4b634317bc04b7def360cdd8342b198318de1a77378e86bc4",
+      "generation": 0,
+      "novelty_class": "N3_NEW_BASE_SCHEMA",
+      "arity_k": 2,
+      "relation_class": "TOTAL_FUNCTIONAL",
+      "clause_lengths_signature": [
+        2,
+        2
+      ],
+      "var_color_profile": [
+        [
+          [],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      ],
+      "canonical_clauses": [
+        [
+          -1,
+          -2
+        ],
+        [
+          -1,
+          2
+        ]
+      ],
+      "eliminable_specs": [
+        {
+          "elim_var_local": 1,
+          "input_vars_local": [
+            2
+          ],
+          "depends_on_input_positions": [],
+          "truth_table_bits": [
+            0,
+            0
+          ],
+          "cnf_replace_pos": [
+            []
+          ],
+          "cnf_replace_neg": [],
+          "is_constant": true
+        }
+      ],
+      "sat_row_count": 2,
+      "required_premises": [],
+      "dag_depth": 0,
+      "primitive_expansion_clauses_count": 2,
+      "verification_certificate": {
+        "method": "exact_2k_truth_table_and_prime_implicate",
+        "rows_checked": 4
+      },
+      "acquisition_prim_ops": 22,
+      "acquisition_wall_sec": 0.0,
+      "mathematical_validity": "VERIFIED_EXACT",
+      "deployment_eligible": true,
+      "dependency_retention_required": true,
+      "runtime_uses": 1,
+      "runtime_ops_saved": 0,
+      "serialized_bytes": 936
+    },
+    {
+      "artifact_id": "S26_G0_K3_TOTAL_0e9836b6",
+      "canonical_sha256": "0e9836b657769b9ffe31e5249a17615a8ef00b41057aa680e8ec1470854d60d2",
+      "generation": 0,
+      "novelty_class": "N3_NEW_BASE_SCHEMA",
+      "arity_k": 3,
+      "relation_class": "TOTAL_FUNCTIONAL",
+      "clause_lengths_signature": [
+        2,
+        2,
+        3
+      ],
+      "var_color_profile": [
+        [
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ],
+        [
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            3
+          ]
+        ]
+      ],
+      "canonical_clauses": [
+        [
+          -2,
+          -3
+        ],
+        [
+          -1,
+          -3
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "eliminable_specs": [
+        {
+          "elim_var_local": 3,
+          "input_vars_local": [
+            1,
+            2
+          ],
+          "depends_on_input_positions": [
+            0,
+            1
+          ],
+          "truth_table_bits": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "cnf_replace_pos": [
+            [
+              -2
+            ],
+            [
+              -1
+            ]
+          ],
+          "cnf_replace_neg": [
+            [
+              1,
+              2
+            ]
+          ],
+          "is_constant": false
+        }
+      ],
+      "sat_row_count": 4,
+      "required_premises": [],
+      "dag_depth": 0,
+      "primitive_expansion_clauses_count": 3,
+      "verification_certificate": {
+        "method": "exact_2k_truth_table_and_prime_implicate",
+        "rows_checked": 8
+      },
+      "acquisition_prim_ops": 99,
+      "acquisition_wall_sec": 0.0,
+      "mathematical_validity": "VERIFIED_EXACT",
+      "deployment_eligible": true,
+      "dependency_retention_required": true,
+      "runtime_uses": 1,
+      "runtime_ops_saved": 0,
+      "serialized_bytes": 980
+    },
+    {
+      "artifact_id": "S26_G0_K3_TOTAL_5a7a1349",
+      "canonical_sha256": "5a7a134956f62aeb671937793648d07f6bb321d6cc5a70222a6b11d6a403cf7c",
+      "generation": 0,
+      "novelty_class": "N3_NEW_BASE_SCHEMA",
+      "arity_k": 3,
+      "relation_class": "TOTAL_FUNCTIONAL",
+      "clause_lengths_signature": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "var_color_profile": [
+        [
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        [
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        [
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      ],
+      "canonical_clauses": [
+        [
+          -1,
+          -2,
+          -3
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          2,
+          -3
+        ]
+      ],
+      "eliminable_specs": [
+        {
+          "elim_var_local": 1,
+          "input_vars_local": [
+            2,
+            3
+          ],
+          "depends_on_input_positions": [
+            0,
+            1
+          ],
+          "truth_table_bits": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "cnf_replace_pos": [
+            [
+              -1,
+              -2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "cnf_replace_neg": [
+            [
+              -1,
+              2
+            ],
+            [
+              1,
+              -2
+            ]
+          ],
+          "is_constant": false
+        },
+        {
+          "elim_var_local": 2,
+          "input_vars_local": [
+            1,
+            3
+          ],
+          "depends_on_input_positions": [
+            0,
+            1
+          ],
+          "truth_table_bits": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "cnf_replace_pos": [
+            [
+              -1,
+              -2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "cnf_replace_neg": [
+            [
+              -1,
+              2
+            ],
+            [
+              1,
+              -2
+            ]
+          ],
+          "is_constant": false
+        },
+        {
+          "elim_var_local": 3,
+          "input_vars_local": [
+            1,
+            2
+          ],
+          "depends_on_input_positions": [
+            0,
+            1
+          ],
+          "truth_table_bits": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "cnf_replace_pos": [
+            [
+              -1,
+              -2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "cnf_replace_neg": [
+            [
+              -1,
+              2
+            ],
+            [
+              1,
+              -2
+            ]
+          ],
+          "is_constant": false
+        }
+      ],
+      "sat_row_count": 4,
+      "required_premises": [],
+      "dag_depth": 0,
+      "primitive_expansion_clauses_count": 4,
+      "verification_certificate": {
+        "method": "exact_2k_truth_table_and_prime_implicate",
+        "rows_checked": 8
+      },
+      "acquisition_prim_ops": 200,
+      "acquisition_wall_sec": 0.0,
+      "mathematical_validity": "VERIFIED_EXACT",
+      "deployment_eligible": true,
+      "dependency_retention_required": true,
+      "runtime_uses": 8,
+      "runtime_ops_saved": 0,
+      "serialized_bytes": 1415
+    },
+    {
+      "artifact_id": "S26_G0_K4_TF_cc05f33b",
+      "canonical_sha256": "cc05f33bc77aea765daaaf74cbf4266ebec59f5c6eb3a1dde7a3e1c4343ae293",
+      "generation": 0,
+      "novelty_class": "N2_DERIVED_ABSTRACTION",
+      "arity_k": 4,
+      "relation_class": "TOTAL_FUNCTIONAL",
+      "clause_lengths_signature": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "var_color_profile": [
+        [
+          [
+            4,
+            4,
+            4,
+            4
+          ],
+          [
+            4,
+            4,
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            4,
+            4,
+            4,
+            4
+          ],
+          [
+            4,
+            4,
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            4,
+            4,
+            4,
+            4
+          ],
+          [
+            4,
+            4,
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            4,
+            4,
+            4,
+            4
+          ],
+          [
+            4,
+            4,
+            4,
+            4
+          ]
+        ]
+      ],
+      "canonical_clauses": [
+        [
+          -1,
+          -2,
+          -3,
+          -4
+        ],
+        [
+          -1,
+          -2,
+          3,
+          4
+        ],
+        [
+          -1,
+          2,
+          -3,
+          4
+        ],
+        [
+          -1,
+          2,
+          3,
+          -4
+        ],
+        [
+          1,
+          -2,
+          -3,
+          4
+        ],
+        [
+          1,
+          -2,
+          3,
+          -4
+        ],
+        [
+          1,
+          2,
+          -3,
+          -4
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "eliminable_specs": [
+        {
+          "elim_var_local": 1,
+          "input_vars_local": [
+            2,
+            3,
+            4
+          ],
+          "depends_on_input_positions": [
+            0,
+            1,
+            2
+          ],
+          "truth_table_bits": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "is_constant": false
+        },
+        {
+          "elim_var_local": 2,
+          "input_vars_local": [
+            1,
+            3,
+            4
+          ],
+          "depends_on_input_positions": [
+            0,
+            1,
+            2
+          ],
+          "truth_table_bits": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "is_constant": false
+        },
+        {
+          "elim_var_local": 3,
+          "input_vars_local": [
+            1,
+            2,
+            4
+          ],
+          "depends_on_input_positions": [
+            0,
+            1,
+            2
+          ],
+          "truth_table_bits": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "is_constant": false
+        },
+        {
+          "elim_var_local": 4,
+          "input_vars_local": [
+            1,
+            2,
+            3
+          ],
+          "depends_on_input_positions": [
+            0,
+            1,
+            2
+          ],
+          "truth_table_bits": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "is_constant": false
+        }
+      ],
+      "sat_row_count": 8,
+      "required_premises": [
+        "S26_G0_K3_TOTAL_5a7a1349"
+      ],
+      "dag_depth": 1,
+      "primitive_expansion_clauses_count": 8,
+      "verification_certificate": {
+        "method": "exact_2k_truth_table_and_prime_implicate",
+        "rows_checked": 16
+      },
+      "acquisition_prim_ops": 68,
+      "acquisition_wall_sec": 0.0,
+      "mathematical_validity": "VERIFIED_EXACT",
+      "deployment_eligible": true,
+      "dependency_retention_required": true,
+      "runtime_uses": 2,
+      "runtime_ops_saved": 0,
+      "serialized_bytes": 1528
+    },
+    {
+      "artifact_id": "S26_G1_K4_TF_fff4602e",
+      "canonical_sha256": "fff4602e37861047b2a175d82cfde7f332e7a3b3494e4f204c47840ba4adf477",
+      "generation": 1,
+      "novelty_class": "N2_DERIVED_ABSTRACTION",
+      "arity_k": 4,
+      "relation_class": "TOTAL_FUNCTIONAL",
+      "clause_lengths_signature": [
+        3,
+        3,
+        3,
+        3,
+        4,
+        4
+      ],
+      "var_color_profile": [
+        [
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            3,
+            3,
+            4
+          ],
+          [
+            3,
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            3,
+            3,
+            4
+          ],
+          [
+            3,
+            3,
+            4
+          ]
+        ]
+      ],
+      "canonical_clauses": [
+        [
+          1,
+          -3,
+          -4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          -3,
+          -4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          -1,
+          -2,
+          -3,
+          4
+        ],
+        [
+          -1,
+          -2,
+          3,
+          -4
+        ]
+      ],
+      "eliminable_specs": [
+        {
+          "elim_var_local": 3,
+          "input_vars_local": [
+            1,
+            2,
+            4
+          ],
+          "depends_on_input_positions": [
+            0,
+            1,
+            2
+          ],
+          "truth_table_bits": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "is_constant": false
+        },
+        {
+          "elim_var_local": 4,
+          "input_vars_local": [
+            1,
+            2,
+            3
+          ],
+          "depends_on_input_positions": [
+            0,
+            1,
+            2
+          ],
+          "truth_table_bits": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "is_constant": false
+        }
+      ],
+      "sat_row_count": 8,
+      "required_premises": [
+        "S26_G0_K3_TOTAL_0e9836b6",
+        "S26_G0_K3_TOTAL_5a7a1349"
+      ],
+      "dag_depth": 1,
+      "primitive_expansion_clauses_count": 6,
+      "verification_certificate": {
+        "method": "exact_2k_truth_table_and_prime_implicate",
+        "rows_checked": 16
+      },
+      "acquisition_prim_ops": 60,
+      "acquisition_wall_sec": 0.0,
+      "mathematical_validity": "VERIFIED_EXACT",
+      "deployment_eligible": true,
+      "dependency_retention_required": true,
+      "runtime_uses": 1,
+      "runtime_ops_saved": 0,
+      "serialized_bytes": 1209
+    },
+    {
+      "artifact_id": "S26_G1_K4_UNSAT_55fd4824",
+      "canonical_sha256": "55fd48241862e68eca1270cb15730bc69e92b09a3292237758c95e70dec24b91",
+      "generation": 1,
+      "novelty_class": "N2_DERIVED_ABSTRACTION",
+      "arity_k": 4,
+      "relation_class": "LOCAL_UNSAT",
+      "clause_lengths_signature": [
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "var_color_profile": [
+        [
+          [
+            2,
+            3,
+            3
+          ],
+          [
+            2,
+            3,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            3,
+            3
+          ],
+          [
+            2,
+            3,
+            3
+          ]
+        ],
+        [
+          [
+            3,
+            3,
+            3,
+            3
+          ],
+          [
+            3,
+            3,
+            3,
+            3
+          ]
+        ],
+        [
+          [
+            3,
+            3,
+            3,
+            3
+          ],
+          [
+            3,
+            3,
+            3,
+            3
+          ]
+        ]
+      ],
+      "canonical_clauses": [
+        [
+          -1,
+          2
+        ],
+        [
+          1,
+          -2
+        ],
+        [
+          -2,
+          -3,
+          -4
+        ],
+        [
+          -2,
+          3,
+          4
+        ],
+        [
+          -1,
+          -3,
+          4
+        ],
+        [
+          -1,
+          3,
+          -4
+        ],
+        [
+          1,
+          -3,
+          -4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          -3,
+          4
+        ],
+        [
+          2,
+          3,
+          -4
+        ]
+      ],
+      "eliminable_specs": [],
+      "sat_row_count": 0,
+      "required_premises": [
+        "S26_G0_K2_TOTAL_799a7e57",
+        "S26_G0_K3_TOTAL_5a7a1349"
+      ],
+      "dag_depth": 1,
+      "primitive_expansion_clauses_count": 10,
+      "verification_certificate": {
+        "method": "exact_algebraic_functional_cycle_unsat",
+        "rows_checked": 8
+      },
+      "acquisition_prim_ops": 28,
+      "acquisition_wall_sec": 0.0,
+      "mathematical_validity": "VERIFIED_EXACT",
+      "deployment_eligible": true,
+      "dependency_retention_required": false,
+      "runtime_uses": 0,
+      "runtime_ops_saved": 0,
+      "serialized_bytes": 974
+    },
+    {
+      "artifact_id": "S26_G2_K5_TF_b03b43e4",
+      "canonical_sha256": "b03b43e4fcb37b03963b3815aa57e66cdcd55264dd8e0c9b1fc66768cdb828ab",
+      "generation": 2,
+      "novelty_class": "N2_DERIVED_ABSTRACTION",
+      "arity_k": 5,
+      "relation_class": "TOTAL_FUNCTIONAL",
+      "clause_lengths_signature": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "var_color_profile": [
+        [
+          [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ]
+        ],
+        [
+          [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ]
+        ],
+        [
+          [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ]
+        ],
+        [
+          [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ]
+        ],
+        [
+          [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ]
+        ]
+      ],
+      "canonical_clauses": [
+        [
+          -1,
+          -2,
+          -3,
+          -4,
+          5
+        ],
+        [
+          -1,
+          -2,
+          -3,
+          4,
+          -5
+        ],
+        [
+          -1,
+          -2,
+          3,
+          -4,
+          -5
+        ],
+        [
+          -1,
+          -2,
+          3,
+          4,
+          5
+        ],
+        [
+          -1,
+          2,
+          -3,
+          -4,
+          -5
+        ],
+        [
+          -1,
+          2,
+          -3,
+          4,
+          5
+        ],
+        [
+          -1,
+          2,
+          3,
+          -4,
+          5
+        ],
+        [
+          -1,
+          2,
+          3,
+          4,
+          -5
+        ],
+        [
+          1,
+          -2,
+          -3,
+          -4,
+          -5
+        ],
+        [
+          1,
+          -2,
+          -3,
+          4,
+          5
+        ],
+        [
+          1,
+          -2,
+          3,
+          -4,
+          5
+        ],
+        [
+          1,
+          -2,
+          3,
+          4,
+          -5
+        ],
+        [
+          1,
+          2,
+          -3,
+          -4,
+          5
+        ],
+        [
+          1,
+          2,
+          -3,
+          4,
+          -5
+        ],
+        [
+          1,
+          2,
+          3,
+          -4,
+          -5
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "eliminable_specs": [
+        {
+          "elim_var_local": 1,
+          "input_vars_local": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "depends_on_input_positions": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "truth_table_bits": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "is_constant": false
+        },
+        {
+          "elim_var_local": 2,
+          "input_vars_local": [
+            1,
+            3,
+            4,
+            5
+          ],
+          "depends_on_input_positions": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "truth_table_bits": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "is_constant": false
+        },
+        {
+          "elim_var_local": 3,
+          "input_vars_local": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "depends_on_input_positions": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "truth_table_bits": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "is_constant": false
+        },
+        {
+          "elim_var_local": 4,
+          "input_vars_local": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "depends_on_input_positions": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "truth_table_bits": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "is_constant": false
+        },
+        {
+          "elim_var_local": 5,
+          "input_vars_local": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "depends_on_input_positions": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "truth_table_bits": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "is_constant": false
+        }
+      ],
+      "sat_row_count": 16,
+      "required_premises": [
+        "S26_G0_K3_TOTAL_5a7a1349",
+        "S26_G0_K4_TF_cc05f33b"
+      ],
+      "dag_depth": 2,
+      "primitive_expansion_clauses_count": 16,
+      "verification_certificate": {
+        "method": "exact_2k_truth_table_and_prime_implicate",
+        "rows_checked": 32
+      },
+      "acquisition_prim_ops": 148,
+      "acquisition_wall_sec": 0.0,
+      "mathematical_validity": "VERIFIED_EXACT",
+      "deployment_eligible": true,
+      "dependency_retention_required": true,
+      "runtime_uses": 2,
+      "runtime_ops_saved": 0,
+      "serialized_bytes": 2051
+    },
+    {
+      "artifact_id": "S26_G2_K5_TF_fc722858",
+      "canonical_sha256": "fc722858261c7750352cc3f7dddb79821ca654f82f1dfafd29624b686c5aa7ed",
+      "generation": 2,
+      "novelty_class": "N2_DERIVED_ABSTRACTION",
+      "arity_k": 5,
+      "relation_class": "TOTAL_FUNCTIONAL",
+      "clause_lengths_signature": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5
+      ],
+      "var_color_profile": [
+        [
+          [
+            4,
+            4,
+            4,
+            4
+          ],
+          [
+            5,
+            5,
+            5,
+            5
+          ]
+        ],
+        [
+          [
+            4,
+            4,
+            4,
+            4
+          ],
+          [
+            5,
+            5,
+            5,
+            5
+          ]
+        ],
+        [
+          [
+            4,
+            4,
+            4,
+            4,
+            5,
+            5
+          ],
+          [
+            4,
+            4,
+            4,
+            4,
+            5,
+            5
+          ]
+        ],
+        [
+          [
+            4,
+            4,
+            4,
+            4,
+            5,
+            5
+          ],
+          [
+            4,
+            4,
+            4,
+            4,
+            5,
+            5
+          ]
+        ],
+        [
+          [
+            4,
+            4,
+            4,
+            4,
+            5,
+            5
+          ],
+          [
+            4,
+            4,
+            4,
+            4,
+            5,
+            5
+          ]
+        ]
+      ],
+      "canonical_clauses": [
+        [
+          1,
+          -3,
+          -4,
+          5
+        ],
+        [
+          1,
+          -3,
+          4,
+          -5
+        ],
+        [
+          1,
+          3,
+          -4,
+          -5
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ],
+        [
+          2,
+          -3,
+          -4,
+          5
+        ],
+        [
+          2,
+          -3,
+          4,
+          -5
+        ],
+        [
+          2,
+          3,
+          -4,
+          -5
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          -1,
+          -2,
+          -3,
+          -4,
+          -5
+        ],
+        [
+          -1,
+          -2,
+          -3,
+          4,
+          5
+        ],
+        [
+          -1,
+          -2,
+          3,
+          -4,
+          5
+        ],
+        [
+          -1,
+          -2,
+          3,
+          4,
+          -5
+        ]
+      ],
+      "eliminable_specs": [
+        {
+          "elim_var_local": 3,
+          "input_vars_local": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "depends_on_input_positions": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "truth_table_bits": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "is_constant": false
+        },
+        {
+          "elim_var_local": 4,
+          "input_vars_local": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "depends_on_input_positions": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "truth_table_bits": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "is_constant": false
+        },
+        {
+          "elim_var_local": 5,
+          "input_vars_local": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "depends_on_input_positions": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "truth_table_bits": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "is_constant": false
+        }
+      ],
+      "sat_row_count": 16,
+      "required_premises": [
+        "S26_G0_K3_TOTAL_5a7a1349",
+        "S26_G1_K4_TF_fff4602e"
+      ],
+      "dag_depth": 2,
+      "primitive_expansion_clauses_count": 12,
+      "verification_certificate": {
+        "method": "exact_2k_truth_table_and_prime_implicate",
+        "rows_checked": 32
+      },
+      "acquisition_prim_ops": 128,
+      "acquisition_wall_sec": 0.0,
+      "mathematical_validity": "VERIFIED_EXACT",
+      "deployment_eligible": true,
+      "dependency_retention_required": true,
+      "runtime_uses": 1,
+      "runtime_ops_saved": 0,
+      "serialized_bytes": 1585
+    },
+    {
+      "artifact_id": "S26_G2_K5_UNSAT_9af227b1",
+      "canonical_sha256": "9af227b1b5a48d79e87359277cb0b24eae5c6be2ca9d6e0f033f4f68766d1a18",
+      "generation": 2,
+      "novelty_class": "N2_DERIVED_ABSTRACTION",
+      "arity_k": 5,
+      "relation_class": "LOCAL_UNSAT",
+      "clause_lengths_signature": [
+        2,
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "var_color_profile": [
+        [
+          [
+            2,
+            4,
+            4,
+            4,
+            4
+          ],
+          [
+            2,
+            4,
+            4,
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            4,
+            4,
+            4,
+            4
+          ],
+          [
+            2,
+            4,
+            4,
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        ]
+      ],
+      "canonical_clauses": [
+        [
+          -1,
+          2
+        ],
+        [
+          1,
+          -2
+        ],
+        [
+          -2,
+          -3,
+          -4,
+          5
+        ],
+        [
+          -2,
+          -3,
+          4,
+          -5
+        ],
+        [
+          -2,
+          3,
+          -4,
+          -5
+        ],
+        [
+          -2,
+          3,
+          4,
+          5
+        ],
+        [
+          -1,
+          -3,
+          -4,
+          -5
+        ],
+        [
+          -1,
+          -3,
+          4,
+          5
+        ],
+        [
+          -1,
+          3,
+          -4,
+          5
+        ],
+        [
+          -1,
+          3,
+          4,
+          -5
+        ],
+        [
+          1,
+          -3,
+          -4,
+          5
+        ],
+        [
+          1,
+          -3,
+          4,
+          -5
+        ],
+        [
+          1,
+          3,
+          -4,
+          -5
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ],
+        [
+          2,
+          -3,
+          -4,
+          -5
+        ],
+        [
+          2,
+          -3,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          -4,
+          5
+        ],
+        [
+          2,
+          3,
+          4,
+          -5
+        ]
+      ],
+      "eliminable_specs": [],
+      "sat_row_count": 0,
+      "required_premises": [
+        "S26_G0_K2_TOTAL_799a7e57",
+        "S26_G0_K4_TF_cc05f33b"
+      ],
+      "dag_depth": 2,
+      "primitive_expansion_clauses_count": 18,
+      "verification_certificate": {
+        "method": "exact_algebraic_functional_cycle_unsat",
+        "rows_checked": 16
+      },
+      "acquisition_prim_ops": 52,
+      "acquisition_wall_sec": 0.0,
+      "mathematical_validity": "VERIFIED_EXACT",
+      "deployment_eligible": true,
+      "dependency_retention_required": false,
+      "runtime_uses": 0,
+      "runtime_ops_saved": 0,
+      "serialized_bytes": 1190
+    },
+    {
+      "artifact_id": "S26_G3_K6_TF_2aea45e5",
+      "canonical_sha256": "2aea45e52507f0505d3dbdfa3bcade9804984c181e1e41746d2d5e726c1de69b",
+      "generation": 3,
+      "novelty_class": "N2_DERIVED_ABSTRACTION",
+      "arity_k": 6,
+      "relation_class": "TOTAL_FUNCTIONAL",
+      "clause_lengths_signature": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "var_color_profile": [
+        [
+          [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ]
+        ],
+        [
+          [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ]
+        ],
+        [
+          [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ]
+        ],
+        [
+          [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ]
+        ],
+        [
+          [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ]
+        ],
+        [
+          [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ]
+        ]
+      ],
+      "canonical_clauses": [
+        [
+          -1,
+          -2,
+          -3,
+          -4,
+          -5,
+          6
+        ],
+        [
+          -1,
+          -2,
+          -3,
+          -4,
+          5,
+          -6
+        ],
+        [
+          -1,
+          -2,
+          -3,
+          4,
+          -5,
+          -6
+        ],
+        [
+          -1,
+          -2,
+          -3,
+          4,
+          5,
+          6
+        ],
+        [
+          -1,
+          -2,
+          3,
+          -4,
+          -5,
+          -6
+        ],
+        [
+          -1,
+          -2,
+          3,
+          -4,
+          5,
+          6
+        ],
+        [
+          -1,
+          -2,
+          3,
+          4,
+          -5,
+          6
+        ],
+        [
+          -1,
+          -2,
+          3,
+          4,
+          5,
+          -6
+        ],
+        [
+          -1,
+          2,
+          -3,
+          -4,
+          -5,
+          -6
+        ],
+        [
+          -1,
+          2,
+          -3,
+          -4,
+          5,
+          6
+        ],
+        [
+          -1,
+          2,
+          -3,
+          4,
+          -5,
+          6
+        ],
+        [
+          -1,
+          2,
+          -3,
+          4,
+          5,
+          -6
+        ],
+        [
+          -1,
+          2,
+          3,
+          -4,
+          -5,
+          6
+        ],
+        [
+          -1,
+          2,
+          3,
+          -4,
+          5,
+          -6
+        ],
+        [
+          -1,
+          2,
+          3,
+          4,
+          -5,
+          -6
+        ],
+        [
+          -1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          -2,
+          -3,
+          -4,
+          -5,
+          -6
+        ],
+        [
+          1,
+          -2,
+          -3,
+          -4,
+          5,
+          6
+        ],
+        [
+          1,
+          -2,
+          -3,
+          4,
+          -5,
+          6
+        ],
+        [
+          1,
+          -2,
+          -3,
+          4,
+          5,
+          -6
+        ],
+        [
+          1,
+          -2,
+          3,
+          -4,
+          -5,
+          6
+        ],
+        [
+          1,
+          -2,
+          3,
+          -4,
+          5,
+          -6
+        ],
+        [
+          1,
+          -2,
+          3,
+          4,
+          -5,
+          -6
+        ],
+        [
+          1,
+          -2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          -3,
+          -4,
+          -5,
+          6
+        ],
+        [
+          1,
+          2,
+          -3,
+          -4,
+          5,
+          -6
+        ],
+        [
+          1,
+          2,
+          -3,
+          4,
+          -5,
+          -6
+        ],
+        [
+          1,
+          2,
+          -3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          -4,
+          -5,
+          -6
+        ],
+        [
+          1,
+          2,
+          3,
+          -4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          -5,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          -6
+        ]
+      ],
+      "eliminable_specs": [
+        {
+          "elim_var_local": 1,
+          "input_vars_local": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "depends_on_input_positions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "truth_table_bits": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "is_constant": false
+        },
+        {
+          "elim_var_local": 2,
+          "input_vars_local": [
+            1,
+            3,
+            4,
+            5,
+            6
+          ],
+          "depends_on_input_positions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "truth_table_bits": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "is_constant": false
+        },
+        {
+          "elim_var_local": 3,
+          "input_vars_local": [
+            1,
+            2,
+            4,
+            5,
+            6
+          ],
+          "depends_on_input_positions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "truth_table_bits": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "is_constant": false
+        },
+        {
+          "elim_var_local": 4,
+          "input_vars_local": [
+            1,
+            2,
+            3,
+            5,
+            6
+          ],
+          "depends_on_input_positions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "truth_table_bits": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "is_constant": false
+        },
+        {
+          "elim_var_local": 5,
+          "input_vars_local": [
+            1,
+            2,
+            3,
+            4,
+            6
+          ],
+          "depends_on_input_positions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "truth_table_bits": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "is_constant": false
+        },
+        {
+          "elim_var_local": 6,
+          "input_vars_local": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "depends_on_input_positions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "truth_table_bits": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "is_constant": false
+        }
+      ],
+      "sat_row_count": 32,
+      "required_premises": [
+        "S26_G0_K3_TOTAL_5a7a1349",
+        "S26_G2_K5_TF_b03b43e4"
+      ],
+      "dag_depth": 3,
+      "primitive_expansion_clauses_count": 32,
+      "verification_certificate": {
+        "method": "exact_2k_truth_table_and_prime_implicate",
+        "rows_checked": 64
+      },
+      "acquisition_prim_ops": 324,
+      "acquisition_wall_sec": 0.0,
+      "mathematical_validity": "VERIFIED_EXACT",
+      "deployment_eligible": true,
+      "dependency_retention_required": true,
+      "runtime_uses": 1,
+      "runtime_ops_saved": 0,
+      "serialized_bytes": 3003
+    },
+    {
+      "artifact_id": "S26_G3_K6_TF_c64419b9",
+      "canonical_sha256": "c64419b95f4276c2c41bc19839cd472401dada24a8975f126d1f1d2d008dfeb6",
+      "generation": 3,
+      "novelty_class": "N2_DERIVED_ABSTRACTION",
+      "arity_k": 6,
+      "relation_class": "TOTAL_FUNCTIONAL",
+      "clause_lengths_signature": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "var_color_profile": [
+        [
+          [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ]
+        ],
+        [
+          [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ]
+        ],
+        [
+          [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6,
+            6,
+            6,
+            6
+          ],
+          [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6,
+            6,
+            6,
+            6
+          ]
+        ],
+        [
+          [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6,
+            6,
+            6,
+            6
+          ],
+          [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6,
+            6,
+            6,
+            6
+          ]
+        ],
+        [
+          [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6,
+            6,
+            6,
+            6
+          ],
+          [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6,
+            6,
+            6,
+            6
+          ]
+        ],
+        [
+          [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6,
+            6,
+            6,
+            6
+          ],
+          [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6,
+            6,
+            6,
+            6
+          ]
+        ]
+      ],
+      "canonical_clauses": [
+        [
+          1,
+          -3,
+          -4,
+          -5,
+          6
+        ],
+        [
+          1,
+          -3,
+          -4,
+          5,
+          -6
+        ],
+        [
+          1,
+          -3,
+          4,
+          -5,
+          -6
+        ],
+        [
+          1,
+          -3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          3,
+          -4,
+          -5,
+          -6
+        ],
+        [
+          1,
+          3,
+          -4,
+          5,
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          -5,
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          -6
+        ],
+        [
+          2,
+          -3,
+          -4,
+          -5,
+          6
+        ],
+        [
+          2,
+          -3,
+          -4,
+          5,
+          -6
+        ],
+        [
+          2,
+          -3,
+          4,
+          -5,
+          -6
+        ],
+        [
+          2,
+          -3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          -4,
+          -5,
+          -6
+        ],
+        [
+          2,
+          3,
+          -4,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          -5,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          -6
+        ],
+        [
+          -1,
+          -2,
+          -3,
+          -4,
+          -5,
+          -6
+        ],
+        [
+          -1,
+          -2,
+          -3,
+          -4,
+          5,
+          6
+        ],
+        [
+          -1,
+          -2,
+          -3,
+          4,
+          -5,
+          6
+        ],
+        [
+          -1,
+          -2,
+          -3,
+          4,
+          5,
+          -6
+        ],
+        [
+          -1,
+          -2,
+          3,
+          -4,
+          -5,
+          6
+        ],
+        [
+          -1,
+          -2,
+          3,
+          -4,
+          5,
+          -6
+        ],
+        [
+          -1,
+          -2,
+          3,
+          4,
+          -5,
+          -6
+        ],
+        [
+          -1,
+          -2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "eliminable_specs": [
+        {
+          "elim_var_local": 3,
+          "input_vars_local": [
+            1,
+            2,
+            4,
+            5,
+            6
+          ],
+          "depends_on_input_positions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "truth_table_bits": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "is_constant": false
+        },
+        {
+          "elim_var_local": 4,
+          "input_vars_local": [
+            1,
+            2,
+            3,
+            5,
+            6
+          ],
+          "depends_on_input_positions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "truth_table_bits": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "is_constant": false
+        },
+        {
+          "elim_var_local": 5,
+          "input_vars_local": [
+            1,
+            2,
+            3,
+            4,
+            6
+          ],
+          "depends_on_input_positions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "truth_table_bits": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "is_constant": false
+        },
+        {
+          "elim_var_local": 6,
+          "input_vars_local": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "depends_on_input_positions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "truth_table_bits": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "is_constant": false
+        }
+      ],
+      "sat_row_count": 32,
+      "required_premises": [
+        "S26_G0_K3_TOTAL_5a7a1349",
+        "S26_G2_K5_TF_fc722858"
+      ],
+      "dag_depth": 3,
+      "primitive_expansion_clauses_count": 24,
+      "verification_certificate": {
+        "method": "exact_2k_truth_table_and_prime_implicate",
+        "rows_checked": 64
+      },
+      "acquisition_prim_ops": 276,
+      "acquisition_wall_sec": 0.0,
+      "mathematical_validity": "VERIFIED_EXACT",
+      "deployment_eligible": true,
+      "dependency_retention_required": true,
+      "runtime_uses": 1,
+      "runtime_ops_saved": 0,
+      "serialized_bytes": 2287
+    },
+    {
+      "artifact_id": "S26_G3_K6_UNSAT_9d92ea75",
+      "canonical_sha256": "9d92ea75f41ae2e76e8f57296fc08c1bbf4827530a9e1357aff869ff2cd84684",
+      "generation": 3,
+      "novelty_class": "N2_DERIVED_ABSTRACTION",
+      "arity_k": 6,
+      "relation_class": "LOCAL_UNSAT",
+      "clause_lengths_signature": [
+        2,
+        2,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "var_color_profile": [
+        [
+          [
+            2,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          [
+            2,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ]
+        ],
+        [
+          [
+            2,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          [
+            2,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ]
+        ],
+        [
+          [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ]
+        ],
+        [
+          [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ]
+        ],
+        [
+          [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ]
+        ],
+        [
+          [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ]
+        ]
+      ],
+      "canonical_clauses": [
+        [
+          -1,
+          2
+        ],
+        [
+          1,
+          -2
+        ],
+        [
+          -2,
+          -3,
+          -4,
+          -5,
+          -6
+        ],
+        [
+          -2,
+          -3,
+          -4,
+          5,
+          6
+        ],
+        [
+          -2,
+          -3,
+          4,
+          -5,
+          6
+        ],
+        [
+          -2,
+          -3,
+          4,
+          5,
+          -6
+        ],
+        [
+          -2,
+          3,
+          -4,
+          -5,
+          6
+        ],
+        [
+          -2,
+          3,
+          -4,
+          5,
+          -6
+        ],
+        [
+          -2,
+          3,
+          4,
+          -5,
+          -6
+        ],
+        [
+          -2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          -1,
+          -3,
+          -4,
+          -5,
+          6
+        ],
+        [
+          -1,
+          -3,
+          -4,
+          5,
+          -6
+        ],
+        [
+          -1,
+          -3,
+          4,
+          -5,
+          -6
+        ],
+        [
+          -1,
+          -3,
+          4,
+          5,
+          6
+        ],
+        [
+          -1,
+          3,
+          -4,
+          -5,
+          -6
+        ],
+        [
+          -1,
+          3,
+          -4,
+          5,
+          6
+        ],
+        [
+          -1,
+          3,
+          4,
+          -5,
+          6
+        ],
+        [
+          -1,
+          3,
+          4,
+          5,
+          -6
+        ],
+        [
+          1,
+          -3,
+          -4,
+          -5,
+          -6
+        ],
+        [
+          1,
+          -3,
+          -4,
+          5,
+          6
+        ],
+        [
+          1,
+          -3,
+          4,
+          -5,
+          6
+        ],
+        [
+          1,
+          -3,
+          4,
+          5,
+          -6
+        ],
+        [
+          1,
+          3,
+          -4,
+          -5,
+          6
+        ],
+        [
+          1,
+          3,
+          -4,
+          5,
+          -6
+        ],
+        [
+          1,
+          3,
+          4,
+          -5,
+          -6
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          -3,
+          -4,
+          -5,
+          6
+        ],
+        [
+          2,
+          -3,
+          -4,
+          5,
+          -6
+        ],
+        [
+          2,
+          -3,
+          4,
+          -5,
+          -6
+        ],
+        [
+          2,
+          -3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          -4,
+          -5,
+          -6
+        ],
+        [
+          2,
+          3,
+          -4,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          -5,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          -6
+        ]
+      ],
+      "eliminable_specs": [],
+      "sat_row_count": 0,
+      "required_premises": [
+        "S26_G0_K2_TOTAL_799a7e57",
+        "S26_G2_K5_TF_b03b43e4"
+      ],
+      "dag_depth": 3,
+      "primitive_expansion_clauses_count": 34,
+      "verification_certificate": {
+        "method": "exact_algebraic_functional_cycle_unsat",
+        "rows_checked": 32
+      },
+      "acquisition_prim_ops": 100,
+      "acquisition_wall_sec": 0.0,
+      "mathematical_validity": "VERIFIED_EXACT",
+      "deployment_eligible": true,
+      "dependency_retention_required": false,
+      "runtime_uses": 0,
+      "runtime_ops_saved": 0,
+      "serialized_bytes": 1693
+    },
+    {
+      "artifact_id": "S26_G4_K6_CF_ee9a25d2",
+      "canonical_sha256": "ee9a25d2d809dcc2ac98bfd36046e5a402fcec942230466c66478e838c011fef",
+      "generation": 4,
+      "novelty_class": "N3_NEW_BASE_SCHEMA",
+      "arity_k": 6,
+      "relation_class": "CONSTRAINED_FUNCTIONAL",
+      "clause_lengths_signature": [
+        2,
+        2,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "var_color_profile": [
+        [
+          [
+            2,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          [
+            2,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ]
+        ],
+        [
+          [
+            2,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          [
+            2,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ]
+        ],
+        [
+          [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ]
+        ],
+        [
+          [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ]
+        ],
+        [
+          [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ]
+        ],
+        [
+          [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ]
+        ]
+      ],
+      "canonical_clauses": [
+        [
+          -1,
+          2
+        ],
+        [
+          1,
+          -2
+        ],
+        [
+          -1,
+          -2,
+          -3,
+          -4,
+          -5,
+          6
+        ],
+        [
+          -1,
+          -2,
+          -3,
+          -4,
+          5,
+          -6
+        ],
+        [
+          -1,
+          -2,
+          -3,
+          4,
+          -5,
+          -6
+        ],
+        [
+          -1,
+          -2,
+          -3,
+          4,
+          5,
+          6
+        ],
+        [
+          -1,
+          -2,
+          3,
+          -4,
+          -5,
+          -6
+        ],
+        [
+          -1,
+          -2,
+          3,
+          -4,
+          5,
+          6
+        ],
+        [
+          -1,
+          -2,
+          3,
+          4,
+          -5,
+          6
+        ],
+        [
+          -1,
+          -2,
+          3,
+          4,
+          5,
+          -6
+        ],
+        [
+          -1,
+          2,
+          -3,
+          -4,
+          -5,
+          -6
+        ],
+        [
+          -1,
+          2,
+          -3,
+          -4,
+          5,
+          6
+        ],
+        [
+          -1,
+          2,
+          -3,
+          4,
+          -5,
+          6
+        ],
+        [
+          -1,
+          2,
+          -3,
+          4,
+          5,
+          -6
+        ],
+        [
+          -1,
+          2,
+          3,
+          -4,
+          -5,
+          6
+        ],
+        [
+          -1,
+          2,
+          3,
+          -4,
+          5,
+          -6
+        ],
+        [
+          -1,
+          2,
+          3,
+          4,
+          -5,
+          -6
+        ],
+        [
+          -1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          -2,
+          -3,
+          -4,
+          -5,
+          -6
+        ],
+        [
+          1,
+          -2,
+          -3,
+          -4,
+          5,
+          6
+        ],
+        [
+          1,
+          -2,
+          -3,
+          4,
+          -5,
+          6
+        ],
+        [
+          1,
+          -2,
+          -3,
+          4,
+          5,
+          -6
+        ],
+        [
+          1,
+          -2,
+          3,
+          -4,
+          -5,
+          6
+        ],
+        [
+          1,
+          -2,
+          3,
+          -4,
+          5,
+          -6
+        ],
+        [
+          1,
+          -2,
+          3,
+          4,
+          -5,
+          -6
+        ],
+        [
+          1,
+          -2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          -3,
+          -4,
+          -5,
+          6
+        ],
+        [
+          1,
+          2,
+          -3,
+          -4,
+          5,
+          -6
+        ],
+        [
+          1,
+          2,
+          -3,
+          4,
+          -5,
+          -6
+        ],
+        [
+          1,
+          2,
+          -3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          -4,
+          -5,
+          -6
+        ],
+        [
+          1,
+          2,
+          3,
+          -4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          -5,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          -6
+        ]
+      ],
+      "eliminable_specs": [
+        {
+          "elim_var_local": 1,
+          "input_vars_local": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "depends_on_input_positions": [],
+          "truth_table_bits": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "is_constant": false
+        },
+        {
+          "elim_var_local": 2,
+          "input_vars_local": [
+            1,
+            3,
+            4,
+            5,
+            6
+          ],
+          "depends_on_input_positions": [],
+          "truth_table_bits": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "is_constant": false
+        },
+        {
+          "elim_var_local": 3,
+          "input_vars_local": [
+            1,
+            2,
+            4,
+            5,
+            6
+          ],
+          "depends_on_input_positions": [],
+          "truth_table_bits": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "is_constant": false
+        },
+        {
+          "elim_var_local": 4,
+          "input_vars_local": [
+            1,
+            2,
+            3,
+            5,
+            6
+          ],
+          "depends_on_input_positions": [],
+          "truth_table_bits": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "is_constant": false
+        },
+        {
+          "elim_var_local": 5,
+          "input_vars_local": [
+            1,
+            2,
+            3,
+            4,
+            6
+          ],
+          "depends_on_input_positions": [],
+          "truth_table_bits": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "is_constant": false
+        },
+        {
+          "elim_var_local": 6,
+          "input_vars_local": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "depends_on_input_positions": [],
+          "truth_table_bits": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "is_constant": false
+        }
+      ],
+      "sat_row_count": 16,
+      "required_premises": [],
+      "dag_depth": 0,
+      "primitive_expansion_clauses_count": 34,
+      "verification_certificate": {
+        "method": "exact_2k_constrained_equiv_reduction",
+        "rows_checked": 64
+      },
+      "acquisition_prim_ops": 14392,
+      "acquisition_wall_sec": 0.0,
+      "mathematical_validity": "VERIFIED_EXACT",
+      "deployment_eligible": true,
+      "dependency_retention_required": false,
+      "runtime_uses": 0,
+      "runtime_ops_saved": 0,
+      "serialized_bytes": 2925
+    },
+    {
+      "artifact_id": "S26_G4_K7_FC_2d2e6e49",
+      "canonical_sha256": "2d2e6e495a94a5bafe240ded6eb3b04d36a9cce939d2359e738cd0572ddceab3",
+      "generation": 4,
+      "novelty_class": "N2_DERIVED_ABSTRACTION",
+      "arity_k": 7,
+      "relation_class": "FORCED_CONSTANT",
+      "clause_lengths_signature": [
+        2,
+        2,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "var_color_profile": [
+        [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            2,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ]
+        ],
+        [
+          [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ]
+        ],
+        [
+          [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6,
+            6,
+            6,
+            6
+          ],
+          [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6,
+            6,
+            6,
+            6
+          ]
+        ],
+        [
+          [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6,
+            6,
+            6,
+            6
+          ],
+          [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6,
+            6,
+            6,
+            6
+          ]
+        ],
+        [
+          [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6,
+            6,
+            6,
+            6
+          ],
+          [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6,
+            6,
+            6,
+            6
+          ]
+        ],
+        [
+          [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6,
+            6,
+            6,
+            6
+          ],
+          [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6,
+            6,
+            6,
+            6
+          ]
+        ]
+      ],
+      "canonical_clauses": [
+        [
+          -1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          -2,
+          -4,
+          -5,
+          -6,
+          -7
+        ],
+        [
+          -2,
+          -4,
+          -5,
+          6,
+          7
+        ],
+        [
+          -2,
+          -4,
+          5,
+          -6,
+          7
+        ],
+        [
+          -2,
+          -4,
+          5,
+          6,
+          -7
+        ],
+        [
+          -2,
+          4,
+          -5,
+          -6,
+          7
+        ],
+        [
+          -2,
+          4,
+          -5,
+          6,
+          -7
+        ],
+        [
+          -2,
+          4,
+          5,
+          -6,
+          -7
+        ],
+        [
+          -2,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          3,
+          -4,
+          -5,
+          -6,
+          -7
+        ],
+        [
+          3,
+          -4,
+          -5,
+          6,
+          7
+        ],
+        [
+          3,
+          -4,
+          5,
+          -6,
+          7
+        ],
+        [
+          3,
+          -4,
+          5,
+          6,
+          -7
+        ],
+        [
+          3,
+          4,
+          -5,
+          -6,
+          7
+        ],
+        [
+          3,
+          4,
+          -5,
+          6,
+          -7
+        ],
+        [
+          3,
+          4,
+          5,
+          -6,
+          -7
+        ],
+        [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          2,
+          -3,
+          -4,
+          -5,
+          -6,
+          7
+        ],
+        [
+          2,
+          -3,
+          -4,
+          -5,
+          6,
+          -7
+        ],
+        [
+          2,
+          -3,
+          -4,
+          5,
+          -6,
+          -7
+        ],
+        [
+          2,
+          -3,
+          -4,
+          5,
+          6,
+          7
+        ],
+        [
+          2,
+          -3,
+          4,
+          -5,
+          -6,
+          -7
+        ],
+        [
+          2,
+          -3,
+          4,
+          -5,
+          6,
+          7
+        ],
+        [
+          2,
+          -3,
+          4,
+          5,
+          -6,
+          7
+        ],
+        [
+          2,
+          -3,
+          4,
+          5,
+          6,
+          -7
+        ]
+      ],
+      "eliminable_specs": [
+        {
+          "elim_var_local": 2,
+          "input_vars_local": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "depends_on_input_positions": [],
+          "truth_table_bits": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "is_constant": true
+        }
+      ],
+      "sat_row_count": 32,
+      "required_premises": [
+        "S26_G0_K2_TOTAL_ad9c903c",
+        "S26_G3_K6_TF_c64419b9"
+      ],
+      "dag_depth": 4,
+      "primitive_expansion_clauses_count": 26,
+      "verification_certificate": {
+        "method": "exact_2k_forced_gate_reduction",
+        "rows_checked": 128
+      },
+      "acquisition_prim_ops": 19440,
+      "acquisition_wall_sec": 0.0,
+      "mathematical_validity": "VERIFIED_EXACT",
+      "deployment_eligible": true,
+      "dependency_retention_required": false,
+      "runtime_uses": 0,
+      "runtime_ops_saved": 0,
+      "serialized_bytes": 1772
+    },
+    {
+      "artifact_id": "S26_G4_K7_UNSAT_e3b324f3",
+      "canonical_sha256": "e3b324f3ebab24b4cb421a72bdf542a76e7d60604fe22e9f420fe64e8c3d7cc2",
+      "generation": 4,
+      "novelty_class": "N2_DERIVED_ABSTRACTION",
+      "arity_k": 7,
+      "relation_class": "LOCAL_UNSAT",
+      "clause_lengths_signature": [
+        2,
+        2,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "var_color_profile": [
+        [
+          [
+            2,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          [
+            2,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ]
+        ],
+        [
+          [
+            2,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          [
+            2,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ]
+        ],
+        [
+          [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ]
+        ],
+        [
+          [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ]
+        ],
+        [
+          [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ]
+        ],
+        [
+          [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ]
+        ],
+        [
+          [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ]
+        ]
+      ],
+      "canonical_clauses": [
+        [
+          -1,
+          2
+        ],
+        [
+          1,
+          -2
+        ],
+        [
+          -2,
+          -3,
+          -4,
+          -5,
+          -6,
+          -7
+        ],
+        [
+          -2,
+          -3,
+          -4,
+          -5,
+          6,
+          7
+        ],
+        [
+          -2,
+          -3,
+          -4,
+          5,
+          -6,
+          7
+        ],
+        [
+          -2,
+          -3,
+          -4,
+          5,
+          6,
+          -7
+        ],
+        [
+          -2,
+          -3,
+          4,
+          -5,
+          -6,
+          7
+        ],
+        [
+          -2,
+          -3,
+          4,
+          -5,
+          6,
+          -7
+        ],
+        [
+          -2,
+          -3,
+          4,
+          5,
+          -6,
+          -7
+        ],
+        [
+          -2,
+          -3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          -2,
+          3,
+          -4,
+          -5,
+          -6,
+          7
+        ],
+        [
+          -2,
+          3,
+          -4,
+          -5,
+          6,
+          -7
+        ],
+        [
+          -2,
+          3,
+          -4,
+          5,
+          -6,
+          -7
+        ],
+        [
+          -2,
+          3,
+          -4,
+          5,
+          6,
+          7
+        ],
+        [
+          -2,
+          3,
+          4,
+          -5,
+          -6,
+          -7
+        ],
+        [
+          -2,
+          3,
+          4,
+          -5,
+          6,
+          7
+        ],
+        [
+          -2,
+          3,
+          4,
+          5,
+          -6,
+          7
+        ],
+        [
+          -2,
+          3,
+          4,
+          5,
+          6,
+          -7
+        ],
+        [
+          -1,
+          -3,
+          -4,
+          -5,
+          -6,
+          7
+        ],
+        [
+          -1,
+          -3,
+          -4,
+          -5,
+          6,
+          -7
+        ],
+        [
+          -1,
+          -3,
+          -4,
+          5,
+          -6,
+          -7
+        ],
+        [
+          -1,
+          -3,
+          -4,
+          5,
+          6,
+          7
+        ],
+        [
+          -1,
+          -3,
+          4,
+          -5,
+          -6,
+          -7
+        ],
+        [
+          -1,
+          -3,
+          4,
+          -5,
+          6,
+          7
+        ],
+        [
+          -1,
+          -3,
+          4,
+          5,
+          -6,
+          7
+        ],
+        [
+          -1,
+          -3,
+          4,
+          5,
+          6,
+          -7
+        ],
+        [
+          -1,
+          3,
+          -4,
+          -5,
+          -6,
+          -7
+        ],
+        [
+          -1,
+          3,
+          -4,
+          -5,
+          6,
+          7
+        ],
+        [
+          -1,
+          3,
+          -4,
+          5,
+          -6,
+          7
+        ],
+        [
+          -1,
+          3,
+          -4,
+          5,
+          6,
+          -7
+        ],
+        [
+          -1,
+          3,
+          4,
+          -5,
+          -6,
+          7
+        ],
+        [
+          -1,
+          3,
+          4,
+          -5,
+          6,
+          -7
+        ],
+        [
+          -1,
+          3,
+          4,
+          5,
+          -6,
+          -7
+        ],
+        [
+          -1,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          1,
+          -3,
+          -4,
+          -5,
+          -6,
+          -7
+        ],
+        [
+          1,
+          -3,
+          -4,
+          -5,
+          6,
+          7
+        ],
+        [
+          1,
+          -3,
+          -4,
+          5,
+          -6,
+          7
+        ],
+        [
+          1,
+          -3,
+          -4,
+          5,
+          6,
+          -7
+        ],
+        [
+          1,
+          -3,
+          4,
+          -5,
+          -6,
+          7
+        ],
+        [
+          1,
+          -3,
+          4,
+          -5,
+          6,
+          -7
+        ],
+        [
+          1,
+          -3,
+          4,
+          5,
+          -6,
+          -7
+        ],
+        [
+          1,
+          -3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          1,
+          3,
+          -4,
+          -5,
+          -6,
+          7
+        ],
+        [
+          1,
+          3,
+          -4,
+          -5,
+          6,
+          -7
+        ],
+        [
+          1,
+          3,
+          -4,
+          5,
+          -6,
+          -7
+        ],
+        [
+          1,
+          3,
+          -4,
+          5,
+          6,
+          7
+        ],
+        [
+          1,
+          3,
+          4,
+          -5,
+          -6,
+          -7
+        ],
+        [
+          1,
+          3,
+          4,
+          -5,
+          6,
+          7
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          -6,
+          7
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          6,
+          -7
+        ],
+        [
+          2,
+          -3,
+          -4,
+          -5,
+          -6,
+          7
+        ],
+        [
+          2,
+          -3,
+          -4,
+          -5,
+          6,
+          -7
+        ],
+        [
+          2,
+          -3,
+          -4,
+          5,
+          -6,
+          -7
+        ],
+        [
+          2,
+          -3,
+          -4,
+          5,
+          6,
+          7
+        ],
+        [
+          2,
+          -3,
+          4,
+          -5,
+          -6,
+          -7
+        ],
+        [
+          2,
+          -3,
+          4,
+          -5,
+          6,
+          7
+        ],
+        [
+          2,
+          -3,
+          4,
+          5,
+          -6,
+          7
+        ],
+        [
+          2,
+          -3,
+          4,
+          5,
+          6,
+          -7
+        ],
+        [
+          2,
+          3,
+          -4,
+          -5,
+          -6,
+          -7
+        ],
+        [
+          2,
+          3,
+          -4,
+          -5,
+          6,
+          7
+        ],
+        [
+          2,
+          3,
+          -4,
+          5,
+          -6,
+          7
+        ],
+        [
+          2,
+          3,
+          -4,
+          5,
+          6,
+          -7
+        ],
+        [
+          2,
+          3,
+          4,
+          -5,
+          -6,
+          7
+        ],
+        [
+          2,
+          3,
+          4,
+          -5,
+          6,
+          -7
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          -6,
+          -7
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "eliminable_specs": [],
+      "sat_row_count": 0,
+      "required_premises": [
+        "S26_G0_K2_TOTAL_799a7e57",
+        "S26_G3_K6_TF_2aea45e5"
+      ],
+      "dag_depth": 4,
+      "primitive_expansion_clauses_count": 66,
+      "verification_certificate": {
+        "method": "exact_algebraic_functional_cycle_unsat",
+        "rows_checked": 64
+      },
+      "acquisition_prim_ops": 196,
+      "acquisition_wall_sec": 0.0,
+      "mathematical_validity": "VERIFIED_EXACT",
+      "deployment_eligible": true,
+      "dependency_retention_required": false,
+      "runtime_uses": 0,
+      "runtime_ops_saved": 0,
+      "serialized_bytes": 2835
+    }
+  ],
+  "edges": [
+    {
+      "from_parent": "S26_G0_K3_TOTAL_5a7a1349",
+      "to_child": "S26_G0_K4_TF_cc05f33b",
+      "child_generation": 0
+    },
+    {
+      "from_parent": "S26_G0_K3_TOTAL_0e9836b6",
+      "to_child": "S26_G1_K4_TF_fff4602e",
+      "child_generation": 1
+    },
+    {
+      "from_parent": "S26_G0_K3_TOTAL_5a7a1349",
+      "to_child": "S26_G1_K4_TF_fff4602e",
+      "child_generation": 1
+    },
+    {
+      "from_parent": "S26_G0_K2_TOTAL_799a7e57",
+      "to_child": "S26_G1_K4_UNSAT_55fd4824",
+      "child_generation": 1
+    },
+    {
+      "from_parent": "S26_G0_K3_TOTAL_5a7a1349",
+      "to_child": "S26_G1_K4_UNSAT_55fd4824",
+      "child_generation": 1
+    },
+    {
+      "from_parent": "S26_G0_K3_TOTAL_5a7a1349",
+      "to_child": "S26_G2_K5_TF_b03b43e4",
+      "child_generation": 2
+    },
+    {
+      "from_parent": "S26_G0_K4_TF_cc05f33b",
+      "to_child": "S26_G2_K5_TF_b03b43e4",
+      "child_generation": 2
+    },
+    {
+      "from_parent": "S26_G0_K3_TOTAL_5a7a1349",
+      "to_child": "S26_G2_K5_TF_fc722858",
+      "child_generation": 2
+    },
+    {
+      "from_parent": "S26_G1_K4_TF_fff4602e",
+      "to_child": "S26_G2_K5_TF_fc722858",
+      "child_generation": 2
+    },
+    {
+      "from_parent": "S26_G0_K2_TOTAL_799a7e57",
+      "to_child": "S26_G2_K5_UNSAT_9af227b1",
+      "child_generation": 2
+    },
+    {
+      "from_parent": "S26_G0_K4_TF_cc05f33b",
+      "to_child": "S26_G2_K5_UNSAT_9af227b1",
+      "child_generation": 2
+    },
+    {
+      "from_parent": "S26_G0_K3_TOTAL_5a7a1349",
+      "to_child": "S26_G3_K6_TF_2aea45e5",
+      "child_generation": 3
+    },
+    {
+      "from_parent": "S26_G2_K5_TF_b03b43e4",
+      "to_child": "S26_G3_K6_TF_2aea45e5",
+      "child_generation": 3
+    },
+    {
+      "from_parent": "S26_G0_K3_TOTAL_5a7a1349",
+      "to_child": "S26_G3_K6_TF_c64419b9",
+      "child_generation": 3
+    },
+    {
+      "from_parent": "S26_G2_K5_TF_fc722858",
+      "to_child": "S26_G3_K6_TF_c64419b9",
+      "child_generation": 3
+    },
+    {
+      "from_parent": "S26_G0_K2_TOTAL_799a7e57",
+      "to_child": "S26_G3_K6_UNSAT_9d92ea75",
+      "child_generation": 3
+    },
+    {
+      "from_parent": "S26_G2_K5_TF_b03b43e4",
+      "to_child": "S26_G3_K6_UNSAT_9d92ea75",
+      "child_generation": 3
+    },
+    {
+      "from_parent": "S26_G0_K2_TOTAL_ad9c903c",
+      "to_child": "S26_G4_K7_FC_2d2e6e49",
+      "child_generation": 4
+    },
+    {
+      "from_parent": "S26_G3_K6_TF_c64419b9",
+      "to_child": "S26_G4_K7_FC_2d2e6e49",
+      "child_generation": 4
+    },
+    {
+      "from_parent": "S26_G0_K2_TOTAL_799a7e57",
+      "to_child": "S26_G4_K7_UNSAT_e3b324f3",
+      "child_generation": 4
+    },
+    {
+      "from_parent": "S26_G3_K6_TF_2aea45e5",
+      "to_child": "S26_G4_K7_UNSAT_e3b324f3",
+      "child_generation": 4
+    }
+  ],
+  "rejected_log": []
+}

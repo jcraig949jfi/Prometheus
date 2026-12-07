@@ -1,0 +1,20 @@
+# PROMETHEUS SPRINT 26 — PRIOR ART & MECHANISM LEDGER
+
+All primary sources below were verified directly via bibliographic lookup before Sprint 26 implementation. Established mechanisms are treated strictly as scientific infrastructure and fair comparison baselines—never reinvented or rebranded as novel paradigms.
+
+## 1. Verified Primary Literature
+
+| Domain | Citation (Verified Primary Source) | Core Mechanism & Relevance to Sprint 26 |
+|---|---|---|
+| **Explanation-Based Generalization / Learning (EBG/EBL)** | Mitchell, T. M., Keller, R. M., & Kedar-Cabelli, S. T. (1986). *Explanation-Based Generalization: A Unifying View*. Machine Learning, 1(1), 47–80. | Formalizes proof-carrying generalization from single verified explanations and introduces **operationality** (separating logical validity from computational usefulness—core to P1/P5). |
+| **The Utility Problem in Speed-Up Learning** | Minton, S. (1990). *Quantitative Results Concerning the Utility of Explanation-Based Learning*. Artificial Intelligence, 42(2–3), 363–391. | Demonstrates quantitatively that accumulating logically valid rules can **degrade** net performance when matching cost exceeds search reduction—directly motivating P4 knowledge economics, P5 cost-aware governance, and `F12`/`F15`. |
+| **Wake-Sleep Symbolic Library Learning** | Ellis, K., Wong, C., Nye, M., Sablé-Meyer, M., Morales, L., Hewitt, L., Cary, L., Solar-Lezama, A., & Tenenbaum, J. B. (2021). *DreamCoder: Bootstrapping Inductive Program Synthesis with Wake-Sleep Library Learning*. PLDI 2021. | Iterative acquisition of reusable abstractions across wake-sleep cycles; motivates our P2/P3 causal generational composition (`IGB(g)`) and Arm H attribution check (library vs controller). |
+| **Corpus-Guided Top-Down Library Learning** | Bowers, M., Olausson, T. X., Wong, L., Grand, G., Tenenbaum, J. B., Ellis, K., & Solar-Lezama, A. (2023). *Top-Down Synthesis for Library Learning (Stitch)*. POPL 2023 (arXiv:2211.16605). | Shows that abstraction utility depends heavily on compression and search-cost amortization; informs our strict accounting of acquisition, matching, and expansion costs (`F4`/`F11`). |
+| **Automated Lemma Selection & Semantic Guidance** | Urban, J., Sutcliffe, G., Pudlák, P., & Vyskočil, J. (2008). *MaLARea SG1: Machine Learner for Automated Reasoning with Semantic Guidance*. IJCAR 2008, LNCS 5195, 441–456. | Combines semantic relevance checks with learned utility selection over large proof libraries; informs our P1 semantic equivalence (`N0/N1/N2/N3`) and P5 utility-aware/dependency-aware retention. |
+| **E-Graphs & Equality Saturation** | Willsey, M., Nandi, C., Wang, Y. R., Flatt, O., Tatlock, Z., & Panchekha, P. (2021). *egg: Fast and Extensible Equality Saturation*. POPL 2021. | Equivalence-class canonicalization for rewrite rules; informs our semantic-orbit equivalence deduplication and proof-carrying DAG tracking. |
+| **Portfolio-Based Algorithm Selection** | Xu, L., Hutter, F., Hoos, H. H., & Leyton-Brown, K. (2008). *SATzilla: Portfolio-based Algorithm Selection for SAT*. JAIR, 32, 565–606. | Uses observable problem-structure features to select when to run specialized solvers/preprocessors; directly motivates our P5 comparison of `COST_AWARE_SCHEMA_SELECTION` vs `STATIC_COMPLEXITY_THRESHOLD` and `AOS_UCB`. |
+| **SAT Preprocessing & GF(2) Oracles** | Eén, N., & Biere, A. (2005). *Effective Preprocessing in SAT through Variable and Clause Elimination (SatELite)*. SAT 2005; Soos, M., & Bryant, R. E. (2023). *CryptoMiniSat with Proof-Producing Gauss-Jordan Elimination* (arXiv:2304.04292). | Strong conventional domain baselines (`CONV_PREPROC_BVE` and `CONV_PREPROC_GF2_ORACLE` upper reference); never obscured or weakened. |
+
+## 2. Explicit Scope & Non-Claims
+- Every Sprint 26 result is evaluated strictly within finite, verifiable Boolean CNF and small finite-domain CSP substrates.
+- Even positive multi-generation `IGB(g) > 1` is classified strictly as **`VERIFIED_COMPOUNDING_WITHIN_SCOPE`** (never recursive self-improvement, general intelligence, or global mathematical novelty).

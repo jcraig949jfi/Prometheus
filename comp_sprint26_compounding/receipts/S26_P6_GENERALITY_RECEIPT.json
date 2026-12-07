@@ -1,0 +1,170 @@
+{
+  "stage": "SPRINT26_P6_STRUCTURAL_GENERALITY_FDCSP",
+  "paid_llm_spend_usd": 0.0,
+  "executed": true,
+  "substrate": "Ternary Finite-Domain CSP (D={0,1,2})",
+  "explicit_capability_boundary": {
+    "claimed": "VERIFIED_ARCHITECTURE_GENERALITY (reusing the same generic local-functional discovery, exact finite truth-table verification & witness-carrying elimination architecture in a second exact domain).",
+    "explicitly_NOT_claimed": "VERIFIED_CROSS_DOMAIN_TRANSFER (Boolean CNF schemas were NOT transferred into FD-CSP; FD-CSP schemas were discovered fresh on fd_dev).",
+    "documented_thin_domain_adapters": [
+      "domain_size=3 (replacing Boolean {0,1})",
+      "FDConstraint(vars_t, allowed_tuples) representation",
+      "S_k x S_3 canonical relation signature & finite-domain substitution"
+    ]
+  },
+  "dev_autonomous_discovery": {
+    "n_unique_verified_fd_schemas": 8,
+    "schemas": [
+      {
+        "schema_id": "S26_FD_K2_TOTAL_c87a09e4",
+        "canonical_sha256": "c87a09e41ff85d55eda5d95299450140f9dc25084360a63c93d81215c1a8518c",
+        "arity_k": 2,
+        "domain_size": 3,
+        "relation_class": "TOTAL_FUNCTIONAL",
+        "n_allowed_rows": 3,
+        "n_eliminable_vars": 2,
+        "support": 6
+      },
+      {
+        "schema_id": "S26_FD_K3_TOTAL_75c105c3",
+        "canonical_sha256": "75c105c310185a457aa96e8904554daa90f3a7e68b3b3121f8d76a716c797772",
+        "arity_k": 3,
+        "domain_size": 3,
+        "relation_class": "TOTAL_FUNCTIONAL",
+        "n_allowed_rows": 9,
+        "n_eliminable_vars": 3,
+        "support": 60
+      },
+      {
+        "schema_id": "S26_FD_K3_TOTAL_a87d23cb",
+        "canonical_sha256": "a87d23cb18490ef41fc5d75d7f13aac4a0270f85c5550be8805ea2685395cd5d",
+        "arity_k": 3,
+        "domain_size": 3,
+        "relation_class": "TOTAL_FUNCTIONAL",
+        "n_allowed_rows": 9,
+        "n_eliminable_vars": 3,
+        "support": 9
+      },
+      {
+        "schema_id": "S26_FD_K2_TOTAL_f4c3e041",
+        "canonical_sha256": "f4c3e0410868b9b9780b51222b6a102dc00cb18fe19e97b05e2a0754c811a510",
+        "arity_k": 2,
+        "domain_size": 3,
+        "relation_class": "TOTAL_FUNCTIONAL",
+        "n_allowed_rows": 3,
+        "n_eliminable_vars": 1,
+        "support": 1
+      },
+      {
+        "schema_id": "S26_FD_K3_TOTAL_24fd35f7",
+        "canonical_sha256": "24fd35f73e1dc57d1f319d65d90b1951b764c37e6504cc254cfd38f062831bd2",
+        "arity_k": 3,
+        "domain_size": 3,
+        "relation_class": "TOTAL_FUNCTIONAL",
+        "n_allowed_rows": 9,
+        "n_eliminable_vars": 3,
+        "support": 3
+      },
+      {
+        "schema_id": "S26_FD_K2_TOTAL_fecab84d",
+        "canonical_sha256": "fecab84d5f29a49aef478b656ecadf3a5a2a85cdf1d7283a82a6a6c344a5f81c",
+        "arity_k": 2,
+        "domain_size": 3,
+        "relation_class": "TOTAL_FUNCTIONAL",
+        "n_allowed_rows": 3,
+        "n_eliminable_vars": 2,
+        "support": 1
+      },
+      {
+        "schema_id": "S26_FD_K2_TOTAL_20e69d6f",
+        "canonical_sha256": "20e69d6f66598c98a9104395baa2b1c943e7280ae2d97e8a8aa2f6b8f80066cb",
+        "arity_k": 2,
+        "domain_size": 3,
+        "relation_class": "TOTAL_FUNCTIONAL",
+        "n_allowed_rows": 3,
+        "n_eliminable_vars": 1,
+        "support": 1
+      },
+      {
+        "schema_id": "S26_FD_K2_TOTAL_cb30c93b",
+        "canonical_sha256": "cb30c93ba74d09085fcde91459268289d3a3d2e8c9616399ebb47f57367e89bc",
+        "arity_k": 2,
+        "domain_size": 3,
+        "relation_class": "TOTAL_FUNCTIONAL",
+        "n_allowed_rows": 3,
+        "n_eliminable_vars": 1,
+        "support": 2
+      }
+    ],
+    "prim_ops": 3306,
+    "wall_sec": 0.01419
+  },
+  "val_evaluation_n18": {
+    "n_instances": 18,
+    "soundness_errors": 0,
+    "ac3_backtrack_total_nodes": 342.0,
+    "discovered_abstraction_total_nodes": 99.0,
+    "ac3_backtrack_total_prim_ops": 167801.0,
+    "discovered_abstraction_total_prim_ops": 25421.0,
+    "ac3_backtrack_total_wall_sec": 0.05583,
+    "discovered_abstraction_total_wall_sec": 0.07017,
+    "mean_eliminations": 3.56,
+    "nodes_perm_vs_ac3": {
+      "n_units": 18,
+      "mean_A": 5.5,
+      "mean_B_baseline": 19.0,
+      "delta_mean_favorable": 13.5,
+      "delta_sd": 23.82843,
+      "rel_improvement_pct_over_B": 71.05,
+      "abs_ci95": [
+        3.83333,
+        24.77778
+      ],
+      "rel_ci95_pct_over_B": [
+        35.9,
+        86.45
+      ],
+      "p_perm_two_sided": 0.030594,
+      "speedup_factor_B_over_A": 3.4545
+    },
+    "prim_ops_perm_vs_ac3": {
+      "n_units": 18,
+      "mean_A": 1412.27778,
+      "mean_B_baseline": 9322.27778,
+      "delta_mean_favorable": 7910.0,
+      "delta_sd": 11509.64677,
+      "rel_improvement_pct_over_B": 84.85,
+      "abs_ci95": [
+        3239.38889,
+        13239.44444
+      ],
+      "rel_ci95_pct_over_B": [
+        70.71,
+        89.86
+      ],
+      "p_perm_two_sided": 0.0002,
+      "speedup_factor_B_over_A": 6.6009
+    },
+    "wall_perm_vs_ac3": {
+      "n_units": 18,
+      "mean_A": 0.0039,
+      "mean_B_baseline": 0.0031,
+      "delta_mean_favorable": -0.0008,
+      "delta_sd": 0.00341,
+      "rel_improvement_pct_over_B": -25.68,
+      "abs_ci95": [
+        -0.00248,
+        0.00062
+      ],
+      "rel_ci95_pct_over_B": [
+        -95.38,
+        15.19
+      ],
+      "p_perm_two_sided": 0.384323,
+      "speedup_factor_B_over_A": 0.7957
+    }
+  },
+  "p6_gate_pass": true,
+  "verdict": "VERIFIED_ARCHITECTURE_GENERALITY",
+  "elapsed_wall_sec": 0.207
+}

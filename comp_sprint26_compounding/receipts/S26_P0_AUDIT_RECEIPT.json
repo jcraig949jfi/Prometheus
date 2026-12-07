@@ -1,0 +1,229 @@
+{
+  "stage": "SPRINT26_P0_CUSTODY_AUDIT_AND_CONSOLIDATION",
+  "paid_llm_spend_usd": 0.0,
+  "custody": {
+    "git_custody": {
+      "parent_05774a014_is_ancestor": true,
+      "current_head": "05774a014",
+      "frozen_rso_and_s16_s25_modified_files": [],
+      "frozen_bytes_modified_zero": true
+    },
+    "s25_ekg_audit": {
+      "integrity_ok": true,
+      "integrity_errors": [],
+      "n_artifacts": 7,
+      "file_sha256": "aaa6154870a2d1bf2be22f52e58312ad9d59d71ea186b81aeb1da6bb3031e1db"
+    },
+    "s25_required_artifacts_missing": [],
+    "preserved_21_untouched_historical_reserves_count": 21,
+    "preserved_21_untouched_historical_reserves": {
+      "01_S18_SAT_CONFIRM_ID": "UNTOUCHED",
+      "02_S18_SAT_CONFIRM_OOD": "UNTOUCHED",
+      "03_S20_RCPSP_CONFIRM_ID": "b76eb6f0c38fb1c010f6f29c7efbb4d6a728c05a821aa21bcbb13d7c6d0ed6e4",
+      "04_S20_RCPSP_CONFIRM_OOD": "d440b2776a345fe0e8f0fed551d3a3afce181a641362b1ac308c1d193edc218f",
+      "05_S20_SHIFT_CONFIRM_A_TIGHT_BOT": "09468ad57725fec94d742963e6709a5ae7a2d8933656bc3e6eb96096a1b4ba24",
+      "06_S20_SHIFT_CONFIRM_B_DEEP_SPARSE": "78fdbbd29a34532c5aa758ef5377aa8113be2f516122648d0af890d447eff478",
+      "07_S20_SHIFT_CONFIRM_C_BIMODAL_COUPLED": "0e7c1c6fabd250e64198f329b40b89884a1aa5639fa178226d68c843e8623479",
+      "08_S21_RCPSP_CONFIRM_ID": "bc0428db823d1885e0efd4530aad48204fac1a008dacac0a980b0985d207cd9f",
+      "09_S21_RCPSP_CONFIRM_OOD": "1a2ee5ff93c8c3f50634269288de7d738a960085847f4bdf95c2b01988ace8db",
+      "10_S21_SHIFT_CONFIRM_A_TIGHT_BOT": "afe5f3c6f40ffc5656d6bdc12aec50e6dcf75ae28a778d770ed0a71c3904813c",
+      "11_S21_SHIFT_CONFIRM_B_DEEP_COUPLED": "20bd6e4a99d8c121ec74ccec21f568f7e8d57da32f870a33780b661549672e8f",
+      "12_S21_SHIFT_CONFIRM_C_BIMODAL_COUPLED": "1e9567480e0d16027567ae9815f5b294064841af641c92b5e7ca7df58c6ba5af",
+      "13_S21_CDE_CONFIRM_G1_G5": "be1d485bc8662bfbede5a80ab84895a15efcbffe1a2c4e68bdd7040f6a9263f9",
+      "14_S22_RCPSP_CONFIRM_ID_OOD": "7f36704e8763fc7b|c42a35ad12739189",
+      "15_S22_SHIFT_CONFIRM_A_B_C": "88effb635e31|bf19677e858a|8ba05ec6c7b6",
+      "16_S22_CDE_RCPSP_CONFIRM_G1_G5": "92520043ea47c6703574c0c4eca6941efeea12b2350ccc5dce2e2164b418b4df",
+      "17_S22_CDE_SAT_CONFIRM_SG1_SG5": "cbf0d3d6caee30177288424f128dd2a8d6f7f9904e55bb8d371dd3ac236e4f17",
+      "18_S23_SAT_CONFIRM_LINEAGES_AND_PROBES": "1158ae2e33747633|edd7de53a91dd798",
+      "19_S23_RCPSP_CONFIRM_ID_OOD": "9efbb043de1c9d96|63a587de814172fe",
+      "20_S24_RCPSP_CONFIRM_ID": "a39af5f03400151e307487d8be6e564ec65da2152ad2f260c2836285a8017da5",
+      "21_S24_RCPSP_CONFIRM_OOD": "1b2335a0c47384cdc0382119e3db1091fc73f5e8983d2e780a7deb443530a911"
+    },
+    "consumed_reserves_ledger_never_reopened": {
+      "S23_SHIFT_CONFIRM_A_B_C": {
+        "status": "CONSUMED_AFTER_GATE",
+        "original_verdict": "HELD",
+        "reopened": false
+      },
+      "S24_SAT_CONFIRM_LINEAGES_AND_PROBES": {
+        "status": "CONSUMED_IN_PREREGISTERED_P2_CONFIRMATION",
+        "original_verdict": "VERIFIED_BASELINE_CUMULATIVE_LEARNING",
+        "reopened": false
+      },
+      "S25_STRUCT_CONFIRM": {
+        "status": "CONSUMED_ONCE_IN_S25_GATED_CONFIRMATION",
+        "manifest_sha256": "2693d34b993992c9ad7e9ef40f26fd1b409fcb2f5fe041ebca255574236ae857",
+        "original_verdict": "VERIFIED_STRUCTURAL_TRANSFER",
+        "reopened": false
+      },
+      "S25_KADA_STAGE2_CONFIRM": {
+        "status": "CONSUMED_ONCE_IN_S25_GATED_CONFIRMATION",
+        "manifest_sha256": "bb07e7a8d7fa0d9626e3d600e522579299b3210e91d4b367653727c957fc71bb",
+        "original_verdict": "VERIFIED_KNOWLEDGE_ASSISTED_DISCOVERY",
+        "reopened": false
+      }
+    }
+  },
+  "s25_8_schema_semantic_audit": {
+    "total_syntactic_schemas": 8,
+    "all_independently_verified": true,
+    "distinct_semantic_orbits": 7,
+    "n1_semantic_duplicates_detected": {
+      "52891a3452409b99": [
+        "S25_SCH_K3_TOTAL_0e9836b6",
+        "S25_SCH_K3_TOTAL_4bb3083d"
+      ]
+    },
+    "note": "S25_SCH_K3_TOTAL_0e9836b6 ([2,2,3]) and S25_SCH_K3_TOTAL_4bb3083d ([3,3,3,3]) are exact N1 semantic duplicates (both represent v_out = NOR(a,b)). S26 P1 semantic deduplication prevents such syntactic inflation.",
+    "schemas": [
+      {
+        "schema_id": "S25_SCH_K3_TOTAL_0e9836b6",
+        "arity_k": 3,
+        "relation_class": "TOTAL_FUNCTIONAL",
+        "clause_sig": [
+          2,
+          2,
+          3
+        ],
+        "sat_row_count": 4,
+        "independent_verified": true,
+        "semantic_orbit_sha256": "52891a3452409b99"
+      },
+      {
+        "schema_id": "S25_SCH_COMP_1e49d93a",
+        "arity_k": 0,
+        "relation_class": "INDEP_COMPONENTS",
+        "clause_sig": [],
+        "sat_row_count": -1,
+        "independent_verified": true,
+        "semantic_orbit_sha256": "e3b193de8d7b74b7"
+      },
+      {
+        "schema_id": "S25_SCH_K3_LOCAL_2a0b7de2",
+        "arity_k": 3,
+        "relation_class": "LOCAL_UNSAT",
+        "clause_sig": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "sat_row_count": 0,
+        "independent_verified": true,
+        "semantic_orbit_sha256": "50cce602f18052a5"
+      },
+      {
+        "schema_id": "S25_SCH_K3_TOTAL_4bb3083d",
+        "arity_k": 3,
+        "relation_class": "TOTAL_FUNCTIONAL",
+        "clause_sig": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "sat_row_count": 4,
+        "independent_verified": true,
+        "semantic_orbit_sha256": "52891a3452409b99"
+      },
+      {
+        "schema_id": "S25_SCH_K3_TOTAL_5a7a1349",
+        "arity_k": 3,
+        "relation_class": "TOTAL_FUNCTIONAL",
+        "clause_sig": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "sat_row_count": 4,
+        "independent_verified": true,
+        "semantic_orbit_sha256": "fe02e29eb3c73bc9"
+      },
+      {
+        "schema_id": "S25_SCH_K2_TOTAL_799a7e57",
+        "arity_k": 2,
+        "relation_class": "TOTAL_FUNCTIONAL",
+        "clause_sig": [
+          2,
+          2
+        ],
+        "sat_row_count": 2,
+        "independent_verified": true,
+        "semantic_orbit_sha256": "8fb0de452a3c965e"
+      },
+      {
+        "schema_id": "S25_SCH_K2_TOTAL_ad9c903c",
+        "arity_k": 2,
+        "relation_class": "TOTAL_FUNCTIONAL",
+        "clause_sig": [
+          2,
+          2
+        ],
+        "sat_row_count": 2,
+        "independent_verified": true,
+        "semantic_orbit_sha256": "3e67e1f065cd25a5"
+      },
+      {
+        "schema_id": "S25_SCH_K2_LOCAL_cbaf54d8",
+        "arity_k": 2,
+        "relation_class": "LOCAL_UNSAT",
+        "clause_sig": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "sat_row_count": 0,
+        "independent_verified": true,
+        "semantic_orbit_sha256": "1777a9b7b782c8c4"
+      }
+    ]
+  },
+  "s25_primary_kada_reproduction_dev_only": {
+    "original_s25_kada_ops": 1.647,
+    "reproduced_s26_p0_kada_ops": 1.647,
+    "exact_deterministic_ops_match": true,
+    "original_s25_kada_cand": 77.042,
+    "reproduced_s26_p0_kada_cand": 77.042,
+    "reproduced_s26_p0_kada_wall": 1.345,
+    "accounting_units_verified": {
+      "KADA_ops": "Ratio of total elementary literal/truth-table primitive evaluations (Reset / With-Library), charging matching + bridge composition + full raw 2^k re-verification.",
+      "KADA_wall": "Ratio of total elapsed wall-clock seconds (Reset / With-Library), charging all Python matching, verification, and canonicalization overhead.",
+      "KADA_cand": "Ratio of local variable-tuple candidates evaluated (Reset / With-Library); explicitly NOT promoted as standalone operational speedup."
+    }
+  },
+  "s25_confirmation_uncertainty_and_amortization_audit": {
+    "s25_struct_confirm_wall_rel_ci95_pct": [
+      18.1,
+      67.23
+    ],
+    "s25_struct_confirm_wall_p_perm": 0.036496,
+    "s25_kada_confirm_ops_rel_ci95_pct": [
+      27.47,
+      39.0
+    ],
+    "s25_kada_confirm_wall_rel_ci95_pct": [
+      16.0,
+      22.86
+    ],
+    "s25_kada_confirm_wall_p_perm": 0.0001,
+    "s25_standalone_projected_breakeven_tasks_ops": 132.03,
+    "s25_standalone_amortized_kada_at_m24_ops": 0.447,
+    "s25_joint_p4_t4_wall_saved_sec": 0.336,
+    "s25_stage1_dev_acq_wall_sec": 0.07812
+  },
+  "s25_f12_f13_semantic_novelty_audit": {
+    "N1_CHAINED_XOR4": "Arity k=4, 8/16 satisfying rows, 4 mutually dependent vars -> strictly non-equivalent to any k<=3 schema",
+    "N2_PARITY_CYCLE_UNSAT": "Arity k=4, 0/16 satisfying rows with every 3-var subset SAT -> strictly non-equivalent to k<=3 UNSAT",
+    "N3_EQUIV_PARITY_COLLAPSE": "Arity k=3, 2/8 satisfying rows (FORCED_CONSTANT + binary equiv) -> strictly non-equivalent to 4-row TOTAL_FUNCTIONAL"
+  },
+  "verification_epistemology_distinction": {
+    "exact_solver_correctness": "Complete DPLL+BCP+JW exact SAT/UNSAT decision procedure.",
+    "independent_proof_verification": "Exhaustive 2^k truth-table + prime-implicate check + O(m) original-clause witness check (`verify_cnf_assignment`).",
+    "empirical_absence_of_errors": "0 observed disagreements across tested instances (necessary, never substituted for formal verification)."
+  },
+  "verdict": "VERIFIED_CONVENTIONAL_BASELINE_ONLY",
+  "elapsed_wall_sec": 9.139
+}
