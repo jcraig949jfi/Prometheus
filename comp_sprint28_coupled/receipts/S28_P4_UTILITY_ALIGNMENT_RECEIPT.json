@@ -1,0 +1,160 @@
+{
+  "stage": "SPRINT28_P4_UTILITY_ALIGNED_LEARNING",
+  "paid_llm_spend_usd": 0.0,
+  "receipt_authentication_status": "DETERMINISTIC_RUN_COMPLETED",
+  "scientific_claim_status": "VERIFIED_CONVENTIONAL_BASELINE_ONLY",
+  "n_lineages": 16,
+  "objective_summary": {
+    "R1_BINARY_DISCOVERY": {
+      "mean_overall_trap_accuracy": 0.225,
+      "per_trap_accuracy": {
+        "ADV1_SMALL_USEFUL_VS_LARGE_IRREL": 0.0625,
+        "ADV2_USEFUL_PREREQ_VS_DEAD_END_K5": 0.0,
+        "ADV3_TARGET_FUNC_VS_OFF_TARGET_UNSAT": 0.0,
+        "ADV4_FULL_CYCLE_VS_CHEAP_SUBPROBLEM": 1.0,
+        "ADV5_REUSABLE_BASE_VS_ONE_SHOT_K5": 0.0625
+      },
+      "mean_reward_eval_overhead_ops": 20.0,
+      "mean_net_downstream_plus_eval_fa_ops": 89999.4
+    },
+    "R2_FROZEN_S27_RICHNESS": {
+      "mean_overall_trap_accuracy": 0.2,
+      "per_trap_accuracy": {
+        "ADV1_SMALL_USEFUL_VS_LARGE_IRREL": 0.0,
+        "ADV2_USEFUL_PREREQ_VS_DEAD_END_K5": 0.0,
+        "ADV3_TARGET_FUNC_VS_OFF_TARGET_UNSAT": 0.0,
+        "ADV4_FULL_CYCLE_VS_CHEAP_SUBPROBLEM": 1.0,
+        "ADV5_REUSABLE_BASE_VS_ONE_SHOT_K5": 0.0
+      },
+      "mean_reward_eval_overhead_ops": 30.0,
+      "mean_net_downstream_plus_eval_fa_ops": 92204.1
+    },
+    "R3_COST_AWARE_RICHNESS": {
+      "mean_overall_trap_accuracy": 0.2,
+      "per_trap_accuracy": {
+        "ADV1_SMALL_USEFUL_VS_LARGE_IRREL": 0.0,
+        "ADV2_USEFUL_PREREQ_VS_DEAD_END_K5": 0.0,
+        "ADV3_TARGET_FUNC_VS_OFF_TARGET_UNSAT": 0.0,
+        "ADV4_FULL_CYCLE_VS_CHEAP_SUBPROBLEM": 1.0,
+        "ADV5_REUSABLE_BASE_VS_ONE_SHOT_K5": 0.0
+      },
+      "mean_reward_eval_overhead_ops": 30.0,
+      "mean_net_downstream_plus_eval_fa_ops": 92204.1
+    },
+    "R4_OBSERVABLE_SIMPLIFICATION": {
+      "mean_overall_trap_accuracy": 0.4,
+      "per_trap_accuracy": {
+        "ADV1_SMALL_USEFUL_VS_LARGE_IRREL": 0.0,
+        "ADV2_USEFUL_PREREQ_VS_DEAD_END_K5": 1.0,
+        "ADV3_TARGET_FUNC_VS_OFF_TARGET_UNSAT": 0.0,
+        "ADV4_FULL_CYCLE_VS_CHEAP_SUBPROBLEM": 1.0,
+        "ADV5_REUSABLE_BASE_VS_ONE_SHOT_K5": 0.0
+      },
+      "mean_reward_eval_overhead_ops": 40.0,
+      "mean_net_downstream_plus_eval_fa_ops": 89296.2
+    },
+    "R5_MEASURED_DOWNSTREAM_REUSE": {
+      "mean_overall_trap_accuracy": 1.0,
+      "per_trap_accuracy": {
+        "ADV1_SMALL_USEFUL_VS_LARGE_IRREL": 1.0,
+        "ADV2_USEFUL_PREREQ_VS_DEAD_END_K5": 1.0,
+        "ADV3_TARGET_FUNC_VS_OFF_TARGET_UNSAT": 1.0,
+        "ADV4_FULL_CYCLE_VS_CHEAP_SUBPROBLEM": 1.0,
+        "ADV5_REUSABLE_BASE_VS_ONE_SHOT_K5": 1.0
+      },
+      "mean_reward_eval_overhead_ops": 1218.2,
+      "mean_net_downstream_plus_eval_fa_ops": 65847.7
+    },
+    "R6_BOUNDED_COUNTERFACTUAL_VOC": {
+      "mean_overall_trap_accuracy": 0.6625,
+      "per_trap_accuracy": {
+        "ADV1_SMALL_USEFUL_VS_LARGE_IRREL": 0.875,
+        "ADV2_USEFUL_PREREQ_VS_DEAD_END_K5": 0.0,
+        "ADV3_TARGET_FUNC_VS_OFF_TARGET_UNSAT": 1.0,
+        "ADV4_FULL_CYCLE_VS_CHEAP_SUBPROBLEM": 0.5625,
+        "ADV5_REUSABLE_BASE_VS_ONE_SHOT_K5": 0.875
+      },
+      "mean_reward_eval_overhead_ops": 433153.0,
+      "mean_net_downstream_plus_eval_fa_ops": 502051.1
+    }
+  },
+  "paired_contrasts_K16_holm": {
+    "R5_REUSE_vs_R2_RICHNESS_trap_acc": {
+      "n_units": 16,
+      "mean_A": 1.0,
+      "mean_B_baseline": 0.2,
+      "delta_mean_favorable": 0.8,
+      "delta_sd": 0.0,
+      "rel_improvement_pct_over_B": 400.0,
+      "abs_ci95": [
+        0.8,
+        0.8
+      ],
+      "rel_ci95_pct_over_B": [
+        400.0,
+        400.0
+      ],
+      "p_perm_two_sided": 0.0001,
+      "p_holm": 0.0004
+    },
+    "R5_REUSE_vs_R1_BINARY_trap_acc": {
+      "n_units": 16,
+      "mean_A": 1.0,
+      "mean_B_baseline": 0.225,
+      "delta_mean_favorable": 0.775,
+      "delta_sd": 0.1,
+      "rel_improvement_pct_over_B": 344.44,
+      "abs_ci95": [
+        0.725,
+        0.8
+      ],
+      "rel_ci95_pct_over_B": [
+        263.64,
+        400.0
+      ],
+      "p_perm_two_sided": 0.0001,
+      "p_holm": 0.0004
+    },
+    "R5_REUSE_vs_R2_RICHNESS_net_fa_ops": {
+      "n_units": 16,
+      "mean_A": 65847.6875,
+      "mean_B_baseline": 92204.125,
+      "delta_mean_favorable": 26356.4375,
+      "delta_sd": 13098.51407,
+      "rel_improvement_pct_over_B": 28.58,
+      "abs_ci95": [
+        20154.0625,
+        32623.1875
+      ],
+      "rel_ci95_pct_over_B": [
+        25.15,
+        31.61
+      ],
+      "p_perm_two_sided": 0.0001,
+      "speedup_factor_B_over_A": 1.4003,
+      "p_holm": 0.0004
+    },
+    "R6_CF_VOC_vs_R5_REUSE_net_fa_ops": {
+      "n_units": 16,
+      "mean_A": 502051.0625,
+      "mean_B_baseline": 65847.6875,
+      "delta_mean_favorable": -436203.375,
+      "delta_sd": 159773.3558,
+      "rel_improvement_pct_over_B": -662.44,
+      "abs_ci95": [
+        -514326.5625,
+        -364375.8125
+      ],
+      "rel_ci95_pct_over_B": [
+        -742.17,
+        -593.86
+      ],
+      "p_perm_two_sided": 0.0001,
+      "speedup_factor_B_over_A": 0.1312,
+      "p_holm": 0.0004
+    }
+  },
+  "r5_downstream_reuse_beats_richness_and_binary": true,
+  "verdict": "VERIFIED_CONVENTIONAL_BASELINE_ONLY",
+  "elapsed_wall_sec": 1.329
+}

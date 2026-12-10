@@ -1,0 +1,156 @@
+{
+  "stage": "SPRINT28_P5_NATIVE_STRUCTURAL_KERNEL",
+  "paid_llm_spend_usd": 0.0,
+  "receipt_authentication_status": "DETERMINISTIC_COMPUTATION_VERIFIED",
+  "scientific_claim_status": "VERIFIED_NATIVE_REALIZATION",
+  "compiler_and_source": {
+    "c_source": "s28_native_tt.c",
+    "c_source_sha256": "90d4fdefcfc891626a1317b5c411bb2cb1e6fefc6d84511c10287fc23816f874",
+    "compiler": "gcc.EXE",
+    "flags": [
+      "-O3",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-shared"
+    ],
+    "python_reference_retained": true,
+    "independent_python_raw_verifier_retained_on_every_hit": true
+  },
+  "differential_verification_f15": {
+    "n_eval_tests": 500,
+    "n_func_tests": 300,
+    "n_join_proj_tests": 200,
+    "n_batch_scan_tests": 50,
+    "n_corrupted_and_boundary_tests": 12,
+    "total_differential_tests": 1062,
+    "semantic_divergences": 0,
+    "corrupted_and_boundary_passed": 12,
+    "f15_passed": true
+  },
+  "kernel_microbenchmark_400x10_cands": {
+    "python_wall_sec": 0.11599,
+    "native_c99_wall_sec": 0.0104,
+    "kernel_wall_speedup": 11.15,
+    "python_ops": 2665300,
+    "native_c_ops": 526100
+  },
+  "end_to_end_2x2_summary_k16_x_64": {
+    "Py_A_PRIMITIVE_RESET": {
+      "mean_raw_wall_sec": 0.11203,
+      "mean_fa_wall_sec": 0.38328,
+      "mean_raw_ops": 1247377.1,
+      "mean_fa_ops": 2061127.1,
+      "mean_exact_target_rate": 0.7578,
+      "mean_neg_fp": 0.0
+    },
+    "Py_E_CUMULATIVE_COMP": {
+      "mean_raw_wall_sec": 0.10029,
+      "mean_fa_wall_sec": 0.20404,
+      "mean_raw_ops": 937485.6,
+      "mean_fa_ops": 1248735.6,
+      "mean_exact_target_rate": 0.9074,
+      "mean_neg_fp": 0.0
+    },
+    "C_A_PRIMITIVE_RESET": {
+      "mean_raw_wall_sec": 0.09446,
+      "mean_fa_wall_sec": 0.36696,
+      "mean_raw_ops": 1247377.1,
+      "mean_fa_ops": 2064877.1,
+      "mean_exact_target_rate": 0.7567,
+      "mean_neg_fp": 0.0
+    },
+    "C_E_CUMULATIVE_COMP": {
+      "mean_raw_wall_sec": 0.07901,
+      "mean_fa_wall_sec": 0.18276,
+      "mean_raw_ops": 937557.2,
+      "mean_fa_ops": 1248807.2,
+      "mean_exact_target_rate": 0.9074,
+      "mean_neg_fp": 0.0
+    }
+  },
+  "algorithmic_vs_implementation_separation": [
+    {
+      "contrast": "implementation_gain_baseline_CA_vs_PyA_raw_wall",
+      "base_mean": 0.11203,
+      "test_mean": 0.09446,
+      "pct_reduction": 15.69,
+      "speedup_ratio": 1.186,
+      "ci_95_diff": [
+        0.01591,
+        0.01927
+      ],
+      "p_raw": 0.0001,
+      "p_holm": 0.0006
+    },
+    {
+      "contrast": "implementation_gain_cumulative_CE_vs_PyE_raw_wall",
+      "base_mean": 0.10029,
+      "test_mean": 0.07901,
+      "pct_reduction": 21.21,
+      "speedup_ratio": 1.269,
+      "ci_95_diff": [
+        0.01916,
+        0.023
+      ],
+      "p_raw": 0.0001,
+      "p_holm": 0.0006
+    },
+    {
+      "contrast": "algorithmic_gain_python_PyE_vs_PyA_raw_wall",
+      "base_mean": 0.11203,
+      "test_mean": 0.10029,
+      "pct_reduction": 10.49,
+      "speedup_ratio": 1.117,
+      "ci_95_diff": [
+        0.00895,
+        0.01467
+      ],
+      "p_raw": 0.0003,
+      "p_holm": 0.0006
+    },
+    {
+      "contrast": "algorithmic_gain_native_CE_vs_CA_raw_wall",
+      "base_mean": 0.09446,
+      "test_mean": 0.07901,
+      "pct_reduction": 16.35,
+      "speedup_ratio": 1.195,
+      "ci_95_diff": [
+        0.01267,
+        0.01825
+      ],
+      "p_raw": 0.0002,
+      "p_holm": 0.0006
+    },
+    {
+      "contrast": "algorithmic_gain_native_CE_vs_CA_fa_wall",
+      "base_mean": 0.36696,
+      "test_mean": 0.18276,
+      "pct_reduction": 50.2,
+      "speedup_ratio": 2.008,
+      "ci_95_diff": [
+        0.17479,
+        0.19502
+      ],
+      "p_raw": 0.0001,
+      "p_holm": 0.0006
+    },
+    {
+      "contrast": "combined_gain_CE_vs_PyA_raw_wall",
+      "base_mean": 0.11203,
+      "test_mean": 0.07901,
+      "pct_reduction": 29.47,
+      "speedup_ratio": 1.418,
+      "ci_95_diff": [
+        0.02947,
+        0.03721
+      ],
+      "p_raw": 0.0002,
+      "p_holm": 0.0006
+    }
+  ],
+  "exact_parity_preserved": true,
+  "verdict": "VERIFIED_NATIVE_REALIZATION",
+  "elapsed_wall_sec": 8.019
+}

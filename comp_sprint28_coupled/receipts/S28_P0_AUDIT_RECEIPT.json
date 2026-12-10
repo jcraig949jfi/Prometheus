@@ -1,0 +1,190 @@
+{
+  "stage": "SPRINT28_P0_CUSTODY_AND_EXTERNAL_REVIEW_AUDIT",
+  "paid_llm_spend_usd": 0.0,
+  "receipt_authentication_status": "DETERMINISTIC_AUDIT_COMPLETED",
+  "scientific_claim_status": "VERIFIED_CONVENTIONAL_BASELINE_ONLY",
+  "custody": {
+    "git_custody": {
+      "parent_6a20688fd_is_ancestor": true,
+      "current_head": "6a20688fd0a011f73c0968959a36ae47b0a12b83",
+      "frozen_rso_and_s16_s27_modified_files": [],
+      "frozen_bytes_modified_zero": true
+    },
+    "s27_ekg_audit": {
+      "integrity_ok": true,
+      "integrity_errors": [],
+      "n_artifacts": 8,
+      "file_sha256": "271bd81b28e1ecfcf3c428e3d52a0fda52461c0e1f3780a22d1177a4848edaab",
+      "expected_sha256_match": true
+    },
+    "preserved_27_untouched_reserves_count": 27,
+    "preserved_27_untouched_reserves": {
+      "01_S18_SAT_CONFIRM_ID": "UNTOUCHED",
+      "02_S18_SAT_CONFIRM_OOD": "UNTOUCHED",
+      "03_S20_RCPSP_CONFIRM_ID": "b76eb6f0c38fb1c010f6f29c7efbb4d6a728c05a821aa21bcbb13d7c6d0ed6e4",
+      "04_S20_RCPSP_CONFIRM_OOD": "d440b2776a345fe0e8f0fed551d3a3afce181a641362b1ac308c1d193edc218f",
+      "05_S20_SHIFT_CONFIRM_A_TIGHT_BOT": "09468ad57725fec94d742963e6709a5ae7a2d8933656bc3e6eb96096a1b4ba24",
+      "06_S20_SHIFT_CONFIRM_B_DEEP_SPARSE": "78fdbbd29a34532c5aa758ef5377aa8113be2f516122648d0af890d447eff478",
+      "07_S20_SHIFT_CONFIRM_C_BIMODAL_COUPLED": "0e7c1c6fabd250e64198f329b40b89884a1aa5639fa178226d68c843e8623479",
+      "08_S21_RCPSP_CONFIRM_ID": "bc0428db823d1885e0efd4530aad48204fac1a008dacac0a980b0985d207cd9f",
+      "09_S21_RCPSP_CONFIRM_OOD": "1a2ee5ff93c8c3f50634269288de7d738a960085847f4bdf95c2b01988ace8db",
+      "10_S21_SHIFT_CONFIRM_A_TIGHT_BOT": "afe5f3c6f40ffc5656d6bdc12aec50e6dcf75ae28a778d770ed0a71c3904813c",
+      "11_S21_SHIFT_CONFIRM_B_DEEP_COUPLED": "20bd6e4a99d8c121ec74ccec21f568f7e8d57da32f870a33780b661549672e8f",
+      "12_S21_SHIFT_CONFIRM_C_BIMODAL_COUPLED": "1e9567480e0d16027567ae9815f5b294064841af641c92b5e7ca7df58c6ba5af",
+      "13_S21_CDE_CONFIRM_G1_G5": "be1d485bc8662bfbede5a80ab84895a15efcbffe1a2c4e68bdd7040f6a9263f9",
+      "14_S22_RCPSP_CONFIRM_ID_OOD": "7f36704e8763fc7b|c42a35ad12739189",
+      "15_S22_SHIFT_CONFIRM_A_B_C": "88effb635e31|bf19677e858a|8ba05ec6c7b6",
+      "16_S22_CDE_RCPSP_CONFIRM_G1_G5": "92520043ea47c6703574c0c4eca6941efeea12b2350ccc5dce2e2164b418b4df",
+      "17_S22_CDE_SAT_CONFIRM_SG1_SG5": "cbf0d3d6caee30177288424f128dd2a8d6f7f9904e55bb8d371dd3ac236e4f17",
+      "18_S23_SAT_CONFIRM_LINEAGES_AND_PROBES": "1158ae2e33747633|edd7de53a91dd798",
+      "19_S23_RCPSP_CONFIRM_ID_OOD": "9efbb043de1c9d96|63a587de814172fe",
+      "20_S24_RCPSP_CONFIRM_ID": "a39af5f03400151e307487d8be6e564ec65da2152ad2f260c2836285a8017da5",
+      "21_S24_RCPSP_CONFIRM_OOD": "1b2335a0c47384cdc0382119e3db1091fc73f5e8983d2e780a7deb443530a911",
+      "22_S26_GOV_CONFIRM": "460f6715e3e4eda498e8d3137c9285014aba3355a9a198a9a31eaa1474f5e9a3",
+      "S27_S27_NAT_STREAM_CONFIRM": "922c69c8649eb976baf923b47e0398a93154aaf121ed5a557da65b745d56f717",
+      "S27_S27_NAT_PROBES_CONFIRM": "5138fb1524fbb8527af3a9ded91db510882f0d6968682ea0071fe2e424744ef0",
+      "S27_S27_CURR_POOL_CONFIRM": "e95afa98f5604e6d6b8ff8979c37998547b6f2d9cc541b7de497b3661c880434",
+      "S27_S27_CURR_HOLDOUT_CONFIRM": "813fefeb6d3ac6fa2185192e4fc1640b03c4d32684686f1e1b4d66eb50cb0d23",
+      "S27_S27_SCALE_GOV_CONFIRM": "5d4152c6c92aaddcb5b2f4f8c65b2a955882add92e39d6dce6221824ee5c82dd"
+    },
+    "consumed_reserves_ledger_never_reopened": {
+      "S23_SHIFT_CONFIRM_A_B_C": {
+        "status": "CONSUMED_AFTER_GATE",
+        "original_verdict": "HELD",
+        "reopened": false
+      },
+      "S24_SAT_CONFIRM_LINEAGES_AND_PROBES": {
+        "status": "CONSUMED_IN_PREREGISTERED_P2_CONFIRMATION",
+        "original_verdict": "VERIFIED_BASELINE_CUMULATIVE_LEARNING",
+        "reopened": false
+      },
+      "S25_STRUCT_CONFIRM": {
+        "status": "CONSUMED_ONCE_IN_S25_GATED_CONFIRMATION",
+        "manifest_sha256": "2693d34b993992c9ad7e9ef40f26fd1b409fcb2f5fe041ebca255574236ae857",
+        "original_verdict": "VERIFIED_STRUCTURAL_TRANSFER",
+        "reopened": false
+      },
+      "S25_KADA_STAGE2_CONFIRM": {
+        "status": "CONSUMED_ONCE_IN_S25_GATED_CONFIRMATION",
+        "manifest_sha256": "bb07e7a8d7fa0d9626e3d600e522579299b3210e91d4b367653727c957fc71bb",
+        "original_verdict": "VERIFIED_KNOWLEDGE_ASSISTED_DISCOVERY",
+        "reopened": false
+      },
+      "S26_CAT_A_CONFIRM_LINEAGES": {
+        "status": "CONSUMED_ONCE_IN_S26_GATED_CONFIRMATION",
+        "manifest_sha256": "01111d0b31f53c0aa431719ac157504456d07d9fb761c165f2ba95c23d2ebeef",
+        "original_verdict": "VERIFIED_COMPOUNDING_WITHIN_SCOPE",
+        "reopened": false
+      },
+      "S26_CAT_A_CONFIRM_PROBES": {
+        "status": "CONSUMED_ONCE_IN_S26_GATED_CONFIRMATION",
+        "manifest_sha256": "74883d8aa6c7e4110b6e1f29aa2147f10660b7885c0cc3021e394f0646a93bb7",
+        "original_verdict": "VERIFIED_COMPOUNDING_WITHIN_SCOPE",
+        "reopened": false
+      },
+      "S26_CAT_B_CONFIRM_SHUFFLED": {
+        "status": "CONSUMED_ONCE_IN_S26_GATED_CONFIRMATION",
+        "manifest_sha256": "915a0f0bb33a29d15116f86c5d707bbbf8136de5d7683eccfe55b1057528f78d",
+        "original_verdict": "VERIFIED_SUSTAINED_LIBRARY_LEARNING",
+        "reopened": false
+      },
+      "S26_ECON_CONFIRM_256": {
+        "status": "CONSUMED_ONCE_IN_S26_GATED_CONFIRMATION",
+        "manifest_sha256": "1cf8871e5d6eeb0219073eb04eccf03c987a8d5fb1f9934307c2054b4c2b21a0",
+        "original_verdict": "VERIFIED_ECONOMIC_AMORTIZATION",
+        "reopened": false
+      },
+      "S27_META_CONFIRM": {
+        "status": "CONSUMED_ONCE_IN_S27_GATED_CONFIRMATION",
+        "manifest_sha256": "fe74e7d5a4fdbc4e46a971312a5d0d5ab29a7adaa06a2cd85998d47ca47997dc",
+        "original_verdict": "VERIFIED_METACOGNITIVE_ACCELERATION",
+        "reopened": false
+      }
+    }
+  },
+  "eleven_item_external_review_audit": {
+    "01_s27_p4_dev_reproduction": {
+      "exact_deterministic_fa_ops_match": true,
+      "orig_ctx_meta_fa_ops": 109826.5,
+      "repro_ctx_meta_fa_ops": 109826.5,
+      "repro_mpa_fa_ops": 2.398,
+      "repro_mpa_raw_ops": 1.716,
+      "repro_mpa_fa_wall": 2.333,
+      "repro_mpa_raw_wall": 1.156
+    },
+    "02_raw_vs_failure_adjusted_wall_separation": {
+      "frozen_raw_wall_sec": 0.01923,
+      "ctx_meta_raw_wall_sec_incl_amort_warmup": 0.01664,
+      "raw_wall_speedup": 1.156,
+      "frozen_fa_wall_sec": 0.05923,
+      "ctx_meta_fa_wall_sec": 0.02539,
+      "fa_wall_speedup": 2.333,
+      "note": "Raw wall speedup (~1.15-1.24x) is smaller than failure-adjusted wall speedup (~1.64-2.34x) because FA_wall incorporates the +8.3 to +13.0 pp discovery-rate gain via the 0.02s failure penalty. S28 reports BOTH raw and FA costs plus penalty sensitivity."
+    },
+    "03_deployment_vs_shared_warmup_cost": {
+      "shared_warmup_total_ops": 228179,
+      "shared_warmup_total_wall_sec": 0.03639,
+      "per_lineage_amortized_warmup_ops": 14261.2,
+      "per_lineage_deploy_only_ops": 69315.3,
+      "per_lineage_deploy_only_wall_sec": 0.01437,
+      "unamortized_single_lineage_total_ops": 297494.3
+    },
+    "04_warmup_composition_and_separation": {
+      "n_tasks": 12,
+      "seed": 2026120944444,
+      "regime_proportions": {
+        "binary_2sat": 4,
+        "multi_gate": 4,
+        "neg_control": 4
+      },
+      "exact_clause_overlap_with_meta_dev": 0,
+      "note": "12-task warmup mirrors eval's 1/3-1/3-1/3 regime mix; S28 P1 tests matched warmup across ALL competitors PLUS family-level holdouts!"
+    },
+    "05_matched_warmup_for_competitors": {
+      "s27_gap": "In S27 P4, 5_CONTEXTUAL_META_POLICY received 12x4=48 full-information warmup observations while 4_CONV_ADAPTIVE_BANDIT (UCB1) started cold, and no BEST_FIXED_MODE / SIMPLE_FEATURE_RULE / SHALLOW_DECISION_TREE calibrated on the same 12 warmup tasks was included.",
+      "s28_remediation": "S28 P1 gives IDENTICAL 12-task full-information warmup observations to ALL applicable competitors (BEST_FIXED_MODE, SIMPLE_FEATURE_RULE, SHALLOW_DECISION_TREE, FROZEN_PRETRAINED_CONTEXTUAL, MATCHED_WARMUP_UCB1, MATCHED_WARMUP_CONTEXTUAL_RIDGE) AND separates full-info calibration from online adaptive collection, plus family-level holdouts!"
+    },
+    "06_reward_vs_binary_first_separation": {
+      "s27_gap": "S27 P4 changed BOTH the reward (binary -> mathematical richness) AND BINARY_FIRST semantics (returning BVE sub-blocks -> 2-SAT SCC UNSAT only) simultaneously.",
+      "s28_remediation": "S28 P1 executes a full 2x2 factorial (Binary vs Richness reward) x (Original vs Corrected BINARY_FIRST) on disjoint lineages to isolate each factor causally."
+    },
+    "07_contextual_learner_exact_description": {
+      "uses_full_gram_matrix_for_point_estimate": true,
+      "uses_diagonal_uncertainty_proxy": true,
+      "accurate_name": "Ridge-based contextual strategy selector with a diagonal uncertainty proxy (NOT exact full-inverse Mahalanobis LinUCB)."
+    },
+    "08_op_budget_enforcement_audit": {
+      "enforcement_type": "STAGE_AND_CANDIDATE_LOOP_BOUNDARY (NOT hard per-op interrupt inside verify/match)",
+      "tasks_exceeding_10k_cap": 19,
+      "max_single_candidate_overshoot_ops": 2064
+    },
+    "09_exact_target_semantic_adjudication": {
+      "s27_gap": "Class+min-arity adjudication accepted off-target k=4 MAJ3 distractor on 0/8 DISTRACTOR_VALID_PLUS_XOR_AND4 tasks when MAJ3 was in DAG.",
+      "s28_remediation": "S28 enforces explicit target-semantic verification (checking exact canonical semantic orbit + planted target variable support) so valid off-target abstractions like MAJ3 are classified strictly as VALID_OFF_TARGET, never EXACT_TARGET_DISCOVERY; S28 also reports exact budget-cap compliance."
+    },
+    "10_micro_timing_profile_baseline": {
+      "feature_extraction": 0.00104,
+      "dag_schema_matching": 0.00778,
+      "relational_join_compose": 0.00396,
+      "primitive_candidate_enum": 0.01775,
+      "primitive_raw_verification_top8": 0.01852,
+      "shares_pct": {
+        "feature_extraction": 2.1,
+        "dag_schema_matching": 15.9,
+        "relational_join_compose": 8.1,
+        "primitive_candidate_enum": 36.2,
+        "primitive_raw_verification_top8": 37.7
+      }
+    },
+    "11_s26_corrections_preserved_and_k16_backlog": {
+      "s27_p0_ten_item_receipt_intact": true,
+      "s26_claims_requiring_independent_k16_replication": [
+        "S26 Cat A online multi-generation IGB_ops (K=6 yielded p_Holm=0.1128 NS; needs K>=16 independent lineages)",
+        "S26 pooled 24-probe test (evaluated on Lineage 0 only; needs K>=16 disjoint per-lineage probes as in S27 P2 / S28 P2)",
+        "S26 Cat B natural accumulation (had 91.67% vs 100% discovery mismatch; extended in S28 P2 to 256-task streams with exact target-semantic verification)"
+      ]
+    }
+  },
+  "verdict": "VERIFIED_CONVENTIONAL_BASELINE_ONLY",
+  "elapsed_wall_sec": 9.848
+}

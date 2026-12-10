@@ -1,0 +1,131 @@
+{
+  "stage": "SPRINT28_FALSIFICATION_SUITE_F1_TO_F18",
+  "paid_llm_spend_usd": 0.0,
+  "receipt_authentication_status": "DETERMINISTIC_FALSIFICATION_VERIFIED",
+  "scientific_claim_status": "VERIFIED_CONVENTIONAL_BASELINE_ONLY",
+  "n_passed": 18,
+  "n_total": 18,
+  "all_18_passed": true,
+  "attacks": {
+    "F1_EXACT_TARGET_VS_VALID_OFF_TARGET": {
+      "passed": true,
+      "maj3_on_xor_and4_status": "VALID_OFF_TARGET",
+      "xor_and4_on_xor_and4_status": "EXACT_TARGET_DISCOVERY"
+    },
+    "F2_REWARD_ALIASING": {
+      "passed": true,
+      "r2_richness_5trap_acc": 0.2,
+      "r5_downstream_reuse_5trap_acc": 1.0,
+      "r5_vs_r2_net_fa_ops_pct": 28.58
+    },
+    "F3_UNMATCHED_WARMUP_EXPERIENCE": {
+      "passed": true,
+      "matched_warmup_ops": 278578,
+      "simple_rule_fa_ops": 78394.5,
+      "online_ridge_fa_ops": 149245.1,
+      "p1_honest_verdict": "VERIFIED_CONVENTIONAL_BASELINE_ONLY"
+    },
+    "F4_FROZEN_PRETRAINED_EXPLAINS_GAINS": {
+      "passed": true,
+      "frozen_pretrained_fa_ops": 82831.2,
+      "online_ridge_fa_ops": 149245.1,
+      "no_false_promotion": true
+    },
+    "F5_CONVENTIONAL_STRATEGY_SELECTION_EXPLAINS_GAINS": {
+      "passed": true,
+      "p3_G_simple_rule_fa_ops": 247007.1,
+      "p3_D_coupled_ridge_fa_ops": 450061.6,
+      "p3_honest_verdict": "HELD"
+    },
+    "F6_FAILURE_PENALTY_SENSITIVITY": {
+      "passed": true,
+      "p2_zero_penalty_raw_ops_pct": 37.43,
+      "p2_zero_penalty_raw_wall_pct": 18.27,
+      "p3_zero_penalty_raw_ops_I_p": 0.240176,
+      "penalty_grid_verified": true
+    },
+    "F7_FAVORABLE_TASK_ORDERING": {
+      "passed": true,
+      "distinct_random_lineage_prefixes": 16,
+      "p2_dev_verdict": "VERIFIED_SUSTAINED_NATURAL_LEARNING"
+    },
+    "F8_HIDDEN_FAMILY_OR_PREREQ_LEAKAGE": {
+      "passed": true,
+      "raw_cnf_exposed_fields": [
+        "clauses",
+        "n_vars"
+      ]
+    },
+    "F9_EXACT_OR_SEMANTIC_DUPLICATE_CONTAMINATION": {
+      "passed": true,
+      "outcomes": [
+        "N3_NEW_BASE_SCHEMA",
+        "N0_SYNTACTIC_DUPLICATE",
+        "N1_SEMANTIC_DUPLICATE"
+      ],
+      "admitted_count": 1
+    },
+    "F10_FROZEN_INITIAL_LIBRARY_EXPLAINS_GAINS": {
+      "passed": true,
+      "E_vs_C_frozen16_online_fa_ops_pct": 27.18,
+      "E_vs_C_frozen16_probe256_fa_ops_pct": 56.45
+    },
+    "F11_INVALID_DEPENDENCY_OR_POISONED_SCHEMA": {
+      "passed": true,
+      "poisoned_entailment_rejected": true,
+      "poisoned_reason": "raw_entailment_mismatch",
+      "cyclic_parent_outcome": "REJECTED_INVALID_PREMISE",
+      "dag_len_after_attack": 0
+    },
+    "F12_COUPLED_FACTORIAL_ATTRIBUTION": {
+      "passed": true,
+      "p3_I_fa_ops": 158447.125,
+      "p3_I_raw_ops": -32802.875,
+      "p3_G_beats_D": true,
+      "p3_verdict": "HELD"
+    },
+    "F13_ACQUISITION_INCLUSIVE_ECONOMICS": {
+      "passed": true,
+      "N16_raw_wall_pct": -10.88,
+      "N256_raw_wall_pct": 18.26,
+      "N256_raw_ops_pct": 37.43,
+      "p6_verdict": "VERIFIED_ECONOMIC_AMORTIZATION"
+    },
+    "F14_TIMING_AND_OP_ACCOUNTING_SYMMETRY": {
+      "passed": true,
+      "Py_A_vs_C_A_raw_ops": [
+        1247377.1,
+        1247377.1
+      ],
+      "Py_E_vs_C_E_raw_ops": [
+        937485.6,
+        937557.2
+      ]
+    },
+    "F15_NATIVE_SEMANTIC_DIVERGENCE": {
+      "passed": true,
+      "total_differential_tests": 1062,
+      "semantic_divergences": 0,
+      "corrupted_boundary_passed": 12
+    },
+    "F16_INDEPENDENT_LINEAGES_AND_DISJOINT_PROBES": {
+      "passed": true,
+      "p2_stream_probe_overlap": 0,
+      "independent_lineages_K": 16,
+      "cloned_dag_digest_invariance_enforced": true
+    },
+    "F17_UNCHARGED_COMPUTATIONAL_WORK": {
+      "passed": true,
+      "p1_warmup_ops_charged": 278578,
+      "p3_warmup_ops_charged": 264317,
+      "p4_r5_eval_ops_charged": 1218.2,
+      "p4_r6_eval_ops_charged": 433153.0
+    },
+    "F18_ZERO_LLM_OR_HUMAN_INTERVENTION": {
+      "passed": true,
+      "ast_violations": [],
+      "paid_llm_spend_usd": 0.0
+    }
+  },
+  "elapsed_wall_sec": 1.312
+}

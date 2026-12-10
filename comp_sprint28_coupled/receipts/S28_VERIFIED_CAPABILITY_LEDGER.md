@@ -1,0 +1,21 @@
+# Project Prometheus — Sprint 28 Verified Capability Ledger
+
+**Branch:** `sprint28/coupled-cognition`
+**Parent:** `sprint27/natural-discovery @ 6a20688fd0a011f73c0968959a36ae47b0a12b83`
+**Paid LLM Spend:** `$0.0000` (zero runtime LLM inference or adjudication)
+**Total Offline Wall Time:** `204.901s` (`3.42 min`, within `60 min` budget)
+**EKG SHA-256:** `bb35d991c44141c449b1282eff2812d90171ada43fba799dbb06501f1ede99cc` (`13` artifacts, `0` errors)
+**Untouched Confirmation Reserves Preserved:** `31` (`27` historical S18–S27 + `4` fresh untouched S28 reserves)
+
+## Scoped Capability & Hypothesis Disposition
+
+| Work Package / Hypothesis | Final Scoped Verdict | Evidence Basis | Key Caveat / Strongest Conventional Explanation |
+| :--- | :--- | :--- | :--- |
+| **P0 — Custody & 11-Item Audit** | `VERIFIED_CONVENTIONAL_BASELINE_ONLY` | `S28_P0_AUDIT_RECEIPT.json` | Exact S27 P4 DEV reproduction (`MPA_fa_ops=2.398x`); documented soft op-budget overshoot (`19/36`, max `2,064`), diagonal proxy, and micro-profile (`73.9%` in raw verify + enum). |
+| **P1 / S28-CC-02 — Matched Metacognition Attribution** | `VERIFIED_CONVENTIONAL_BASELINE_ONLY` | `S28_P1_METACOGNITIVE_ATTRIBUTION_RECEIPT.json` (`S28_P1_*_CONFIRM` UNTOUCHED) | Under matched 12-task warmup, `03_SIMPLE_FEATURE_RULE` (`+90.38%`, `p_Holm=0.0016`) and `06_FROZEN_PRETRAINED` (`+80.18%`, `p_Holm=0.0010`) decisively beat online `08_RIDGE`; on unseen family holdout `01_FROZEN_DEFAULT` wins. Richness reward alone cured BVE aliasing (`100%` exact). |
+| **P2 / S28-CC-01 — Sustained 256-Task Natural Learning** | **`VERIFIED_SUSTAINED_NATURAL_LEARNING`** | DEV + **ONE-SHOT CONFIRM** (`S28_P2_SUSTAINED_CONFIRM` & `PROBES`, `K=16 x 256`) | Confirm: `E` vs `A_RESET` `+44.28%` FA_ops (`1.795x`), `+37.23%` raw_ops (`1.593x`), `+42.89%` FA_wall (`1.751x`), `+18.61%` raw_wall (`1.229x`), all `p_Holm<=0.0014`, `0.0000` neg FP; beats `C_FROZEN16` (`+21.85%` online, `+64.51%` probes) and `D_NOCOMP` (`+48.96%`). Caveat: `I_STRONG_SYMBOLIC_DP` remains faster on raw_ops/raw_wall (`-18.50%` FA_ops) though `E` has `+4.91 pp` higher exact rate (`94.03%` vs `89.12%`) and lower FA_wall (`0.5289s` vs `0.5804s`). |
+| **P3 / S28-CC-03 & CC-04 — Coupled Factorial & Superadditivity** | **`HELD`** | `S28_P3_COUPLED_FACTORIAL_RECEIPT.json` (`S28_P3_*_CONFIRM` UNTOUCHED) | Inside pure `2x2` factorial, `D` shows positive `FA_ops` interaction `I=+158,447` (`p=0.0003`, `I_log=+0.3631`), driven by `+6.25 pp` exact-rate gain (`raw_ops` `I=-32,803`, `p=0.240 NS`). However, **conventional `G_KNOW_ON_SIMPLE_RULE` beats `D` by `+82.21%` FA_ops (`247,007` vs `450,062`, `p_Holm=0.0008`, `98.55%` exact)** and even beats `F_STRONG_SYMBOLIC_DP` on `FA_ops` & `FA_wall`! |
+| **P4 / S28-CC-05 — Utility-Aligned Learning** | `VERIFIED_CONVENTIONAL_BASELINE_ONLY` | `S28_P4_UTILITY_ALIGNMENT_RECEIPT.json` | `R5_MEASURED_DOWNSTREAM_REUSE` solves `5/5` traps (`100%` acc, `+28.58%` net FA_ops vs `R2_RICHNESS`, `p_Holm=0.0004`); `R2_RICHNESS` fails `4/5` traps (`20%`); `R6_COUNTERFACTUAL_VOC` is `OVERHEAD_DOMINATED` (`433k` eval ops, `-662%` net FA_ops). |
+| **P5 / S28-CC-06 — Native C99 Structural Kernel** | **`VERIFIED_NATIVE_REALIZATION`** | `S28_P5_NATIVE_KERNEL_RECEIPT.json` | `1,062/1,062` differential & corrupted-certificate tests (`0` divergences); `11.15x` kernel microbenchmark speedup; fair end-to-end implementation gain `+15.69%` (`C_A vs Py_A`) and `+21.21%` (`C_E vs Py_E`) raw wall (`p_Holm=0.0006`) at identical exact rate (`0.9074` vs `0.9074`); native algorithmic gain `+16.35%` raw wall / `+50.20%` FA wall (`C_E vs C_A`). |
+| **P6 — Acquisition-Inclusive Economics & Collision Scaling** | **`VERIFIED_ECONOMIC_AMORTIZATION`** | DEV + **ONE-SHOT CONFIRM** (`S28_P2_SUSTAINED_CONFIRM`) + `S28_P6_UNIFIED_ECONOMICS_RECEIPT.json` | Overhead-dominated at `N=16` (`-10.88%` raw wall) and `N=32` (`-9.40%`), crossing break-even across **16/16 confirm lineages** at median `N*=14` (FA/raw ops) and `N*=43` (raw wall), reaching `+18.61%` raw wall / `+37.23%` raw ops / `+44.28%` FA_ops at `N=256`. Adversarial `k=5` collision scaling proves universal `O(1)` indexing is **FALSE** (`49` colliding schemas -> linear `3.4x` check scaling). |
+| **Recursive Self-Improvement / Unrestricted Compounding** | **`HELD`** (Prohibited) | Contract Section 12 & Custody | Explicitly NOT claimed and NOT supported. |
