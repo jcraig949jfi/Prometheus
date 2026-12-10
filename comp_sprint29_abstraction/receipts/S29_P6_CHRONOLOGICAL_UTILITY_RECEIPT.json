@@ -1,0 +1,233 @@
+{
+  "stage": "SPRINT29_P6_CHRONOLOGICAL_UTILITY_RETENTION",
+  "paid_llm_spend_usd": 0.0,
+  "receipt_authentication_status": "DETERMINISTIC_COMPUTATION_VERIFIED",
+  "scientific_claim_status": "VERIFIED_CONVENTIONAL_BASELINE_ONLY",
+  "n_lineages": 16,
+  "capacity_cap_C": 6,
+  "zero_future_task_leakage_verified": true,
+  "policy_summary": {
+    "1_STORE_ALL": {
+      "stationary_fa_ops": 161626.5,
+      "stationary_raw_ops": 139126.5,
+      "stationary_exact": 0.9915,
+      "shifted_fa_ops": 186742.4,
+      "shifted_raw_ops": 160492.4,
+      "shifted_exact": 0.9897,
+      "combined_fa_ops": 348304.4,
+      "mean_mem_bytes": 14385.4,
+      "mean_dep_intact_rate": 1.0,
+      "mean_sel_ops": 64.5
+    },
+    "2_FIFO": {
+      "stationary_fa_ops": 210708.3,
+      "stationary_raw_ops": 188208.3,
+      "stationary_exact": 0.9915,
+      "shifted_fa_ops": 305906.2,
+      "shifted_raw_ops": 268406.2,
+      "shifted_exact": 0.9853,
+      "combined_fa_ops": 516550.1,
+      "mean_mem_bytes": 5152.0,
+      "mean_dep_intact_rate": 1.0,
+      "mean_sel_ops": 64.5
+    },
+    "3_FREQUENCY": {
+      "stationary_fa_ops": 161616.3,
+      "stationary_raw_ops": 139116.3,
+      "stationary_exact": 0.9915,
+      "shifted_fa_ops": 329541.2,
+      "shifted_raw_ops": 284541.2,
+      "shifted_exact": 0.9823,
+      "combined_fa_ops": 491060.8,
+      "mean_mem_bytes": 5403.2,
+      "mean_dep_intact_rate": 1.0,
+      "mean_sel_ops": 96.8
+    },
+    "4_RECENCY_LRU": {
+      "stationary_fa_ops": 161616.3,
+      "stationary_raw_ops": 139116.3,
+      "stationary_exact": 0.9915,
+      "shifted_fa_ops": 329541.2,
+      "shifted_raw_ops": 284541.2,
+      "shifted_exact": 0.9823,
+      "combined_fa_ops": 491060.8,
+      "mean_mem_bytes": 5403.2,
+      "mean_dep_intact_rate": 1.0,
+      "mean_sel_ops": 96.8
+    },
+    "5_MEASURED_HISTORICAL_REUSE": {
+      "stationary_fa_ops": 161648.6,
+      "stationary_raw_ops": 139148.6,
+      "stationary_exact": 0.9915,
+      "shifted_fa_ops": 335119.7,
+      "shifted_raw_ops": 290119.7,
+      "shifted_exact": 0.9823,
+      "combined_fa_ops": 496639.2,
+      "mean_mem_bytes": 5240.1,
+      "mean_dep_intact_rate": 1.0,
+      "mean_sel_ops": 129.0
+    },
+    "6_DEPENDENCY_AWARE_UTILITY": {
+      "stationary_fa_ops": 161685.3,
+      "stationary_raw_ops": 139185.3,
+      "stationary_exact": 0.9915,
+      "shifted_fa_ops": 332422.6,
+      "shifted_raw_ops": 287422.6,
+      "shifted_exact": 0.9823,
+      "combined_fa_ops": 493943.1,
+      "mean_mem_bytes": 5291.7,
+      "mean_dep_intact_rate": 1.0,
+      "mean_sel_ops": 164.8
+    },
+    "7_MATHEMATICAL_RICHNESS": {
+      "stationary_fa_ops": 218998.4,
+      "stationary_raw_ops": 196498.4,
+      "stationary_exact": 0.9915,
+      "shifted_fa_ops": 289764.7,
+      "shifted_raw_ops": 244764.7,
+      "shifted_exact": 0.9823,
+      "combined_fa_ops": 508666.3,
+      "mean_mem_bytes": 5713.2,
+      "mean_dep_intact_rate": 0.5,
+      "mean_sel_ops": 96.8
+    }
+  },
+  "contrasts_K16_holm": {
+    "DEP6_vs_RICH7_stationary_fa_ops": {
+      "n_units": 16,
+      "mean_A": 161685.3125,
+      "mean_B_baseline": 218998.375,
+      "delta_mean_favorable": 57313.0625,
+      "delta_sd": 7700.87238,
+      "rel_improvement_pct_over_B": 26.17,
+      "abs_ci95": [
+        53612.9375,
+        60948.875
+      ],
+      "rel_ci95_pct_over_B": [
+        23.25,
+        29.28
+      ],
+      "p_perm_two_sided": 0.0001,
+      "speedup_factor_B_over_A": 1.3545,
+      "p_holm": 0.0007
+    },
+    "REUSE5_vs_RICH7_stationary_fa_ops": {
+      "n_units": 16,
+      "mean_A": 161648.5625,
+      "mean_B_baseline": 218998.375,
+      "delta_mean_favorable": 57349.8125,
+      "delta_sd": 7700.21944,
+      "rel_improvement_pct_over_B": 26.19,
+      "abs_ci95": [
+        53728.75,
+        60972.4375
+      ],
+      "rel_ci95_pct_over_B": [
+        23.22,
+        29.3
+      ],
+      "p_perm_two_sided": 0.0001,
+      "speedup_factor_B_over_A": 1.3548,
+      "p_holm": 0.0007
+    },
+    "DEP6_vs_FIFO2_stationary_fa_ops": {
+      "n_units": 16,
+      "mean_A": 161685.3125,
+      "mean_B_baseline": 210708.3125,
+      "delta_mean_favorable": 49023.0,
+      "delta_sd": 42913.76552,
+      "rel_improvement_pct_over_B": 23.27,
+      "abs_ci95": [
+        29563.9375,
+        68428.0625
+      ],
+      "rel_ci95_pct_over_B": [
+        15.28,
+        30.37
+      ],
+      "p_perm_two_sided": 0.0011,
+      "speedup_factor_B_over_A": 1.3032,
+      "p_holm": 0.0022
+    },
+    "DEP6_vs_LRU4_stationary_fa_ops": {
+      "n_units": 16,
+      "mean_A": 161685.3125,
+      "mean_B_baseline": 161616.3125,
+      "delta_mean_favorable": -69.0,
+      "delta_sd": 4.5607,
+      "rel_improvement_pct_over_B": -0.04,
+      "abs_ci95": [
+        -71.25,
+        -66.875
+      ],
+      "rel_ci95_pct_over_B": [
+        -0.05,
+        -0.04
+      ],
+      "p_perm_two_sided": 0.0001,
+      "speedup_factor_B_over_A": 0.9996,
+      "p_holm": 0.0007
+    },
+    "DEP6_vs_STORE1_stationary_fa_ops": {
+      "n_units": 16,
+      "mean_A": 161685.3125,
+      "mean_B_baseline": 161626.5,
+      "delta_mean_favorable": -58.8125,
+      "delta_sd": 137.5564,
+      "rel_improvement_pct_over_B": -0.04,
+      "abs_ci95": [
+        -112.5,
+        14.875
+      ],
+      "rel_ci95_pct_over_B": [
+        -0.07,
+        0.01
+      ],
+      "p_perm_two_sided": 0.105089,
+      "speedup_factor_B_over_A": 0.9996,
+      "p_holm": 0.105089
+    },
+    "DEP6_vs_STORE1_shifted_fa_ops": {
+      "n_units": 16,
+      "mean_A": 332422.5625,
+      "mean_B_baseline": 186742.4375,
+      "delta_mean_favorable": -145680.125,
+      "delta_sd": 41395.18056,
+      "rel_improvement_pct_over_B": -78.01,
+      "abs_ci95": [
+        -165996.25,
+        -125712.5
+      ],
+      "rel_ci95_pct_over_B": [
+        -96.96,
+        -61.42
+      ],
+      "p_perm_two_sided": 0.0001,
+      "speedup_factor_B_over_A": 0.5618,
+      "p_holm": 0.0007
+    },
+    "DEP6_vs_RICH7_shifted_fa_ops": {
+      "n_units": 16,
+      "mean_A": 332422.5625,
+      "mean_B_baseline": 289764.6875,
+      "delta_mean_favorable": -42657.875,
+      "delta_sd": 11837.22258,
+      "rel_improvement_pct_over_B": -14.72,
+      "abs_ci95": [
+        -46317.75,
+        -36429.1875
+      ],
+      "rel_ci95_pct_over_B": [
+        -16.54,
+        -12.6
+      ],
+      "p_perm_two_sided": 0.0001,
+      "speedup_factor_B_over_A": 0.8717,
+      "p_holm": 0.0007
+    }
+  },
+  "honest_shift_tradeoff": "In stationary future Regime A, dependency-aware historical reuse (`6_DEPENDENCY_AWARE_UTILITY`) decisively beats mathematical richness (`7_MATHEMATICAL_RICHNESS`) and matches `1_STORE_ALL` at ~35% memory; under abrupt Regime B shift (where previously dormant MUX/MAJ families surge), ANY fixed past-reuse cap C=6 pays an eviction penalty vs `1_STORE_ALL`, proving retention policy must keep mathematical validity distinct from regime-dependent empirical utility!",
+  "verdict": "VERIFIED_CONVENTIONAL_BASELINE_ONLY",
+  "elapsed_wall_sec": 10.513
+}

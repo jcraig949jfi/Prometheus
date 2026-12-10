@@ -1,0 +1,300 @@
+{
+  "stage": "SPRINT29_P5_PLATEAU_BREAK_DEV",
+  "paid_llm_spend_usd": 0.0,
+  "receipt_authentication_status": "DETERMINISTIC_COMPUTATION_VERIFIED",
+  "scientific_claim_status": "VERIFIED_CAPABILITY_FRONTIER_EXPANSION",
+  "manifests": {
+    "S29_TRACK_A_PROBES_DEV": "6fecb01476f0cf352ca36253ae0123b69f0829ca093713d3e38111deeaf01dab",
+    "S29_TRACK_B_FRONTIER_DEV": "8ee44689bbeed286d9659702ba7fafae2b30c1458515f5d8db4320fb8b2a4cb1"
+  },
+  "n_lineages": 16,
+  "track_a_fixed_probes_summary": {
+    "1_ORIG_GRAMMAR_N256": {
+      "mean_exact": 1.0,
+      "mean_fa_ops": 20006.8,
+      "mean_raw_ops": 20006.8,
+      "mean_raw_wall_sec": 0.00455
+    },
+    "2_ORIG_GRAMMAR_LARGER_N512": {
+      "mean_exact": 1.0,
+      "mean_fa_ops": 20006.8,
+      "mean_raw_ops": 20006.8,
+      "mean_raw_wall_sec": 0.00447
+    },
+    "3_PARAM_VOCAB_EXPANDED": {
+      "mean_exact": 1.0,
+      "mean_fa_ops": 16688.4,
+      "mean_raw_ops": 16688.4,
+      "mean_raw_wall_sec": 0.00418
+    },
+    "4_STRONG_CONV_HYBRID_NO_LIB": {
+      "mean_exact": 0.8571,
+      "mean_fa_ops": 79205.9,
+      "mean_raw_ops": 19205.9,
+      "mean_raw_wall_sec": 0.00252
+    },
+    "5_STRONG_CONV_HYBRID_PLUS_LIB": {
+      "mean_exact": 1.0,
+      "mean_fa_ops": 18507.5,
+      "mean_raw_ops": 18507.5,
+      "mean_raw_wall_sec": 0.00474
+    }
+  },
+  "track_b_frontier_summary": {
+    "1_ORIG_GRAMMAR_N256": {
+      "mean_overall_exact": 0.32,
+      "mean_hybrid_exact": 0.0,
+      "mean_neg_fp": 0.0,
+      "mean_bands_solved_ge80": 2.0,
+      "mean_raw_ops": 103007.6,
+      "mean_fa_ops": 1123007.6,
+      "mean_raw_wall_sec": 0.01963,
+      "mean_fa_wall_sec": 0.35963,
+      "band_exact_rates": {
+        "B1_BASE": 1.0,
+        "B2_1BRIDGE": 1.0,
+        "B3_2BRIDGE": 0.0,
+        "B4_LONG_CHAIN": 0.0,
+        "B5_EXTENDED_UNSEEN": 0.0
+      }
+    },
+    "2_ORIG_GRAMMAR_LARGER_N512": {
+      "mean_overall_exact": 0.32,
+      "mean_hybrid_exact": 0.0,
+      "mean_neg_fp": 0.0,
+      "mean_bands_solved_ge80": 2.0,
+      "mean_raw_ops": 103007.6,
+      "mean_fa_ops": 1123007.6,
+      "mean_raw_wall_sec": 0.01921,
+      "mean_fa_wall_sec": 0.35921,
+      "band_exact_rates": {
+        "B1_BASE": 1.0,
+        "B2_1BRIDGE": 1.0,
+        "B3_2BRIDGE": 0.0,
+        "B4_LONG_CHAIN": 0.0,
+        "B5_EXTENDED_UNSEEN": 0.0
+      }
+    },
+    "3_PARAM_VOCAB_EXPANDED": {
+      "mean_overall_exact": 1.0,
+      "mean_hybrid_exact": 1.0,
+      "mean_neg_fp": 0.0,
+      "mean_bands_solved_ge80": 5.0,
+      "mean_raw_ops": 36026.5,
+      "mean_fa_ops": 36026.5,
+      "mean_raw_wall_sec": 0.01187,
+      "mean_fa_wall_sec": 0.01187,
+      "band_exact_rates": {
+        "B1_BASE": 1.0,
+        "B2_1BRIDGE": 1.0,
+        "B3_2BRIDGE": 1.0,
+        "B4_LONG_CHAIN": 1.0,
+        "B5_EXTENDED_UNSEEN": 1.0
+      }
+    },
+    "4_STRONG_CONV_HYBRID_NO_LIB": {
+      "mean_overall_exact": 0.64,
+      "mean_hybrid_exact": 0.0,
+      "mean_neg_fp": 0.0,
+      "mean_bands_solved_ge80": 1.0,
+      "mean_raw_ops": 46331.0,
+      "mean_fa_ops": 586331.0,
+      "mean_raw_wall_sec": 0.00693,
+      "mean_fa_wall_sec": 0.18693,
+      "band_exact_rates": {
+        "B1_BASE": 1.0,
+        "B2_1BRIDGE": 0.75,
+        "B3_2BRIDGE": 0.6,
+        "B4_LONG_CHAIN": 0.5,
+        "B5_EXTENDED_UNSEEN": 0.5
+      }
+    },
+    "5_STRONG_CONV_HYBRID_PLUS_LIB": {
+      "mean_overall_exact": 0.68,
+      "mean_hybrid_exact": 0.0,
+      "mean_neg_fp": 0.0,
+      "mean_bands_solved_ge80": 2.0,
+      "mean_raw_ops": 52167.8,
+      "mean_fa_ops": 532167.8,
+      "mean_raw_wall_sec": 0.01305,
+      "mean_fa_wall_sec": 0.17305,
+      "band_exact_rates": {
+        "B1_BASE": 1.0,
+        "B2_1BRIDGE": 1.0,
+        "B3_2BRIDGE": 0.6,
+        "B4_LONG_CHAIN": 0.5,
+        "B5_EXTENDED_UNSEEN": 0.5
+      }
+    }
+  },
+  "reversible_ablation_and_kado": {
+    "reversible_100pct_exact_recovery": true,
+    "mean_pre_fa_ops": 35839.5,
+    "mean_removed_fa_ops": 1123007.6,
+    "mean_restored_fa_ops": 35839.5,
+    "mean_hybrid_present": 1.0,
+    "mean_hybrid_absent": 0.0,
+    "mean_hybrid_restored": 1.0
+  },
+  "contrasts_K16_holm": {
+    "PARAM3_vs_ORIG1_N256_fa_ops": {
+      "n_units": 16,
+      "mean_A": 36026.5,
+      "mean_B_baseline": 1123007.625,
+      "delta_mean_favorable": 1086981.125,
+      "delta_sd": 3577.00696,
+      "rel_improvement_pct_over_B": 96.79,
+      "abs_ci95": [
+        1085172.75,
+        1088709.3125
+      ],
+      "rel_ci95_pct_over_B": [
+        96.64,
+        96.92
+      ],
+      "p_perm_two_sided": 0.0001,
+      "speedup_factor_B_over_A": 31.1717,
+      "p_holm": 0.0008
+    },
+    "PARAM3_vs_ORIG1_N256_raw_ops": {
+      "n_units": 16,
+      "mean_A": 36026.5,
+      "mean_B_baseline": 103007.625,
+      "delta_mean_favorable": 66981.125,
+      "delta_sd": 3577.00696,
+      "rel_improvement_pct_over_B": 65.03,
+      "abs_ci95": [
+        65282.0625,
+        68517.1875
+      ],
+      "rel_ci95_pct_over_B": [
+        63.74,
+        66.25
+      ],
+      "p_perm_two_sided": 0.0002,
+      "speedup_factor_B_over_A": 2.8592,
+      "p_holm": 0.0008
+    },
+    "PARAM3_vs_ORIG1_N256_fa_wall": {
+      "n_units": 16,
+      "mean_A": 0.01187,
+      "mean_B_baseline": 0.35963,
+      "delta_mean_favorable": 0.34776,
+      "delta_sd": 0.00169,
+      "rel_improvement_pct_over_B": 96.7,
+      "abs_ci95": [
+        0.34719,
+        0.34866
+      ],
+      "rel_ci95_pct_over_B": [
+        96.64,
+        96.76
+      ],
+      "p_perm_two_sided": 0.0001,
+      "speedup_factor_B_over_A": 30.3089,
+      "p_holm": 0.0008
+    },
+    "PARAM3_vs_ORIG1_N256_raw_wall": {
+      "n_units": 16,
+      "mean_A": 0.01187,
+      "mean_B_baseline": 0.01963,
+      "delta_mean_favorable": 0.00776,
+      "delta_sd": 0.00169,
+      "rel_improvement_pct_over_B": 39.54,
+      "abs_ci95": [
+        0.00717,
+        0.00868
+      ],
+      "rel_ci95_pct_over_B": [
+        37.45,
+        42.34
+      ],
+      "p_perm_two_sided": 0.0003,
+      "speedup_factor_B_over_A": 1.6541,
+      "p_holm": 0.0008
+    },
+    "PARAM3_vs_LARGER2_N512_fa_ops": {
+      "n_units": 16,
+      "mean_A": 36026.5,
+      "mean_B_baseline": 1123007.625,
+      "delta_mean_favorable": 1086981.125,
+      "delta_sd": 3577.00696,
+      "rel_improvement_pct_over_B": 96.79,
+      "abs_ci95": [
+        1085186.0625,
+        1088621.0
+      ],
+      "rel_ci95_pct_over_B": [
+        96.65,
+        96.92
+      ],
+      "p_perm_two_sided": 0.0001,
+      "speedup_factor_B_over_A": 31.1717,
+      "p_holm": 0.0008
+    },
+    "PARAM3_vs_HYBRID4_NOLIB_fa_ops": {
+      "n_units": 16,
+      "mean_A": 36026.5,
+      "mean_B_baseline": 586331.0,
+      "delta_mean_favorable": 550304.5,
+      "delta_sd": 6190.05478,
+      "rel_improvement_pct_over_B": 93.86,
+      "abs_ci95": [
+        547212.75,
+        553063.3125
+      ],
+      "rel_ci95_pct_over_B": [
+        93.55,
+        94.11
+      ],
+      "p_perm_two_sided": 0.0001,
+      "speedup_factor_B_over_A": 16.275,
+      "p_holm": 0.0008
+    },
+    "PARAM3_vs_HYBRID5_PLUSLIB_fa_ops": {
+      "n_units": 16,
+      "mean_A": 36026.5,
+      "mean_B_baseline": 532167.75,
+      "delta_mean_favorable": 496141.25,
+      "delta_sd": 3614.1841,
+      "rel_improvement_pct_over_B": 93.23,
+      "abs_ci95": [
+        494214.5625,
+        497654.875
+      ],
+      "rel_ci95_pct_over_B": [
+        92.9,
+        93.51
+      ],
+      "p_perm_two_sided": 0.0001,
+      "speedup_factor_B_over_A": 14.7716,
+      "p_holm": 0.0008
+    },
+    "PARAM3_vs_HYBRID5_PLUSLIB_fa_wall": {
+      "n_units": 16,
+      "mean_A": 0.01187,
+      "mean_B_baseline": 0.17305,
+      "delta_mean_favorable": 0.16118,
+      "delta_sd": 0.00061,
+      "rel_improvement_pct_over_B": 93.14,
+      "abs_ci95": [
+        0.16094,
+        0.16149
+      ],
+      "rel_ci95_pct_over_B": [
+        93.02,
+        93.25
+      ],
+      "p_perm_two_sided": 0.0001,
+      "speedup_factor_B_over_A": 14.5843,
+      "p_holm": 0.0008
+    }
+  },
+  "frontier_expansion_gate": true,
+  "knowledge_assisted_operator_discovery_gate": true,
+  "economic_amortization_gate": true,
+  "verdict_frontier": "VERIFIED_CAPABILITY_FRONTIER_EXPANSION",
+  "verdict_kado": "VERIFIED_KNOWLEDGE_ASSISTED_OPERATOR_DISCOVERY",
+  "verdict_econ": "VERIFIED_ECONOMIC_AMORTIZATION",
+  "elapsed_wall_sec": 2.935
+}

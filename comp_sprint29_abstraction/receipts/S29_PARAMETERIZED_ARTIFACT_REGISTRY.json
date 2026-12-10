@@ -1,0 +1,224 @@
+{
+  "stage": "SPRINT29_P3_PARAMETERIZED_ARTIFACT_REGISTRY",
+  "paid_llm_spend_usd": 0.0,
+  "receipt_authentication_status": "DETERMINISTIC_INDUCTION_PROOFS_VERIFIED",
+  "scientific_claim_status": "VERIFIED_PARAMETERIZED_REDISCOVERY",
+  "base_dag_acquisition_ops": 19292,
+  "base_dag_acquisition_wall_sec": 0.00503,
+  "autonomous_combinator_search_and_proof_ops": 187,
+  "autonomous_combinator_search_and_proof_wall_sec": 9.4e-05,
+  "n_admitted_level3_operators": 3,
+  "admitted_level3_operators": [
+    {
+      "op_id": "PARAM_T1_CLOSURE_S27_K2_T",
+      "combinator_kind": "TRANSITIVE_ARITY2_CLOSURE",
+      "base_schema_id": "S27_K2_TOTA_799a7e57",
+      "base_arity_k": 2,
+      "proof_level": "LEVEL_3_VERIFIER_PROVEN_INDUCTION_ALL_N",
+      "provenance": "AUTONOMOUS_DISCOVERY",
+      "elim_local_idx": -1,
+      "binary_tt": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "gauge_flips": [
+        1,
+        1,
+        1
+      ],
+      "is_associative": true,
+      "is_commutative": true,
+      "is_parity_group": false,
+      "termination_measure": "Phi(G) = |active_isolated_bridges| >= 0; decreases by 1 per fold",
+      "proof_certificate": {
+        "base_case": "Verified k=2 exact total-functional relation (2/4 rows)",
+        "inductive_step": "Exhaustive symbolic proof over all 2^3=8 triples (x1,z,x2): Proj_z(S(x1,z) & S(z,x2)) is N1-equivalent to S(x1,x2)",
+        "contradiction_closure": "S(x,y) & ~S(x,y) = empty set (exact UNSAT)",
+        "termination_measure": "Phi(G) = |active_isolated_bridges| >= 0; decreases by 1 per fold",
+        "quantifier_scope": "ALL_ARBITRARY_L_GE_1"
+      },
+      "discovery_and_proof_ops": 79,
+      "discovery_and_proof_wall_sec": 3.7e-05
+    },
+    {
+      "op_id": "PARAM_T2_ASSOC_MONOID_S27_K3_T",
+      "combinator_kind": "ASSOC_MONOID_FOLD",
+      "base_schema_id": "S27_K3_TOTA_0e9836b6",
+      "base_arity_k": 3,
+      "proof_level": "LEVEL_3_VERIFIER_PROVEN_INDUCTION_ALL_N",
+      "provenance": "AUTONOMOUS_DISCOVERY",
+      "elim_local_idx": 2,
+      "binary_tt": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "gauge_flips": [
+        -1,
+        -1,
+        1
+      ],
+      "is_associative": true,
+      "is_commutative": true,
+      "is_parity_group": false,
+      "termination_measure": "Phi(G) = |active_isolated_gates| - 1 >= 0; decreases by 1 per fold",
+      "proof_certificate": {
+        "elim_local_idx": 2,
+        "binary_tt": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "gauge_flips": [
+          -1,
+          -1,
+          1
+        ],
+        "is_associative": true,
+        "is_commutative": true,
+        "is_parity_group": false,
+        "base_case": "Verified k=3 exact total-functional gate (elim_var=3, gauged_tt=[0, 0, 0, 1], gauge=[-1, -1, 1])",
+        "inductive_step": "Exhaustive symbolic proof over ALL 2^3=8 triples (a,b,c): g(g(a,b),c) == g(a,g(b,c)) AND g(a,b)==g(b,a) + isolated-bridge polarity-matched equisatisfiability",
+        "termination_measure": "Phi(G) = |active_isolated_gates| - 1 >= 0; decreases by 1 per fold",
+        "quantifier_scope": "ALL_ARBITRARY_L_GE_1"
+      },
+      "discovery_and_proof_ops": 56,
+      "discovery_and_proof_wall_sec": 2.2e-05
+    },
+    {
+      "op_id": "PARAM_T2_ASSOC_PARITY_S27_K3_T",
+      "combinator_kind": "ASSOC_MONOID_FOLD",
+      "base_schema_id": "S27_K3_TOTA_5a7a1349",
+      "base_arity_k": 3,
+      "proof_level": "LEVEL_3_VERIFIER_PROVEN_INDUCTION_ALL_N",
+      "provenance": "AUTONOMOUS_DISCOVERY",
+      "elim_local_idx": 0,
+      "binary_tt": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "gauge_flips": [
+        1,
+        1,
+        1
+      ],
+      "is_associative": true,
+      "is_commutative": true,
+      "is_parity_group": true,
+      "termination_measure": "Phi(G) = |active_isolated_gates| - 1 >= 0; decreases by 1 per fold",
+      "proof_certificate": {
+        "elim_local_idx": 0,
+        "binary_tt": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "gauge_flips": [
+          1,
+          1,
+          1
+        ],
+        "is_associative": true,
+        "is_commutative": true,
+        "is_parity_group": true,
+        "base_case": "Verified k=3 exact total-functional gate (elim_var=1, gauged_tt=[0, 1, 1, 0], gauge=[1, 1, 1])",
+        "inductive_step": "Exhaustive symbolic proof over ALL 2^3=8 triples (a,b,c): g(g(a,b),c) == g(a,g(b,c)) AND g(a,b)==g(b,a) + isolated-bridge polarity-matched equisatisfiability",
+        "termination_measure": "Phi(G) = |active_isolated_gates| - 1 >= 0; decreases by 1 per fold",
+        "quantifier_scope": "ALL_ARBITRARY_L_GE_1"
+      },
+      "discovery_and_proof_ops": 48,
+      "discovery_and_proof_wall_sec": 1.8e-05
+    }
+  ],
+  "rejected_candidates_from_dag": [
+    {
+      "base_schema_id": "S27_K3_LOCA_0b32e2d3",
+      "k": 3,
+      "template": "T2_ASSOC_MONOID",
+      "reason": "not_k3_total_functional"
+    }
+  ],
+  "explicit_non_associative_symbolic_rejections": [
+    {
+      "gate": "NAND3",
+      "tt": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "is_associative": false,
+      "counterexample": {
+        "a": 0,
+        "b": 0,
+        "c": 1,
+        "lhs": 0,
+        "rhs": 1
+      }
+    },
+    {
+      "gate": "NOR3",
+      "tt": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "is_associative": false,
+      "counterexample": {
+        "a": 0,
+        "b": 0,
+        "c": 1,
+        "lhs": 0,
+        "rhs": 1
+      }
+    },
+    {
+      "gate": "IMP_NEG_A_AND_NOT_B",
+      "tt": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "is_associative": false,
+      "counterexample": {
+        "a": 1,
+        "b": 0,
+        "c": 1,
+        "lhs": 0,
+        "rhs": 1
+      }
+    }
+  ],
+  "level2_finite_range_fixed_arity_examples": [
+    {
+      "artifact_id": "S27_K4_TOTA_39dee53a",
+      "arity_k": 4,
+      "proof_level": "LEVEL_2_EXHAUSTIVE_FINITE_RANGE",
+      "scope": "Exhaustively verified on exact fixed arity k=4 (2^4=16 rows); NOT generalized to arbitrary n!"
+    },
+    {
+      "artifact_id": "S27_K4_TOTA_5e6df602",
+      "arity_k": 4,
+      "proof_level": "LEVEL_2_EXHAUSTIVE_FINITE_RANGE",
+      "scope": "Exhaustively verified on exact fixed arity k=4 (2^4=16 rows); NOT generalized to arbitrary n!"
+    },
+    {
+      "artifact_id": "S27_K4_TOTA_94afec66",
+      "arity_k": 4,
+      "proof_level": "LEVEL_2_EXHAUSTIVE_FINITE_RANGE",
+      "scope": "Exhaustively verified on exact fixed arity k=4 (2^4=16 rows); NOT generalized to arbitrary n!"
+    }
+  ],
+  "proof_taxonomy_strictly_separated": true,
+  "provenance_attribution": "Autonomously rediscovered transitive arity-2 closure (EQUIV_n / odd UNSAT cycles) and associative-commutative monoid folding (XOR_n parity group + AND_n/OR_n semilattice via De Morgan N1 invariance) purely from verified fixed-arity schemas using a typed combinator grammar and exact 2^3=8 symbolic induction proofs.",
+  "verdict": "VERIFIED_PARAMETERIZED_REDISCOVERY"
+}

@@ -1,0 +1,115 @@
+{
+  "stage": "SPRINT29_FALSIFICATION_SUITE_F1_TO_F16",
+  "paid_llm_spend_usd": 0.0,
+  "receipt_authentication_status": "DETERMINISTIC_FALSIFICATION_VERIFIED",
+  "scientific_claim_status": "VERIFIED_CONVENTIONAL_BASELINE_ONLY",
+  "n_passed": 16,
+  "n_total": 16,
+  "all_16_passed": true,
+  "attacks": {
+    "F1_PROBE_CEILING_VS_ARCH_SATURATION": {
+      "passed": true,
+      "track_a_verdict": "VERIFIED_PROBE_SATURATION",
+      "track_b_verdict": "VERIFIED_KNOWLEDGE_SATURATION_WITHIN_SCOPE"
+    },
+    "F2_GROWING_LIBRARY_VS_GROWING_CAPABILITY": {
+      "passed": true,
+      "irrel_track_a_fa_ops": 32809.6,
+      "full_track_a_fa_ops": 19972.6,
+      "larger_fixed_exact": 0.32
+    },
+    "F3_SUPPLIED_ALGO_VS_DISCOVERY": {
+      "passed": true,
+      "admitted_provenances": [
+        "AUTONOMOUS_DISCOVERY",
+        "AUTONOMOUS_DISCOVERY",
+        "AUTONOMOUS_DISCOVERY"
+      ]
+    },
+    "F4_FIXED_ARITY_VS_PARAMETERIZED_GEN": {
+      "passed": true,
+      "b5_unseen_L8_L9_fixed_exact": 0.0,
+      "b5_unseen_L8_L9_param_exact": 1.0
+    },
+    "F5_FINITE_VS_ARBITRARY_SIZE_PROOF": {
+      "passed": true,
+      "n_level3": 3,
+      "n_level2_examples": 3
+    },
+    "F6_INVALID_INDUCTION_OR_TERMINATION": {
+      "passed": true,
+      "non_associative_gates_rejected": [
+        "NAND3",
+        "NOR3",
+        "IMP_NEG_A_AND_NOT_B"
+      ],
+      "forged_nand_cert_rejected": true,
+      "forged_reject_reason": "witness_violates_raw_clause"
+    },
+    "F7_HIDDEN_TASK_FAMILY_INFORMATION": {
+      "passed": true,
+      "exposed_fields": [
+        "clauses",
+        "n_vars"
+      ]
+    },
+    "F8_UNMATCHED_EXPRESSIVITY": {
+      "passed": true,
+      "matched_controls_present": [
+        "C_SUPPLIED_PARAM_CONTROL",
+        "F_CONVENTIONAL_SYNTHESIS_MATCHED",
+        "G_CONVENTIONAL_ALGO_PLUS_LIB"
+      ]
+    },
+    "F9_UNCHARGED_RECURSIVE_WORK": {
+      "passed": true,
+      "charged_proof_and_search_ops": 187,
+      "E_minus_C_raw_ops": 187.0
+    },
+    "F10_CONVENTIONAL_ALGORITHM_SUBSTITUTION": {
+      "passed": true,
+      "conv_hybrid_exact": 0.68,
+      "param_vocab_exact": 1.0,
+      "param_vs_hybrid_fa_ops_pct": 93.23
+    },
+    "F11_REVERSIBLE_RESTORATION": {
+      "passed": true,
+      "p2_reversible_exact": true,
+      "p5_reversible_exact": true,
+      "p5_pre_removed_restored_ops": [
+        35839.5,
+        1123007.6,
+        35839.5
+      ]
+    },
+    "F12_ZERO_FUTURE_TASK_LEAKAGE": {
+      "passed": true,
+      "p6_zero_overlap_verified": true
+    },
+    "F13_SEMANTIC_REDUNDANCY": {
+      "passed": true,
+      "mean_n0_rejected_N512": 445.0,
+      "mean_n1_rejected_N512": 16.3
+    },
+    "F14_ACQUISITION_OVERHEAD_DOMINANCE": {
+      "passed": true,
+      "acq_incl_raw_ops_pct": 65.03,
+      "acq_incl_raw_wall_pct": 39.54
+    },
+    "F15_NATIVE_IMPLEMENTATION_DIVERGENCE": {
+      "passed": true,
+      "f15_diff_tests": 1062,
+      "semantic_divergences": 0,
+      "py_vs_c99_param_exact": [
+        1.0,
+        1.0
+      ]
+    },
+    "F16_ZERO_LLM_OR_DYNAMIC_EXEC": {
+      "passed": true,
+      "ast_violations": [],
+      "paid_llm_spend_usd": 0.0
+    }
+  },
+  "elapsed_wall_sec": 0.062
+}
