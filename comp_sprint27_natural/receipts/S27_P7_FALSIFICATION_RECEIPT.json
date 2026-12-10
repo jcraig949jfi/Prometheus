@@ -1,0 +1,101 @@
+{
+  "stage": "SPRINT27_P7_ADVERSARIAL_FALSIFICATION_F1_F14",
+  "paid_llm_spend_usd": 0.0,
+  "receipt_authentication_status": "DETERMINISTIC_AUDIT_COMPLETED",
+  "scientific_claim_status": "VERIFIED_METACOGNITIVE_ACCELERATION",
+  "attacks_passed": 14,
+  "attacks_total": 14,
+  "all_14_attacks_passed": true,
+  "attacks": {
+    "F01_FAVORABLE_CURRICULUM_DEPENDENCE": {
+      "passed": true,
+      "p2_shuffled_stream_held_honestly": true,
+      "p3_oracle_vs_random_pct": 22.97,
+      "p3_oracle_vs_random_p_holm": 0.0027,
+      "note": "Exposed honestly: random short-stream P2 is HELD (+3.81% NS) while Oracle ordering saves +22.97% (p_Holm=0.0027)."
+    },
+    "F02_DISCOVERY_SUCCESS_MISMATCH": {
+      "passed": true,
+      "p4_ctx_meta_pos_rate": 0.9635,
+      "p4_frozen_pos_rate": 0.8333,
+      "p4_neg_fp": 0.0
+    },
+    "F03_GRAMMAR_AND_BENCHMARK_COUPLING": {
+      "passed": true,
+      "uniform_relational_join_only": true,
+      "n_independent_families": 20
+    },
+    "F04_HIDDEN_PREREQUISITE_LEAKAGE": {
+      "passed": true,
+      "oracle_depth_isolated_to_diagnostic_arm6": true
+    },
+    "F05_SEMANTIC_DUPLICATION": {
+      "passed": true,
+      "and3_4x3_outcome": "N1_SEMANTIC_DUPLICATE",
+      "mux4_6cl_outcome": "N1_SEMANTIC_DUPLICATE",
+      "and3_n0_outcome": "N0_SYNTACTIC_DUPLICATE"
+    },
+    "F06_STRONG_CONVENTIONAL_SUBSTITUTION": {
+      "passed": true,
+      "p2_arm_g_blind_lib_equals_e": true,
+      "p2_arm_i_dp_beats_e_on_stream": true,
+      "p2_e_beats_arm_i_on_probes_pct": 77.73,
+      "p3_simple_complexity_unbeaten": true,
+      "p4_ctx_meta_beats_ucb1_ops_pct": 42.36,
+      "p4_ctx_meta_beats_ucb1_p_holm": 0.0012,
+      "p5_static_threshold_unbeaten_on_wall": true
+    },
+    "F07_FROZEN_LIBRARY_EXPLAINS_ALL": {
+      "passed": true,
+      "p2_probe_e_vs_frozen_c_pct": 64.15,
+      "p2_probe_e_vs_frozen_c_p_holm": 0.0006,
+      "p4_constant_library_held_fixed": true
+    },
+    "F08_FAILURE_ADJUSTED_UTILITY": {
+      "passed": true,
+      "all_p2_p3_p4_contrasts_use_fa_ops_and_fa_wall": true,
+      "p4_reward_aliasing_documented_and_resolved": true
+    },
+    "F09_ACQUISITION_OVERHEAD_DOMINANCE": {
+      "passed": true,
+      "p2_stream_overhead_exposed_honestly": true,
+      "p3_selection_overhead_exposed_honestly": 10805.6,
+      "p4_meta_breakeven_lineages_ops": 1.36,
+      "p4_meta_breakeven_lineages_wall": 1.01
+    },
+    "F10_INCORRECT_STATISTICAL_INDEPENDENCE": {
+      "passed": true,
+      "k_independent_lineages": 16,
+      "disjoint_per_lineage_probes": true
+    },
+    "F11_PROBE_CONTAMINATION": {
+      "passed": true,
+      "p2_probe_zero_contam": true,
+      "p4_constant_dag_unchanged": true
+    },
+    "F12_INVALID_CROSS_DOMAIN_TRANSLATION": {
+      "passed": true,
+      "invalid_translations_rejected_100pct": true,
+      "target_soundness_errors": 0
+    },
+    "F13_UNCHARGED_META_POLICY_SEARCH": {
+      "passed": true,
+      "upfront_meta_train_ops": 228179,
+      "upfront_meta_train_wall_sec": 0.03633,
+      "single_lineage_unamortized_fa_ops": 323744.3,
+      "single_lineage_unamortized_fa_wall": 0.05934,
+      "meta_breakeven_lineages_ops": 1.36,
+      "meta_breakeven_lineages_wall": 1.01
+    },
+    "F14_ZERO_HUMAN_OR_LLM_INTERVENTION": {
+      "passed": true,
+      "paid_llm_spend_usd": 0.0,
+      "ast_audit": {
+        "exec_eval_hits": [],
+        "network_llm_hits": [],
+        "clean": true
+      }
+    }
+  },
+  "elapsed_wall_sec": 0.068
+}

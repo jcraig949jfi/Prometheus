@@ -1,0 +1,324 @@
+{
+  "stage": "SPRINT27_P0_EXTERNAL_REVIEW_AUDIT_AND_CORRECTIONS",
+  "paid_llm_spend_usd": 0.0,
+  "receipt_authentication_status": "DETERMINISTIC_AUDIT_EXECUTED",
+  "scientific_claim_status": "VERIFIED_CONVENTIONAL_BASELINE_ONLY",
+  "custody": {
+    "git_custody": {
+      "parent_aae7afcd7_is_ancestor": true,
+      "current_head": "aae7afcd7",
+      "frozen_rso_and_s16_s26_modified_files": [],
+      "frozen_bytes_modified_zero": true
+    },
+    "s26_ekg_audit": {
+      "integrity_ok": true,
+      "integrity_errors": [],
+      "n_artifacts": 8,
+      "file_sha256": "bb0d7184f76903e517646ea889c95af572bac6ae92ebfb0748f42e8f159ddb8a",
+      "expected_sha256_match": true
+    },
+    "preserved_22_untouched_reserves_count": 22,
+    "preserved_22_untouched_reserves": {
+      "01_S18_SAT_CONFIRM_ID": "UNTOUCHED",
+      "02_S18_SAT_CONFIRM_OOD": "UNTOUCHED",
+      "03_S20_RCPSP_CONFIRM_ID": "b76eb6f0c38fb1c010f6f29c7efbb4d6a728c05a821aa21bcbb13d7c6d0ed6e4",
+      "04_S20_RCPSP_CONFIRM_OOD": "d440b2776a345fe0e8f0fed551d3a3afce181a641362b1ac308c1d193edc218f",
+      "05_S20_SHIFT_CONFIRM_A_TIGHT_BOT": "09468ad57725fec94d742963e6709a5ae7a2d8933656bc3e6eb96096a1b4ba24",
+      "06_S20_SHIFT_CONFIRM_B_DEEP_SPARSE": "78fdbbd29a34532c5aa758ef5377aa8113be2f516122648d0af890d447eff478",
+      "07_S20_SHIFT_CONFIRM_C_BIMODAL_COUPLED": "0e7c1c6fabd250e64198f329b40b89884a1aa5639fa178226d68c843e8623479",
+      "08_S21_RCPSP_CONFIRM_ID": "bc0428db823d1885e0efd4530aad48204fac1a008dacac0a980b0985d207cd9f",
+      "09_S21_RCPSP_CONFIRM_OOD": "1a2ee5ff93c8c3f50634269288de7d738a960085847f4bdf95c2b01988ace8db",
+      "10_S21_SHIFT_CONFIRM_A_TIGHT_BOT": "afe5f3c6f40ffc5656d6bdc12aec50e6dcf75ae28a778d770ed0a71c3904813c",
+      "11_S21_SHIFT_CONFIRM_B_DEEP_COUPLED": "20bd6e4a99d8c121ec74ccec21f568f7e8d57da32f870a33780b661549672e8f",
+      "12_S21_SHIFT_CONFIRM_C_BIMODAL_COUPLED": "1e9567480e0d16027567ae9815f5b294064841af641c92b5e7ca7df58c6ba5af",
+      "13_S21_CDE_CONFIRM_G1_G5": "be1d485bc8662bfbede5a80ab84895a15efcbffe1a2c4e68bdd7040f6a9263f9",
+      "14_S22_RCPSP_CONFIRM_ID_OOD": "7f36704e8763fc7b|c42a35ad12739189",
+      "15_S22_SHIFT_CONFIRM_A_B_C": "88effb635e31|bf19677e858a|8ba05ec6c7b6",
+      "16_S22_CDE_RCPSP_CONFIRM_G1_G5": "92520043ea47c6703574c0c4eca6941efeea12b2350ccc5dce2e2164b418b4df",
+      "17_S22_CDE_SAT_CONFIRM_SG1_SG5": "cbf0d3d6caee30177288424f128dd2a8d6f7f9904e55bb8d371dd3ac236e4f17",
+      "18_S23_SAT_CONFIRM_LINEAGES_AND_PROBES": "1158ae2e33747633|edd7de53a91dd798",
+      "19_S23_RCPSP_CONFIRM_ID_OOD": "9efbb043de1c9d96|63a587de814172fe",
+      "20_S24_RCPSP_CONFIRM_ID": "a39af5f03400151e307487d8be6e564ec65da2152ad2f260c2836285a8017da5",
+      "21_S24_RCPSP_CONFIRM_OOD": "1b2335a0c47384cdc0382119e3db1091fc73f5e8983d2e780a7deb443530a911",
+      "22_S26_GOV_CONFIRM": "460f6715e3e4eda498e8d3137c9285014aba3355a9a198a9a31eaa1474f5e9a3"
+    },
+    "consumed_reserves_ledger_never_reopened": {
+      "S23_SHIFT_CONFIRM_A_B_C": {
+        "status": "CONSUMED_AFTER_GATE",
+        "original_verdict": "HELD",
+        "reopened": false
+      },
+      "S24_SAT_CONFIRM_LINEAGES_AND_PROBES": {
+        "status": "CONSUMED_IN_PREREGISTERED_P2_CONFIRMATION",
+        "original_verdict": "VERIFIED_BASELINE_CUMULATIVE_LEARNING",
+        "reopened": false
+      },
+      "S25_STRUCT_CONFIRM": {
+        "status": "CONSUMED_ONCE_IN_S25_GATED_CONFIRMATION",
+        "manifest_sha256": "2693d34b993992c9ad7e9ef40f26fd1b409fcb2f5fe041ebca255574236ae857",
+        "original_verdict": "VERIFIED_STRUCTURAL_TRANSFER",
+        "reopened": false
+      },
+      "S25_KADA_STAGE2_CONFIRM": {
+        "status": "CONSUMED_ONCE_IN_S25_GATED_CONFIRMATION",
+        "manifest_sha256": "bb07e7a8d7fa0d9626e3d600e522579299b3210e91d4b367653727c957fc71bb",
+        "original_verdict": "VERIFIED_KNOWLEDGE_ASSISTED_DISCOVERY",
+        "reopened": false
+      },
+      "S26_CAT_A_CONFIRM_LINEAGES": {
+        "status": "CONSUMED_ONCE_IN_S26_GATED_CONFIRMATION",
+        "manifest_sha256": "01111d0b31f53c0aa431719ac157504456d07d9fb761c165f2ba95c23d2ebeef",
+        "original_verdict": "VERIFIED_COMPOUNDING_WITHIN_SCOPE",
+        "reopened": false
+      },
+      "S26_CAT_A_CONFIRM_PROBES": {
+        "status": "CONSUMED_ONCE_IN_S26_GATED_CONFIRMATION",
+        "manifest_sha256": "74883d8aa6c7e4110b6e1f29aa2147f10660b7885c0cc3021e394f0646a93bb7",
+        "original_verdict": "VERIFIED_COMPOUNDING_WITHIN_SCOPE",
+        "reopened": false
+      },
+      "S26_CAT_B_CONFIRM_SHUFFLED": {
+        "status": "CONSUMED_ONCE_IN_S26_GATED_CONFIRMATION",
+        "manifest_sha256": "915a0f0bb33a29d15116f86c5d707bbbf8136de5d7683eccfe55b1057528f78d",
+        "original_verdict": "VERIFIED_SUSTAINED_LIBRARY_LEARNING",
+        "reopened": false
+      },
+      "S26_ECON_CONFIRM_256": {
+        "status": "CONSUMED_ONCE_IN_S26_GATED_CONFIRMATION",
+        "manifest_sha256": "1cf8871e5d6eeb0219073eb04eccf03c987a8d5fb1f9934307c2054b4c2b21a0",
+        "original_verdict": "VERIFIED_ECONOMIC_AMORTIZATION",
+        "reopened": false
+      }
+    }
+  },
+  "ten_item_external_review_audit": {
+    "01_statistical_independence_and_multiplicity": {
+      "finding": "S26 P2 applied Holm-Bonferroni ONLY to online IGB_ops across G1..G4 (yielding p_Holm=0.1128, NS), not across KADA, wall, P3 ablations, or Cat B. Furthermore, all 6 lineages in P2/P3 were evaluated on the exact same 24 probe instances, creating cross-lineage correlation (delta_sd=0.0 in P3 ops).",
+      "s27_remediation": "Use K=16 independent lineages with DISJOINT per-lineage held-out probes and apply Holm-Bonferroni across ALL pre-registered primary contrast families."
+    },
+    "02_six_lineage_permutation_resolution": {
+      "finding": "With K=6 lineages, exact minimum two-sided paired sign-flip p = 2/64 = 0.03125. Therefore ANY Holm-Bonferroni family of m >= 2 tests has p_Holm >= 0.0625 > 0.05, making Holm-corrected significance at alpha=0.05 mathematically impossible on K=6!",
+      "s27_remediation": "Raise to K=16 independent lineages (min exact two-sided p = 3.05e-5; p_Holm < 0.0003 for 8-way Holm)."
+    },
+    "03_pooled_probe_statistics_dependence": {
+      "finding": "S26 P2's 24-probe test (Ckpt3 vs Ckpt0, p=0.0025 DEV / 0.0006 Confirm) pooled 24 tasks strictly from Lineage 0 ONLY (`pooled_24_probes_used_lineage_0_only=True`), treating 24 correlated probes evaluated on 1 trained DAG as independent statistical units.",
+      "additive_narrowing": "Reclassify S26's 24-probe test strictly as within-lineage task generalization for Lineage 0, NOT 24 independent lineage replications.",
+      "s27_remediation": "Aggregate held-out probe outcomes within each independent lineage first, then test across K=16 independent lineage means."
+    },
+    "04_category_b_discovery_success_differences": {
+      "finding": "All Arm E misses in Category B DEV are G0_INDEP_COMP tasks arriving AFTER INDEP_COMPONENTS was already registered in the DAG (or after >=6 k<=3 base schemas existed). Because match_dag_schemas_on_raw explicitly excludes INDEP_COMPONENTS (s26_p2 line 552) AND classify_and_register returns N0_SYNTACTIC_DUPLICATE (leaving added_g0 empty), line 903 (`found = len(added_g0) > 0 or len(lib_matches) > 0`) erroneously returned found=False on valid already-known component-separable tasks! Meanwhile Arm A started with an empty DAG so added_g0 was always non-empty. Even more importantly, Arm E paid the FULL fallback k=4..7 primitive search cost on those already-solved G0_INDEP_COMP tasks before returning found=False!",
+      "dev_counts": {
+        "arm_a_misses": 0,
+        "arm_c_misses": 3,
+        "arm_e_misses": 3
+      },
+      "additive_narrowing": "Narrow S26 Category B Confirm (`VERIFIED_SUSTAINED_LIBRARY_LEARNING`) with explicit caveat that Arm E's 91.67% vs Arm A's 100% discovery rate was caused by an INDEP_COMPONENTS re-recognition/bookkeeping defect that also inflated Arm E's wall time via spurious fallback search.",
+      "s27_remediation": "Match ALL schema classes (including graph-structural schemas) cleanly and separate novel discovery, already-known verified recognition, negative-control abstention, and true discovery failure."
+    },
+    "05_failed_discovery_attempts_in_cost_comparisons": {
+      "finding": "S26 Category B compared mean ops/wall directly across arms with unequal discovery rates (91.7% vs 100%) without failure-adjusted utility.",
+      "s27_remediation": "Pre-register BOTH equal-budget discovery success rate AND failure-adjusted cost/utility (`cost + penalty * (1 - success)`), and forbid claiming efficiency when valid discovery success is lower unless failure-adjusted utility justifies it."
+    },
+    "06_candidate_grammar_and_benchmark_coupling": {
+      "finding": "While AST-free of domain names (F2), S26 P2 contained 4 structural couplings to G0-G4 (`min_cls_req={4:6,5:7,6:8,7:10}`, Case B equal-arity (k-1)-overlap cycle rule, Case C k==6+k==2 rule, and `< 6` G0 base-schema count).",
+      "additive_narrowing": "Narrow S26 P2/P3 compounding strictly to the controlled G0-G4 compositional template regime; do NOT claim general template-free multi-generation discovery.",
+      "s27_remediation": "Replace Case A/B/C with ONE uniform relational-join + existential-projection operator over arbitrary overlapping verified relations, and evaluate on fresh P1 families generated independently of S26 templates."
+    },
+    "07_generation_label_isolation": {
+      "finding": "Learner branching on `generation_tag` = False (isolated inside discover_on_raw_task; stored only as DAG metadata and used by external P3 ablation harness). However, Step 0's `arity_k<=3 < 6` threshold was implicitly coupled to G0's 6-schema count.",
+      "s27_remediation": "Remove all generation tags and base-schema-count thresholds from the discovery engine completely."
+    },
+    "08_exact_mathematical_verification_independence": {
+      "finding": "verify_s26_artifact_independently verified internal consistency of the synthesized clauses, but did NOT independently verify that the ORIGINAL raw CNF subclauses logically entail the derived clauses (`lacks_raw_entailment_check=True`).",
+      "s27_remediation": "Add a completely independent raw-CNF entailment verifier checking that every satisfying assignment of the raw CNF subclauses satisfies every clause of the derived schema (zero shared code with the composition engine)."
+    },
+    "09_full_acquisition_inclusive_accounting": {
+      "finding": "P4 ledger recorded deployable memory = 26858 B (`20,674 + 6,184`), whereas S26 review packet \u00a72.2 cited 34,390 B (`28,206 + 6,184` from P2's 17-node DAG). P4 also added S25's CPU time (`0.07812s`) into upfront wall time (`mixed_cpu_into_wall=True`).",
+      "additive_narrowing": "Correct S26 P4 deployable memory documentation to 26,858 B (P4 deployed DAG) vs 34,390 B (full P2 G0-G4 DAG), and note the S25 CPU-to-wall proxy in upfront wall accounting.",
+      "s27_remediation": "Measure ALL upfront and online acquisition, verification, indexing, selection, meta-policy, and maintenance costs in the same Sprint 27 run with strictly separated prim_ops, cpu_sec, wall_sec, and bytes."
+    },
+    "10_authenticated_receipts_vs_verified_hypotheses": {
+      "finding": "S26 EKG `VERIFIED_AUTHENTICATED` cryptographically certifies execution provenance and hash integrity of receipts, NOT unrestricted scientific validity.",
+      "s27_remediation": "Explicitly separate `receipt_authentication_status` (cryptographic provenance) from `scientific_claim_status` (scoped empirical verdict + limitations) in every S27 receipt and EKG artifact."
+    }
+  },
+  "cat_b_dev_forensic_diagnosis": {
+    "suite_audited": "S26_CAT_B_SHUFFLED_DEV_ONLY",
+    "total_tasks": 72,
+    "arm_a_misses": 0,
+    "arm_c_misses": 3,
+    "arm_e_misses": 3,
+    "arm_e_miss_details": [
+      {
+        "lin": 1,
+        "idx": 7,
+        "family": "FAM_A_INDEP_COMP",
+        "method": "base_g0_primitive_discovery",
+        "ops": 503299,
+        "n_base_in_dag": 5,
+        "dag_has_indep_comp": true
+      },
+      {
+        "lin": 2,
+        "idx": 7,
+        "family": "FAM_A_INDEP_COMP",
+        "method": "base_g0_primitive_discovery",
+        "ops": 344084,
+        "n_base_in_dag": 4,
+        "dag_has_indep_comp": true
+      },
+      {
+        "lin": 3,
+        "idx": 9,
+        "family": "FAM_A_INDEP_COMP",
+        "method": "base_g0_primitive_discovery",
+        "ops": 480329,
+        "n_base_in_dag": 7,
+        "dag_has_indep_comp": true
+      }
+    ],
+    "arm_c_miss_details": [
+      {
+        "lin": 1,
+        "idx": 7,
+        "family": "FAM_A_INDEP_COMP",
+        "method": "base_g0_primitive_discovery",
+        "ops": 502757,
+        "dag_has_indep_comp": true
+      },
+      {
+        "lin": 2,
+        "idx": 7,
+        "family": "FAM_A_INDEP_COMP",
+        "method": "base_g0_primitive_discovery",
+        "ops": 343692,
+        "dag_has_indep_comp": true
+      },
+      {
+        "lin": 3,
+        "idx": 9,
+        "family": "FAM_A_INDEP_COMP",
+        "method": "base_g0_primitive_discovery",
+        "ops": 480329,
+        "dag_has_indep_comp": true
+      }
+    ],
+    "exact_root_cause": "All Arm E misses in Category B DEV are G0_INDEP_COMP tasks arriving AFTER INDEP_COMPONENTS was already registered in the DAG (or after >=6 k<=3 base schemas existed). Because match_dag_schemas_on_raw explicitly excludes INDEP_COMPONENTS (s26_p2 line 552) AND classify_and_register returns N0_SYNTACTIC_DUPLICATE (leaving added_g0 empty), line 903 (`found = len(added_g0) > 0 or len(lib_matches) > 0`) erroneously returned found=False on valid already-known component-separable tasks! Meanwhile Arm A started with an empty DAG so added_g0 was always non-empty. Even more importantly, Arm E paid the FULL fallback k=4..7 primitive search cost on those already-solved G0_INDEP_COMP tasks before returning found=False!"
+  },
+  "development_only_power_analysis": {
+    "s26_K6_diagnosis": "With K=6 lineages, exact minimum two-sided paired sign-flip p = 2/64 = 0.03125. Therefore ANY Holm-Bonferroni family of m >= 2 tests has p_Holm >= 0.0625 > 0.05, making Holm-corrected significance at alpha=0.05 mathematically impossible on K=6!",
+    "s27_selected_K": 16,
+    "s27_justification": "K=16 independent lineages yields exact min two-sided p = 3.05e-5 (p_Holm < 0.0003 under 8-way Holm), retains p_Holm < 0.005 even with 1 discordant lineage and p_two = 0.0042 with 2 discordant lineages, and fits comfortably within Sprint 27's <=60 min single-worker deterministic compute budget.",
+    "power_table": [
+      {
+        "K_lineages": 6,
+        "exact_min_p_two_sided": 0.03125,
+        "min_p_holm_4_tests": 0.125,
+        "min_p_holm_8_tests": 0.25,
+        "p_two_sided_with_1_discordant": 0.21875,
+        "p_two_sided_with_2_discordant": 0.6875,
+        "can_pass_holm8_at_005": false,
+        "can_pass_holm8_with_1_disc_at_005": false
+      },
+      {
+        "K_lineages": 8,
+        "exact_min_p_two_sided": 0.0078125,
+        "min_p_holm_4_tests": 0.03125,
+        "min_p_holm_8_tests": 0.0625,
+        "p_two_sided_with_1_discordant": 0.070312,
+        "p_two_sided_with_2_discordant": 0.289062,
+        "can_pass_holm8_at_005": false,
+        "can_pass_holm8_with_1_disc_at_005": false
+      },
+      {
+        "K_lineages": 10,
+        "exact_min_p_two_sided": 0.00195312,
+        "min_p_holm_4_tests": 0.0078125,
+        "min_p_holm_8_tests": 0.015625,
+        "p_two_sided_with_1_discordant": 0.021484,
+        "p_two_sided_with_2_discordant": 0.109375,
+        "can_pass_holm8_at_005": true,
+        "can_pass_holm8_with_1_disc_at_005": false
+      },
+      {
+        "K_lineages": 12,
+        "exact_min_p_two_sided": 0.00048828,
+        "min_p_holm_4_tests": 0.00195312,
+        "min_p_holm_8_tests": 0.00390625,
+        "p_two_sided_with_1_discordant": 0.006348,
+        "p_two_sided_with_2_discordant": 0.038574,
+        "can_pass_holm8_at_005": true,
+        "can_pass_holm8_with_1_disc_at_005": false
+      },
+      {
+        "K_lineages": 16,
+        "exact_min_p_two_sided": 3.052e-05,
+        "min_p_holm_4_tests": 0.00012207,
+        "min_p_holm_8_tests": 0.00024414,
+        "p_two_sided_with_1_discordant": 0.000519,
+        "p_two_sided_with_2_discordant": 0.004181,
+        "can_pass_holm8_at_005": true,
+        "can_pass_holm8_with_1_disc_at_005": true
+      },
+      {
+        "K_lineages": 20,
+        "exact_min_p_two_sided": 1.91e-06,
+        "min_p_holm_4_tests": 7.63e-06,
+        "min_p_holm_8_tests": 1.526e-05,
+        "p_two_sided_with_1_discordant": 4e-05,
+        "p_two_sided_with_2_discordant": 0.000402,
+        "can_pass_holm8_at_005": true,
+        "can_pass_holm8_with_1_disc_at_005": true
+      },
+      {
+        "K_lineages": 24,
+        "exact_min_p_two_sided": 1.2e-07,
+        "min_p_holm_4_tests": 4.8e-07,
+        "min_p_holm_8_tests": 9.5e-07,
+        "p_two_sided_with_1_discordant": 3e-06,
+        "p_two_sided_with_2_discordant": 3.6e-05,
+        "can_pass_holm8_at_005": true,
+        "can_pass_holm8_with_1_disc_at_005": true
+      }
+    ]
+  },
+  "s26_code_audit_flags": {
+    "generation_tag_used_in_any_learner_branch": false,
+    "generation_tag_reference_count": 26,
+    "grammar_benchmark_coupling_findings": [
+      {
+        "location": "s26_p2_generational_discovery.py:min_cls_req",
+        "present": true,
+        "issue": "Clause-count minimum thresholds align directly with XOR4/AND_XOR4/5/6 and UNSAT_CYCLE4..7 block densities."
+      },
+      {
+        "location": "s26_p2_generational_discovery.py:compose_two_verified_matches_algebraically:CaseB",
+        "present": true,
+        "issue": "Special-cased equal-arity (k-1)-overlap + 3rd binary match directly matches UNSAT_CYCLE4..7 construction."
+      },
+      {
+        "location": "s26_p2_generational_discovery.py:compose_two_verified_matches_algebraically:CaseC",
+        "present": true,
+        "issue": "Special-cased k==6 + k==2 overlap directly matches G4_XOR6_EQUIV_REDUCE construction."
+      },
+      {
+        "location": "s26_p2_generational_discovery.py:discover_on_raw_task:Step0",
+        "present": true,
+        "issue": "Hard-coded threshold `< 6` assumes G0 has exactly 6 base schemas."
+      }
+    ],
+    "pooled_24_probes_used_lineage_0_only": true,
+    "p3_evaluates_all_6_lineages_on_same_24_probes": true,
+    "composed_artifact_lacks_independent_raw_cnf_entailment_check": true,
+    "p4_mixed_s25_cpu_into_upfront_wall_sec": true,
+    "p4_ledger_deployable_bytes": 26858,
+    "review_packet_cited_34390_bytes": true
+  },
+  "s26_reference_metrics_snapshot": {
+    "p2_dev_online_g3_igb_ops_p_holm": 0.112776,
+    "p3_dev_g3_ops_delta_sd": 0.0,
+    "p3_dev_g3_wall_p_perm": 0.129774
+  },
+  "verdict": "VERIFIED_CONVENTIONAL_BASELINE_ONLY",
+  "elapsed_wall_sec": 8.484
+}

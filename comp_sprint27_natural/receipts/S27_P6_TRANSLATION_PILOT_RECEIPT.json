@@ -1,0 +1,138 @@
+{
+  "stage": "SPRINT27_P6_EXACT_SEMANTIC_TRANSLATION_PILOT",
+  "paid_llm_spend_usd": 0.0,
+  "receipt_authentication_status": "DETERMINISTIC_PILOT_COMPLETED",
+  "scientific_claim_status": "VERIFIED_CONVENTIONAL_BASELINE_ONLY",
+  "pilot_scope_caveat": "Preserved strictly as a PILOT (no confirmation claim promoted); compares exact bit-plane homomorphism T_phi Boolean->FD4 against both AC-3+MRV and empty-target-library scratch discovery.",
+  "manifest_sha256": "774ada99a1a20799ad6d77859e611ddd3e62711310e061e72de64f98b75a8504",
+  "n_target_instances": 36,
+  "n_translated_schemas": 3,
+  "upfront_translation_and_verify_ops": 348,
+  "upfront_translation_and_verify_wall_sec": 0.00012,
+  "f12_invalid_translation_rejected_100pct": true,
+  "soundness_errors": {
+    "ac3": 0,
+    "empty": 0,
+    "translated": 0
+  },
+  "mean_eliminations_translated": 1.97,
+  "arm_totals": {
+    "1_AC3_MRV_BASELINE": {
+      "nodes": 340.0,
+      "ops": 187522.0,
+      "wall_sec": 0.03609
+    },
+    "2_EMPTY_TARGET_LIB_SCRATCH": {
+      "nodes": 165.0,
+      "ops": 463885.0,
+      "wall_sec": 0.07059
+    },
+    "3_EXACT_TRANSLATED_BOOL_LIB": {
+      "nodes": 211.0,
+      "ops_excl_upfront": 411559.0,
+      "ops_incl_upfront": 411907.0,
+      "wall_sec_excl_upfront": 0.07499,
+      "wall_sec_incl_upfront": 0.07511
+    }
+  },
+  "paired_contrasts_holm": {
+    "TRANSLATED_vs_AC3_nodes": {
+      "n_units": 36,
+      "mean_A": 5.86111,
+      "mean_B_baseline": 9.44444,
+      "delta_mean_favorable": 3.58333,
+      "delta_sd": 10.95543,
+      "rel_improvement_pct_over_B": 37.94,
+      "abs_ci95": [
+        0.69444,
+        7.83333
+      ],
+      "rel_ci95_pct_over_B": [
+        11.59,
+        54.11
+      ],
+      "p_perm_two_sided": 0.015998,
+      "speedup_factor_B_over_A": 1.6114,
+      "p_holm": 0.047994
+    },
+    "TRANSLATED_vs_AC3_ops": {
+      "n_units": 36,
+      "mean_A": 11432.19444,
+      "mean_B_baseline": 5208.94444,
+      "delta_mean_favorable": -6223.25,
+      "delta_sd": 8512.61957,
+      "rel_improvement_pct_over_B": -119.47,
+      "abs_ci95": [
+        -9196.25,
+        -3714.88889
+      ],
+      "rel_ci95_pct_over_B": [
+        -208.93,
+        -63.73
+      ],
+      "p_perm_two_sided": 0.0001,
+      "speedup_factor_B_over_A": 0.4556,
+      "p_holm": 0.0005
+    },
+    "TRANSLATED_vs_AC3_wall": {
+      "n_units": 36,
+      "mean_A": 0.00208,
+      "mean_B_baseline": 0.001,
+      "delta_mean_favorable": -0.00108,
+      "delta_sd": 0.00122,
+      "rel_improvement_pct_over_B": -107.8,
+      "abs_ci95": [
+        -0.00151,
+        -0.0007
+      ],
+      "rel_ci95_pct_over_B": [
+        -183.49,
+        -62.21
+      ],
+      "p_perm_two_sided": 0.0001,
+      "speedup_factor_B_over_A": 0.4812,
+      "p_holm": 0.0005
+    },
+    "TRANSLATED_vs_EMPTY_TARGET_ops": {
+      "n_units": 36,
+      "mean_A": 11432.19444,
+      "mean_B_baseline": 12885.69444,
+      "delta_mean_favorable": 1453.5,
+      "delta_sd": 12981.64346,
+      "rel_improvement_pct_over_B": 11.28,
+      "abs_ci95": [
+        -2687.61111,
+        5651.08333
+      ],
+      "rel_ci95_pct_over_B": [
+        -27.03,
+        34.74
+      ],
+      "p_perm_two_sided": 0.528147,
+      "speedup_factor_B_over_A": 1.1271,
+      "p_holm": 1.0
+    },
+    "TRANSLATED_vs_EMPTY_TARGET_wall": {
+      "n_units": 36,
+      "mean_A": 0.00208,
+      "mean_B_baseline": 0.00196,
+      "delta_mean_favorable": -0.00012,
+      "delta_sd": 0.0017,
+      "rel_improvement_pct_over_B": -6.23,
+      "abs_ci95": [
+        -0.00068,
+        0.00042
+      ],
+      "rel_ci95_pct_over_B": [
+        -43.6,
+        16.75
+      ],
+      "p_perm_two_sided": 0.681332,
+      "speedup_factor_B_over_A": 0.9413,
+      "p_holm": 1.0
+    }
+  },
+  "p6_pilot_pass": true,
+  "verdict": "VERIFIED_CONVENTIONAL_BASELINE_ONLY",
+  "elapsed_wall_sec": 0.407
+}

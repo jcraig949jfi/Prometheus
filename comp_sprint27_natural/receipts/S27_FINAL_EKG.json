@@ -1,0 +1,649 @@
+{
+  "artifacts": [
+    {
+      "artifact_id": "eka_2920c253bd7fbbaef03f808f",
+      "builtin_ref": "s27_final_adjudication_and_ekg:run_s27_final_adjudication_and_ekg",
+      "canonical_dsl": null,
+      "claim": "One-shot untouched S27_META_CONFIRM confirmation + 27 untouched confirmation reserves preserved.",
+      "compatibility_constraints": [
+        "preserves_22_historical_plus_5_s27_untouched_reserves"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_758507f52250f73510b1435e",
+        "eka_d32c7ab78fe5af3bd95760c8"
+      ],
+      "dsl_source": null,
+      "evidence_receipts": [
+        {
+          "artifact_id": "eka_2920c253bd7fbbaef03f808f",
+          "authority_id": "prometheus_s27_independent_harness",
+          "benchmark_manifest_sha256": "fe74e7d5a4fdbc4e46a971312a5d0d5a",
+          "benchmark_split": "S27_META_CONFIRM",
+          "harness_seal_sha256": "0430501d3f8b75de63bf7e4ced96be38dcc8e2cfe5aa1cc2bbdece95ec97f24b",
+          "hmac_signature": "2aaa92d9b2015acd4340d889c09afd1082b8b0dbe97e52d58f4c413a88330780",
+          "implementation_digest": "impl_2bf9254c34a36968f394338e",
+          "issued_utc": 1796860888.958,
+          "metrics": {
+            "MPA_fa_ops": 1.994,
+            "MPA_fa_wall": 1.644,
+            "constant_library_unchanged": true,
+            "ctx_meta_pos_rate": 0.9167,
+            "ctx_meta_vs_frozen_p_holm": 0.0008,
+            "ctx_meta_vs_shuffled_p_holm": 0.014399,
+            "ctx_meta_vs_ucb1_p_holm": 0.0012,
+            "frozen_pos_rate": 0.8333,
+            "verdict": "VERIFIED_METACOGNITIVE_ACCELERATION"
+          },
+          "passed_criteria": true,
+          "receipt_id": "rcpt_06af629ab8c436907f5d8fdb"
+        }
+      ],
+      "formal_preconditions": [
+        "zero_llm_adjudication",
+        "zero_exec_eval",
+        "independent_raw_cnf_entailment_verification"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_2bf9254c34a36968f394338e",
+      "invariants": [
+        "I_22_PRIOR_PLUS_5_S27_RESERVES_UNTOUCHED",
+        "I_RECEIPT_VS_SCIENCE_DISTINGUISHED"
+      ],
+      "kind": "FROZEN_PRIMITIVE",
+      "known_failure_regimes": [
+        "short_random_stream_prereq_inversion_p2_held",
+        "curriculum_O_T2_selection_overhead_p3_held",
+        "naive_binary_meta_reward_aliasing",
+        "static_size_threshold_unbeaten_on_wall_p5",
+        "fd4_S4_orbit_matching_overhead_p6"
+      ],
+      "lifecycle_state": "VERIFIED",
+      "name": "S27_UNTOUCHED_META_CONFIRM_AND_CUSTODY",
+      "record_digest": "rd_da6ac797d074c057b046f3d93574fce4",
+      "resource_profile": {
+        "paid_llm_spend_usd": 0.0
+      },
+      "revocation_lineage": [],
+      "scope": "s27_confirm",
+      "typed_interface": {
+        "receipt_authentication_note": "HMAC certifies deterministic provenance only, NOT unrestricted scientific truth.",
+        "scientific_claim_status": "VERIFIED_METACOGNITIVE_ACCELERATION",
+        "sprint": 27
+      },
+      "verification_certificate": {
+        "artifact_id": "eka_2920c253bd7fbbaef03f808f",
+        "authority_id": "prometheus_s27_independent_harness",
+        "benchmark_manifest_sha256": "fe74e7d5a4fdbc4e46a971312a5d0d5a",
+        "benchmark_split": "S27_META_CONFIRM",
+        "harness_seal_sha256": "0430501d3f8b75de63bf7e4ced96be38dcc8e2cfe5aa1cc2bbdece95ec97f24b",
+        "hmac_signature": "2aaa92d9b2015acd4340d889c09afd1082b8b0dbe97e52d58f4c413a88330780",
+        "implementation_digest": "impl_2bf9254c34a36968f394338e",
+        "issued_utc": 1796860888.958,
+        "metrics": {
+          "MPA_fa_ops": 1.994,
+          "MPA_fa_wall": 1.644,
+          "constant_library_unchanged": true,
+          "ctx_meta_pos_rate": 0.9167,
+          "ctx_meta_vs_frozen_p_holm": 0.0008,
+          "ctx_meta_vs_shuffled_p_holm": 0.014399,
+          "ctx_meta_vs_ucb1_p_holm": 0.0012,
+          "frozen_pos_rate": 0.8333,
+          "verdict": "VERIFIED_METACOGNITIVE_ACCELERATION"
+        },
+        "passed_criteria": true,
+        "receipt_id": "rcpt_06af629ab8c436907f5d8fdb"
+      },
+      "verification_status": "VERIFIED_AUTHENTICATED"
+    },
+    {
+      "artifact_id": "eka_514fffb918b18f80135a3369",
+      "builtin_ref": "s27_p6_translation_pilot:run_s27_p6_translation_pilot",
+      "canonical_dsl": null,
+      "claim": "Boolean->FD4 bit-plane homomorphism pilot: 0 errors, 100% F12 reject, -37.94% nodes vs AC-3, overhead-dominated on wall.",
+      "compatibility_constraints": [
+        "preserves_22_historical_plus_5_s27_untouched_reserves"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_af5d9dabde6833116add3073"
+      ],
+      "dsl_source": null,
+      "evidence_receipts": [
+        {
+          "artifact_id": "eka_514fffb918b18f80135a3369",
+          "authority_id": "prometheus_s27_independent_harness",
+          "benchmark_manifest_sha256": "774ada99a1a20799ad6d77859e611ddd",
+          "benchmark_split": "S27_P6_FD4_PILOT",
+          "harness_seal_sha256": "0430501d3f8b75de63bf7e4ced96be38dcc8e2cfe5aa1cc2bbdece95ec97f24b",
+          "hmac_signature": "0a63931bed802b8d982bb599eda422f06eb088de3a9b7e4049c3058734b59e7e",
+          "implementation_digest": "impl_40062a3858678ab331776737",
+          "issued_utc": 1796860888.958,
+          "metrics": {
+            "f12_invalid_rejected_100pct": true,
+            "translated_vs_ac3_nodes_pct": 37.94,
+            "translated_vs_ac3_ops_pct": -119.47,
+            "translated_vs_empty_ops_pct": 11.28,
+            "verdict": "VERIFIED_CONVENTIONAL_BASELINE_ONLY"
+          },
+          "passed_criteria": false,
+          "receipt_id": "rcpt_cce603659f700eaeaeb486a4"
+        }
+      ],
+      "formal_preconditions": [
+        "zero_llm_adjudication",
+        "zero_exec_eval",
+        "independent_raw_cnf_entailment_verification"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_40062a3858678ab331776737",
+      "invariants": [
+        "I_F12_INVALID_TRANSLATION_REJECTED_100PCT"
+      ],
+      "kind": "FROZEN_PRIMITIVE",
+      "known_failure_regimes": [
+        "short_random_stream_prereq_inversion_p2_held",
+        "curriculum_O_T2_selection_overhead_p3_held",
+        "naive_binary_meta_reward_aliasing",
+        "static_size_threshold_unbeaten_on_wall_p5",
+        "fd4_S4_orbit_matching_overhead_p6"
+      ],
+      "lifecycle_state": "DISCOVERED",
+      "name": "S27_P6_TRANSLATION_PILOT_FD4",
+      "record_digest": "rd_267f2ce0ddcebd06cc8ace995b266e9b",
+      "resource_profile": {
+        "paid_llm_spend_usd": 0.0
+      },
+      "revocation_lineage": [],
+      "scope": "s27_p6",
+      "typed_interface": {
+        "receipt_authentication_note": "HMAC certifies deterministic provenance only, NOT unrestricted scientific truth.",
+        "scientific_claim_status": "VERIFIED_CONVENTIONAL_BASELINE_ONLY",
+        "sprint": 27
+      },
+      "verification_certificate": null,
+      "verification_status": "UNVERIFIED_CANDIDATE"
+    },
+    {
+      "artifact_id": "eka_5bf20e47e44a50c537df749b",
+      "builtin_ref": "s27_p5_governance_scaling:run_s27_p5_governance_scaling",
+      "canonical_dsl": null,
+      "claim": "L=10..1000 color-index scaling (49.9x ops, 100% validity/dep separation); static size threshold unbeaten on wall.",
+      "compatibility_constraints": [
+        "preserves_22_historical_plus_5_s27_untouched_reserves"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_af5d9dabde6833116add3073"
+      ],
+      "dsl_source": null,
+      "evidence_receipts": [
+        {
+          "artifact_id": "eka_5bf20e47e44a50c537df749b",
+          "authority_id": "prometheus_s27_independent_harness",
+          "benchmark_manifest_sha256": "99b40add8d5e3995f256f6b6d23954fe",
+          "benchmark_split": "S27_SCALE_GOV_VAL",
+          "harness_seal_sha256": "0430501d3f8b75de63bf7e4ced96be38dcc8e2cfe5aa1cc2bbdece95ec97f24b",
+          "hmac_signature": "ac956a82501158eb86f319cc0657e13378c259e0e7680517838e4ba10d008be6",
+          "implementation_digest": "impl_13f5e9e41e1c9a0f64077680",
+          "issued_utc": 1796860888.958,
+          "metrics": {
+            "L1000_color_index_ops_speedup": 49.88,
+            "L1000_memory_bytes": 637574,
+            "s27_scale_gov_confirm_preserved_untouched": true,
+            "struct_gate_vs_static_wall_pct": -4.5,
+            "verdict": "VERIFIED_CONVENTIONAL_BASELINE_ONLY"
+          },
+          "passed_criteria": false,
+          "receipt_id": "rcpt_55c0693673020bbf68c6e163"
+        }
+      ],
+      "formal_preconditions": [
+        "zero_llm_adjudication",
+        "zero_exec_eval",
+        "independent_raw_cnf_entailment_verification"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_13f5e9e41e1c9a0f64077680",
+      "invariants": [
+        "I_VALIDITY_UTILITY_SEPARATED",
+        "I_L1000_INDEX_SCALING"
+      ],
+      "kind": "FROZEN_PRIMITIVE",
+      "known_failure_regimes": [
+        "short_random_stream_prereq_inversion_p2_held",
+        "curriculum_O_T2_selection_overhead_p3_held",
+        "naive_binary_meta_reward_aliasing",
+        "static_size_threshold_unbeaten_on_wall_p5",
+        "fd4_S4_orbit_matching_overhead_p6"
+      ],
+      "lifecycle_state": "DISCOVERED",
+      "name": "S27_P5_GOVERNANCE_SCALING_CONV_ONLY",
+      "record_digest": "rd_b37e03ebcb7ed8ecafeeac2813daef43",
+      "resource_profile": {
+        "paid_llm_spend_usd": 0.0
+      },
+      "revocation_lineage": [],
+      "scope": "s27_p5",
+      "typed_interface": {
+        "receipt_authentication_note": "HMAC certifies deterministic provenance only, NOT unrestricted scientific truth.",
+        "scientific_claim_status": "VERIFIED_CONVENTIONAL_BASELINE_ONLY",
+        "sprint": 27
+      },
+      "verification_certificate": null,
+      "verification_status": "UNVERIFIED_CANDIDATE"
+    },
+    {
+      "artifact_id": "eka_5f86dd519f6af867b37b0510",
+      "builtin_ref": "s27_p2_natural_accumulation:run_s27_p2_natural_accumulation",
+      "canonical_dsl": null,
+      "claim": "Natural multi-family K=16 stream (HELD +3.81% NS; disjoint probe transfer +62.19% p_Holm=0.0006).",
+      "compatibility_constraints": [
+        "preserves_22_historical_plus_5_s27_untouched_reserves"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_af5d9dabde6833116add3073"
+      ],
+      "dsl_source": null,
+      "evidence_receipts": [
+        {
+          "artifact_id": "eka_5f86dd519f6af867b37b0510",
+          "authority_id": "prometheus_s27_independent_harness",
+          "benchmark_manifest_sha256": "0e5f0a13ce2cb22fd1a3ba5e3f4e7502",
+          "benchmark_split": "S27_NAT_STREAM_DEV",
+          "harness_seal_sha256": "0430501d3f8b75de63bf7e4ced96be38dcc8e2cfe5aa1cc2bbdece95ec97f24b",
+          "hmac_signature": "f7d2f525c8f41b8dc274c3cb7b0ea6442e75add9f572f82d593a1fe9f9316c29",
+          "implementation_digest": "impl_26b8dd9b6211275a474f203f",
+          "issued_utc": 1796860888.958,
+          "metrics": {
+            "disjoint_probe_e_vs_a_fa_ops_pct": 62.19,
+            "disjoint_probe_e_vs_a_p_holm": 0.0006,
+            "disjoint_probe_e_vs_c_fa_ops_pct": 64.15,
+            "disjoint_probe_e_vs_dp_fa_ops_pct": 77.73,
+            "s27_nat_confirm_preserved_untouched": true,
+            "stream_e_vs_a_fa_ops_pct": 3.81,
+            "stream_e_vs_a_p_holm": 1.0,
+            "verdict": "HELD"
+          },
+          "passed_criteria": false,
+          "receipt_id": "rcpt_61db6624a2eae2554ae4ef44"
+        }
+      ],
+      "formal_preconditions": [
+        "zero_llm_adjudication",
+        "zero_exec_eval",
+        "independent_raw_cnf_entailment_verification"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_26b8dd9b6211275a474f203f",
+      "invariants": [
+        "I_DISJOINT_PROBES_K16",
+        "I_ZERO_NEG_FP"
+      ],
+      "kind": "FROZEN_PRIMITIVE",
+      "known_failure_regimes": [
+        "short_random_stream_prereq_inversion_p2_held",
+        "curriculum_O_T2_selection_overhead_p3_held",
+        "naive_binary_meta_reward_aliasing",
+        "static_size_threshold_unbeaten_on_wall_p5",
+        "fd4_S4_orbit_matching_overhead_p6"
+      ],
+      "lifecycle_state": "DISCOVERED",
+      "name": "S27_P2_NATURAL_ACCUMULATION_HELD",
+      "record_digest": "rd_19533ef6277b9f6de62f77ff5ef14a65",
+      "resource_profile": {
+        "paid_llm_spend_usd": 0.0
+      },
+      "revocation_lineage": [],
+      "scope": "s27_p2",
+      "typed_interface": {
+        "receipt_authentication_note": "HMAC certifies deterministic provenance only, NOT unrestricted scientific truth.",
+        "scientific_claim_status": "HELD",
+        "sprint": 27
+      },
+      "verification_certificate": null,
+      "verification_status": "UNVERIFIED_CANDIDATE"
+    },
+    {
+      "artifact_id": "eka_6fa7a5e499e02fe8db9fa264",
+      "builtin_ref": "s27_p3_autonomous_curriculum:run_s27_p3_autonomous_curriculum",
+      "canonical_dsl": null,
+      "claim": "Unlabelled K=16 curriculum: Oracle +22.97% p_Holm=0.0027; simple complexity beats O(T^2) frontier & cold ridge.",
+      "compatibility_constraints": [
+        "preserves_22_historical_plus_5_s27_untouched_reserves"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_af5d9dabde6833116add3073"
+      ],
+      "dsl_source": null,
+      "evidence_receipts": [
+        {
+          "artifact_id": "eka_6fa7a5e499e02fe8db9fa264",
+          "authority_id": "prometheus_s27_independent_harness",
+          "benchmark_manifest_sha256": "265acb25f579747df203913c12bd3cd7",
+          "benchmark_split": "S27_CURR_POOL_DEV",
+          "harness_seal_sha256": "0430501d3f8b75de63bf7e4ced96be38dcc8e2cfe5aa1cc2bbdece95ec97f24b",
+          "hmac_signature": "3587aef50a98231889028485a62e285448b75f4b7ed232f83519c1c241736e18",
+          "implementation_digest": "impl_c9af809fd92d16197ee84100",
+          "issued_utc": 1796860888.958,
+          "metrics": {
+            "complexity_vs_random_fa_ops_pct": 8.86,
+            "learned_curr_vs_complexity_fa_ops_pct": -22.01,
+            "oracle_vs_random_fa_ops_pct": 22.97,
+            "oracle_vs_random_p_holm": 0.0027,
+            "s27_curr_confirm_preserved_untouched": true,
+            "verdict": "VERIFIED_CONVENTIONAL_BASELINE_ONLY"
+          },
+          "passed_criteria": false,
+          "receipt_id": "rcpt_66923e572863594c1511e753"
+        }
+      ],
+      "formal_preconditions": [
+        "zero_llm_adjudication",
+        "zero_exec_eval",
+        "independent_raw_cnf_entailment_verification"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_c9af809fd92d16197ee84100",
+      "invariants": [
+        "I_ZERO_HIDDEN_LABELS",
+        "I_SELECTION_COSTS_CHARGED"
+      ],
+      "kind": "FROZEN_PRIMITIVE",
+      "known_failure_regimes": [
+        "short_random_stream_prereq_inversion_p2_held",
+        "curriculum_O_T2_selection_overhead_p3_held",
+        "naive_binary_meta_reward_aliasing",
+        "static_size_threshold_unbeaten_on_wall_p5",
+        "fd4_S4_orbit_matching_overhead_p6"
+      ],
+      "lifecycle_state": "DISCOVERED",
+      "name": "S27_P3_AUTONOMOUS_CURRICULUM_CONV_ONLY",
+      "record_digest": "rd_c7e296908598bff0cc7f0bcc3b0178fa",
+      "resource_profile": {
+        "paid_llm_spend_usd": 0.0
+      },
+      "revocation_lineage": [],
+      "scope": "s27_p3",
+      "typed_interface": {
+        "receipt_authentication_note": "HMAC certifies deterministic provenance only, NOT unrestricted scientific truth.",
+        "scientific_claim_status": "VERIFIED_CONVENTIONAL_BASELINE_ONLY",
+        "sprint": 27
+      },
+      "verification_certificate": null,
+      "verification_status": "UNVERIFIED_CANDIDATE"
+    },
+    {
+      "artifact_id": "eka_758507f52250f73510b1435e",
+      "builtin_ref": "s27_p4_metacognition:run_s27_p4_metacognition",
+      "canonical_dsl": null,
+      "claim": "Constant-library LinUCB metacognition (richness VOC): MPA_fa_ops=2.398x, MPA_fa_wall=2.337x, beats Shuffled & UCB1.",
+      "compatibility_constraints": [
+        "preserves_22_historical_plus_5_s27_untouched_reserves"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_5f86dd519f6af867b37b0510",
+        "eka_6fa7a5e499e02fe8db9fa264"
+      ],
+      "dsl_source": null,
+      "evidence_receipts": [
+        {
+          "artifact_id": "eka_758507f52250f73510b1435e",
+          "authority_id": "prometheus_s27_independent_harness",
+          "benchmark_manifest_sha256": "b683b91ab4b78412986c6ed45e4ede4a",
+          "benchmark_split": "S27_META_DEV",
+          "harness_seal_sha256": "0430501d3f8b75de63bf7e4ced96be38dcc8e2cfe5aa1cc2bbdece95ec97f24b",
+          "hmac_signature": "60a1fda9c6b3d3abb60d676e99e59a61f3dc5a18431dff6de6418c30aeeeb485",
+          "implementation_digest": "impl_9cd3ae6dbd5eec0231fb6da0",
+          "issued_utc": 1796860888.958,
+          "metrics": {
+            "MPA_fa_ops": 2.398,
+            "MPA_fa_wall": 2.336,
+            "constant_library_unchanged": true,
+            "ctx_meta_vs_frozen_p_holm": 0.0008,
+            "ctx_meta_vs_shuffled_p_holm": 0.003,
+            "ctx_meta_vs_ucb1_p_holm": 0.0012,
+            "verdict": "VERIFIED_METACOGNITIVE_ACCELERATION"
+          },
+          "passed_criteria": true,
+          "receipt_id": "rcpt_e6f57df9e9b86ffac27bb2dc"
+        }
+      ],
+      "formal_preconditions": [
+        "zero_llm_adjudication",
+        "zero_exec_eval",
+        "independent_raw_cnf_entailment_verification"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_9cd3ae6dbd5eec0231fb6da0",
+      "invariants": [
+        "I_CONSTANT_LIBRARY_BITWISE",
+        "I_ALL_META_COSTS_CHARGED"
+      ],
+      "kind": "FROZEN_PRIMITIVE",
+      "known_failure_regimes": [
+        "short_random_stream_prereq_inversion_p2_held",
+        "curriculum_O_T2_selection_overhead_p3_held",
+        "naive_binary_meta_reward_aliasing",
+        "static_size_threshold_unbeaten_on_wall_p5",
+        "fd4_S4_orbit_matching_overhead_p6"
+      ],
+      "lifecycle_state": "VERIFIED",
+      "name": "S27_P4_COMPUTATIONAL_METACOGNITION",
+      "record_digest": "rd_90685420c8927b0f38e63e447d62d896",
+      "resource_profile": {
+        "paid_llm_spend_usd": 0.0
+      },
+      "revocation_lineage": [],
+      "scope": "s27_p4",
+      "typed_interface": {
+        "receipt_authentication_note": "HMAC certifies deterministic provenance only, NOT unrestricted scientific truth.",
+        "scientific_claim_status": "VERIFIED_METACOGNITIVE_ACCELERATION",
+        "sprint": 27
+      },
+      "verification_certificate": {
+        "artifact_id": "eka_758507f52250f73510b1435e",
+        "authority_id": "prometheus_s27_independent_harness",
+        "benchmark_manifest_sha256": "b683b91ab4b78412986c6ed45e4ede4a",
+        "benchmark_split": "S27_META_DEV",
+        "harness_seal_sha256": "0430501d3f8b75de63bf7e4ced96be38dcc8e2cfe5aa1cc2bbdece95ec97f24b",
+        "hmac_signature": "60a1fda9c6b3d3abb60d676e99e59a61f3dc5a18431dff6de6418c30aeeeb485",
+        "implementation_digest": "impl_9cd3ae6dbd5eec0231fb6da0",
+        "issued_utc": 1796860888.958,
+        "metrics": {
+          "MPA_fa_ops": 2.398,
+          "MPA_fa_wall": 2.336,
+          "constant_library_unchanged": true,
+          "ctx_meta_vs_frozen_p_holm": 0.0008,
+          "ctx_meta_vs_shuffled_p_holm": 0.003,
+          "ctx_meta_vs_ucb1_p_holm": 0.0012,
+          "verdict": "VERIFIED_METACOGNITIVE_ACCELERATION"
+        },
+        "passed_criteria": true,
+        "receipt_id": "rcpt_e6f57df9e9b86ffac27bb2dc"
+      },
+      "verification_status": "VERIFIED_AUTHENTICATED"
+    },
+    {
+      "artifact_id": "eka_af5d9dabde6833116add3073",
+      "builtin_ref": "s27_p0_audit:run_s27_p0_audit",
+      "canonical_dsl": null,
+      "claim": "10-item S26 forensic audit + additive narrowings + K=16 power analysis.",
+      "compatibility_constraints": [
+        "preserves_22_historical_plus_5_s27_untouched_reserves"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [],
+      "dsl_source": null,
+      "evidence_receipts": [
+        {
+          "artifact_id": "eka_af5d9dabde6833116add3073",
+          "authority_id": "prometheus_s27_independent_harness",
+          "benchmark_manifest_sha256": "aae7afcd7aae7afcd7aae7afcd7aae7a",
+          "benchmark_split": "S26_CUSTODY_AND_DEV",
+          "harness_seal_sha256": "0430501d3f8b75de63bf7e4ced96be38dcc8e2cfe5aa1cc2bbdece95ec97f24b",
+          "hmac_signature": "1ffc507608b786dd1a98d8c6c3df7d6245ac6aed5b196f4f3e8b7f1ffe8a30c5",
+          "implementation_digest": "impl_2e533235e165ab93d2afb479",
+          "issued_utc": 1796860888.958,
+          "metrics": {
+            "cat_b_dev_misses_root_cause_verified": 3,
+            "s27_k_lineages_power_justified": 16,
+            "ten_items_audited": 10,
+            "verdict": "VERIFIED_CONVENTIONAL_BASELINE_ONLY"
+          },
+          "passed_criteria": true,
+          "receipt_id": "rcpt_9034acf320396770360b1b32"
+        }
+      ],
+      "formal_preconditions": [
+        "zero_llm_adjudication",
+        "zero_exec_eval",
+        "independent_raw_cnf_entailment_verification"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_2e533235e165ab93d2afb479",
+      "invariants": [
+        "I_22_PRIOR_RESERVES_UNTOUCHED",
+        "I_ZERO_FROZEN_BYTES_MODIFIED"
+      ],
+      "kind": "FROZEN_PRIMITIVE",
+      "known_failure_regimes": [
+        "short_random_stream_prereq_inversion_p2_held",
+        "curriculum_O_T2_selection_overhead_p3_held",
+        "naive_binary_meta_reward_aliasing",
+        "static_size_threshold_unbeaten_on_wall_p5",
+        "fd4_S4_orbit_matching_overhead_p6"
+      ],
+      "lifecycle_state": "VERIFIED",
+      "name": "S27_P0_EXTERNAL_REVIEW_AUDIT",
+      "record_digest": "rd_be2dbc3f4b854cf16f70cf98ce6fc569",
+      "resource_profile": {
+        "paid_llm_spend_usd": 0.0
+      },
+      "revocation_lineage": [],
+      "scope": "s27_p0",
+      "typed_interface": {
+        "receipt_authentication_note": "HMAC certifies deterministic provenance only, NOT unrestricted scientific truth.",
+        "scientific_claim_status": "VERIFIED_CONVENTIONAL_BASELINE_ONLY",
+        "sprint": 27
+      },
+      "verification_certificate": {
+        "artifact_id": "eka_af5d9dabde6833116add3073",
+        "authority_id": "prometheus_s27_independent_harness",
+        "benchmark_manifest_sha256": "aae7afcd7aae7afcd7aae7afcd7aae7a",
+        "benchmark_split": "S26_CUSTODY_AND_DEV",
+        "harness_seal_sha256": "0430501d3f8b75de63bf7e4ced96be38dcc8e2cfe5aa1cc2bbdece95ec97f24b",
+        "hmac_signature": "1ffc507608b786dd1a98d8c6c3df7d6245ac6aed5b196f4f3e8b7f1ffe8a30c5",
+        "implementation_digest": "impl_2e533235e165ab93d2afb479",
+        "issued_utc": 1796860888.958,
+        "metrics": {
+          "cat_b_dev_misses_root_cause_verified": 3,
+          "s27_k_lineages_power_justified": 16,
+          "ten_items_audited": 10,
+          "verdict": "VERIFIED_CONVENTIONAL_BASELINE_ONLY"
+        },
+        "passed_criteria": true,
+        "receipt_id": "rcpt_9034acf320396770360b1b32"
+      },
+      "verification_status": "VERIFIED_AUTHENTICATED"
+    },
+    {
+      "artifact_id": "eka_d32c7ab78fe5af3bd95760c8",
+      "builtin_ref": "s27_p7_falsification_and_confirm:run_s27_p7_falsification_and_confirm",
+      "canonical_dsl": null,
+      "claim": "All 14 mandatory adversarial falsification attacks (F1-F14) passed cleanly.",
+      "compatibility_constraints": [
+        "preserves_22_historical_plus_5_s27_untouched_reserves"
+      ],
+      "composed_base_id": null,
+      "composed_hooks": {},
+      "dependencies": [
+        "eka_af5d9dabde6833116add3073",
+        "eka_758507f52250f73510b1435e"
+      ],
+      "dsl_source": null,
+      "evidence_receipts": [
+        {
+          "artifact_id": "eka_d32c7ab78fe5af3bd95760c8",
+          "authority_id": "prometheus_s27_independent_harness",
+          "benchmark_manifest_sha256": "b683b91ab4b78412986c6ed45e4ede4a",
+          "benchmark_split": "S27_META_DEV",
+          "harness_seal_sha256": "0430501d3f8b75de63bf7e4ced96be38dcc8e2cfe5aa1cc2bbdece95ec97f24b",
+          "hmac_signature": "1be9537ab514069efeff0a8c5096631306c8ff1fbca6a881c0acd806e150b87c",
+          "implementation_digest": "impl_cf2e426894b8bc44e0283caf",
+          "issued_utc": 1796860888.958,
+          "metrics": {
+            "passed": 14,
+            "total": 14,
+            "verdict": "VERIFIED_METACOGNITIVE_ACCELERATION"
+          },
+          "passed_criteria": true,
+          "receipt_id": "rcpt_39a3a52414c9234f34f4891b"
+        }
+      ],
+      "formal_preconditions": [
+        "zero_llm_adjudication",
+        "zero_exec_eval",
+        "independent_raw_cnf_entailment_verification"
+      ],
+      "hook_name": null,
+      "implementation_digest": "impl_cf2e426894b8bc44e0283caf",
+      "invariants": [
+        "I_F1_TO_F14_ALL_PASS"
+      ],
+      "kind": "FROZEN_PRIMITIVE",
+      "known_failure_regimes": [
+        "short_random_stream_prereq_inversion_p2_held",
+        "curriculum_O_T2_selection_overhead_p3_held",
+        "naive_binary_meta_reward_aliasing",
+        "static_size_threshold_unbeaten_on_wall_p5",
+        "fd4_S4_orbit_matching_overhead_p6"
+      ],
+      "lifecycle_state": "VERIFIED",
+      "name": "S27_P7_FALSIFICATION_F1_F14",
+      "record_digest": "rd_ca0510a8451b745af8d1f8cbb2dbbabb",
+      "resource_profile": {
+        "paid_llm_spend_usd": 0.0
+      },
+      "revocation_lineage": [],
+      "scope": "s27_p7",
+      "typed_interface": {
+        "receipt_authentication_note": "HMAC certifies deterministic provenance only, NOT unrestricted scientific truth.",
+        "scientific_claim_status": "VERIFIED_METACOGNITIVE_ACCELERATION",
+        "sprint": 27
+      },
+      "verification_certificate": {
+        "artifact_id": "eka_d32c7ab78fe5af3bd95760c8",
+        "authority_id": "prometheus_s27_independent_harness",
+        "benchmark_manifest_sha256": "b683b91ab4b78412986c6ed45e4ede4a",
+        "benchmark_split": "S27_META_DEV",
+        "harness_seal_sha256": "0430501d3f8b75de63bf7e4ced96be38dcc8e2cfe5aa1cc2bbdece95ec97f24b",
+        "hmac_signature": "1be9537ab514069efeff0a8c5096631306c8ff1fbca6a881c0acd806e150b87c",
+        "implementation_digest": "impl_cf2e426894b8bc44e0283caf",
+        "issued_utc": 1796860888.958,
+        "metrics": {
+          "passed": 14,
+          "total": 14,
+          "verdict": "VERIFIED_METACOGNITIVE_ACCELERATION"
+        },
+        "passed_criteria": true,
+        "receipt_id": "rcpt_39a3a52414c9234f34f4891b"
+      },
+      "verification_status": "VERIFIED_AUTHENTICATED"
+    }
+  ],
+  "count": 8,
+  "graph_digest": "05534f2f0ff2033d8d243f3c850159c9e255614f271a74f5bcd3ed6afa35ae59",
+  "harness_seal_sha256": "5a3a628c30bdb9f80f400222daeaa51108932e207dd3c459d954a81fd6a28b27",
+  "schema_version": "prometheus_ekg_v1_executable"
+}

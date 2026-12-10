@@ -1,0 +1,102 @@
+{
+  "stage": "SPRINT27_P1_INDEPENDENT_CHALLENGE_BENCHMARK",
+  "paid_llm_spend_usd": 0.0,
+  "receipt_authentication_status": "DETERMINISTIC_MANIFESTS_SEALED",
+  "scientific_claim_status": "VERIFIED_CONVENTIONAL_BASELINE_ONLY",
+  "generator_version": "s27_natural_challenge_v1_independent",
+  "k_independent_lineages": 16,
+  "total_unique_instances": 2472,
+  "all_instances_globally_unique": true,
+  "all_planted_witnesses_valid": true,
+  "per_lineage_probes_strictly_disjoint": true,
+  "families_covered_in_natural_benchmark": [
+    "BASE_AND3",
+    "BASE_EQUIV2",
+    "BASE_MAJ3",
+    "BASE_MUX4",
+    "BASE_XOR3",
+    "COMP_ALT_ENC_AND4",
+    "COMP_AND_AND4",
+    "COMP_DEEP_AND_XOR5",
+    "COMP_DEEP_MUX_AND4_6",
+    "COMP_GATE_CONFLICT4_UNSAT",
+    "COMP_HORN_CYCLE4_UNSAT",
+    "COMP_MAJ_AND5",
+    "COMP_MUX_AND5",
+    "COMP_MUX_XOR5",
+    "COMP_XOR_AND4",
+    "COMP_XOR_XOR4",
+    "DISTRACTOR_VALID_PLUS_XOR_AND4",
+    "MISSING_PREREQ_OR3_XOR5",
+    "NEG_CONTROL_BROKEN_GATE",
+    "NEG_CONTROL_RAND3SAT"
+  ],
+  "manifests": {
+    "S27_NAT_STREAM_DEV": {
+      "n": 288,
+      "sha256": "0e5f0a13ce2cb22fd1a3ba5e3f4e7502673b6fdee9823cfc56990eaf30a4d807",
+      "role": "DEV_VAL"
+    },
+    "S27_NAT_PROBES_DEV": {
+      "n": 128,
+      "sha256": "ee1434b19535124b9db44e7aa54ea51ea7e2f7bca5b81256f1e22881fecb1ef6",
+      "role": "DEV_VAL"
+    },
+    "S27_CURR_POOL_DEV": {
+      "n": 256,
+      "sha256": "265acb25f579747df203913c12bd3cd73d84e5554462fcbd510bf2e9ccc6e02c",
+      "role": "DEV_VAL"
+    },
+    "S27_CURR_HOLDOUT_DEV": {
+      "n": 96,
+      "sha256": "10bf45f32475e9c262707ae82354ef541ba4071f65d020ed084be9469d0b30ec",
+      "role": "DEV_VAL"
+    },
+    "S27_META_DEV": {
+      "n": 288,
+      "sha256": "b683b91ab4b78412986c6ed45e4ede4a12454240a3634925a98175ec86c7cb07",
+      "role": "DEV_VAL"
+    },
+    "S27_SCALE_GOV_DEV": {
+      "n": 120,
+      "sha256": "c8b32947c489cb5dfc7a6e110c7ec784935d579b1207073ef49e41194d0c7eb3",
+      "role": "DEV_VAL"
+    },
+    "S27_SCALE_GOV_VAL": {
+      "n": 120,
+      "sha256": "99b40add8d5e3995f256f6b6d23954fe9fca959f7846aadb601ab7231c9cdcd4",
+      "role": "DEV_VAL"
+    },
+    "S27_NAT_STREAM_CONFIRM": {
+      "n": 288,
+      "sha256": "922c69c8649eb976baf923b47e0398a93154aaf121ed5a557da65b745d56f717",
+      "role": "SEQUESTERED_CONFIRM"
+    },
+    "S27_NAT_PROBES_CONFIRM": {
+      "n": 128,
+      "sha256": "5138fb1524fbb8527af3a9ded91db510882f0d6968682ea0071fe2e424744ef0",
+      "role": "SEQUESTERED_CONFIRM"
+    },
+    "S27_CURR_POOL_CONFIRM": {
+      "n": 256,
+      "sha256": "e95afa98f5604e6d6b8ff8979c37998547b6f2d9cc541b7de497b3661c880434",
+      "role": "SEQUESTERED_CONFIRM"
+    },
+    "S27_CURR_HOLDOUT_CONFIRM": {
+      "n": 96,
+      "sha256": "813fefeb6d3ac6fa2185192e4fc1640b03c4d32684686f1e1b4d66eb50cb0d23",
+      "role": "SEQUESTERED_CONFIRM"
+    },
+    "S27_META_CONFIRM": {
+      "n": 288,
+      "sha256": "fe74e7d5a4fdbc4e46a971312a5d0d5ab29a7adaa06a2cd85998d47ca47997dc",
+      "role": "SEQUESTERED_CONFIRM"
+    },
+    "S27_SCALE_GOV_CONFIRM": {
+      "n": 120,
+      "sha256": "5d4152c6c92aaddcb5b2f4f8c65b2a955882add92e39d6dce6221824ee5c82dd",
+      "role": "SEQUESTERED_CONFIRM"
+    }
+  },
+  "elapsed_wall_sec": 0.387
+}

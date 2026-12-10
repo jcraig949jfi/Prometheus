@@ -1,0 +1,257 @@
+{
+  "stage": "SPRINT27_GATED_UNTOUCHED_CONFIRMATION",
+  "paid_llm_spend_usd": 0.0,
+  "receipt_authentication_status": "ONE_SHOT_GATED_CONFIRMATION_EXECUTED",
+  "scientific_claim_status": "VERIFIED_METACOGNITIVE_ACCELERATION",
+  "s27_meta_confirm_opened": true,
+  "s27_meta_confirm_manifest_sha256": "fe74e7d5a4fdbc4e46a971312a5d0d5ab29a7adaa06a2cd85998d47ca47997dc",
+  "s27_meta_confirm_eval": {
+    "n_lineages": 16,
+    "op_budget_per_task": 60000,
+    "constant_library_artifacts": 5,
+    "constant_library_digest": "75c1892519147ead",
+    "constant_library_verified_unchanged": true,
+    "upfront_meta_training_total_ops": 228179,
+    "upfront_meta_training_total_wall_sec": 0.03629,
+    "mpa_metrics": {
+      "MPA_fa_ops": 1.994,
+      "MPA_fa_wall": 1.644,
+      "MPA_raw_ops": 1.991,
+      "MPA_raw_wall": 1.236
+    },
+    "contextual_meta_strategy_usage": {
+      "DEFAULT": 15,
+      "BINARY_FIRST": 138,
+      "LIB_FIRST_AGGRESSIVE": 117,
+      "FAST_ABSTAIN": 18
+    },
+    "arm_summary": {
+      "1_FROZEN_DEFAULT_POLICY": {
+        "mean_total_ops": 177405.4,
+        "mean_meta_overhead_ops": 0.0,
+        "mean_total_wall_sec": 0.02162,
+        "mean_fa_ops": 297405.4,
+        "mean_fa_wall_sec": 0.06162,
+        "mean_pos_discovery_rate": 0.8333,
+        "mean_neg_fp": 0.0,
+        "mean_overall_accuracy": 0.8889
+      },
+      "2_RESET_POLICY": {
+        "mean_total_ops": 180195.1,
+        "mean_meta_overhead_ops": 2789.6,
+        "mean_total_wall_sec": 0.02166,
+        "mean_fa_ops": 300195.1,
+        "mean_fa_wall_sec": 0.06166,
+        "mean_pos_discovery_rate": 0.8333,
+        "mean_neg_fp": 0.0,
+        "mean_overall_accuracy": 0.8889
+      },
+      "3_SHUFFLED_EXPERIENCE_CONTROL": {
+        "mean_total_ops": 64361.0,
+        "mean_meta_overhead_ops": 21082.8,
+        "mean_total_wall_sec": 0.01536,
+        "mean_fa_ops": 184361.0,
+        "mean_fa_wall_sec": 0.05536,
+        "mean_pos_discovery_rate": 0.8333,
+        "mean_neg_fp": 0.0,
+        "mean_overall_accuracy": 0.8889
+      },
+      "4_CONV_ADAPTIVE_BANDIT": {
+        "mean_total_ops": 75564.3,
+        "mean_meta_overhead_ops": 294.0,
+        "mean_total_wall_sec": 0.01388,
+        "mean_fa_ops": 214314.3,
+        "mean_fa_wall_sec": 0.06013,
+        "mean_pos_discovery_rate": 0.8073,
+        "mean_neg_fp": 0.0,
+        "mean_overall_accuracy": 0.8715
+      },
+      "5_CONTEXTUAL_META_POLICY": {
+        "mean_total_ops": 89125.5,
+        "mean_meta_overhead_ops": 30343.8,
+        "mean_total_wall_sec": 0.01749,
+        "mean_fa_ops": 149125.5,
+        "mean_fa_wall_sec": 0.03749,
+        "mean_pos_discovery_rate": 0.9167,
+        "mean_neg_fp": 0.0,
+        "mean_overall_accuracy": 0.9444
+      },
+      "6_ONLINE_COLD_CONTEXTUAL_META": {
+        "mean_total_ops": 94541.1,
+        "mean_meta_overhead_ops": 14150.6,
+        "mean_total_wall_sec": 0.01535,
+        "mean_fa_ops": 225791.1,
+        "mean_fa_wall_sec": 0.0591,
+        "mean_pos_discovery_rate": 0.8177,
+        "mean_neg_fp": 0.0,
+        "mean_overall_accuracy": 0.8785
+      }
+    },
+    "paired_contrasts_K16_holm": {
+      "CTX_META_vs_FROZEN_fa_ops": {
+        "n_units": 16,
+        "mean_A": 149125.5,
+        "mean_B_baseline": 297405.4375,
+        "delta_mean_favorable": 148279.9375,
+        "delta_sd": 74218.21819,
+        "rel_improvement_pct_over_B": 49.86,
+        "abs_ci95": [
+          114150.4375,
+          183442.75
+        ],
+        "rel_ci95_pct_over_B": [
+          40.57,
+          58.36
+        ],
+        "p_perm_two_sided": 0.0001,
+        "speedup_factor_B_over_A": 1.9943,
+        "p_holm": 0.0008
+      },
+      "CTX_META_vs_FROZEN_fa_wall": {
+        "n_units": 16,
+        "mean_A": 0.03749,
+        "mean_B_baseline": 0.06162,
+        "delta_mean_favorable": 0.02413,
+        "delta_sd": 0.0188,
+        "rel_improvement_pct_over_B": 39.16,
+        "abs_ci95": [
+          0.01539,
+          0.03329
+        ],
+        "rel_ci95_pct_over_B": [
+          25.26,
+          53.86
+        ],
+        "p_perm_two_sided": 0.0003,
+        "speedup_factor_B_over_A": 1.6435,
+        "p_holm": 0.0015
+      },
+      "CTX_META_vs_RESET_fa_ops": {
+        "n_units": 16,
+        "mean_A": 149125.5,
+        "mean_B_baseline": 300195.0625,
+        "delta_mean_favorable": 151069.5625,
+        "delta_sd": 74286.45963,
+        "rel_improvement_pct_over_B": 50.32,
+        "abs_ci95": [
+          115010.125,
+          186024.5625
+        ],
+        "rel_ci95_pct_over_B": [
+          40.67,
+          59.02
+        ],
+        "p_perm_two_sided": 0.0001,
+        "speedup_factor_B_over_A": 2.013,
+        "p_holm": 0.0008
+      },
+      "CTX_META_vs_SHUFFLED_fa_ops": {
+        "n_units": 16,
+        "mean_A": 149125.5,
+        "mean_B_baseline": 184361.0,
+        "delta_mean_favorable": 35235.5,
+        "delta_sd": 47075.25859,
+        "rel_improvement_pct_over_B": 19.11,
+        "abs_ci95": [
+          13541.75,
+          57654.8125
+        ],
+        "rel_ci95_pct_over_B": [
+          7.38,
+          31.28
+        ],
+        "p_perm_two_sided": 0.014399,
+        "speedup_factor_B_over_A": 1.2363,
+        "p_holm": 0.014399
+      },
+      "CTX_META_vs_SHUFFLED_fa_wall": {
+        "n_units": 16,
+        "mean_A": 0.03749,
+        "mean_B_baseline": 0.05536,
+        "delta_mean_favorable": 0.01787,
+        "delta_sd": 0.01818,
+        "rel_improvement_pct_over_B": 32.28,
+        "abs_ci95": [
+          0.0091,
+          0.02702
+        ],
+        "rel_ci95_pct_over_B": [
+          16.52,
+          48.59
+        ],
+        "p_perm_two_sided": 0.0017,
+        "speedup_factor_B_over_A": 1.4766,
+        "p_holm": 0.0051
+      },
+      "CTX_META_vs_UCB1_BANDIT_fa_ops": {
+        "n_units": 16,
+        "mean_A": 149125.5,
+        "mean_B_baseline": 214314.3125,
+        "delta_mean_favorable": 65188.8125,
+        "delta_sd": 48857.60512,
+        "rel_improvement_pct_over_B": 30.42,
+        "abs_ci95": [
+          41660.0625,
+          87519.4375
+        ],
+        "rel_ci95_pct_over_B": [
+          21.58,
+          38.13
+        ],
+        "p_perm_two_sided": 0.0002,
+        "speedup_factor_B_over_A": 1.4371,
+        "p_holm": 0.0012
+      },
+      "CTX_META_vs_UCB1_BANDIT_fa_wall": {
+        "n_units": 16,
+        "mean_A": 0.03749,
+        "mean_B_baseline": 0.06013,
+        "delta_mean_favorable": 0.02264,
+        "delta_sd": 0.01694,
+        "rel_improvement_pct_over_B": 37.65,
+        "abs_ci95": [
+          0.01502,
+          0.03058
+        ],
+        "rel_ci95_pct_over_B": [
+          26.82,
+          48.35
+        ],
+        "p_perm_two_sided": 0.0005,
+        "speedup_factor_B_over_A": 1.6039,
+        "p_holm": 0.002
+      },
+      "COLD_CTX_vs_FROZEN_fa_ops": {
+        "n_units": 16,
+        "mean_A": 225791.125,
+        "mean_B_baseline": 297405.4375,
+        "delta_mean_favorable": 71614.3125,
+        "delta_sd": 90901.88421,
+        "rel_improvement_pct_over_B": 24.08,
+        "abs_ci95": [
+          30842.625,
+          113930.5
+        ],
+        "rel_ci95_pct_over_B": [
+          10.67,
+          37.45
+        ],
+        "p_perm_two_sided": 0.006799,
+        "speedup_factor_B_over_A": 1.3172,
+        "p_holm": 0.013598
+      }
+    },
+    "p4_gate_pass": true,
+    "verdict": "VERIFIED_METACOGNITIVE_ACCELERATION"
+  },
+  "s27_meta_confirm_verdict": "VERIFIED_METACOGNITIVE_ACCELERATION",
+  "s27_preserved_untouched_reserves": {
+    "S27_NAT_STREAM_CONFIRM": "922c69c8649eb976baf923b47e0398a93154aaf121ed5a557da65b745d56f717",
+    "S27_NAT_PROBES_CONFIRM": "5138fb1524fbb8527af3a9ded91db510882f0d6968682ea0071fe2e424744ef0",
+    "S27_CURR_POOL_CONFIRM": "e95afa98f5604e6d6b8ff8979c37998547b6f2d9cc541b7de497b3661c880434",
+    "S27_CURR_HOLDOUT_CONFIRM": "813fefeb6d3ac6fa2185192e4fc1640b03c4d32684686f1e1b4d66eb50cb0d23",
+    "S27_SCALE_GOV_CONFIRM": "5d4152c6c92aaddcb5b2f4f8c65b2a955882add92e39d6dce6221824ee5c82dd"
+  },
+  "reason_five_s27_reserves_preserved": "P2 (natural short stream HELD), P3 (simple complexity baseline unbeaten), and P5 (static size threshold unbeaten on wall time) did not pass their pre-registered DEV/VAL promotion gates -> their fresh confirmation splits remain 100% UNTOUCHED per strict custody discipline.",
+  "elapsed_wall_sec": 2.258
+}

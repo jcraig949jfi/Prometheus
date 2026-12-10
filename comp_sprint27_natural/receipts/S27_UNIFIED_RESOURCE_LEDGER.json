@@ -1,0 +1,44 @@
+{
+  "stage": "SPRINT27_UNIFIED_RESOURCE_LEDGER",
+  "paid_llm_spend_usd": 0.0,
+  "units_strictly_separated": [
+    "prim_ops",
+    "cpu_sec",
+    "wall_sec",
+    "deployable_memory_bytes"
+  ],
+  "work_package_wall_sec": {
+    "P0_audit": 8.484,
+    "P1_benchmark_seal": 0.387,
+    "P2_natural_accumulation": 4.554,
+    "P3_autonomous_curriculum": 3.811,
+    "P4_metacognition_dev": 2.152,
+    "P5_governance_scaling": 10.168,
+    "P6_translation_pilot": 0.407,
+    "P7_falsification": 0.068,
+    "CONFIRM_S27_META": 2.258,
+    "total_sprint27_offline_wall_sec": 32.289
+  },
+  "p2_natural_stream_and_probe_totals_per_lineage": {
+    "stream_E_mean_ops": 251029.8,
+    "stream_E_mean_wall_sec": 0.02779,
+    "probe_E_mean_ops": 32773.1,
+    "probe_E_mean_wall_sec": 0.00649,
+    "mean_dag_memory_bytes": 10636.6
+  },
+  "p4_metacognition_upfront_and_confirm_accounting": {
+    "upfront_meta_train_ops": 228179,
+    "upfront_meta_train_wall_sec": 0.03629,
+    "confirm_ctx_meta_mean_fa_ops": 149125.5,
+    "confirm_frozen_mean_fa_ops": 297405.4,
+    "confirm_ctx_meta_mean_fa_wall_sec": 0.03749,
+    "confirm_frozen_mean_fa_wall_sec": 0.06162
+  },
+  "p5_scaling_memory_curve_bytes": {
+    "L_10": 6084,
+    "L_50": 22301,
+    "L_200": 84170,
+    "L_500": 258845,
+    "L_1000": 637574
+  }
+}
