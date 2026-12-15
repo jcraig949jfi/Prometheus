@@ -14,6 +14,9 @@ import requests
 
 CFG = json.loads((Path(__file__).resolve().parent.parent / "config.json")
                  .read_text(encoding="utf-8"))
+_LOCAL = Path(__file__).resolve().parent.parent / "config.local.json"   # gitignored; secrets live here
+if _LOCAL.exists():
+    CFG.update(json.loads(_LOCAL.read_text(encoding="utf-8")))
 
 
 def _token_for(agent):
@@ -22,7 +25,7 @@ def _token_for(agent):
       2. an agent token issued out of band (KAIROS-02): the file named by
          EW_AGENT_TOKENS, else ~/.prometheus/ew_agent_tokens.json, a JSON
          object {agent: token}; the file is outside every repository
-      3. the committed shared legacy token (read+write, unattributed)
+      3. the shared token in the gitignored config.local.json (read+write, unattributed)
     A token is never logged or printed by this module."""
     env = os.environ.get("EW_AUTH_TOKEN")
     if env:
@@ -35,6 +38,9 @@ def _token_for(agent):
             return tokens[agent]
     except (OSError, ValueError):
         pass
+    if not CFG.get("auth_token"):
+        raise RuntimeError("no Evidence Wiki token: set EW_AUTH_TOKEN, an agent token file, or "
+                           "auth_token in evidence_wiki/config.local.json")
     return CFG["auth_token"]
 
 

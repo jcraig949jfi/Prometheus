@@ -67,7 +67,7 @@ def pg():
     cfg = json.load(open(os.path.join(_REPO, "evidence_wiki", "config.json"), encoding="utf-8"))
     host = os.environ.get("EW_DB_HOST", cfg["db_host"])
     conn = psycopg2.connect(host=host, dbname=cfg["db_name"], user=cfg["db_user"],
-                            password=cfg["db_password"])
+                            password=os.environ.get("EW_DB_PASSWORD") or cfg.get("db_password"))
     conn.set_session(readonly=True, autocommit=True)
     return conn.cursor(cursor_factory=psycopg2.extras.RealDictCursor)
 

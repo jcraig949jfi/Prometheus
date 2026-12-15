@@ -35,7 +35,7 @@ Frozen 2026-09-03 against fossil contract `pew.fossil.v1`, schema_version 3.
 
     BASE   http://192.168.1.202:8377/api/v1
     HEADERS
-        Authorization: Bearer ew-m2-4b8e02d5a1f7
+        Authorization: Bearer <M2_MACHINE_TOKEN>
         X-Prometheus-Machine: M2
         X-Prometheus-Agent: harmonia
         Content-Type: application/json
@@ -77,7 +77,7 @@ The frozen fixture is `evidence_wiki/integration/fixture_harmonia_v1.json`.
 It is unmistakably synthetic (`TESTFIX-` ids) and lives in namespace `test`.
 
     curl -X POST http://192.168.1.202:8377/api/v1/fossil/encounters \
-      -H "Authorization: Bearer ew-m2-4b8e02d5a1f7" \
+      -H "Authorization: Bearer <M2_MACHINE_TOKEN>" \
       -H "X-Prometheus-Machine: M2" -H "X-Prometheus-Agent: harmonia" \
       -H "Content-Type: application/json" \
       -d @- <<'JSON'

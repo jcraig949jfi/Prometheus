@@ -117,7 +117,7 @@ def gate(name, ok, detail):
 class C:
     def __init__(self, host, port, machine, agent):
         self.base = f"http://{host}:{port}/api/v1"
-        self.h = {"Authorization": "Bearer prometheus-ew-v0-shared-token",
+        self.h = {"Authorization": "Bearer " + os.environ["EW_AUTH_TOKEN"],
                   "X-Prometheus-Machine": machine, "X-Prometheus-Agent": agent}
 
     def get(self, p, **q):
