@@ -7,7 +7,9 @@ Boot from the repo, not from memory.
 ## CURRENT NOTE (2026-12-15) -- RESET SPRINT 0 / BETA-05. READ THIS FIRST.
 Host: WIN001 (win-pc1). Assignment: prompts/2026-12-15_reset_sprint_0/ as amended by prompts/2026-12-15_reset_amendment_1/
 (sequential, not blind; the operator relays Astra 6.3 and Gemini Neon by browser). Work: research/reset_2026-12-15/.
-State: the Fable 5.2 study was launched 2026-12-15; next = sharpen and write the Astra and Neon packets from its report.
+State: Fable 5.2 DONE and checked (sprint0/VERIFICATION_fable-5.2.md). REQUEST_astra-6.3.txt and REQUEST_gemini-neon.txt
+are with the operator. Next = save both replies verbatim as REPORT_*, then meta-analysis, SYNTHESIS.md, DECISION.md.
+Secrets cutover: branch aphrodite/secrets-cutover-r1; merge ONLY after M1 and M2 report their checks pass.
 Beta-01 to Beta-04 are CLOSED; the cadence in the older note below no longer applies.
 
 ## OLDER NOTE (2026-10-04) -- AUTONOMOUS PHASE 2-B SEAT. READ THIS FIRST.

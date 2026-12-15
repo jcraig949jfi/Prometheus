@@ -1,0 +1,178 @@
+You are a senior investigator in causal inference and experimental design. Your
+job is to design the experiment that separates ACQUIRING a component from USING
+it, and to say what a defensible version costs. A first study by another model
+is summarized below. Improve on it or replace it.
+
+CONTEXT (everything you need is in this message; you have no access to our code)
+
+Prometheus studies whether computational mechanisms can be grown rather than
+hand-designed. This is an internal engineering decision. Please do not frame
+anything as a paper or for publication.
+
+THE QUESTION
+Can a system choose what to learn from experience, acquire that component and
+reuse it, without being given the task decomposition or a curriculum guided by
+the certifier? We measure three things separately: ACQUISITION (did it get the
+component), UTILIZATION (could it solve something new with it) and AUTONOMY (how
+much was the learner, and how much was supplied). "It got better at improving"
+is a further claim that needs its own intervention.
+
+THE SETUP (experiment "Beta-04")
+- Programs are small typed expressions over integer lists: map, filter, foldl,
+  scanl, reducers (sum, max, min, head, last, len) and integer arithmetic.
+- Each world has 5 hidden mechanisms: 2 f (Int to Int), 1 p (Int to Bool) and
+  2 s (fold step). Bodies have size 4 to 7.
+- Each world has 52 task families: 6 R0 (no mechanism), 10 R1 (one mechanism
+  alone, two families per mechanism), 10 R2 (one mechanism plus extra
+  structure), 12 R3 (two mechanisms composed), 6 R4 (unseen pair, shifted test
+  inputs) and 8 R5 (deeper).
+- A task is 12 dev examples plus 40 test examples and a hidden tribunal set.
+- R1 templates: map f xs; reduce(map f xs); f(reduce xs); filter p xs;
+  reduce(filter p xs); foldl s c xs; scanl s c xs.
+- The learner enumerates programs by size, in hash order within a size, and
+  stops at the first one matching all dev examples. Budget 1e6 candidates per
+  search. "OE" is observational-equivalence pruning.
+
+THE PIPELINE FOR ONE COMPOSITE TASK, AND WHO SUPPLIES WHAT
+1. Read which mechanisms the composite needs (SUPPLIED from sealed data).
+2. For each, search its R1 task (which task teaches what is SUPPLIED). If the
+   program fails the hidden test, try the other R1 task (VERIFIER in the loop).
+3. Cut out the function, the "stone", using the known kind f/p/s (SUPPLIED). If
+   there is no function to cut, a fallback rewrites f(reduce xs) into f
+   (AUTHOR rule). "X-ABS" is a later author rule that absorbs outer arithmetic
+   into the function; it was written after seeing failures.
+4. Put exactly the needed stones in the library (routing SUPPLIED).
+5. Enumerate on the composite; judge the first dev-consistent program.
+The learner itself contributes a fixed enumeration and a first-hit stop.
+
+RESULTS (composites solved out of 15; seeds 0 / 1 / 2)
+  OE off, plain cut   7 /  9 /  8
+  OE off, X-ABS       9 / 10 /  8
+  OE on,  plain cut  12 / 11 / 12
+  OE on,  X-ABS      15 / 13 / 13
+  Fallback off: 0 (original setup); 9 (OE on, X-ABS)
+  Correct stones handed over: 14 by enumeration, 13 by a mutation search
+  From scratch: 0 of 15 without OE. With OE: 12 failed, 3 were never run.
+The 15 composites come from 7 of 12 worlds and were admitted only where our own
+reference chain already worked. Only f+p (11) and f+s (4) pairs appear. 13 of 15
+output a list. Seeds only reshuffle order; they are not new tasks.
+
+FINDINGS FROM THE FIRST STUDY (Fable 5.2). [R] = we rechecked it in our code or
+data. [N] = not rechecked. These are claims to attack, not conclusions.
+F1 [R] The kind label carries almost nothing. Every acquired R1 program contains
+   exactly one thing that could be cut out (51 of 51 in our recount). A rule
+   with no label picks the same stone in 46 of 51; the other 5 are X-ABS cuts.
+F2 [R] The decomposition arrives as data: two single-mechanism teaching tasks
+   for every mechanism.
+F3 [R] A stone is called wrong when it disagrees with the sealed function. That
+   penalizes valid alternative cuts. Example: the search finds
+   (add 2 (min (map (lam x (mul x x)) xs))). Plain cut: x*x. X-ABS cut: x*x+2.
+   Both are correct factorizations.
+F4 [N] Composition is mostly size arithmetic. With 2 stones, 8 of 15 answers
+   sit in a size class a 1e6 budget exhausts, and this still holds with 16
+   library entries. A library of 12 unselected entries is predicted to cost
+   about 4 of 15. The model already missed two solved cases. Size of the Int
+   class with no library: 627,412 programs through size 7; 6,007,202 through 8.
+F5 [R] In a different substrate (Sprint 27/28), a learner and blind enumeration
+   over the SAME library cost the same: 374,779.75 vs 374,779.75 operations,
+   then 2,595,671 vs 2,595,722. The two arms differed only in a sort key.
+F6 [R] Same substrate: choosing the curriculum cost 352 operations for a simple
+   complexity sort, 10,806 for an uncertainty rule and 16,607 for the learned
+   one. Held-out cost was about the same under all six orders (20,260 to
+   20,694), with every held-out task solved.
+F7 [R] Label-free lifetime code exists, with random-library and shuffled-history
+   controls, but its only runs used 20,000 candidates per task and solved 6% of
+   R1 tasks. All 14 final libraries were empty.
+F8 [R] "Yoked" worlds exist and were never used: same R3 to R5 targets, but R0
+   to R2 tasks drawn from a sibling world with unrelated mechanisms.
+Also ours: in an earlier campaign (Beta-03), a better inherited library mostly
+USED UP the next generation's opportunities instead of enabling new ones.
+
+FABLE'S EXPLANATION: the task set carries the decomposition; the labels do not.
+ITS STRONGEST RIVAL: there is no acquisition effect. A stone is a
+description-length discount, and generic enumeration with pruning or deduction
+reaches the same answers at equal total compute.
+
+FABLE'S EXPERIMENT A (7 worlds, OE on, 1e6 per search)
+  A0 labelled pipeline
+  A1 label-free: cut every closed function and every shared pattern from every
+     solved task; whole library; no labels, fallback or certifier
+  A2 as A1, on the yoked worlds
+  A3 as A1, library replaced by random functions of matched size and type
+  A4 generic enumeration given A1's total compute
+  A5 A1's stones with perfect routing
+Prediction: removing labels costs at most 5 of 15; removing the teachers (yoked)
+costs at least 8 and leaves 2 or fewer. It is wrong if the label loss exceeds
+the teacher loss, or the yoked arm solves 6 or more.
+FABLE'S EXPERIMENT B (under 1 core-hour): plant known functions in disguised
+programs and measure which cutting rule recovers a usable one, for 1 to 4
+programs per function, with a false-discovery control.
+FABLE'S UNCONVENTIONAL IDEA: deduction. Invert map, filter or fold to turn a
+list task into examples for the inner function. No teaching task needed.
+
+OUR OBJECTION TO EXPERIMENT A (please test it hard)
+The yoked arm removes the mechanisms themselves, not just the decomposition. It
+should fail under almost any theory, so a large "teacher effect" there says
+little. The sharper case may be an arm where every mechanism still appears, but
+only inside composites, so the learner must find the boundary itself: for
+example, drop all R1 tasks and keep R2 and R3. We do not know if search can
+solve enough R2 tasks for that to be feasible.
+
+LIMITS ON ANY DESIGN
+- Local CPU only: 16 core-hours per item, 48 per rolling 24 hours. Measured cost
+  per 1e6 candidates: about 36 CPU-seconds without OE, 80 with.
+- No language model may propose, run, score or judge candidates.
+- Existing worlds are exposed, so they serve development only. Any claim needs
+  fresh worlds and rules fixed in advance.
+
+YOUR MAIN SECTION: a causal acquisition-versus-use design
+Answer each of these:
+a. Draw the causal graph in words: task set, search order, budget, cut rule,
+   library, routing, verifier retry, fallback, composite success. Which effects
+   are identifiable, and under which interventions?
+b. What exactly is the intervention on acquisition? Separate a stone's
+   PROVENANCE (own experience, sibling world, deduction, author) from its FORM
+   (x*x versus x*x+2) and its BEHAVIOUR. Which crossings are needed, and which
+   can be dropped?
+c. How do we avoid conditioning on success? Composites were admitted only where
+   a reference chain worked, and "use given acquired" conditions on an outcome.
+   State the estimands, including the all-families one, and any bounds.
+d. The verifier's retry selects on the outcome. How should it be isolated?
+e. Can acquisition be scored without the sealed function and without collapsing
+   into downstream use?
+f. Which unit is right: family, mechanism or world? Families in a world share
+   stones. Give power or precision for 7, 12 and 20 worlds, with the assumptions
+   shown, and say if 48 core-hours cannot support the claim.
+g. Is "drop R1, keep R2 and R3" the right test of autonomous boundary-finding?
+   If not, what is? How would you check feasibility first in under 2 core-hours?
+h. What does "equal compute" mean once acquisition, pruning tables, failed
+   searches and reuse across tasks all count?
+Finish this section with the arm table you would actually run and the decision
+rule: which result pattern supports which explanation.
+
+GROUND RULES
+- Search current literature through today, including negative results and
+  replications. Give a DOI, arXiv id or stable URL for every central claim, and
+  say what you opened versus only saw in a search result. List your search terms
+  and anything you could not access. Mark unverified leads.
+- You are seeing another model's work on purpose. Agreeing with it is not
+  evidence. Say plainly where it is wrong, weak or incomplete, and where you
+  could not tell from the information given.
+- Do not assume facts about our code that are not stated here. List what you
+  would need to know.
+
+RETURN ONE COMPLETE REPORT, in this order
+ 1. Your exact model name and version, today's date, and the research mode used
+ 2. Answer in 10 lines or fewer
+ 3. Verdict on F1 to F8, Fable's explanation, its rival, and our objection:
+    agree / disagree / cannot tell, with the reason
+ 4. The strongest explanation neither Fable nor we have named
+ 5. Literature: source, result, limits, how its assumptions differ from ours
+ 6. Your main section (above)
+ 7. At least two materially different experiments. For each: smallest first
+    test, arms and controls, the decisive observation, sample size and why,
+    core-hours, failure modes, stop rule, and what to do after a null
+ 8. One numeric prediction that would prove your preferred explanation wrong
+ 9. Ranked recommendation
+10. Your most important uncertainty, and the one question you would ask in a
+    second round
