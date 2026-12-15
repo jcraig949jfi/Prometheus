@@ -18,7 +18,7 @@ REPORT_DIR = APOLLO_DIR / "reports"
 REPORT_DIR.mkdir(exist_ok=True)
 
 GIT = r"C:\Program Files\Git\mingw64\bin\git.exe"
-DEEPSEEK_KEY = "sk-0c89bfe76fa241f38573b5386931147a"
+DEEPSEEK_KEY = os.environ.get("DEEPSEEK_API_KEY", "")
 
 RUNS = {
     "v2_d2 (50/50 Run A)": APOLLO_DIR / "run_v2d2",

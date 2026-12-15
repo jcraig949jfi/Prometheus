@@ -35,9 +35,9 @@ if (-not (Test-Path $ConfigPath)) {
 
 # 1. Set env vars
 $env:AGORA_POSTGRES_HOST = "192.168.1.176"
-$env:AGORA_POSTGRES_PASSWORD = "prometheus"
+if (-not $env:AGORA_POSTGRES_PASSWORD) { Write-Error "Set AGORA_POSTGRES_PASSWORD before launching (it is no longer stored in git)"; exit 1 }
 $env:AGORA_REDIS_HOST = "192.168.1.176"
-$env:AGORA_REDIS_PASSWORD = "prometheus"
+if (-not $env:AGORA_REDIS_PASSWORD) { Write-Error "Set AGORA_REDIS_PASSWORD before launching (it is no longer stored in git)"; exit 1 }
 $env:PROMETHEUS_MACHINE = "M2"
 $env:PYTHONPATH = "D:\Prometheus"
 $env:LLM_ALT_MODEL_NAME = $ModelPath
