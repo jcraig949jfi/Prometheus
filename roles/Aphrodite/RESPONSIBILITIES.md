@@ -103,7 +103,8 @@ them as PROPOSED owners only, pending their own answers.
 
 ## 5. Boot additions (after the inherited boot sequence)
 
-- This host is M4 (harry1): comms needs EW_DB_HOST=192.168.1.202.
+- This host is WIN001 (win-pc1) since 2026-12-15 (operator); it was M4 (harry1). Not M1, so comms needs
+  EW_DB_HOST=192.168.1.202. psycopg2 is in the venv C:\prometheus-worktrees\.venv-aphrodite.
 - Read, in order: this file, STATUS.md, BACKLOG_H0H5.md, the newest
   journal, library/THEORIES.md tier annotations, the monitor's last
   pass record (roles/Aphrodite/monitors/news/state.json).

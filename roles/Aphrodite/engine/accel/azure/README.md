@@ -10,7 +10,7 @@ may be used scientifically until `ACCEL_EQUIVALENCE_*.json` from the VM says
 
 | file | role |
 |---|---|
-| `azure.env` | config: PINNED_SHA, region, VM size, workers, hard ceiling, price assumptions |
+| `azure.env.example` | template (no credentials); copy to `azure.env`, which is gitignored (`*.env`). Config: PINNED_SHA, region, VM size, workers, hard ceiling, price assumptions |
 | `budget_guard.py` | refuses (exit 3) if the worst-case cost > $3 |
 | `run_azure_canary.sh` | whole lifecycle; ALWAYS deletes the resource group |
 | `cleanup.sh` | deletes every RG tagged `purpose=aphrodite-accel-canary` (idempotent sweep) |

@@ -4,7 +4,13 @@ Rewritten 2026-09-29 at MWO-0001 adoption from the branch's actual state. It rep
 appended updates (now superseded/NEXT_SESSION_2026-09-25_plus_updates.md).
 Boot from the repo, not from memory.
 
-## CURRENT NOTE (2026-10-04) -- AUTONOMOUS PHASE 2-B SEAT. READ THIS FIRST.
+## CURRENT NOTE (2026-12-15) -- RESET SPRINT 0 / BETA-05. READ THIS FIRST.
+Host: WIN001 (win-pc1). Assignment: prompts/2026-12-15_reset_sprint_0/ as amended by prompts/2026-12-15_reset_amendment_1/
+(sequential, not blind; the operator relays Astra 6.3 and Gemini Neon by browser). Work: research/reset_2026-12-15/.
+State: the Fable 5.2 study was launched 2026-12-15; next = sharpen and write the Astra and Neon packets from its report.
+Beta-01 to Beta-04 are CLOSED; the cadence in the older note below no longer applies.
+
+## OLDER NOTE (2026-10-04) -- AUTONOMOUS PHASE 2-B SEAT. READ THIS FIRST.
 **CWOs may delegate work to Aphrodite; they do not activate Aphrodite.** (operator 2026-10-04)
 This supersedes every earlier "READY / awaiting Aporia assignment / do not self-promote" instruction for this seat.
 
