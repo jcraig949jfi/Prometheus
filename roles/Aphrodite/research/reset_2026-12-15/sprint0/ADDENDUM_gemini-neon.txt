@@ -1,0 +1,34 @@
+ADDENDUM: new facts since the request was written. Please use them.
+
+A second study (GPT-6) has been returned and we checked its main claims against
+our existing records. No new experiment was run.
+
+N1. From-scratch search almost never reaches a composite. Across all 312 runnable
+    R3 to R5 families in 12 worlds, not just the 15 selected ones, and without OE,
+    17 stopped on any program matching the dev examples. 295 found nothing. Budget
+    was 1e6 candidates (1e5 for the few families a simple baseline already solved).
+N2. The same search on one-mechanism tasks with extra structure (R2): 15 hits in
+    120. Only 14 of those contain a function that could be cut out. In only 1 of
+    12 worlds did the same function appear in two R2 solutions.
+N3. R3: 7 hits in 144, only 3 containing a function. No world had two such hits.
+N4. With OE, the 12 selected composites we tried from scratch all ran out of
+    budget. OE has not been tried on the unselected R2 and R3 families.
+N5. The second study proposed that libraries help by stopping the search settling
+    on a wrong early answer. Our records do not support this for composites: the
+    failures are "nothing found", not "wrong program found". Wrong early answers
+    do occur on the teaching tasks (2 or 3 searches in about 20).
+
+WHAT THIS CHANGES
+Any learner that must first SOLVE composites in order to have something to learn
+from will starve. So please give extra weight to these questions:
+ A. Which mechanisms can build components from UNSOLVED tasks, partial matches,
+    near misses, or intermediate values, with no teaching tasks?
+ B. Can a system create its own easier tasks from the hard ones, without us
+    supplying the decomposition? How would you tell that from a curriculum
+    hidden in the task-making rule?
+ C. Is deduction (working backwards through map, filter and fold) the cheapest
+    way past this barrier? If so, is anything still being "acquired"?
+ D. For each mechanism you propose, what is the smallest check, under 2
+    core-hours, that it yields any usable component at all?
+
+As before: agreeing with the earlier studies is not evidence. Attack N1 to N5.

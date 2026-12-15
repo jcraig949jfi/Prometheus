@@ -1,0 +1,1169 @@
+PROMETHEUS / BETA‐04                                    EXPERIMENTAL DESIGN • 15 DEC 2026
+
+01 / MODEL AND RESEARCH MODE
+
+Can Prometheus acquire what it uses?
+
+GPT‐6, running as Codex • December 15, 2026
+
+The runtime exposes no finer version or build identifier. I used live web research, primary‐source review and local
+power calculations. The brief was my sole project input. I did not inspect code, run Beta‐04 or handle candidates.
+The proposed runs use local deterministic software only. No language model may propose, execute, score or
+judge candidates.
+
+02 / ANSWER IN EIGHT LINES
+01 The old results show that a supplied pipeline can solve selected targets.
+02 Make the learner choose eight sources before it sees any target.
+03 Freeze its library and test each component in independent, fixed contexts.
+04 Restart the solver and swap real, sham, empty and author libraries.
+05 Compare against scratch and deduction with the full learning budget refunded.
+06 Test boundary cues separately on identical programs, including ambiguous cases.
+07 Use 20 paired worlds for a large‐effect decision. Seven is a pilot.
+08 Budget 41.69 core‐hours for the main jobs and 48 including pilots and checks.
+
+   The decision hinges on three separate comparisons
+   A system can acquire a useful component and still lose on total CPU. It can also win on CPU without
+   choosing its own lessons well. Spend 1.90 core‐hours first to check that composite searches yield anything
+   to learn from.
+
+Question     Intervention                               Evidence required
+Acquisition
+Use          Change the source history. Inspect the frozen A component survives independent
+Autonomy
+             library before target search.              behavioral tests beyond the sham rate.
+
+             Change only what a fresh solver receives.  More verified solves and a loss when the
+                                                        relevant behavior is removed.
+
+             Change who chooses the eight sources,      The policy beats simple and random choices
+             keeping the menu fixed.                    without private feedback.
+
+Findings and alternative explanation 2–3 / Literature and search record 4–8
+Causal design 9–15 / Arm table and decision rules 16 / Experiment details 17–18
+Budget 19 / Optional price experiment 20 / Prediction and priorities 21
+
+INTERNAL ENGINEERING DECISION / LOCAL CPU ONLY                                   B04 / 01
+PROMETHEUS / BETA‐04                            EXPERIMENTAL DESIGN • 15 DEC 2026
+
+03 / VERDICTS
+
+What the existing runs establish
+
+“Agree” accepts a reported observation at its stated scope. The [R] checks belong to the project. I could
+not independently reproduce them.
+
+Finding  Verdict             Reason and limit
+F1 [R]   Agree narrowly
+F2 [R]   Agree               46/51 identical choices support a redundant kind tag on these solved R1
+F3 [R]   Agree narrowly      programs. Five X‐ABS disagreements can matter repeatedly. This says little
+F4 [N]   Cannot tell         about task IDs, routing, ambiguous cuts or failed sources.
+
+F5 [R]   Agree locally       Two dedicated sources per mechanism supply an unusually helpful
+F6 [R]   Agree locally       factorization. Merely removing the tags leaves that organization available in the
+F7 [R]   Agree               examples.
+F8 [R]   Agree on existence
+                             Sealed‐function mismatch can reject a valid factorization. For nonempty lists
+                             under ordinary integer arithmetic, adding 2 commutes with minimum. The two
+                             unary functions disagree. A different consumer may require compensation.
+
+                             The counts lack a grammar, type and cost audit. Exhausting a class containing a
+                             correct program does not ensure reaching it before a false dev hit. OE and
+                             library order change the live frontier. Two misses already preclude using this as
+                             a calibrated forecast.
+
+                             The reported differences are 0 and 51 operations. A sort‐key comparison on the
+                             same library tests that order in that substrate. It cannot estimate the benefit of
+                             building the library.
+
+                             The learned order costs 16,255 more than the simple sort. A 434‐operation
+                             spread on the stated held‐out workload cannot cover that gap. All solved
+                             means the accuracy endpoint has no headroom there.
+
+                             Fourteen empty libraries imply no measured utilization contrast through those
+                             libraries. A 20,000‐candidate failure does not estimate the result at a million or
+                             separate search, cutting and retention failures.
+
+                             The unused sibling worlds are relevant‐experience controls. They change what
+                             can be learned as well as the relationship of lessons to targets. No effect has yet
+                             been measured.
+
+Three claims that need different comparisons
+
+Fable’s explanation — agree that structure is supplied, cannot tell whether it dominates. A0 to A1 also changes
+source selection, retry, extraction, fallback, library size and routing. The proposed 5/15 and 8/15 thresholds cannot
+isolate a label or teacher effect.
+
+Strongest rival — disagree with the inference, cannot tell the cost result. A learned description‐length discount is
+one way acquisition can pay. Matching scratch on total CPU would negate the measured economic advantage at
+that horizon, without disproving acquisition.
+
+Your objection — agree. Sibling transfer may work through primitives or shared substructure. A large loss shows
+dependence on aligned experience. It cannot isolate the value of R1 boundaries.
+
+INTERNAL ENGINEERING DECISION / LOCAL CPU ONLY  B04 / 02
+PROMETHEUS / BETA‐04                            EXPERIMENTAL DESIGN • 15 DEC 2026
+
+04 / STRONGEST ADDITIONAL EXPLANATION
+
+The first plausible answer may be wrong
+
+A library can change which hypothesis survives 12 examples even when two searches both have time to
+find a plausible answer.
+
+My leading additional explanation is selection among programs that agree on dev inputs. A token changes size,
+hash order and potentially which representatives OE retains. An early, misleading program can preempt a correct
+one. A hidden‐test retry also filters misleading source programs before they ever reach the library. Together
+these can look like better learning.
+
+This is a testable possibility, not a fact about your OE implementation. A sound pruning scheme that preserves
+the first representative and the original order may change only the cost of reaching it. The implementation
+details matter. The general ambiguity problem is documented in [5] and the binding issue in [4].
+
+Keep the target outcomes as a transition table
+
+Control result  Real library result             What this pair demonstrates
+
+No dev hit      Verified pass                   A gain in reaching a dev‐consistent answer within budget. A
+                                                smaller expression or faster pruning may suffice.
+
+Wrong dev hit   Verified pass                   A gain in which dev‐consistent answer wins. More time under
+                                                the same first‐hit stop cannot fix the control once it stops.
+
+Verified pass   Wrong hit or no hit             A lost opportunity. Report the reverse flows too. A library can
+                                                introduce plausible wrong answers or consume the frontier.
+
+Verified pass   Verified pass                   Potential savings only. Compare paired capped costs and audit
+                                                actual calls. Both passes count even if neither uses a stone.
+
+For every arm record dev‐hit status, hidden verdict, CPU at first hit, generated and retained counts, full and
+token sizes, token calls, and the OE key and winning representative where available. Separate invalid runs and
+infrastructure losses from these three search outcomes. Log the same categories on sources before and after
+any separately authorized retry.
+
+How to tell early stopping from lack of reach
+
+Freeze the candidate order and the library in a diagnostic replay. Keep the original first answer as the only
+official submission. Record later dev hits within the same ceiling without seeing any verdict. Only after the
+trace is closed may the evaluator ask whether a later hit would have passed.
+
+A later pass behind a wrong first hit identifies a preventable selection error for that trace. It does not tell the
+learner how to choose it. A failure to see a later pass is only a lower bound on hidden alternatives, especially if
+OE already discarded them.
+
+The 12 reported failed OE scratch runs do not say how many timed out and how many committed to wrong
+answers. That split would sharply change my prior. Section 08 gives a falsifier on fresh worlds.
+
+INTERNAL ENGINEERING DECISION / LOCAL CPU ONLY                               B04 / 03
+PROMETHEUS / BETA‐04                                              EXPERIMENTAL DESIGN • 15 DEC 2026
+
+05 / LITERATURE • SYNTHESIS
+
+What transfers to Beta­04
+
+Each entry below links to an opened source. I read the indicated material selectively. Results from other
+substrates motivate controls and supply no effect size for these worlds.
+
+[1] Ellis et al. / DreamCoder                                                     arXiv:2006.08381
+
+Opened the article and PDF, especially the ablations and Fig. 6. DreamCoder alternates library extension with neural
+
+guidance. It compares systems missing either capability and finds that guidance can help even with a fixed library.
+
+Beta‐04 uses a fixed enumerator. Only a cold restart with the library as the sole transferred state isolates its
+
+contribution here.
+
+[2] Bowers et al. / Stitch                                                        arXiv:2211.16605
+
+Opened the article and PDF. Corpus‐guided synthesis learns abstractions from existing programs. The reported
+
+speedup of three to four orders of magnitude concerns library construction and quality measured by compression.
+
+This supports a cheap supplied‐program diagnostic. It says little about discovering the source programs or solving
+
+new targets.
+
+[3] Zenkner et al. / AbstractBeam                                                 arXiv:2405.17514
+
+Opened the PDF, results on pp. 5–7. On handwritten folds the authors report 53.6% versus 50.2% and 39.6% versus
+
+36.0%. They find no significant advantage on shifted synthetic tasks despite use of abstractions. This close
+
+list‐program example uses neural search, retraining and different splits. Its repeats are not independent Beta‐04
+
+worlds.
+
+[4] Li et al. / Efficient bottom‐up synthesis                                     arXiv:2311.03705
+
+Opened the article, including the account of lifted interpretation. Bound variables complicate observational
+
+reduction because subterms may be evaluated in different environments. Audit how lambda and fold contexts
+
+enter the OE key. The result does not establish that Beta‐04 prunes incorrectly.
+
+[5] Gulwani / Programming by examples                                             IJCAR 2016 · Microsoft Research
+
+Opened the author’s talk summary. Many programs can satisfy a finite specification. Ranking and interactive
+
+disambiguation are different remedies. Beta‐04 permits neither extra user answers nor hidden feedback on the
+
+autonomous path. First‐hit order effectively supplies a ranking.
+
+[6] Feser, Chaudhuri & Dillig / Data transformations                              PLDI 2015 · author PDF
+
+Opened the PDF, especially the combinator rules and §4.3. Their system hypothesizes higher‐order structure,
+
+derives constraints and enumerates residuals. Fold examples can exploit a known prefix result. A general final
+
+accumulator does not reveal the intermediate states. Deduction is a serious, authored competitor with its own cost.
+
+For [5], [6] and other web‐only identifiers, the source label is a clickable stable URL. All reference numbers refer to this section.
+
+INTERNAL ENGINEERING DECISION / LOCAL CPU ONLY                                    B04 / 04
+PROMETHEUS / BETA‐04                                                       EXPERIMENTAL DESIGN • 15 DEC 2026
+
+05 / LITERATURE • RECHECKS AND METHODS
+
+Replications, nulls and identification
+
+[7] Sesterhenn et al. / TroVE re‐evaluation                                                         arXiv:2507.22069
+
+Opened the article and reproduction results. A selection correction improved the reproduced MATH result by
+
+about three points. At matched compute the reported edge over direct generation was about one point and
+
+nonsignificant across five seeds. This is a reproduction plus a changed comparator in a stochastic language‐model
+
+setting.
+
+[8] Berlot‐Attwell et al. / Is This LLM Library Learning?                  DOI 10.18653/v1/2026.eacl‐long.163
+
+Opened the EACL 2026 record and PDF. Across three systems the authors found no consistent advantage after
+
+compute matching and no evidence of direct lemma reuse in LEGO‐Prover. Authors and systems overlap [7]. Do
+
+not count these as two independent replications. Beta‐04 can intervene on actual executable calls.
+
+[9] Cuculich / On the Value of Abstractions                                        2026 · author abstract
+
+Opened the September 20 author summary only. It reports a peak at 11 abstractions and worse than primitives at
+
+20 under 30,000 attempts on a grid task. Unreviewed preprint. The numerical findings and code remain
+
+independently unverified. Library size and budget should be crossed locally. Its optimum has no standing here.
+
+[10] Sorenson / From Compression to Forward Transfer                               2026 · full web manuscript
+
+Opened the August manuscript’s framework and summary. It proposes inclusion, removal, placebo and cost
+
+interventions and explicitly supplies no completed empirical test. Useful independent design precedent. Its
+
+bounded‐circuit examples allow stronger semantic checks than a finite list probe.
+
+[11] Frangakis & Rubin / Principal stratification                          DOI 10.1111/j.0006‐341X.2002.00021.x
+
+Opened the full‐text record and summary. Selecting by a post‐assignment outcome changes the comparison
+
+population. In replayable software we can observe both acquisition histories for each frozen world and seed. That
+
+unusual advantage does not justify comparing different sets of successes.
+
+[12] Nguyen et al. / Causal mediation                                              PMC11075627 · full text
+
+Opened the overview and identification discussion. Different mediated effects require different assumptions. An
+
+installed‐library intervention is executable here. A natural indirect effect inferred from a regression on observed
+
+acquisition scores would require additional assumptions.
+
+[13] Locatello et al. / Unsupervised disentanglement                               PMLR 97 · 4114–4124
+
+Opened the abstract. Identifiability needs inductive assumptions in their latent‐variable setting. This is an analogy.
+
+In Beta‐04, if two decompositions give identical observable outputs, those outputs cannot distinguish them.
+
+INTERNAL ENGINEERING DECISION / LOCAL CPU ONLY                                                        B04 / 05
+PROMETHEUS / BETA‐04                                            EXPERIMENTAL DESIGN • 15 DEC 2026
+
+05 / LITERATURE • PRECISION AND ACCESS
+
+Evidence limits and search record
+
+[14] Binary outcomes with few clusters / simulation             PMC9375419 · full text
+
+Opened methods, results and conclusions. Simulations with 8–30 clusters support several cluster‐level or
+
+small‐sample‐corrected procedures. Their treatment assignment differs from paired software replays. The result
+
+motivates caution and does not validate seven‐world normality.
+
+[15] NCSS PASS / Paired t‐tests                                 Methods PDF · power calculation
+
+Opened the paired‐difference variance and power section. I use the SD of the entire paired world contrast,
+
+including task sampling. This quantity is unknown for the fresh generator. Every precision number below is a
+
+planning scenario.
+
+[16] SAS / Computing power and sample size                      SAS/STAT · methods
+
+Opened the noncentral‐distribution discussion. Section 06 uses a one‐sample t calculation on paired differences. Its
+
+exact distribution assumes independent normal differences. No historical seed count enters the formula.
+
+Search scope through December 15, 2026
+
+I searched public web indexes for primary work, focused counterexamples, replications and negative results,
+including date‐filtered 2026 searches. I found no direct independent reproduction of this exact combination of
+typed enumeration, hidden source retry and first‐hit transfer. Index lag and inaccessible material limit that
+statement. No claim of exhaustive coverage.
+
+I also opened LambdaBeam ﴾arXiv:2306.02049﴿, Etzioni on speedup learning ﴾DOI
+10.1016/B978‐1‐55860‐247‐2.50022‐X﴿, and an earlier single‐use library manuscript via ResearchGate. I used
+these for background only.
+
+The Oxford full text at academic.oup.com/ije/article/47/1/321/4091562 was inaccessible. I excluded the separate
+PubMed entry ﴾PMID 29596636, p. 1012﴿, which lacked the study details. I did not inspect the underlying data or
+code for [7]–[10], or the full paper behind [9].
+
+I saw only unverified search results for Prospective Compression in Human Abstraction Learning, Leveraging
+Language to Learn Program Abstractions and Search Heuristics, and the GitHub DreamCoder README. A search
+result alone did not count as a replication.
+
+Which claims come from Prometheus?
+
+The brief is the only source for F1–F8, task counts, costs and the Beta‐03 observation. All thresholds,
+protocols, sample sizes, and predictions that follow are my proposed engineering choices or calculations.
+
+INTERNAL ENGINEERING DECISION / LOCAL CPU ONLY                  B04 / 06
+PROMETHEUS / BETA‐04                            EXPERIMENTAL DESIGN • 15 DEC 2026
+
+05 / LITERATURE • QUERY LOG  1 of 2
+
+Search terms /
+
+Web search strings. The date filters record the requested search window, without guaranteeing complete index coverage.
+
+01 program synthesis library learning abstraction DreamCoder Stitch negative transfer evaluation does library help
+       synthesis replication
+
+02 program synthesis library learning evaluation downstream benefits negative results abstractions program search 2025
+       2026 LILO
+
+03 2026 program synthesis library learning abstractions search efficiency benchmark replication failed dreamcoder
+       reimplementation negative results
+
+04 learning libraries of subroutines program synthesis search space useless abstraction compressions library hurts
+       synthesis 2026 arxiv
+
+05 deductive synthesis examples map filter foldl higher order functions lambda2 Feser Myth inversion list synthesis
+       observational equivalence pruning unsound
+
+06 program synthesis higher order functions observational equivalence pruning lambda bottom up 2025 2026 list
+       synthesis BUSTLE lambdabeam
+
+07 principal stratification post treatment selection truncation by death bounds Lee monotonicity causal inference survivor
+       effects Frangakis Rubin
+
+08 cluster randomized paired analysis few clusters paired t test small samples cluster level analysis power simulation
+       matched pairs
+
+09 observational equivalence program synthesis higher order functions unsound pruning LambdaBeam invention lambda
+       abstraction execution 2025 2026
+
+10 arxiv higher order list program synthesis search library learning AbstractBeam replication evaluation generalization
+       held out DSL compositional generalization
+
+11 DreamCoder replication reproduction negative results program synthesis benchmarks evaluation heldout library
+       ablation arxiv compression generalization
+
+12 program induction library learning transfer re‐evaluation 2026 December arxiv synthesis abstraction selection
+       benchmarks 2026 negative results
+
+13 program synthesis library learning hardness tradeoff abstraction utility problem explanation based learning Minton
+       utility problem cost program induction library search
+
+14 causal inference randomized interventional mediator effects nonidentifiability natural direct effects mediators post
+       treatment selection Hernan Greenland collider bias
+
+15 "DreamCoder" "replication" program synthesis reproduce library learning reimplementation results ablation negative
+
+16 "DreamCoder" "reproduce" list functions synthesis AbstractBeam ablation bias data generation
+
+17 "higher‐order" "observational equivalence" bottom up program synthesis lambda examples inputs lambdas pruning
+       context unsound
+
+18 program synthesis observational equivalence pruning binders lambda soundness higher order functions bottom up
+       program synthesis 2026 arxiv
+
+19 disentanglement identifiability unsupervised learning impossibility assumptions Locatello latent variables modularity
+       sparse mechanism shift disentanglement interventions
+
+INTERNAL ENGINEERING DECISION / LOCAL CPU ONLY  B04 / 07
+PROMETHEUS / BETA‐04                            EXPERIMENTAL DESIGN • 15 DEC 2026
+
+05 / LITERATURE • QUERY LOG  2 of 2
+
+Search terms /
+
+The last query corrects trailing punctuation in an earlier search. The list omits the malformed duplicate and page‐level
+lookups.
+
+20 shortcut learning program synthesis spurious programs generalization held out examples semantic parsing
+       denotations spurious programs
+
+21 "library learning" "program synthesis" 2026 november december 2026 abstraction selection arxiv verification transfer
+       hypothesis new experiments 2026 benchmark
+
+22 cluster randomized trials with small number of clusters Leyrat cluster level analysis PMC paired estimates few clusters t
+       inference Ibragimov Muller
+
+23 library learning program synthesis negative results replication "library" "reproduction" EACL library learning compute
+       LEGO prover reassessment actual reuse
+
+24 reproduction "library learning" library transfer math program synthesis 2026 replication is this library learning response
+
+25 program synthesis spurious programs generalization examples list programming generalization PBE multiple correct
+       programs example disambiguation oracle different inputs
+
+26 program synthesis examples hidden intent ambiguity indistinguishable alternate programs input output examples
+       active disambiguation
+
+27 "utility problem" learning search control speedup explanation Minton utility problem learning macro operators search
+       branching factor Korf learning pdf AI
+
+28 site:arxiv.org TroVE math compute matched reproduction "TroVE" Re‐evaluation library no library 2024 Berlot‐Attwell
+
+29 site:aclanthology.org "TroVE" "compute" re‐evaluation no library Berlot‐Attwell reproduced results
+
+30 site:arxiv.org "library learning" program synthesis after:2026‐01‐01 before:2026‐12‐16 program abstraction DSL
+       evaluation generalization downstream
+
+31 site:openreview.net 2026 synthesis library learning abstraction "library learning" benchmarks learned abstractions
+       evaluation 2026 program synthesis
+
+32 independent paired mean t test difference sampling distribution NIST paired t test critical values differences
+       confidence interval
+
+33 non central t test exact power paired samples mean difference power analysis sample size noncentral t official power
+
+34 program synthesis by example disambiguation multiple consistent programs distinguishing inputs Gulwani oracle
+       examples identifying intent programming by example PLDI
+
+35 programming by examples inductive bias selecting inputs informative examples program synthesis ambiguous
+       programs active learning test set examples PBE
+
+36 "library learning" "program synthesis" after:2026‐09‐20 before:2026‐12‐16 abstractions search generalization
+
+37 "library learning" compression "synthesis" transfer search evaluation 2026 arxiv hands‐on reimplementation
+       reproducibility
+
+INTERNAL ENGINEERING DECISION / LOCAL CPU ONLY  B04 / 08
+PROMETHEUS / BETA‐04                                                       EXPERIMENTAL DESIGN • 15 DEC 2026
+
+06A / CAUSAL ACQUISITION AND USE
+
+Where information enters the system
+
+Clone each world before intervention. The following arrows run forward in time. No success indicator
+decides admission.
+
+Source side
+
+World mechanisms, templates, input draws and difficulty determine both the source menu and the target tests.
+Menu, visible examples, supplied IDs, past search traces and the choice policy determine which source is
+attempted next. Search budget, grammar, hash order, OE and the current allowed state determine the first dev
+hit or timeout.
+
+In the old chain, target identity and sealed need also point backwards in the pipeline to the chosen sources. The
+first source answer and hidden source tests determine a verdict. That verdict can trigger another source search
+and changes which program reaches extraction. Unroll retries into new time steps to keep the graph acyclic.
+
+Source programs, kind tags, generic cut rule, fallback and X‐ABS determine candidate stones. Deduplication,
+admission, capacity and ordering form the library. The library determines the pre‐target acquisition score. The
+score has no outgoing edge to the learner.
+
+Target side
+
+Library, target‐visible information and any private need labels determine the routed subset. That subset and
+token prices alter the search grammar, branching, call cost, hash positions and OE representatives. These, the
+target examples, search order and remaining budget determine the first target answer. Independent final tests
+determine success.
+
+Acquisition cost also points to remaining compute under a shared cap. Leaked caches, old search order or tuned
+parameters would create other paths from history to target success. Reset them. The old reference gate selects
+on causes of source and target difficulty. Conditioning on a common result of both can induce an association
+even without transfer.
+
+Effect                       Change this alone                             Conditions for interpretation
+
+History to acquisition       Swap source menus or chooser, keeping         Paired cloned worlds, no target preview. A
+                             the extractor and score fixed.                menu contrast includes difficulty and
+                                                                           information changes.
+
+Installed library to use     Replay the same receiver with different       No other transferred state. The effect
+                             libraries at one CPU ceiling.                 includes search order and pruning
+                                                                           responses.
+
+Routing, cutoff or cut rule  Replay identical stored libraries or traces.  Preserve first‐hit policy, source attempt
+                             Change only the named switch.                 count and timing rules. Gold routing is a
+                                                                           diagnostic.
+
+Whole policy value           Give both policies a fixed total CPU          Include source failures and setup. This does
+                             allocation.                                   not identify the share mediated by one
+                                                                           score.
+
+These effects require isolated replays and identical outcome rules. The old bundled arms do not identify natural
+mediation, a pure provenance effect or a benefit outside the selected tasks [11, 12].
+
+INTERNAL ENGINEERING DECISION / LOCAL CPU ONLY                                                            B04 / 09
+PROMETHEUS / BETA‐04                                                     EXPERIMENTAL DESIGN • 15 DEC 2026
+
+06B / ACQUISITION INTERVENTIONS
+
+Separate who found it from what it does
+
+Intervene on the process that produces a library. Then install its serialized output into an independent
+receiver. Never force a measured acquisition score to equal one.
+
+Define the object before changing it
+
+Provenance records source world, selected examples, discovery path and all CPU. Form records typed syntax,
+marking of the function boundary, token cost and ordering. Behavior records outputs or errors at the typed
+interface. Keep provenance in an audit log unavailable to the receiver. Use opaque, stable slot identifiers.
+
+In your example the two stones compute different values for every ordinary integer. An outer adjustment may
+restore equality of whole programs. That is an alternative factorization, not a same‐behavior syntax control.
+Empty lists, errors and overflow require explicit semantics before accepting that identity.
+
+Crossing                     Construction                                What it can answer
+
+Experience × choice          Real composite menu with adaptive,          Did exposure or self‐directed selection create
+                             simple and random policies. Swap in R1      more independently useful inventory?
+                             for the teaching comparison.                Compare all launches.
+
+Content × availability       Cold receiver gets own library H,           H−P tests content at fixed capacity. H−E
+                             matched sham P or nothing E. A              includes branching. O−E tests whether this
+                             separate receiver gets all five author      solver can exploit supplied mechanisms.
+                             stones O.
+
+Same behavior × form         Optional paired re‐encoding proved          A difference diagnoses representation,
+                             equivalent under the evaluator              evaluation cost or pruning. Finite agreement
+                             semantics. Match token price, order and     alone is a weaker control.
+                             slot. Vary price separately.
+
+Same bytes × alleged origin  Replay one library with redacted or         Outputs and ordered trace must agree. If
+                             permuted audit metadata in a                only bytes cross the boundary, origin has no
+                             deterministic work‐count test.              remaining causal path.
+
+Routing × inventory          If needed, expose the entire same           This separates routing information from a
+                             library, a blind same‐size subset, then an  smaller branching factor. An oracle may miss
+                             oracle subset using only available          alternative factorizations.
+                             entries.
+
+What I would leave out of the primary run
+
+Skip a full origin‐by‐syntax factorial. Some cells cannot exist, and identical bytes make others redundant. Yoked
+learning tests transfer from a sibling, while P controls capacity. Siblings can differ in yield. A deduction‐built library
+is another source policy if it persists across targets. Deduction on the current target alone is a scratch competitor.
+
+To isolate author help, replay the same R1 traces with and without the kind tag, then vary fallback and X‐ABS
+as a separate 2 × 2. Refuse hidden retries and hold routing fixed. The reported fallback‐off results of 0 and 9
+under different configurations cannot identify a main effect. Keep mutation as a later receiver check.
+
+INTERNAL ENGINEERING DECISION / LOCAL CPU ONLY                                               B04 / 10
+PROMETHEUS / BETA‐04                            EXPERIMENTAL DESIGN • 15 DEC 2026
+
+06C–D / DENOMINATORS AND RETRY
+
+Keep the failures in the comparison
+
+Populations and estimands
+
+The target population is fresh independent worlds from a frozen generator under the random split on page 14.
+Within a world give each eligible family equal weight. Average worlds equally. If a family generates several tasks,
+draw one in advance or average the same fixed number inside that family. Never count examples, seeds or
+mechanisms as independent worlds.
+
+Let A﴾w,h﴿ be the fraction of the five mechanism positions covered by the frozen library from history h, under the
+independent assay. Let Y﴾w,t,L,b﴿ equal one only if the first dev hit passes all 40 tests and the tribunal by the
+prescribed decision rule. A search timeout, empty acquisition or wrong first hit gets no special second chance.
+An empty library still gets target search.
+
+Write rj for the paired‐arm mean solve rate or mean difference in stratum Rj. Define the following quantities
+within each world, then take their mean over worlds.
+
+Measure                Definition and target population
+Primary utilization
+All families           C26 = ﴾12r3 + 6r4 + 8r5﴿ / 26. Compare H and P at identical target CPU, plus H and
+Acquisition and joint  empty E. Each arm includes every scheduled target.
+
+Autonomy and value     T52 = ﴾6r0 + 10r1 + 10r2 + 12r3 + 6r4 + 8r5﴿ / 52. Estimate for H, E and both scratch
+                       competitors. Also report each stratum and the novel‐pair R4 contrast.
+
+                       Mean A﴾H﴿−A﴾P﴿. Separately report the all‐target rate of verified solves that fail
+                       fixed‐program neutralization of a probe‐positive slot. This narrow joint measure can miss
+                       substitutes.
+
+                       Compare A and C26 for H against simple S and random R. Compare C26 and T52 against
+                       each full‐budget generic solver. A different deployment horizon defines a new value.
+
+Use among acquirers is descriptive if contrasted across different successful subsets. A randomized install after freezing
+a given inventory does identify its effect for that inventory. If both histories are replayed, their joint pass stratum is
+observable for those exact clones. It still answers a narrower question. No monotonicity assumption is needed [11].
+
+OE scratch on the old 15 is bounded at 0 to 3 passes, hence 0–20%. For N fixed binary targets, k passes and m
+unobserved give [k/N, ﴾k+m﴿/N]. Bound a contrast by subtracting opposite endpoints. With a sampled fraction q
+selected by success and observed difference d, the full contrast lies in qd ± ﴾1−q﴿. No nontrivial fresh‐world guarantee
+follows from the 15.
+
+Even if the 15 distinct cases were drawn from exactly 12 × 26 = 312 composites, a perfect 15/15 would bound that
+finite pass rate only between 4.8% and 100%. A randomized sample with known inclusion probabilities has a different
+justification from reference‐based admission.
+
+Isolate the hidden retry without feeding it back
+
+In a separate teacher diagnostic, compute both R1 traces for every mechanism in a randomized order. Replay first only,
+both with a blind dev‐only selector, and both with the historical hidden‐pass selector. Hold two slots and extraction
+fixed. Compare the last two for information, the first two for opportunity. Also replay the actual conditional stop and
+refund unused CPU separately. To isolate which source receives extra compute, compare hidden‐triggered retry with a
+random permutation of the same retry count across mechanisms. Never reuse the gating tests for judgment.
+
+INTERNAL ENGINEERING DECISION / LOCAL CPU ONLY  B04 / 11
+PROMETHEUS / BETA‐04                            EXPERIMENTAL DESIGN • 15 DEC 2026
+
+06E / A SCORE BEFORE ANY TARGET SEARCH
+
+Can acquisition be measured on its own?
+
+Yes for a defined behavioral interface. In general, no for the unique hidden boundary from task outputs
+alone. Use an independent test and report its blind spots.
+
+Prepare an independent bank of component tests
+
+Before learning, the generator exports two fixed one‐hole contexts per mechanism type and disjoint sets of
+whole‐task input/output examples for each of the five positions. The scorer sees the context code, anonymous
+position, examples and types. It never reads the hidden function body or calls a sealed function. These are
+independent diagnostic tasks, outside the 52 and invisible to every learner.
+
+For a unary function, expose a sequence of outputs and a second transformed view. For a predicate, use
+selections that exercise both kept and rejected values. For a fold step, use traces with varied allowed initial
+accumulators and an independent final‐state check. Include singleton, repeated and shifted inputs where
+defined. Require contexts that can distinguish behavior on the sampled domain. Treat unreachable states
+honestly.
+
+Score a frozen submission, with no synthesis
+
+1. Predeclare the identity adapter and a short finite list of type‐safe interface adjustments such as fixed output
+translations from a frozen literal set. Ban adapters that ignore the stone or encode a task solution. Only include
+adjustments whose semantics are defined. No fitting of constants or arbitrary residual programs.
+
+2. On 32 calibration cases per context, score the full library against all compatible positions. Choose a
+one‐to‐one matching maximizing complete agreements, breaking ties by a fixed public order. Lock one slot and
+one adapter per matched position across contexts. On 64 new cases per context, require exact agreement
+everywhere. No rematching. Missing or ambiguous unsupported positions earn zero in the strict rate.
+
+3. Report separate raw and adapter‐allowed coverage, slot precision, duplicates, occupied slots and the fraction
+of positions distinguishable by the bank. Preserve alternative cuts as separate records. A nontrivial adapter
+means recoverability under that interface, not proof the learner derived the adapter. Two indistinguishable
+positions warrant an equivalence‐class score and bounds as well.
+
+4. Run the same complete selection procedure on matched shams, on unrelated probe banks and on the author
+library. Use at least 100 independent null libraries per calibrated design if the timing pilot permits. Count any
+false match per whole library. With zero in 100 independent trials the one‐sided 95% binomial upper bound is
+1−0.05^﴾1/100﴿ = 2.95%, conditional on that null design.
+
+   Protect against a permissive score
+   Validate on fresh controls before the main run. Require at least 90% recovery of identifiable author positions
+   and a null upper bound below 5%. If the bank fails, stop the acquisition claim. Do not repair the score with
+   downstream wins.
+
+If no independent contexts or equivalent black‐box observations can be generated, score only repeated structural
+extraction and held‐out source compression against shams. Those are proxies. Even infinitely many identical composite
+outputs cannot separate two observationally identical decompositions.
+
+INTERNAL ENGINEERING DECISION / LOCAL CPU ONLY  B04 / 12
+PROMETHEUS / BETA‐04                                           EXPERIMENTAL DESIGN • 15 DEC 2026
+
+06F / INFERENCE AND SAMPLE SIZE
+
+The world is the independent unit
+
+Measure components by mechanism, solves by family and uncertainty by independent world. Repeated
+orders reduce simulation noise within worlds. They do not create new worlds.
+
+Use the same target samples, input draws and paired order seeds for all arms. Generate independent world and
+order seeds across blocks. If two sampled worlds share a donor, a persistent learned state or a generator parent
+inducing dependence, analyze independent parent groups or use private donors. Do not silently claim 20
+independent pairs.
+
+Planning precision for a paired difference in solve rate
+
+Let D be the weighted difference within a world, and s the across‐world SD of D, including family sampling. For
+W independent approximately normal differences, a two‐sided 95% interval has half‐width t﴾.975,W−1﴿ s /
+sqrt﴾W﴿. Power uses a noncentral t with W−1 degrees of freedom and noncentrality sqrt﴾W﴿ × true difference /
+SD [14–16].
+
+Worlds  Half‐width / SD  Half‐width if SD       80% MDE if SD  80% MDE if SD  Power for +10
+                         0.20                   0.20           0.30           pp¹
+
+7       0.925            18.5 pp                25.5 pp        38.2 pp        20%
+
+12      0.635            12.7 pp                17.8 pp        26.7 pp        35%
+
+20      0.468            9.4 pp                 13.2 pp        19.8 pp        56%
+
+¹ SD 0.20, two‐sided 5% test against zero. MDE is the minimum effect for 80% power. “pp” means percentage points. These are
+calculations under assumed variance, not estimated Beta‐04 precision.
+
+At 20 worlds a 20‐point effect with SD 0.30 has about 81% power. A 10‐point effect needs 34 worlds at SD 0.20
+or 73 at SD 0.30 for 80% power. Requiring the lower limit to exceed a positive margin raises the required true
+effect by that margin. Passing several gates jointly is harder.
+
+As a noise check, with six sampled targets and independent family differences taking ±1 on 30% of pairs in total,
+balanced in sign, the conditional SD of C26 is about 0.233 before world heterogeneity. This uses sqrt[0.30 ×
+﴾12²+6²+8²﴿/﴾2 × 26²﴿]. Actual covariance and finite‐population sampling can change it.
+
+Lock the analysis before the first fresh draw
+
+Display every world difference, the average and a paired t interval. Add a leave‐one‐world‐out plot and exact
+sign test on nonzero pairs as sensitivity checks. The sign test concerns win probability, not the mean. With no
+ties it needs 7/7, 10/12 or 15/20 wins for a two‐sided 5% result in the predicted direction.
+
+If differences are extremely sparse, asymmetric or degenerate, label mean intervals fragile and require more
+worlds for a go decision. A sign flip is not exact for an arbitrary heterogeneous mean null. No resampling of
+families as independent trials. No interim peeking or post hoc choice of favorable variance.
+
+INTERNAL ENGINEERING DECISION / LOCAL CPU ONLY                                     B04 / 13
+PROMETHEUS / BETA‐04                            EXPERIMENTAL DESIGN • 15 DEC 2026
+
+06G / BOUNDARY FINDING AND FEASIBILITY
+
+Keep the mechanisms, vary the help
+
+Dropping R1 is useful as a stress test. R2 still contains a single mechanism plus structure. R3 can require
+a solution too large to reach from scratch.
+
+Use a random split of the 52 families
+
+Before any search, independently sample without replacement one target each from R0, R1 and R2 and two each
+from R3, R4 and R5, uniformly within each stratum. Use the same nine targets in paired full‐coverage arms. All
+other arms score the same six composites. Never promote a skipped or failed target to training.
+
+H, S and R receive a shuffled source menu of the ten remaining R3 families and two randomly drawn remaining
+R0 distractors. Strip IDs, ranks and pair labels. No R1 or R2 enters those menus. D receives all ten R1 and the
+same two R0, so D is scored only on the six composites. Keep every R4 and R5 out of all source menus. Audit the
+promised R4 pair exclusion relative to the actual sources.
+
+The all‐family estimate is for a random held‐out family under this split policy, not for evaluating training tasks a
+second time. Block exact family duplicates and target leaks by construction. Report weighted outcomes even
+when the source menu fails to cover all five positions.
+
+Separate exposure, discoverability and boundary cues
+
+Audit, after locking outcomes, how many contexts and different partners each mechanism had in the menu, in
+chosen tasks, in dev hits, in extracted proposals and in retained slots. A menu can omit a mechanism.
+Missingness at the menu stage is a property of the design, whereas missingness after choosing is an outcome.
+Report both as losses in the main denominator.
+
+A guaranteed‐coverage contrast needs an extra construction. Experiment 2 keeps bodies, examples, programs,
+occurrence counts and opportunities fixed and changes only the boundary marks. It removes the search barrier.
+The R1 contrast in Experiment 1 deliberately identifies an entire teaching package. It is not a pure effect of
+decomposition.
+
+Spend at most 1.90 core‐hours on the exposed pilot
+
+Take three exposed worlds by fixed ID, never by historical solve rate. Run ten R2, ten training R3 and two R0 per
+world from scratch with OE. Record the proposed 75 s source cutoff inside each 80 s run. Add two preselected
+composite targets per world with all author stones. That is 72 × 80 s = 1.60 h. Reserve 0.30 h for cutting,
+counters and checks. Kill at 1.90 h. Record the one‐million‐candidate checkpoint if reached.
+
+   Lock this screen on exposed data
+   Proceed to the full test only if at least two worlds each yield two distinct R3 dev hits with retained nontrivial cuts,
+   at least one recurrent behavior across those hits, and at least two of six author‐library targets pass overall.
+   Otherwise run Experiment 2 first. These are proposed feasibility gates, not evidence of success.
+
+If only R2 works, evaluate a distinct R2‐assisted protocol on new worlds. If even author stones fail, diagnose the
+receiver first. Do not lower the thresholds or admit only friendly worlds.
+
+INTERNAL ENGINEERING DECISION / LOCAL CPU ONLY  B04 / 14
+PROMETHEUS / BETA‐04                            EXPERIMENTAL DESIGN • 15 DEC 2026
+
+06H / EQUAL COMPUTE
+
+Pay once to learn, then count every use
+
+Two budgets answer different questions. Fix target CPU to identify the effect of installing a library. Fix
+lifetime CPU to decide whether to build it.
+
+Ledger                Rule for one world and policy
+Acquisition
+Use only              640 CPU‐seconds. Eight independent source attempts capped at 75 s each plus 40 s for
+Lifetime              choice, extraction, deduplication, ranking and serialization. No learned library within
+Independent audits    source search. Charge failed attempts. Record actual CPU as well as the reservation.
+
+                      80 CPU‐seconds per target. Start cold from a canonical library and fixed search engine.
+                      Charge loading, OE, enumeration, evaluation, routing and first‐hit handling. No target
+                      teaches any later target.
+
+                      Nine target uses at 80 s plus 640 s acquisition = 1,360 s. Each scratch competitor gets
+                      1,360/9 = 151.111… s on each of the same nine. Preserve the 80 s scratch prefix E. The
+                      C26 comparison is embedded in this nine‐use deployment.
+
+                      World generation, reference and sham construction, test and tribunal execution, probe
+                      matching and offline logging checks use real project CPU. Keep them outside equal
+                      learner time only when they provide no learner signal. Charge any in‐loop feedback to
+                      its policy.
+
+How to enforce the budget
+
+Use process‐tree CPU, pinned or otherwise isolated workers, a fixed memory limit, randomized block order and
+a cold‐cache policy. Include table construction, retained and discarded terms, failed searches, interrupted work,
+setup and call overhead. Log peak memory and wall time separately. Keep OE on for the main enumerator. Use
+the same deterministic final evaluator everywhere.
+
+The unit of fairness is equal available CPU. First‐hit policies may finish early. Never invent useful work for a
+stopped policy. Log unused balances. The fixed allocation does not redistribute early finishes in any arm. Permit
+all arms to search past one million within their CPU caps. Preserve candidate‐count checkpoints as diagnostics
+only.
+
+At the supplied rates, 80 s corresponds roughly to 1.00 million OE candidates or 2.22 million without OE. A 75 s
+source slot buys roughly 0.94 million with OE. These conversions are estimates. Enforce CPU ceilings directly and
+record actual work. Deduction must pay for constraint manipulation even when it emits no candidate.
+
+What can be reused in the experiment itself
+
+Since source search here is independent, cache each of the 12 possible composite‐menu traces once. A chooser
+can see only the next trace it explicitly requests, including timeouts. Replay the same trace and charge its full
+cost to each consuming policy. If a library guides subsequent source searches, this optimization is invalid.
+Budget a new run.
+
+Show total verified passes at equal caps, restricted mean time to a verified solve with wrong stops charged the full
+horizon, and actual spend. For a rough break‐even horizon only, divide acquisition cost by a positive per‐target
+saving at matched success. If quality differs, compare solve‐versus‐CPU curves directly.
+
+INTERNAL ENGINEERING DECISION / LOCAL CPU ONLY  B04 / 15
+PROMETHEUS / BETA‐04                                                     EXPERIMENTAL DESIGN • 15 DEC 2026
+
+06 / FINAL ARM TABLE AND DECISION RULE
+
+The actual comparison set
+
+All primary arms use fresh paired worlds and one frozen hash seed per world. Expose the whole
+submitted library. Never reveal target needs, hidden outcomes or teaching labels.
+
+Arm           Intervention                                               Identifies
+H Own
+P Sham        History‐based choice on the composite menu, up to 12       Full unaided policy under the specified menu,
+E Empty       retained slots. Nine targets.                              grammar and authored cut prior.
+O Author
+D Teachers    Replace every occupied H slot by an unrelated, matched     H−P changes content with approximately fixed
+              executable. Six targets. Empty H stays empty.              capacity and order.
+S / R Choice
+G Scratch     First 80 s of G with no library. Nine targets.             H−E measures the net effect of installing H.
+J Deduction                                                              P−E measures sham help or drag.
+              Give all five canonical mechanisms together, without
+              target routing. Six targets.                               O−E is a positive control for receiver capability.
+                                                                         O is no upper bound.
+              Replace ten R3 by ten R1. Same chooser, extractor and
+              budgets as H. Six targets.                                 D−H estimates the total teaching package,
+                                                                         including search difficulty and occurrence
+              Use a simple complexity ordering or a uniform random       changes.
+              order on the H menu. Eight selections. Six targets each.
+                                                                         H−S and H−R test the value of history‐based
+              No source or library. OE enumeration with the whole        choice above cheap controls.
+              lifetime allowance. Nine targets.
+                                                                         Does a direct solver close the gap when
+              No source or library. Generic, target‐only deduction plus  refunded learning CPU?
+              residual enumeration. Same total cap as G.
+                                                                         Can a stronger hand‐coded method replace
+                                                                         the entire learning policy?
+
+Apply these gates in order
+
+1. First require a valid assay and positive lower 95% limit for A﴾H﴿−A﴾P﴿. Next require positive lower limits for C26﴾H−P﴿,
+C26﴾H−E﴿ and the all‐target rate of correct H answers lost to probe‐positive slot replacement. A positive first gate alone
+supports acquisition without demonstrated use. Wins without that first gate support a search benefit of uncertain
+origin.
+
+2. Require H to beat both G and J on C26 at equal lifetime budgets for an economic win. For a build decision require at
+least +10 points observed against each, lower 95% limits above zero, and no material T52 regression ﴾lower limits
+above −5 points﴿. These are proposed practical thresholds. Otherwise keep the narrower claim only.
+
+3. Require positive lower limits against S and R on A and C26 to credit adaptive choice. Use fixed‐sequence gates and
+require every component within a gate. Treat all later gates as exploratory after a failure. If D wins while H fails, suspect
+teaching dependence and look at Experiment 2. Equivalence to a scratch arm requires its full interval inside ±5 points.
+
+   How to read a mixed result
+   If O helps and H has no coverage, diagnose acquisition. If H shows verified reuse and ties G or J precisely, a
+   generic solver is competitive. If H tracks S, favor the simple chooser.
+
+INTERNAL ENGINEERING DECISION / LOCAL CPU ONLY                           B04 / 16
+PROMETHEUS / BETA‐04                            EXPERIMENTAL DESIGN • 15 DEC 2026
+
+07 / EXPERIMENT 1 • LIVE ACQUISITION
+
+A full lifetime with a cold receiver
+
+Start with the screen on page 14. On a pass, lock the code, generator, seeds, splits, scores, cost limits and
+analysis before drawing 20 fresh worlds. Keep hard and empty blocks.
+
+Choice and retention rules to implement
+
+From dev examples encode mean input length, output kind and mean length, distinct output count, zero
+fraction and median absolute magnitude. Use fixed conventions for scalars and empty values. Scale numeric
+features by within‐menu ranks. The complexity order S sorts by total serialized dev output length with seeded
+ties. R samples without replacement.
+
+H and D start with the first two S choices. Thereafter rank a remaining task by the mean yield of its two nearest
+attempted neighbors in those features using L1 distance. Yield is one for a first dev hit adding a new eligible cut
+to the proposal pool, zero otherwise. Break ties by S. Stop after eight requests. These are authored choices. No
+target, held‐out verdict, mechanism count or reference chain enters the score.
+
+Enumerate every closed, nontrivial function‐valued subtree of each first dev hit. Canonicalize bound variables,
+deduplicate syntax, rank by number of distinct source tasks containing it, then by shorter syntax and seeded
+hash. Keep at most 12. No kind labels, special lift, X‐ABS, fallback, retry or source‐to‐target routing. This tests a
+deliberately limited learner. A negative result need not condemn other extractors.
+
+Controls and discriminating measurements
+
+P uses a private independent pool of unrelated typed functions. Match each H slot on signature, body size, arity,
+token price, position and duplicate pattern. Match timing and output/error frequency bins on public probes
+where possible. Freeze a nearest‐bin fallback, report imbalance and permit accidental useful matches. Do not
+filter by target or oracle correctness.
+
+Use the same token IDs and seed ordering across H and P. For every verified H answer, replay its locked
+program with the probe‐positive calls replaced by matched shams. Record loss of correctness over all scheduled
+targets, with zeros elsewhere. Do the same for nonmatching slots and a sham‐to‐sham replacement. Calls alone
+may be dead, and destruction need not imply a uniquely necessary algorithm.
+
+J considers compatible outer operators without being told which is correct. Map gives aligned pairs only under
+the hypothesized shape. Filter must respect repeated values and subsequence consistency. Known scans or
+prefix states can constrain a step. A final fold output usually leaves latent states. Use the first half of J’s CPU for
+sound deduction with residual search. If no dev hit, spend the rest on OE [6].
+
+   Decisive observation and stop
+   Stop at 20 worlds or the resource ceiling. If a run is incomplete, report missingness bounds and withhold any
+   decision those bounds could reverse. An empty H or poor O triggers a diagnosis after the locked batch, never
+   replacement of a world.
+
+The strongest pattern is probe coverage plus causal use, net lifetime wins and a choice advantage. After a null, compare
+proposal supply, retained coverage, O−E and first‐hit transitions before funding more data. Page 19 accounts for the
+compute.
+
+INTERNAL ENGINEERING DECISION / LOCAL CPU ONLY  B04 / 17
+PROMETHEUS / BETA‐04                            EXPERIMENTAL DESIGN • 15 DEC 2026
+
+07 / EXPERIMENT 2 • BOUNDARY CUES
+
+Give identical experience with one hint
+
+This test removes the need to solve source tasks. It answers whether the extractor needs help identifying
+boundaries once the programs exist.
+
+Smallest test and construction
+
+Validate timing on two exposed blocks in 0.10 h. For confirmation draw 32 independent fresh blocks, each with
+five mechanisms. For each position generate four expression contexts with distinct partners or surrounding
+operations where the grammar permits. Include a plain occurrence, a surface rewrite, an admissible shifted
+boundary and multiple plausible cuts. Rotate their order across blocks.
+
+A deterministic generator makes paired, executable source traces and corresponding I/O. It records the intended
+span and any explicitly equivalent factorization before extraction. Preserve type, validity, errors and binding.
+Disallowed transformations stay in a logged unsupported category. Never infer a planted span by looking at the
+extractor’s favorite answer.
+
+Arm or control    What the extractor sees
+
+Blind             The typed source programs and dev examples alone. Use the same capacity and ranking as
+                  Experiment 1. No access to planting IDs.
+
+True mark         Identical programs plus a source‐span annotation. Rank already eligible marked cuts first.
+                  No new bodies, target hints or correctness feedback.
+
+False mark        An equal number of type‐ and depth‐matched decoy spans where available, otherwise a
+                  predeclared no‐op. Report markability. No selection by outcome.
+
+Ceiling and null  Explicitly hand over the planted components for assay sensitivity. Generate matched blocks
+                  with no shared component and use independent sham banks to check false discoveries.
+
+Primary endpoint is the paired true‐mark minus blind difference in independent adapter‐allowed coverage at
+four contexts. Also show one, two and three contexts with paired nested prefixes. Record span eligibility, raw
+recovery, wrong admissions and capacity displacement. Freeze all extraction rules before drawing blocks.
+
+Interpretation and stopping
+
+At SD 0.20, 32 independent paired blocks give a 95% half‐width near 7.2 points and 80% sensitivity to about
+10.2 points. A mark advantage with good ceiling and low false discoveries locates a boundary or prioritization
+limitation. A narrow difference with its entire 95% interval within ±10 points and blind recovery at least 80%
+weakens cue dependence for these traces only.
+
+Both low with no eligible cut implicates the representation. Both low despite eligible cuts implicates selection or a
+broken assay. Both high on trivially unique lambdas says little about ambiguity. After a null, inspect the predeclared
+multi‐cut stratum and test additional legal disguises on a new batch. This experiment cannot establish autonomous
+curriculum or target use.
+
+Cap all work at 1.50 core‐hours including the pilot, probe calibration and null controls. The 32‐block allowance
+after the pilot averages 157.5 s per block. This is a timing gate, not a measured price. Stop if invalid or
+infeasible and report the shortfall.
+
+INTERNAL ENGINEERING DECISION / LOCAL CPU ONLY  B04 / 18
+PROMETHEUS / BETA‐04                                         EXPERIMENTAL DESIGN • 15 DEC 2026
+
+07 / COST AND RELEASE CONDITIONS
+
+What a defensible run costs
+
+The main schedule uses 93 units of 80 CPU­seconds per world before the small controller adjustment. It
+assumes one order seed, independent source traces and a reusable scratch prefix.
+
+Separately metered work item    80‐second units per world    20 worlds  Cap¹
+Source trace bank and policies  12 mixed + 8 teacher = 20    8.89 h     9.23 h
+Installed‐library comparisons   9 H + 6 P + 6 O = 21         9.33 h     9.34 h
+Teaching and choice controls    6 D + 6 S + 6 R = 18         8.00 h     8.00 h
+G, including E checkpoint       9 targets + 8 refunded = 17  7.56 h     7.56 h
+J with its own full refund      9 targets + 8 refunded = 17  7.56 h     7.56 h
+Main runs before audit reserve  93 total                     41.33 h    41.69 h
+
+¹ Rounded job ceilings. Exact physical source maximum is 20 × (20 × 75 + 4 × 40) / 3,600 = 9.22 h. The base 8.89 h uses 20
+nominal units. Adding the 60 s per world controller adjustment gives 41.67 h total before rounding. Charge the direct
+comparator exactly 1,360 s per world regardless of physical trace sharing.
+
+Single rolling window, only if the meter permits
+
+Allow 1.90 h for feasibility, 1.50 h for the controlled cue experiment, and 41.69 h for main jobs. That leaves
+2.91 h for generating worlds, independent scoring, sham construction, instrumentation and all other work.
+A rolling CPU meter must enforce the 48 h limit inclusive of other projects using it.
+
+Use separate scientific items only if the local rule recognizes these independent jobs. Each proposed item is below 16
+h. If “item” means one entire experiment, do not split it to evade the ceiling. A reduced experiment can run 20 worlds,
+eight 80 s learning units, two uniformly sampled composites and H, P and E for each. This costs 14 × 20 / 45 = 6.22 h
+plus scoring. That tests acquisition and use with noisier family sampling. No economic or adaptive‐choice verdict
+follows.
+
+If the meter projects an overrun, keep the frozen sample and defer whole unfinished items until rolling capacity
+returns. Without valid source replay, independent H, S, R and D acquisition costs 32 units per world. Total main cost
+then rises to 105 × 20 / 45 = 46.67 h before pilots and audits. A single window cannot fund that plan.
+
+A full census gets expensive quickly. H, P and E alone on 52 families in 20 worlds cost 69.33 h at 80 s each before
+learning. Even the sampled 93‐unit plan needs 70.27 h for 34 worlds or 150.87 h for 73 before adjustments. The 48 h
+window cannot reliably exclude a ten‐point effect at SD 0.20 or 0.30.
+
+The reduced 6.22 h run has a narrower estimand. If only one 16 h item is authorized, use that run after the 1.90 h
+screen and 1.50 h cue test. This leaves 6.38 h for validation and scoring. Keep this decision independent of observed
+fresh effects.
+
+These are CPU core‐hours. Optional retry, author‐rule, routing, trace‐continuation and price reruns require
+separate metering. The main schedule includes first‐hit status and fixed‐answer checks only.
+
+INTERNAL ENGINEERING DECISION / LOCAL CPU ONLY                          B04 / 19
+PROMETHEUS / BETA‐04                                      EXPERIMENTAL DESIGN • 15 DEC 2026
+
+07 / OPTIONAL EXPERIMENT 3 • SEARCH MECHANISM
+
+Change the price of the same stone
+
+Only fund this after the primary decision or in another rolling window. It distinguishes search credit for
+a short name from a change in which answer wins.
+
+Cross behavior with token price at a fixed receiver
+
+Freeze own and sham libraries from the same live acquisition protocol. Charge either an atomic token or the
+exact expanded syntax size under the same binding and application conventions as ordinary programs.
+
+Receiver         Token price                              Expanded price
+
+Own behavior     Normal H, with stable opaque slot IDs.   Same definitions and slots, charged as
+                                                          inlined. Preserve syntax and evaluation
+                                                          otherwise.
+
+Sham behavior    Normal P with matched slot sizes.        Same sham definitions charged as inlined.
+                                                          This estimates the generic price effect.
+
+Empty reference  Ordinary enumeration without a library.  Same trace. No price is meaningful without
+                                                          slots.
+
+Start with existing libraries from two exposed worlds, one composite each and all five receivers. Verify prices,
+ordering and counters before studying outcomes. On a bounded tiny grammar, compare the reference frontier
+with OE disabled. Confirm whether expansion creates duplicate programs, changes tie order or admits extra
+representations.
+
+For a follow‐up take 12 new independent worlds and three composites per world, one uniformly sampled per
+stratum. Use C26 weights. A 95% half‐width is about 12.7 points for the interaction if its paired‐world SD is 0.20,
+about 25.4 at 0.40. This is a large‐effect diagnostic. Treat empty libraries as zero contrasts.
+
+Decisive observation
+
+Compute ﴾own−sham at token price﴿ minus ﴾own−sham at expanded price﴿. A large positive interaction
+alongside little residual advantage at expanded price favors a learned description‐length discount. An
+own‐library advantage at equal expanded size can also reflect cached evaluation, branching, hash order or OE. It
+does not establish a deeper reasoning mechanism.
+
+Record the first‐hit transition table on page 3. Within the same 80 s per replay, continue tracing after the official
+first hit where possible. Lock at most 16 additional dev hits and evaluate them offline without returning
+feedback. Distinguish a late correct candidate from a changed representative. If tracing changes the policy, use a
+separately charged clone.
+
+Budget and stop rule
+
+Ten exposed replays cost 0.22 h. Fresh acquisition plus five receivers on three targets costs 12 × ﴾8 + 15﴿ / 45 =
+6.13 h. Cap the whole item at 8 h with audits. Stop for a price‐accounting error, the time cap or 12 completed
+worlds. After a null, inspect support and interval width before increasing depth.
+
+INTERNAL ENGINEERING DECISION / LOCAL CPU ONLY                            B04 / 20
+PROMETHEUS / BETA‐04                                                    EXPERIMENTAL DESIGN • 15 DEC 2026
+
+08 / NUMERIC FALSIFIER
+
+What would change my mind?
+
+I predict that at least half the gross H­over­P composite wins will replace a wrong dev­consistent answer
+in P. I favor first­hit selection as a substantial part of the apparent gain.
+
+For each scheduled composite score +1 when H passes and P stopped on a wrong dev hit, −1 when H passes
+and P had no dev hit, and 0 otherwise. Average using C26 weights within each world. My prediction is that the
+population mean is at least zero with a positive rate of H‐only wins. A negative upper 95% confidence limit
+rejects that prediction. This avoids selecting only winning worlds.
+
+If there are no wins, the proposed mechanism explains no realized gain and the fraction is undefined. If the
+interval crosses zero, the result is unresolved. This test distinguishes two sources of gross wins. It does not by
+itself identify an OE bug or erase losses in the opposite direction.
+
+09 / RANKED RECOMMENDATION
+
+Rank  Engineering action
+
+1     Instrument no‐hit versus wrong‐hit and run the exposed 1.90 h screen. The most costly mistake would be
+
+      buying twenty worlds for a receiver or a source search that cannot reach the problem.
+
+2     Validate the independent assay and run the paired boundary‐cue experiment. A failure here is actionable
+
+      even if no live composite is solved.
+
+3     If the gates pass, run the 20‐world cold‐receiver design. Keep the raw paired differences and all missingness.
+
+      Fund a larger batch only if it can change the build decision.
+
+4     Use the price experiment when the mechanism of a real benefit matters. Keep the sibling‐world test as a
+
+      follow‐up on generality. Defer claims about learning to improve.
+
+To test improvement in the ability to improve, freeze initial inventory and policy state separately. Cross an earlier
+versus later decision policy with the same reset inventory, equal new opportunities and equal compute on
+independent next worlds. Estimate gains from additional experience relative to no‐update clones. A better inherited
+library can consume opportunities, as Beta‐03 warns.
+
+10 / MOST IMPORTANT UNCERTAINTY AND SECOND‐ROUND QUESTION
+
+The key uncertainty is whether a cold solver ever sees repeated, extractable behavior in mixed source programs. I
+also need the legal grammar and binding costs, OE keys and order, arithmetic/error semantics, available context and
+probe generator, R3 incidence and family sampling, tribunal independence, support for trace replay, CPU metering
+and the local definition of an item.
+
+   The one question I would ask
+   In three unselected exposed worlds, how many of the five mechanisms per world yield an eligible,
+   behaviorally recurring cut in two distinct R3 first dev hits before any hidden feedback?
+
+INTERNAL ENGINEERING DECISION / LOCAL CPU ONLY                                               B04 / 21
+
