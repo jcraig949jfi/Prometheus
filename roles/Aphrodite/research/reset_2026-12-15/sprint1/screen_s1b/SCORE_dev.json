@@ -1,0 +1,88 @@
+{
+ "summary": {
+  "set": "dev",
+  "worlds": 3,
+  "top10": 2.667,
+  "partial": 0.333,
+  "top60": 3.333,
+  "present_in_early": 4.667,
+  "sham_other_worlds": 0.121,
+  "sham_size_matched": 0.0,
+  "dev_solved": [
+   18,
+   18
+  ]
+ },
+ "worlds": {
+  "Wb49b6a5f": {
+   "n_mech": 5,
+   "tasks": 7,
+   "dev_solved": 7,
+   "top10": [
+    "(lam x (mul (pow x 3) (div x 3)))",
+    "(lam x (mul (mul x x) 3))",
+    "(lam a (lam b (mul b (add (sub a 0) b))))"
+   ],
+   "top60": 3,
+   "partial": [
+    "(lam x (mul (mul x x) 3))"
+   ],
+   "present_in_early": 5,
+   "mechanisms": [
+    "(lam x (mul (pow x 3) (div x 3)))",
+    "(lam x (mul (mul x x) 3))",
+    "(lam x (lt (sub (neg x) 3) 2))",
+    "(lam a (lam b (mul b (add (sub a 0) b))))",
+    "(lam a (lam b (sub (mod a (add 0 3)) b)))"
+   ],
+   "sham_other_worlds": 0.0,
+   "sham_size_matched": 0.0,
+   "cpu_s": 14.3
+  },
+  "Wd1490fbb": {
+   "n_mech": 5,
+   "tasks": 7,
+   "dev_solved": 7,
+   "top10": [
+    "(lam x (gcd (pow 3 (add 2 x)) x))",
+    "(lam x (lt (add 2 2) (sub x 0)))",
+    "(lam a (lam b (add a (gcd a b))))"
+   ],
+   "top60": 4,
+   "partial": [],
+   "present_in_early": 5,
+   "mechanisms": [
+    "(lam x (gcd (pow 3 (add 2 x)) x))",
+    "(lam x (neg (if (lt x 3) x 0)))",
+    "(lam x (lt (add 2 2) (sub x 0)))",
+    "(lam a (lam b (add a (gcd a b))))",
+    "(lam a (lam b (mul (add b 2) (sub a b))))"
+   ],
+   "sham_other_worlds": 0.2727272727272727,
+   "sham_size_matched": 0.0,
+   "cpu_s": 23.7
+  },
+  "W6eb945cc": {
+   "n_mech": 5,
+   "tasks": 4,
+   "dev_solved": 4,
+   "top10": [
+    "(lam x (sub (gcd (pow 2 3) x) x))",
+    "(lam a (lam b (mul b (pow 2 a))))"
+   ],
+   "top60": 3,
+   "partial": [],
+   "present_in_early": 4,
+   "mechanisms": [
+    "(lam x (sub 1 (mul x x)))",
+    "(lam x (sub (gcd (pow 2 3) x) x))",
+    "(lam x (lt x (mul 3 (add 1 2))))",
+    "(lam a (lam b (mul b (pow 2 a))))",
+    "(lam a (lam b (sub b (gcd 0 (sub b a)))))"
+   ],
+   "sham_other_worlds": 0.09090909090909091,
+   "sham_size_matched": 0.0,
+   "cpu_s": 10.6
+  }
+ }
+}
