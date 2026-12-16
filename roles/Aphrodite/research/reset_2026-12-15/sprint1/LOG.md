@@ -1,0 +1,6 @@
+# Sprint 1 log (Aphrodite, WIN001)
+
+- 2026-12-15. First executable action: screen S1a, one timing search (Wb49b6a5f-F018-R2), run after SCREEN_S1A_PLAN.md was
+  written and before it was committed. Outcome: DEV_HIT, correct, 140 CPU-s, 0.48 GB. It is the first family in run order
+  and stays in the screen; nothing in the plan changed after it.
+- Then the remaining 65 searches: `run_s1a.py all 3`, below-normal priority, launched after the commit holding this line.
