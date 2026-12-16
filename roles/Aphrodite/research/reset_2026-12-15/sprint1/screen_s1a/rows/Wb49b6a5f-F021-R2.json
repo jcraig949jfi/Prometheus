@@ -1,0 +1,19 @@
+{
+ "charges": 856932,
+ "complete_through_size": 8,
+ "cpu_s": 108.08,
+ "family_id": "Wb49b6a5f-F021-R2",
+ "output_type": "Int",
+ "peak_rss": 429834240,
+ "program": "(sum (scanl (lam a (lam b (sub (mod a 3) b))) 0 xs))",
+ "rung": "R2",
+ "status": "DEV_HIT",
+ "verdict": {
+  "n_test": 40,
+  "n_tribunal": 17,
+  "qualified": true,
+  "test_ok": true,
+  "tribunal_ok": true
+ },
+ "world": "Wb49b6a5f"
+}

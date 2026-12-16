@@ -1,0 +1,170 @@
+{
+ "expected": 66,
+ "rows": 66,
+ "core_hours": 2.04,
+ "by_rung": {
+  "R2": {
+   "DEV_HIT:right": 9,
+   "NOT_FOUND_AT_BUDGET": 19,
+   "DEV_HIT:wrong": 2
+  },
+  "R3": {
+   "NOT_FOUND_AT_BUDGET": 31,
+   "CENSORED": 2,
+   "DEV_HIT:right": 1,
+   "DEV_HIT:wrong": 2
+  }
+ },
+ "worlds": {
+  "Wb49b6a5f": {
+   "R3": {
+    "hits": [
+     [
+      "Wb49b6a5f-F032-R3",
+      "(scanl (lam a (lam b (mul (neg 3) (mul b b)))) 0 xs)",
+      [
+       "(lam a (lam b (mul (neg 3) (mul b b))))"
+      ]
+     ],
+     [
+      "Wb49b6a5f-F039-R3",
+      "(mul 3 (neg (pow (last xs) 2)))",
+      []
+     ]
+    ],
+    "recurring": [],
+    "censored": 0
+   },
+   "R2+R3": {
+    "hits": [
+     [
+      "Wb49b6a5f-F018-R2",
+      "(map (lam x (mul (add 3 3) (mul x x))) xs)",
+      [
+       "(lam x (mul (add 3 3) (mul x x)))"
+      ]
+     ],
+     [
+      "Wb49b6a5f-F021-R2",
+      "(sum (scanl (lam a (lam b (sub (mod a 3) b))) 0 xs))",
+      [
+       "(lam a (lam b (sub (mod a 3) b)))"
+      ]
+     ],
+     [
+      "Wb49b6a5f-F023-R2",
+      "(map (lam x (mul x (pow (mul 3 x) 3))) xs)",
+      [
+       "(lam x (mul x (pow (mul 3 x) 3)))"
+      ]
+     ],
+     [
+      "Wb49b6a5f-F029-R2",
+      "(len (filter (lam x (gt x 2)) xs))",
+      [
+       "(lam x (gt x 2))"
+      ]
+     ],
+     [
+      "Wb49b6a5f-F032-R3",
+      "(scanl (lam a (lam b (mul (neg 3) (mul b b)))) 0 xs)",
+      [
+       "(lam a (lam b (mul (neg 3) (mul b b))))"
+      ]
+     ],
+     [
+      "Wb49b6a5f-F039-R3",
+      "(mul 3 (neg (pow (last xs) 2)))",
+      []
+     ]
+    ],
+    "recurring": [],
+    "censored": 0
+   }
+  },
+  "Wd1490fbb": {
+   "R3": {
+    "hits": [
+     [
+      "Wd1490fbb-F031-R3",
+      "(len (filter (lam x (gt (neg 3) x)) xs))",
+      [
+       "(lam x (gt (neg 3) x))"
+      ]
+     ]
+    ],
+    "recurring": [],
+    "censored": 1
+   },
+   "R2+R3": {
+    "hits": [
+     [
+      "Wd1490fbb-F020-R2",
+      "(pow (head xs) (add 2 (pow 3 (head xs))))",
+      []
+     ],
+     [
+      "Wd1490fbb-F021-R2",
+      "(pow (sum (filter (lam x (gt x (len xs))) xs)) 2)",
+      []
+     ],
+     [
+      "Wd1490fbb-F025-R2",
+      "(map (lam x (gcd 0 x)) xs)",
+      [
+       "(lam x (gcd 0 x))"
+      ]
+     ],
+     [
+      "Wd1490fbb-F026-R2",
+      "(filter (lam x (gt (sub x 1) 3)) xs)",
+      [
+       "(lam x (gt (sub x 1) 3))"
+      ]
+     ],
+     [
+      "Wd1490fbb-F031-R3",
+      "(len (filter (lam x (gt (neg 3) x)) xs))",
+      [
+       "(lam x (gt (neg 3) x))"
+      ]
+     ]
+    ],
+    "recurring": [],
+    "censored": 1
+   }
+  },
+  "W6eb945cc": {
+   "R3": {
+    "hits": [],
+    "recurring": [],
+    "censored": 1
+   },
+   "R2+R3": {
+    "hits": [
+     [
+      "W6eb945cc-F019-R2",
+      "(mul 2 (sub 1 (pow (last xs) 2)))",
+      []
+     ],
+     [
+      "W6eb945cc-F021-R2",
+      "(filter (lam x (gt (pow 2 3) x)) xs)",
+      [
+       "(lam x (gt (pow 2 3) x))"
+      ]
+     ],
+     [
+      "W6eb945cc-F026-R2",
+      "(len (filter (lam x (gt (mul 3 3) x)) xs))",
+      [
+       "(lam x (gt (mul 3 3) x))"
+      ]
+     ]
+    ],
+    "recurring": [],
+    "censored": 1
+   }
+  }
+ }
+}

@@ -4,3 +4,4 @@
   written and before it was committed. Outcome: DEV_HIT, correct, 140 CPU-s, 0.48 GB. It is the first family in run order
   and stays in the screen; nothing in the plan changed after it.
 - Then the remaining 65 searches: `run_s1a.py all 3`, below-normal priority, launched after the commit holding this line.
+- 2026-12-15 18:26 PST. S1a finished: 66/66, 2.04 core-h, verdict STARVED (screen_s1a/RESULT.md). Next: build S1b, the deduction yield check, with "solve R2, keep every cut" as an added comparison.
