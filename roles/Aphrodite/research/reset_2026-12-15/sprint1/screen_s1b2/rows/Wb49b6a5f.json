@@ -1,0 +1,343 @@
+{
+ "world": "Wb49b6a5f",
+ "sham_from": "Wd1490fbb",
+ "cap": 40.0,
+ "rows": [
+  {
+   "world": "Wb49b6a5f",
+   "family_id": "Wb49b6a5f-F020-R2",
+   "rung": "R2",
+   "arms": {
+    "None": {
+     "status": "HIT",
+     "phase": 2,
+     "program": "(foldl (lam a (lam b (mul b (add a b)))) 0 (filter (lam x (lt x 3)) xs))",
+     "size": 11,
+     "cpu_s": 40.08,
+     "right": true
+    }
+   },
+   "witness": "(foldl (lam a (lam b (mul b (add (sub a 0) b)))) 0 (filter (lam x (lt x 3)) xs))"
+  },
+  {
+   "world": "Wb49b6a5f",
+   "family_id": "Wb49b6a5f-F021-R2",
+   "rung": "R2",
+   "arms": {
+    "None": {
+     "status": "HIT",
+     "phase": 3,
+     "program": "(foldl (lam a (lam b (add a b))) 0 (scanl (lam a (lam b (sub (mod a 3) b))) 0 xs))",
+     "size": 12,
+     "cpu_s": 40.02,
+     "right": true
+    }
+   },
+   "witness": "(foldl (lam a (lam b (add b a))) 0 (scanl (lam a (lam b (sub (mod a (add 0 3)) b))) 0 xs))"
+  },
+  {
+   "world": "Wb49b6a5f",
+   "family_id": "Wb49b6a5f-F024-R2",
+   "rung": "R2",
+   "arms": {
+    "None": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(neg (len (filter (lam x (lt (neg x) (add 2 3))) xs)))",
+     "size": 9,
+     "cpu_s": 15.05,
+     "right": true
+    }
+   },
+   "witness": "(neg (len (filter (lam x (lt (sub (neg x) 3) 2)) xs)))"
+  },
+  {
+   "world": "Wb49b6a5f",
+   "family_id": "Wb49b6a5f-F026-R2",
+   "rung": "R2",
+   "arms": {
+    "None": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(foldl (lam a (lam b (add 1 (sub (mod a 3) b)))) 1 xs)",
+     "size": 9,
+     "cpu_s": 6.83,
+     "right": true
+    }
+   },
+   "witness": "(foldl (lam a (lam b (sub (mod a (add 0 3)) b))) 1 (map (lam x (sub x 1)) xs))"
+  },
+  {
+   "world": "Wb49b6a5f",
+   "family_id": "Wb49b6a5f-F029-R2",
+   "rung": "R2",
+   "arms": {
+    "None": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(len (filter (lam x (lt 2 x)) xs))",
+     "size": 5,
+     "cpu_s": 14.91,
+     "right": true
+    }
+   },
+   "witness": "(len (filter (lam x (not (lt x 3))) (filter (lam x (lt (sub (neg x) 3) 2)) xs)))"
+  },
+  {
+   "world": "Wb49b6a5f",
+   "family_id": "Wb49b6a5f-F030-R2",
+   "rung": "R2",
+   "arms": {
+    "None": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(gcd (foldl (lam a (lam b (mul b (add a b)))) 0 xs) (foldl (lam a (lam b (mul b (add a b)))) 0 xs))",
+     "size": 9,
+     "cpu_s": 3.98,
+     "right": true
+    }
+   },
+   "witness": "(gcd (foldl (lam a (lam b (mul b (add (sub a 0) b)))) 0 xs) 0)"
+  },
+  {
+   "world": "Wb49b6a5f",
+   "family_id": "Wb49b6a5f-F033-R3",
+   "rung": "R3",
+   "arms": {
+    "None": {
+     "status": "CAP",
+     "phase": 3,
+     "program": null,
+     "size": null,
+     "cpu_s": 40.02,
+     "right": false
+    },
+    "Author": {
+     "status": "HIT",
+     "phase": 2,
+     "program": "(foldl (lam a (lam b (sub (mod a 3) b))) 1 (map (lam x (mul (pow x 3) (div x 3))) xs))",
+     "size": 9,
+     "cpu_s": 17.38,
+     "right": true
+    },
+    "Own": {
+     "status": "HIT",
+     "phase": 2,
+     "program": "(foldl (lam a (lam b (sub (mod a 3) b))) 1 (map (lam x (mul (div x 3) (pow x 3))) xs))",
+     "size": 9,
+     "cpu_s": 21.25,
+     "right": true
+    },
+    "Sham": {
+     "status": "CAP",
+     "phase": 3,
+     "program": null,
+     "size": null,
+     "cpu_s": 40.03,
+     "right": false
+    }
+   },
+   "witness": "(foldl (lam a (lam b (sub (mod a (add 0 3)) (mul (pow b 3) (div b 3))))) 1 xs)"
+  },
+  {
+   "world": "Wb49b6a5f",
+   "family_id": "Wb49b6a5f-F034-R3",
+   "rung": "R3",
+   "arms": {
+    "None": {
+     "status": "HIT",
+     "phase": 2,
+     "program": "(foldl (lam a (lam b (mul b (add a b)))) 1 (filter (lam x (lt (neg x) (add 2 3))) xs))",
+     "size": 14,
+     "cpu_s": 26.17,
+     "right": true
+    }
+   },
+   "witness": "(foldl (lam a (lam b (mul b (add (sub a 0) b)))) 1 (filter (lam x (lt (sub (neg x) 3) 2)) xs))"
+  },
+  {
+   "world": "Wb49b6a5f",
+   "family_id": "Wb49b6a5f-F035-R3",
+   "rung": "R3",
+   "arms": {
+    "None": {
+     "status": "CAP",
+     "phase": 3,
+     "program": null,
+     "size": null,
+     "cpu_s": 40.06,
+     "right": false
+    },
+    "Author": {
+     "status": "HIT",
+     "phase": 3,
+     "program": "(foldl (lam a (lam b (mul b (add (sub a 0) b)))) 0 (scanl (lam a (lam b (sub (mod a 3) b))) 0 xs))",
+     "size": 10,
+     "cpu_s": 40.02,
+     "right": true
+    },
+    "Own": {
+     "status": "HIT",
+     "phase": 3,
+     "program": "(foldl (lam a (lam b (mul b (add a b)))) 0 (scanl (lam a (lam b (sub (mod a 3) b))) 0 xs))",
+     "size": 10,
+     "cpu_s": 40.03,
+     "right": true
+    },
+    "Sham": {
+     "status": "CAP",
+     "phase": 3,
+     "program": null,
+     "size": null,
+     "cpu_s": 40.03,
+     "right": false
+    }
+   },
+   "witness": "(foldl (lam a (lam b (mul b (add (sub a 0) b)))) 0 (scanl (lam a (lam b (sub (mod a (add 0 3)) b))) 0 xs))"
+  },
+  {
+   "world": "Wb49b6a5f",
+   "family_id": "Wb49b6a5f-F036-R3",
+   "rung": "R3",
+   "arms": {
+    "None": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(mul (mul 3 (pow (div (head xs) 3) 2)) (pow (head xs) (add 3 3)))",
+     "size": 14,
+     "cpu_s": 4.39,
+     "right": true
+    }
+   },
+   "witness": "(mul (mul (head (map (lam x (mul (pow x 3) (div x 3))) xs)) (head (map (lam x (mul (pow x 3) (div x 3))) xs))) 3)"
+  },
+  {
+   "world": "Wb49b6a5f",
+   "family_id": "Wb49b6a5f-F037-R3",
+   "rung": "R3",
+   "arms": {
+    "None": {
+     "status": "HIT",
+     "phase": 2,
+     "program": "(foldl (lam a (lam b (sub (mod a 3) b))) 0 (filter (lam x (lt (neg x) (add 2 3))) xs))",
+     "size": 14,
+     "cpu_s": 14.52,
+     "right": true
+    }
+   },
+   "witness": "(foldl (lam a (lam b (sub (mod a (add 0 3)) b))) 0 (filter (lam x (lt (sub (neg x) 3) 2)) xs))"
+  },
+  {
+   "world": "Wb49b6a5f",
+   "family_id": "Wb49b6a5f-F039-R3",
+   "rung": "R3",
+   "arms": {
+    "None": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(neg (mul (last xs) (mul (last xs) 3)))",
+     "size": 7,
+     "cpu_s": 4.33,
+     "right": false
+    }
+   },
+   "witness": "(foldl (lam a (lam b (sub (mod a (add 0 3)) (mul (mul b b) 3)))) 0 xs)"
+  },
+  {
+   "world": "Wb49b6a5f",
+   "family_id": "Wb49b6a5f-F040-R3",
+   "rung": "R3",
+   "arms": {
+    "None": {
+     "status": "CAP",
+     "phase": 3,
+     "program": null,
+     "size": null,
+     "cpu_s": 40.02,
+     "right": false
+    },
+    "Author": {
+     "status": "HIT",
+     "phase": 2,
+     "program": "(foldl (lam a (lam b (sub (mod a 3) b))) 0 (map (lam x (mul (pow x 3) (div x 3))) xs))",
+     "size": 9,
+     "cpu_s": 26.05,
+     "right": true
+    },
+    "Own": {
+     "status": "HIT",
+     "phase": 2,
+     "program": "(foldl (lam a (lam b (sub (mod a 3) b))) 0 (map (lam x (mul (div x 3) (pow x 3))) xs))",
+     "size": 9,
+     "cpu_s": 31.17,
+     "right": true
+    },
+    "Sham": {
+     "status": "CAP",
+     "phase": 3,
+     "program": null,
+     "size": null,
+     "cpu_s": 40.11,
+     "right": false
+    }
+   },
+   "witness": "(foldl (lam a (lam b (sub (mod a (add 0 3)) (mul (pow b 3) (div b 3))))) 0 xs)"
+  },
+  {
+   "world": "Wb49b6a5f",
+   "family_id": "Wb49b6a5f-F043-R3",
+   "rung": "R3",
+   "arms": {
+    "None": {
+     "status": "CAP",
+     "phase": 3,
+     "program": null,
+     "size": null,
+     "cpu_s": 40.06,
+     "right": false
+    },
+    "Author": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(mul (pow (min (map (lam x (mul (mul x x) 3)) xs)) 3) (div (min (map (lam x (mul (mul x x) 3)) xs)) 3))",
+     "size": 4,
+     "cpu_s": 4.53,
+     "right": true
+    },
+    "Own": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(mul (div (min (map (lam x (mul x (mul x 3))) xs)) 3) (pow (min (map (lam x (mul x (mul x 3))) xs)) 3))",
+     "size": 4,
+     "cpu_s": 5.06,
+     "right": true
+    },
+    "Sham": {
+     "status": "CAP",
+     "phase": 3,
+     "program": null,
+     "size": null,
+     "cpu_s": 40.03,
+     "right": false
+    }
+   },
+   "witness": "(min (map (lam x (mul (pow (mul (mul x x) 3) 3) (div (mul (mul x x) 3) 3))) xs))"
+  },
+  {
+   "world": "Wb49b6a5f",
+   "family_id": "Wb49b6a5f-F044-R3",
+   "rung": "R3",
+   "arms": {
+    "None": {
+     "status": "HIT",
+     "phase": 2,
+     "program": "(foldl (lam a (lam b (sub (mod a 3) b))) 1 (filter (lam x (not (lt x (neg 3)))) xs))",
+     "size": 13,
+     "cpu_s": 17.47,
+     "right": false
+    }
+   },
+   "witness": "(foldl (lam a (lam b (sub (mod a (add 0 3)) b))) 1 (filter (lam x (lt (sub (neg x) 3) 2)) xs))"
+  }
+ ]
+}

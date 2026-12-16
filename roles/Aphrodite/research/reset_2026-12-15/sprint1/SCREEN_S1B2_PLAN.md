@@ -28,3 +28,8 @@ Own against Sham on the same tasks is reported, not gated.
 mid-sized functions must be found together. Headroom 2 to 3 per world, so a narrow ROOM.
 **Ceiling:** 2 core-h for the gate and development runs together, plus debugging inside the sprint's 16 core-h item limit.
 Over the ceiling: stop and report what finished.
+
+**Amendment, 2026-12-16, after the three development worlds and before any gate world.** Development cost 0.65 core-h and
+gave headroom 4.0 per world, Own 3.33, Sham 0. All four arms on the gate would pass the 2 core-h ceiling. So the gate runs
+None and Author first: they alone decide the rule. Own and Sham on the gate, and None with a much larger cap (is the headroom only a
+matter of patience?), are run only if a larger ceiling is agreed. Solver, caps, rule and tasks are unchanged.

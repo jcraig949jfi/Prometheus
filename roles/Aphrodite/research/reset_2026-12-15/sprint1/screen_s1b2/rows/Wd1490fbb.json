@@ -1,0 +1,343 @@
+{
+ "world": "Wd1490fbb",
+ "sham_from": "W6eb945cc",
+ "cap": 40.0,
+ "rows": [
+  {
+   "world": "Wd1490fbb",
+   "family_id": "Wd1490fbb-F019-R2",
+   "rung": "R2",
+   "arms": {
+    "None": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(sum (map (lam x (gcd x (pow 3 (add x 2)))) xs))",
+     "size": 9,
+     "cpu_s": 5.3,
+     "right": true
+    }
+   },
+   "witness": "(foldl (lam a (lam b (add a b))) 0 (map (lam x (gcd (pow 3 (add 2 x)) x)) xs))"
+  },
+  {
+   "world": "Wd1490fbb",
+   "family_id": "Wd1490fbb-F020-R2",
+   "rung": "R2",
+   "arms": {
+    "None": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(pow (head xs) (add 2 (pow 3 (head xs))))",
+     "size": 8,
+     "cpu_s": 4.91,
+     "right": false
+    }
+   },
+   "witness": "(mul (head (map (lam x (neg (if (lt x 3) x 0))) xs)) (head (map (lam x (neg (if (lt x 3) x 0))) xs)))"
+  },
+  {
+   "world": "Wd1490fbb",
+   "family_id": "Wd1490fbb-F021-R2",
+   "rung": "R2",
+   "arms": {
+    "None": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(mul (sum (filter (lam x (lt 1 (sub x 3))) xs)) (sum (filter (lam x (lt 1 (sub x 3))) xs)))",
+     "size": 9,
+     "cpu_s": 13.17,
+     "right": true
+    }
+   },
+   "witness": "(mul (sum (filter (lam x (lt (add 2 2) (sub x 0))) xs)) (sum (filter (lam x (lt (add 2 2) (sub x 0))) xs)))"
+  },
+  {
+   "world": "Wd1490fbb",
+   "family_id": "Wd1490fbb-F022-R2",
+   "rung": "R2",
+   "arms": {
+    "None": {
+     "status": "HIT",
+     "phase": 3,
+     "program": "(foldl (lam a (lam b (add a b))) 0 (scanl (lam a (lam b (sub a (gcd a b)))) 0 xs))",
+     "size": 12,
+     "cpu_s": 40.12,
+     "right": true
+    }
+   },
+   "witness": "(foldl (lam a (lam b (sub a b))) 0 (scanl (lam a (lam b (add a (gcd a b)))) 0 xs))"
+  },
+  {
+   "world": "Wd1490fbb",
+   "family_id": "Wd1490fbb-F023-R2",
+   "rung": "R2",
+   "arms": {
+    "None": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(sub (foldl (lam a (lam b (mul (add b 2) (sub a b)))) 1 xs) 2)",
+     "size": 11,
+     "cpu_s": 4.73,
+     "right": true
+    }
+   },
+   "witness": "(sub (foldl (lam a (lam b (mul (add b 2) (sub a b)))) 1 xs) 2)"
+  },
+  {
+   "world": "Wd1490fbb",
+   "family_id": "Wd1490fbb-F027-R2",
+   "rung": "R2",
+   "arms": {
+    "None": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(add (foldl (lam a (lam b (add a (gcd a b)))) 0 xs) (foldl (lam a (lam b (add a (gcd a b)))) 0 xs))",
+     "size": 9,
+     "cpu_s": 5.0,
+     "right": true
+    }
+   },
+   "witness": "(add (foldl (lam a (lam b (add a (gcd a b)))) 0 xs) (foldl (lam a (lam b (add a (gcd a b)))) 0 xs))"
+  },
+  {
+   "world": "Wd1490fbb",
+   "family_id": "Wd1490fbb-F028-R2",
+   "rung": "R2",
+   "arms": {
+    "None": {
+     "status": "HIT",
+     "phase": 2,
+     "program": "(foldl (lam a (lam b (mul (add b 2) (sub a b)))) 1 (filter (lam x (lt x 3)) xs))",
+     "size": 13,
+     "cpu_s": 8.45,
+     "right": true
+    }
+   },
+   "witness": "(foldl (lam a (lam b (mul (add b 2) (sub a b)))) 1 (filter (lam x (lt x 3)) xs))"
+  },
+  {
+   "world": "Wd1490fbb",
+   "family_id": "Wd1490fbb-F030-R3",
+   "rung": "R3",
+   "arms": {
+    "None": {
+     "status": "CAP",
+     "phase": 3,
+     "program": null,
+     "size": null,
+     "cpu_s": 40.02,
+     "right": false
+    },
+    "Author": {
+     "status": "HIT",
+     "phase": 2,
+     "program": "(foldl (lam a (lam b (add a (gcd a b)))) 1 (map (lam x (neg (if (lt x 3) x 0))) xs))",
+     "size": 9,
+     "cpu_s": 26.03,
+     "right": true
+    },
+    "Own": {
+     "status": "HIT",
+     "phase": 2,
+     "program": "(foldl (lam a (lam b (add a (gcd a b)))) 1 (map (lam x (if (lt 3 x) 0 x)) xs))",
+     "size": 10,
+     "cpu_s": 35.22,
+     "right": false
+    },
+    "Sham": {
+     "status": "CAP",
+     "phase": 3,
+     "program": null,
+     "size": null,
+     "cpu_s": 49.53,
+     "right": false
+    }
+   },
+   "witness": "(foldl (lam a (lam b (add a (gcd a b)))) 1 (map (lam x (neg (if (lt x 3) x 0))) xs))"
+  },
+  {
+   "world": "Wd1490fbb",
+   "family_id": "Wd1490fbb-F031-R3",
+   "rung": "R3",
+   "arms": {
+    "None": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(len (filter (lam x (lt x (neg 3))) xs))",
+     "size": 6,
+     "cpu_s": 10.31,
+     "right": false
+    }
+   },
+   "witness": "(len (filter (lam x (lt (add 2 2) (sub x 0))) (map (lam x (neg (if (lt x 3) x 0))) xs)))"
+  },
+  {
+   "world": "Wd1490fbb",
+   "family_id": "Wd1490fbb-F032-R3",
+   "rung": "R3",
+   "arms": {
+    "None": {
+     "status": "HIT",
+     "phase": 2,
+     "program": "(foldl (lam a (lam b (mul (add b 2) (sub a b)))) 1 (filter (lam x (lt 1 (sub x 3))) xs))",
+     "size": 15,
+     "cpu_s": 14.83,
+     "right": true
+    }
+   },
+   "witness": "(foldl (lam a (lam b (mul (add b 2) (sub a b)))) 1 (filter (lam x (lt (add 2 2) (sub x 0))) xs))"
+  },
+  {
+   "world": "Wd1490fbb",
+   "family_id": "Wd1490fbb-F036-R3",
+   "rung": "R3",
+   "arms": {
+    "None": {
+     "status": "CAP",
+     "phase": 3,
+     "program": null,
+     "size": null,
+     "cpu_s": 40.23,
+     "right": false
+    },
+    "Author": {
+     "status": "HIT",
+     "phase": 2,
+     "program": "(sum (map (lam x (gcd (pow 3 (add 2 (sub 2 (mod 2 x)))) (sub 2 (mod 2 x)))) xs))",
+     "size": 8,
+     "cpu_s": 17.77,
+     "right": false
+    },
+    "Own": {
+     "status": "HIT",
+     "phase": 2,
+     "program": "(sum (map (lam x (gcd (sub 2 (mod 2 x)) (pow 3 (add (sub 2 (mod 2 x)) 2)))) xs))",
+     "size": 8,
+     "cpu_s": 27.5,
+     "right": false
+    },
+    "Sham": {
+     "status": "CAP",
+     "phase": 3,
+     "program": null,
+     "size": null,
+     "cpu_s": 40.05,
+     "right": false
+    }
+   },
+   "witness": "(sum (map (lam x (gcd (pow 3 (add 2 x)) x)) (map (lam x (neg (if (lt x 3) x 0))) xs)))"
+  },
+  {
+   "world": "Wd1490fbb",
+   "family_id": "Wd1490fbb-F037-R3",
+   "rung": "R3",
+   "arms": {
+    "None": {
+     "status": "CAP",
+     "phase": 3,
+     "program": null,
+     "size": null,
+     "cpu_s": 40.03,
+     "right": false
+    },
+    "Author": {
+     "status": "HIT",
+     "phase": 2,
+     "program": "(foldl (lam a (lam b (add a (gcd a b)))) 0 (map (lam x (neg (if (lt x 3) x 0))) xs))",
+     "size": 9,
+     "cpu_s": 23.66,
+     "right": true
+    },
+    "Own": {
+     "status": "HIT",
+     "phase": 2,
+     "program": "(foldl (lam a (lam b (add a (gcd a b)))) 0 (map (lam x (if (lt x 2) x 0)) xs))",
+     "size": 10,
+     "cpu_s": 33.64,
+     "right": false
+    },
+    "Sham": {
+     "status": "CAP",
+     "phase": 3,
+     "program": null,
+     "size": null,
+     "cpu_s": 40.11,
+     "right": false
+    }
+   },
+   "witness": "(foldl (lam a (lam b (add a (gcd a b)))) 0 (map (lam x (neg (if (lt x 3) x 0))) xs))"
+  },
+  {
+   "world": "Wd1490fbb",
+   "family_id": "Wd1490fbb-F039-R3",
+   "rung": "R3",
+   "arms": {
+    "None": {
+     "status": "HIT",
+     "phase": 2,
+     "program": "(foldl (lam a (lam b (mul (add b 2) (sub a b)))) 0 (filter (lam x (lt 3 x)) xs))",
+     "size": 13,
+     "cpu_s": 31.47,
+     "right": false
+    }
+   },
+   "witness": "(foldl (lam a (lam b (mul (add b 2) (sub a b)))) 0 (filter (lam x (lt (add 2 2) (sub x 0))) xs))"
+  },
+  {
+   "world": "Wd1490fbb",
+   "family_id": "Wd1490fbb-F040-R3",
+   "rung": "R3",
+   "arms": {
+    "None": {
+     "status": "CAP",
+     "phase": 3,
+     "program": null,
+     "size": null,
+     "cpu_s": 40.09,
+     "right": false
+    },
+    "Author": {
+     "status": "HIT",
+     "phase": 2,
+     "program": "(foldl (lam a (lam b (mul (add b 2) (sub a b)))) 1 (map (lam x (gcd (pow 3 (add 2 x)) x)) xs))",
+     "size": 11,
+     "cpu_s": 18.38,
+     "right": true
+    },
+    "Own": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(foldl (lam a (lam b (mul (add (gcd b (pow 3 (add b 2))) 2) (sub a (gcd b (pow 3 (add b 2))))))) 1 xs)",
+     "size": 3,
+     "cpu_s": 6.22,
+     "right": true
+    },
+    "Sham": {
+     "status": "CAP",
+     "phase": 3,
+     "program": null,
+     "size": null,
+     "cpu_s": 40.02,
+     "right": false
+    }
+   },
+   "witness": "(foldl (lam a (lam b (mul (add b 2) (sub a b)))) 1 (map (lam x (gcd (pow 3 (add 2 x)) x)) xs))"
+  },
+  {
+   "world": "Wd1490fbb",
+   "family_id": "Wd1490fbb-F041-R3",
+   "rung": "R3",
+   "arms": {
+    "None": {
+     "status": "HIT",
+     "phase": 2,
+     "program": "(foldl (lam a (lam b (add a (gcd a b)))) 1 (filter (lam x (lt 1 (sub x 3))) xs))",
+     "size": 13,
+     "cpu_s": 23.77,
+     "right": true
+    }
+   },
+   "witness": "(foldl (lam a (lam b (add a (gcd a b)))) 1 (filter (lam x (lt (add 2 2) (sub x 0))) xs))"
+  }
+ ]
+}

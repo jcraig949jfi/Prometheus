@@ -9,3 +9,4 @@
 - 2026-12-16. S1b code frozen after the three development worlds (top 10 recovers 2.67 of 5; one ranking change made there, first ranking gave 1.67). The nine gate worlds have not been run or read at this commit.
 - 2026-12-16. S1b gate run once: PASS, 3.22 of 5 against shams 0.22 and 0.02 (screen_s1b/RESULT.md). New threat: the fast bank may let the no-memory rival solve the later tasks too. Next: S1b2, rival ceiling, before S1c.
 - 2026-12-16. SCREEN_S1B2_PLAN.md written before the solver existed.
+- 2026-12-16. S1b2 solver frozen after the development worlds (None found nothing on 15 of 48; of those Author 12, Own 10, Sham 0). Gate arms None and Author go first to stay inside 2 core-h.
