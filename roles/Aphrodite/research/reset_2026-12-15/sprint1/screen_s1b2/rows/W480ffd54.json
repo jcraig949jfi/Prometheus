@@ -1,0 +1,279 @@
+{
+ "world": "W480ffd54",
+ "sham_from": "W483b8c31",
+ "cap": 40.0,
+ "rows": [
+  {
+   "world": "W480ffd54",
+   "family_id": "W480ffd54-F022-R2",
+   "rung": "R2",
+   "arms": {
+    "None": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(add (min (map (lam x (mod x (add 3 3))) xs)) (min (map (lam x (mod x (add 3 3))) xs)))",
+     "size": 9,
+     "cpu_s": 12.72,
+     "right": true
+    }
+   },
+   "witness": "(add (min (map (lam x (mod (mul x 1) (add 3 3))) xs)) (min (map (lam x (mod (mul x 1) (add 3 3))) xs)))"
+  },
+  {
+   "world": "W480ffd54",
+   "family_id": "W480ffd54-F023-R2",
+   "rung": "R2",
+   "arms": {
+    "None": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(mul (len (filter (lam x (not (lt 3 x))) xs)) (len (filter (lam x (not (lt 3 x))) xs)))",
+     "size": 8,
+     "cpu_s": 16.83,
+     "right": false
+    }
+   },
+   "witness": "(mul (len (filter (lam x (not (lt (add 3 1) x))) xs)) (len (filter (lam x (not (lt (add 3 1) x))) xs)))"
+  },
+  {
+   "world": "W480ffd54",
+   "family_id": "W480ffd54-F024-R2",
+   "rung": "R2",
+   "arms": {
+    "None": {
+     "status": "HIT",
+     "phase": 3,
+     "program": "(foldl (lam a (lam b (sub a b))) 0 (scanl (lam a (lam b (add (mul b b) (mod a 2)))) 0 xs))",
+     "size": 14,
+     "cpu_s": 40.02,
+     "right": true
+    }
+   },
+   "witness": "(foldl (lam a (lam b (sub a b))) 0 (scanl (lam a (lam b (add (mod a 2) (mul b b)))) 0 xs))"
+  },
+  {
+   "world": "W480ffd54",
+   "family_id": "W480ffd54-F025-R2",
+   "rung": "R2",
+   "arms": {
+    "None": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(sub (foldl (lam a (lam b (mod b (mul 3 (add a 2))))) 0 xs) 2)",
+     "size": 11,
+     "cpu_s": 5.75,
+     "right": true
+    }
+   },
+   "witness": "(sub (foldl (lam a (lam b (mod b (mul 3 (add a 2))))) 0 xs) 2)"
+  },
+  {
+   "world": "W480ffd54",
+   "family_id": "W480ffd54-F026-R2",
+   "rung": "R2",
+   "arms": {
+    "None": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(sum (map (lam x (sub 3 (div x (mul 3 3)))) xs))",
+     "size": 9,
+     "cpu_s": 4.97,
+     "right": true
+    }
+   },
+   "witness": "(foldl (lam a (lam b (add a b))) 0 (map (lam x (sub 3 (div x (mul 3 3)))) xs))"
+  },
+  {
+   "world": "W480ffd54",
+   "family_id": "W480ffd54-F028-R2",
+   "rung": "R2",
+   "arms": {
+    "None": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(add (sum (filter (lam x (lt x (add 2 3))) xs)) 1)",
+     "size": 9,
+     "cpu_s": 16.64,
+     "right": true
+    }
+   },
+   "witness": "(foldl (lam a (lam b (add b a))) 1 (filter (lam x (not (lt (add 3 1) x))) xs))"
+  },
+  {
+   "world": "W480ffd54",
+   "family_id": "W480ffd54-F029-R2",
+   "rung": "R2",
+   "arms": {
+    "None": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(mul (foldl (lam a (lam b (add (mul b b) (mod a 2)))) 1 xs) (foldl (lam a (lam b (add (mul b b) (mod a 2)))) 1 xs))",
+     "size": 11,
+     "cpu_s": 3.98,
+     "right": true
+    }
+   },
+   "witness": "(mul (foldl (lam a (lam b (add (mod a 2) (mul b b)))) 1 xs) (foldl (lam a (lam b (add (mod a 2) (mul b b)))) 1 xs))"
+  },
+  {
+   "world": "W480ffd54",
+   "family_id": "W480ffd54-F034-R2",
+   "rung": "R2",
+   "arms": {
+    "None": {
+     "status": "HIT",
+     "phase": 2,
+     "program": "(foldl (lam a (lam b (add (mul b b) (mod a 2)))) 0 (filter (lam x (lt 3 x)) xs))",
+     "size": 13,
+     "cpu_s": 28.64,
+     "right": true
+    }
+   },
+   "witness": "(foldl (lam a (lam b (if (lt 3 b) (add (mod a 2) (mul b b)) a))) 0 xs)"
+  },
+  {
+   "world": "W480ffd54",
+   "family_id": "W480ffd54-F035-R3",
+   "rung": "R3",
+   "arms": {
+    "None": {
+     "status": "CAP",
+     "phase": 3,
+     "program": null,
+     "size": null,
+     "cpu_s": 40.36,
+     "right": false
+    },
+    "Author": {
+     "status": "HIT",
+     "phase": 2,
+     "program": "(foldl (lam a (lam b (add (mod a 2) (mul b b)))) 1 (map (lam x (sub (div x (mul 3 3)) 3)) xs))",
+     "size": 11,
+     "cpu_s": 19.67,
+     "right": true
+    }
+   },
+   "witness": "(foldl (lam a (lam b (add (mod a 2) (mul b b)))) 1 (map (lam x (sub 3 (div x (mul 3 3)))) xs))"
+  },
+  {
+   "world": "W480ffd54",
+   "family_id": "W480ffd54-F038-R3",
+   "rung": "R3",
+   "arms": {
+    "None": {
+     "status": "CAP",
+     "phase": 3,
+     "program": null,
+     "size": null,
+     "cpu_s": 40.02,
+     "right": false
+    },
+    "Author": {
+     "status": "HIT",
+     "phase": 3,
+     "program": "(foldl (lam a (lam b (mod b (mul 3 (add a 2))))) 0 (scanl (lam a (lam b (add (mul b b) (mod a 2)))) 1 xs))",
+     "size": 12,
+     "cpu_s": 40.03,
+     "right": true
+    }
+   },
+   "witness": "(foldl (lam a (lam b (mod b (mul 3 (add a 2))))) 0 (scanl (lam a (lam b (add (mod a 2) (mul b b)))) 1 xs))"
+  },
+  {
+   "world": "W480ffd54",
+   "family_id": "W480ffd54-F041-R3",
+   "rung": "R3",
+   "arms": {
+    "None": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(mod (last xs) (add 3 3))",
+     "size": 6,
+     "cpu_s": 12.41,
+     "right": false
+    }
+   },
+   "witness": "(foldl (lam a (lam b (mod (mod (mul b 1) (add 3 3)) (mul 3 (add a 2))))) 0 xs)"
+  },
+  {
+   "world": "W480ffd54",
+   "family_id": "W480ffd54-F044-R3",
+   "rung": "R3",
+   "arms": {
+    "None": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(min (map (lam x (sub 3 (div x (mul 3 3)))) xs))",
+     "size": 9,
+     "cpu_s": 6.09,
+     "right": false
+    }
+   },
+   "witness": "(mod (mul (min (map (lam x (sub 3 (div x (mul 3 3)))) xs)) 1) (add 3 3))"
+  },
+  {
+   "world": "W480ffd54",
+   "family_id": "W480ffd54-F045-R3",
+   "rung": "R3",
+   "arms": {
+    "None": {
+     "status": "CAP",
+     "phase": 3,
+     "program": null,
+     "size": null,
+     "cpu_s": 40.05,
+     "right": false
+    },
+    "Author": {
+     "status": "HIT",
+     "phase": 3,
+     "program": "(foldl (lam a (lam b (add (mod a 2) (mul b b)))) 0 (scanl (lam a (lam b (mod b (mul 3 (add a 2))))) 1 xs))",
+     "size": 12,
+     "cpu_s": 40.03,
+     "right": true
+    }
+   },
+   "witness": "(foldl (lam a (lam b (add (mod a 2) (mul b b)))) 0 (scanl (lam a (lam b (mod b (mul 3 (add a 2))))) 1 xs))"
+  },
+  {
+   "world": "W480ffd54",
+   "family_id": "W480ffd54-F047-R3",
+   "rung": "R3",
+   "arms": {
+    "None": {
+     "status": "CAP",
+     "phase": 3,
+     "program": null,
+     "size": null,
+     "cpu_s": 40.56,
+     "right": false
+    },
+    "Author": {
+     "status": "HIT",
+     "phase": 2,
+     "program": "(foldl (lam a (lam b (add (mod a 2) (mul b b)))) 1 (map (lam x (mod x (add 3 3))) xs))",
+     "size": 9,
+     "cpu_s": 21.27,
+     "right": true
+    }
+   },
+   "witness": "(foldl (lam a (lam b (add (mod a 2) (mul (mod (mul b 1) (add 3 3)) (mod (mul b 1) (add 3 3)))))) 1 xs)"
+  },
+  {
+   "world": "W480ffd54",
+   "family_id": "W480ffd54-F049-R3",
+   "rung": "R3",
+   "arms": {
+    "None": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(sub 3 (div (mul (last xs) (last xs)) (mul 3 3)))",
+     "size": 10,
+     "cpu_s": 7.55,
+     "right": false
+    }
+   },
+   "witness": "(sub 3 (div (foldl (lam a (lam b (add (mod a 2) (mul b b)))) 0 xs) (mul 3 3)))"
+  }
+ ]
+}

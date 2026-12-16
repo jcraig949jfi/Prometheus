@@ -51,6 +51,9 @@ def report(name, out="rows"):
     m = lambda k: round(sum(p.get(k, 0) for p in per.values()) / len(ws), 2)
     s = {"set": name, "none_by_rung": {"%s %s" % k: v for k, v in sorted(S.items())}, "per_world_mean": {k: m(k) for k in ("tasks", "none_right", "none_wrong", "none_nothing", "Author", "Own", "Sham", "Own_wrong", "Sham_wrong")},
          "worlds_with_headroom": sum(p.get("Author", 0) > 0 for p in per.values()), "core_h": round(cpu / 3600, 2)}
+    ran = {x for w in ws for r in json.loads((HERE / out / (w + ".json")).read_text())["rows"] for x in r["arms"]}
+    for k in list(s["per_world_mean"]):
+        if k.split("_")[0] in ("Own", "Sham", "Author") and k.split("_")[0] not in ran: s["per_world_mean"][k] = "NOT RUN"
     (HERE / ("SCORE_%s.json" % name)).write_text(json.dumps({"summary": s, "worlds": per}, indent=1)); print(json.dumps(s, indent=1))
 
 if __name__ == "__main__":

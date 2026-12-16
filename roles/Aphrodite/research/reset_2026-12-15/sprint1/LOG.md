@@ -10,3 +10,4 @@
 - 2026-12-16. S1b gate run once: PASS, 3.22 of 5 against shams 0.22 and 0.02 (screen_s1b/RESULT.md). New threat: the fast bank may let the no-memory rival solve the later tasks too. Next: S1b2, rival ceiling, before S1c.
 - 2026-12-16. SCREEN_S1B2_PLAN.md written before the solver existed.
 - 2026-12-16. S1b2 solver frozen after the development worlds (None found nothing on 15 of 48; of those Author 12, Own 10, Sham 0). Gate arms None and Author go first to stay inside 2 core-h.
+- 2026-12-16. S1b2 gate: ROOM. No memory found nothing on 47 of 135 tasks; true mechanisms solve 40 of them, in 9 of 9 worlds. 1.94 core-h used. Open: Own and Sham on the gate, and no memory with 10x time (needs up to about 6 core-h).

@@ -33,7 +33,7 @@ reuses each mechanism. At most this shows autonomous acquisition GIVEN deduction
 |---|---|---|---|
 | S1a (done: STARVED, 2.04 core-h) | Does solving composites first feed a learner, with OE? | 6 core-h | Happened; recurrence from solved composites is out |
 | S1b (done: PASS, 3.22 of 5) | On exposed worlds, how many of 5 mechanisms does deduction recover from early tasks, against shams? Second arm: scoring across unsolved early tasks | 2 core-h | Below 1.5 of 5 per world: change the world (Neon 6h) or stop |
-| S1b2 (next, added after S1b) | Does a no-memory solver with the same rules and bank already solve the Int R2/R3 tasks? | 2 core-h | If little is left unsolved: these worlds cannot show a memory benefit; change them |
+| S1b2 (done: ROOM, 4.44 tasks per world; own-function preview on 3 worlds only) | Does a no-memory solver with the same rules and bank already solve the Int R2/R3 tasks? | 2 core-h | If little is left unsolved: these worlds cannot show a memory benefit; change them |
 | S1c | With solved programs given, do boundary marks help? (Astra 2, Fable B) | 1.5 core-h | Fix extraction first |
 | Pilot, then PREREG.md | Variance, costs, author-stone ceiling | 8 core-h | Repair the assay |
 | Scored run, fresh worlds | Main contrast, 20 worlds if variance allows | 48 per rolling 24 h | RESULT.md either way |
