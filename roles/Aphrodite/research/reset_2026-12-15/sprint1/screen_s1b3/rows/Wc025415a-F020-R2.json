@@ -1,0 +1,24 @@
+{
+ "world": "Wc025415a",
+ "family_id": "Wc025415a-F020-R2",
+ "rung": "R2",
+ "witness": "(foldl (lam a (lam b (mul b (neg (gcd a b))))) 0 (scanl (lam a (lam b (mul b (neg (gcd a b))))) 0 xs))",
+ "long": {
+  "status": "HIT",
+  "phase": 4,
+  "program": "(foldl (lam a (lam b (mul b (gcd a b)))) 0 (scanl (lam a (lam b (mul b (gcd a b)))) 0 xs))",
+  "size": 15,
+  "cpu_s": 317.38,
+  "right": true
+ },
+ "steps": {
+  "maps": 647,
+  "scans": 357,
+  "outer_fold": 46,
+  "outer_agg": 26
+ },
+ "exhausted": [
+  "outer_agg",
+  "outer_fold"
+ ]
+}

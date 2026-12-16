@@ -1,0 +1,24 @@
+{
+ "world": "W480ffd54",
+ "family_id": "W480ffd54-F047-R3",
+ "rung": "R3",
+ "witness": "(foldl (lam a (lam b (add (mod a 2) (mul (mod (mul b 1) (add 3 3)) (mod (mul b 1) (add 3 3)))))) 1 xs)",
+ "long": {
+  "status": "HIT",
+  "phase": 4,
+  "program": "(foldl (lam a (lam b (add (mul b b) (mod a 2)))) 1 (map (lam x (mod x (add 3 3))) xs))",
+  "size": 15,
+  "cpu_s": 267.78,
+  "right": true
+ },
+ "steps": {
+  "maps": 505,
+  "scans": 238,
+  "outer_fold": 64,
+  "outer_agg": 37
+ },
+ "exhausted": [
+  "outer_agg",
+  "outer_fold"
+ ]
+}

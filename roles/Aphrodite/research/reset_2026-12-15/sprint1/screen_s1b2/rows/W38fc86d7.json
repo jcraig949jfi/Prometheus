@@ -15,6 +15,22 @@
      "size": 7,
      "cpu_s": 5.61,
      "right": true
+    },
+    "Own": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(sum (map (lam x (mod x (pow 2 3))) xs))",
+     "size": 7,
+     "cpu_s": 7.0,
+     "right": true
+    },
+    "Sham": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(sum (map (lam x (mod x (pow 2 3))) xs))",
+     "size": 7,
+     "cpu_s": 6.59,
+     "right": true
     }
    },
    "witness": "(sum (map (lam x (mod (neg (mod (neg x) (pow 2 3))) (pow 2 3))) xs))"
@@ -30,6 +46,22 @@
      "program": "(foldl (lam a (lam b (mul a b))) 1 (scanl (lam a (lam b (sub a (add 2 (gcd a b))))) 1 xs))",
      "size": 14,
      "cpu_s": 40.03,
+     "right": true
+    },
+    "Own": {
+     "status": "HIT",
+     "phase": 3,
+     "program": "(foldl (lam a (lam b (mul a b))) 1 (scanl (lam a (lam b (sub (sub a (gcd a b)) 2))) 1 xs))",
+     "size": 9,
+     "cpu_s": 40.02,
+     "right": true
+    },
+    "Sham": {
+     "status": "HIT",
+     "phase": 3,
+     "program": "(foldl (lam a (lam b (mul a b))) 1 (scanl (lam a (lam b (sub a (add 2 (gcd a b))))) 1 xs))",
+     "size": 14,
+     "cpu_s": 40.02,
      "right": true
     }
    },
@@ -55,6 +87,22 @@
      "size": 11,
      "cpu_s": 40.02,
      "right": true
+    },
+    "Own": {
+     "status": "HIT",
+     "phase": 3,
+     "program": "(foldl (lam a (lam b (add b (div a (neg 2))))) 0 (scanl (lam a (lam b (add b (div a (neg 2))))) 0 xs))",
+     "size": 11,
+     "cpu_s": 40.02,
+     "right": true
+    },
+    "Sham": {
+     "status": "CAP",
+     "phase": 3,
+     "program": null,
+     "size": null,
+     "cpu_s": 40.03,
+     "right": false
     }
    },
    "witness": "(foldl (lam a (lam b (div (sub (mul b 2) a) 2))) 0 (scanl (lam a (lam b (div (sub (mul b 2) a) 2))) 0 xs))"
@@ -71,6 +119,22 @@
      "size": 16,
      "cpu_s": 40.06,
      "right": true
+    },
+    "Own": {
+     "status": "HIT",
+     "phase": 2,
+     "program": "(sum (map (lam x (div (gcd (sub x 3) (div x (neg 2))) (add 1 3))) xs))",
+     "size": 11,
+     "cpu_s": 40.11,
+     "right": true
+    },
+    "Sham": {
+     "status": "HIT",
+     "phase": 2,
+     "program": "(div (sum (map (lam x (mod (pow 3 (mod (neg x) (pow 2 3))) (mul 3 3))) xs)) 3)",
+     "size": 13,
+     "cpu_s": 40.06,
+     "right": false
     }
    },
    "witness": "(sum (filter (lam x (not (gt x 1))) (map (lam x (mod (neg x) (pow 2 3))) xs)))"
@@ -86,6 +150,22 @@
      "program": "(add (sum (filter (lam x (lt 1 (sub x 3))) xs)) 3)",
      "size": 9,
      "cpu_s": 4.28,
+     "right": true
+    },
+    "Own": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(add (sum (filter (lam x (lt 1 (sub x 3))) xs)) 3)",
+     "size": 5,
+     "cpu_s": 4.8,
+     "right": true
+    },
+    "Sham": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(add (sum (filter (lam x (lt 1 (sub x 3))) xs)) 3)",
+     "size": 5,
+     "cpu_s": 5.03,
      "right": true
     }
    },
@@ -111,6 +191,22 @@
      "size": 13,
      "cpu_s": 40.02,
      "right": true
+    },
+    "Own": {
+     "status": "HIT",
+     "phase": 3,
+     "program": "(foldl (lam a (lam b (sub (sub a (gcd a (if (lt 0 b) b (sub b (div b (add 1 3)))))) 2))) 0 (scanl (lam a (lam b (add a (add 2 (gcd a b))))) 0 xs))",
+     "size": 12,
+     "cpu_s": 40.03,
+     "right": true
+    },
+    "Sham": {
+     "status": "CAP",
+     "phase": 3,
+     "program": null,
+     "size": null,
+     "cpu_s": 40.02,
+     "right": false
     }
    },
    "witness": "(foldl (lam a (lam b (sub (sub a (gcd b a)) 2))) 0 (scanl (lam a (lam b (sub (sub a (gcd b a)) 2))) 0 xs))"
@@ -127,6 +223,22 @@
      "size": 11,
      "cpu_s": 4.31,
      "right": true
+    },
+    "Own": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(foldl (lam a (lam b (sub (sub a (gcd a b)) 2))) 0 (drop 1 xs))",
+     "size": 5,
+     "cpu_s": 5.86,
+     "right": true
+    },
+    "Sham": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(foldl (lam a (lam b (sub a (add 2 (gcd a b))))) 0 (drop 1 xs))",
+     "size": 11,
+     "cpu_s": 5.47,
+     "right": true
     }
    },
    "witness": "(foldl (lam a (lam b (sub (sub a (gcd b a)) 2))) 0 (drop 1 xs))"
@@ -142,6 +254,22 @@
      "program": "(min (map (lam x (sub x (pow 1 x))) xs))",
      "size": 7,
      "cpu_s": 6.8,
+     "right": false
+    },
+    "Own": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(min (map (lam x (sub x (pow 1 x))) xs))",
+     "size": 7,
+     "cpu_s": 8.52,
+     "right": false
+    },
+    "Sham": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(min (map (lam x (sub x (pow 1 x))) xs))",
+     "size": 7,
+     "cpu_s": 8.17,
      "right": false
     }
    },
@@ -167,6 +295,22 @@
      "size": 12,
      "cpu_s": 40.03,
      "right": false
+    },
+    "Own": {
+     "status": "HIT",
+     "phase": 3,
+     "program": "(foldl (lam a (lam b (add b (div a (neg 2))))) 0 (scanl (lam a (lam b (sub (sub a (gcd a b)) 2))) 0 xs))",
+     "size": 12,
+     "cpu_s": 40.02,
+     "right": false
+    },
+    "Sham": {
+     "status": "CAP",
+     "phase": 3,
+     "program": null,
+     "size": null,
+     "cpu_s": 40.02,
+     "right": false
     }
    },
    "witness": "(foldl (lam a (lam b (div (sub (mul b 2) a) 2))) 1 (scanl (lam a (lam b (sub (sub a (gcd b a)) 2))) 0 xs))"
@@ -191,6 +335,22 @@
      "size": 10,
      "cpu_s": 18.95,
      "right": true
+    },
+    "Own": {
+     "status": "HIT",
+     "phase": 2,
+     "program": "(foldl (lam a (lam b (sub (sub a (gcd a (if (lt 0 b) b (sub b (div b (add 1 3)))))) 2))) 1 (map (lam x (mod (neg x) (pow 2 3))) xs))",
+     "size": 10,
+     "cpu_s": 26.09,
+     "right": true
+    },
+    "Sham": {
+     "status": "CAP",
+     "phase": 3,
+     "program": null,
+     "size": null,
+     "cpu_s": 41.39,
+     "right": false
     }
    },
    "witness": "(foldl (lam a (lam b (sub (sub a (gcd (mod (neg b) (pow 2 3)) a)) 2))) 1 xs)"
@@ -206,6 +366,22 @@
      "program": "(foldl (lam a (lam b (add b (div a (neg 2))))) 1 (filter (lam x (lt 1 (sub x 3))) xs))",
      "size": 14,
      "cpu_s": 28.06,
+     "right": true
+    },
+    "Own": {
+     "status": "HIT",
+     "phase": 2,
+     "program": "(foldl (lam a (lam b (add b (div a (neg 2))))) 1 (filter (lam x (lt 1 (sub x 3))) xs))",
+     "size": 5,
+     "cpu_s": 40.02,
+     "right": true
+    },
+    "Sham": {
+     "status": "HIT",
+     "phase": 2,
+     "program": "(foldl (lam a (lam b (add b (div a (neg 2))))) 1 (filter (lam x (lt 1 (sub x 3))) xs))",
+     "size": 10,
+     "cpu_s": 40.05,
      "right": true
     }
    },
@@ -231,6 +407,22 @@
      "size": 10,
      "cpu_s": 31.97,
      "right": true
+    },
+    "Own": {
+     "status": "HIT",
+     "phase": 2,
+     "program": "(foldl (lam a (lam b (add b (div a (neg 2))))) 0 (map (lam x (mod (neg x) (pow 2 3))) xs))",
+     "size": 10,
+     "cpu_s": 37.44,
+     "right": true
+    },
+    "Sham": {
+     "status": "CAP",
+     "phase": 3,
+     "program": null,
+     "size": null,
+     "cpu_s": 40.08,
+     "right": false
     }
    },
    "witness": "(foldl (lam a (lam b (div (sub (mul (mod (neg b) (pow 2 3)) 2) a) 2))) 0 xs)"
@@ -255,6 +447,22 @@
      "size": 4,
      "cpu_s": 7.16,
      "right": true
+    },
+    "Own": {
+     "status": "HIT",
+     "phase": 3,
+     "program": "(foldl (lam a (lam b (mod (neg b) (pow 2 3)))) 0 (scanl (lam a (lam b (sub (sub a (gcd a b)) 2))) 1 xs))",
+     "size": 12,
+     "cpu_s": 40.02,
+     "right": true
+    },
+    "Sham": {
+     "status": "CAP",
+     "phase": 3,
+     "program": null,
+     "size": null,
+     "cpu_s": 40.03,
+     "right": false
     }
    },
    "witness": "(mod (neg (foldl (lam a (lam b (sub (sub a (gcd b a)) 2))) 1 xs)) (pow 2 3))"
@@ -278,6 +486,22 @@
      "program": "(foldl (lam a (lam b (add b (div a (neg 2))))) 0 (map (lam x (mod (neg x) (pow 2 3))) xs))",
      "size": 10,
      "cpu_s": 40.02,
+     "right": false
+    },
+    "Own": {
+     "status": "HIT",
+     "phase": 2,
+     "program": "(foldl (lam a (lam b (add b (div a (neg 2))))) 0 (map (lam x (mod (neg x) (pow 2 3))) xs))",
+     "size": 10,
+     "cpu_s": 40.02,
+     "right": false
+    },
+    "Sham": {
+     "status": "CAP",
+     "phase": 2,
+     "program": null,
+     "size": null,
+     "cpu_s": 40.06,
      "right": false
     }
    },

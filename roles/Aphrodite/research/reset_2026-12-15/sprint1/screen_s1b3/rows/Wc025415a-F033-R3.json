@@ -1,0 +1,23 @@
+{
+ "world": "Wc025415a",
+ "family_id": "Wc025415a-F033-R3",
+ "rung": "R3",
+ "witness": "(foldl (lam a (lam b (sub (div (add b b) 3) (gcd (div (add b b) 3) (mul a 3))))) 0 xs)",
+ "long": {
+  "status": "HIT",
+  "phase": 4,
+  "program": "(foldl (lam a (lam b (sub b (gcd b (mul a 3))))) 0 (map (lam x (div (add x x) 3)) xs))",
+  "size": 15,
+  "cpu_s": 367.39,
+  "right": true
+ },
+ "steps": {
+  "maps": 454,
+  "scans": 269,
+  "outer_fold": 45,
+  "outer_agg": 37
+ },
+ "exhausted": [
+  "outer_agg"
+ ]
+}

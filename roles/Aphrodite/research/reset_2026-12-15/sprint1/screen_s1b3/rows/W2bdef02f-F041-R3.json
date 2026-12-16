@@ -1,0 +1,24 @@
+{
+ "world": "W2bdef02f",
+ "family_id": "W2bdef02f-F041-R3",
+ "rung": "R3",
+ "witness": "(sum (map (lam x (sub (pow 0 (mod x (pow 3 2))) (mul (mod x (pow 3 2)) 2))) xs))",
+ "long": {
+  "status": "HIT",
+  "phase": 4,
+  "program": "(foldl (lam a (lam b (add a (sub (pow 0 b) b)))) 0 (map (lam x (mul 2 (mod x (mul 3 3)))) xs))",
+  "size": 17,
+  "cpu_s": 1253.75,
+  "right": true
+ },
+ "steps": {
+  "maps": 6047,
+  "scans": 3941,
+  "outer_fold": 49,
+  "outer_agg": 27
+ },
+ "exhausted": [
+  "outer_agg",
+  "outer_fold"
+ ]
+}

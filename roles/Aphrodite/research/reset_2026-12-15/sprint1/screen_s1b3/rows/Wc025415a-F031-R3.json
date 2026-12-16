@@ -1,0 +1,24 @@
+{
+ "world": "Wc025415a",
+ "family_id": "Wc025415a-F031-R3",
+ "rung": "R3",
+ "witness": "(foldl (lam a (lam b (mul b (neg (gcd a b))))) 0 (scanl (lam a (lam b (sub b (gcd b (mul a 3))))) 1 xs))",
+ "long": {
+  "status": "CAP",
+  "phase": 4,
+  "program": null,
+  "size": null,
+  "cpu_s": 1500.06,
+  "right": false
+ },
+ "steps": {
+  "maps": 8972,
+  "scans": 5166,
+  "outer_fold": 62,
+  "outer_agg": 37
+ },
+ "exhausted": [
+  "outer_agg",
+  "outer_fold"
+ ]
+}

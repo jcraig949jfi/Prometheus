@@ -1,0 +1,21 @@
+{
+ "world": "W8f6a223e",
+ "family_id": "W8f6a223e-F028-R3",
+ "rung": "R3",
+ "witness": "(mul (foldl (lam a (lam b (mul b (add b (gcd b a))))) 0 xs) (add (mod (foldl (lam a (lam b (mul b (add b (gcd b a))))) 0 xs) 3) (foldl (lam a (lam b (mul b (add b (gcd b a))))) 0 xs)))",
+ "long": {
+  "status": "HIT",
+  "phase": 4,
+  "program": "(mul (foldl (lam a (lam b (mul b (add b (gcd a b))))) 0 xs) (add (foldl (lam a (lam b (mul b (add b (gcd a b))))) 0 xs) (mod (foldl (lam a (lam b (mul b (add b (gcd a b))))) 0 xs) 3)))",
+  "size": 15,
+  "cpu_s": 181.78,
+  "right": true
+ },
+ "steps": {
+  "maps": 44,
+  "scans": 35,
+  "outer_fold": 11,
+  "outer_agg": 15
+ },
+ "exhausted": []
+}

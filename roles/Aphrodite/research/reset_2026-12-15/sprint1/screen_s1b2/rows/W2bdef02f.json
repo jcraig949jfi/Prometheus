@@ -15,6 +15,22 @@
      "size": 9,
      "cpu_s": 5.5,
      "right": true
+    },
+    "Own": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(mul (sum (filter (lam x (lt 1 (div x 3))) xs)) (sum (filter (lam x (lt 1 (div x 3))) xs)))",
+     "size": 5,
+     "cpu_s": 6.17,
+     "right": true
+    },
+    "Sham": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(mul (sum (filter (lam x (lt 1 (div x 3))) xs)) (sum (filter (lam x (lt 1 (div x 3))) xs)))",
+     "size": 9,
+     "cpu_s": 5.94,
+     "right": true
     }
    },
    "witness": "(mul (sum (filter (lam x (lt (sub 3 x) (neg 2))) xs)) (sum (filter (lam x (lt (sub 3 x) (neg 2))) xs)))"
@@ -30,6 +46,22 @@
      "program": "(sub (foldl (lam a (lam b (sub (gcd a b) a))) 1 xs) 1)",
      "size": 9,
      "cpu_s": 5.5,
+     "right": true
+    },
+    "Own": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(sub (foldl (lam a (lam b (sub (gcd a b) a))) 1 xs) 1)",
+     "size": 5,
+     "cpu_s": 6.42,
+     "right": true
+    },
+    "Sham": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(sub (foldl (lam a (lam b (sub (gcd a b) a))) 1 xs) 1)",
+     "size": 9,
+     "cpu_s": 6.55,
      "right": true
     }
    },
@@ -47,6 +79,22 @@
      "size": 9,
      "cpu_s": 5.41,
      "right": true
+    },
+    "Own": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(neg (foldl (lam a (lam b (add (add b (gcd a b)) a))) 0 xs))",
+     "size": 4,
+     "cpu_s": 6.17,
+     "right": true
+    },
+    "Sham": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(foldl (lam a (lam b (sub a (add b (gcd a b))))) 0 xs)",
+     "size": 9,
+     "cpu_s": 6.5,
+     "right": true
     }
    },
    "witness": "(sub 0 (foldl (lam a (lam b (add (add b (gcd a b)) a))) 0 xs))"
@@ -62,6 +110,22 @@
      "program": "(neg (sum (map (lam x (mod x (mul 3 3))) xs)))",
      "size": 8,
      "cpu_s": 4.48,
+     "right": true
+    },
+    "Own": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(neg (sum (map (lam x (mod x (mul 3 3))) xs)))",
+     "size": 4,
+     "cpu_s": 5.59,
+     "right": true
+    },
+    "Sham": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(neg (sum (map (lam x (mod x (mul 3 3))) xs)))",
+     "size": 8,
+     "cpu_s": 5.92,
      "right": true
     }
    },
@@ -79,6 +143,22 @@
      "size": 9,
      "cpu_s": 4.5,
      "right": true
+    },
+    "Own": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(add (foldl (lam a (lam b (sub (gcd a b) a))) 0 xs) 1)",
+     "size": 5,
+     "cpu_s": 5.09,
+     "right": true
+    },
+    "Sham": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(add (foldl (lam a (lam b (sub (gcd a b) a))) 0 xs) 1)",
+     "size": 9,
+     "cpu_s": 4.83,
+     "right": true
     }
    },
    "witness": "(add 1 (foldl (lam a (lam b (sub (gcd 0 (gcd a b)) a))) 0 xs))"
@@ -94,6 +174,22 @@
      "program": "(foldl (lam a (lam b (add a b))) 0 (scanl (lam a (lam b (add a (add b (gcd a b))))) 0 xs))",
      "size": 14,
      "cpu_s": 40.17,
+     "right": true
+    },
+    "Own": {
+     "status": "HIT",
+     "phase": 3,
+     "program": "(foldl (lam a (lam b (add a b))) 0 (scanl (lam a (lam b (add (add b (gcd a b)) a))) 0 xs))",
+     "size": 9,
+     "cpu_s": 40.03,
+     "right": true
+    },
+    "Sham": {
+     "status": "HIT",
+     "phase": 3,
+     "program": "(foldl (lam a (lam b (add a b))) 0 (scanl (lam a (lam b (add a (add b (gcd a b))))) 0 xs))",
+     "size": 14,
+     "cpu_s": 40.02,
      "right": true
     }
    },
@@ -111,6 +207,22 @@
      "size": 8,
      "cpu_s": 15.45,
      "right": true
+    },
+    "Own": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(mod (add (head xs) (head xs)) (mul 3 3))",
+     "size": 6,
+     "cpu_s": 17.11,
+     "right": true
+    },
+    "Sham": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(mod (add (head xs) (head xs)) (mul 3 3))",
+     "size": 8,
+     "cpu_s": 17.16,
+     "right": true
     }
    },
    "witness": "(head (map (lam x (mod x (pow 3 2))) (map (lam x (add x x)) xs)))"
@@ -126,6 +238,22 @@
      "program": "(add (head xs) (mul (head xs) 3))",
      "size": 6,
      "cpu_s": 4.59,
+     "right": false
+    },
+    "Own": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(add (add (head xs) (head xs)) (add (head xs) (head xs)))",
+     "size": 4,
+     "cpu_s": 5.53,
+     "right": false
+    },
+    "Sham": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(add (head xs) (mul (head xs) 3))",
+     "size": 6,
+     "cpu_s": 5.7,
      "right": false
     }
    },
@@ -143,6 +271,22 @@
      "size": 16,
      "cpu_s": 4.69,
      "right": false
+    },
+    "Own": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(sub (pow 0 (mod (last xs) (mul 3 3))) (add (mod (last xs) (mul 3 3)) (mod (last xs) (mul 3 3))))",
+     "size": 8,
+     "cpu_s": 5.8,
+     "right": true
+    },
+    "Sham": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(sub (pow 0 (add 3 (div (last xs) 3))) (mul 2 (mod (last xs) (mul 3 3))))",
+     "size": 16,
+     "cpu_s": 5.89,
+     "right": false
     }
    },
    "witness": "(sub (pow 0 (last (map (lam x (mod x (pow 3 2))) xs))) (mul (last (map (lam x (mod x (pow 3 2))) xs)) 2))"
@@ -158,6 +302,22 @@
      "program": "(foldl (lam a (lam b (add a (add b (gcd a b))))) 0 (filter (lam x (lt 1 (div x 3))) xs))",
      "size": 15,
      "cpu_s": 37.38,
+     "right": true
+    },
+    "Own": {
+     "status": "HIT",
+     "phase": 2,
+     "program": "(foldl (lam a (lam b (add (add (if (lt 0 b) b (mod b (mul 3 3))) (gcd a (if (lt 0 b) b (mod b (mul 3 3))))) a))) 0 (filter (lam x (lt 1 (div x 3))) xs))",
+     "size": 5,
+     "cpu_s": 40.03,
+     "right": true
+    },
+    "Sham": {
+     "status": "HIT",
+     "phase": 2,
+     "program": "(foldl (lam a (lam b (add a (add b (gcd a b))))) 0 (filter (lam x (lt 1 (div x 3))) xs))",
+     "size": 15,
+     "cpu_s": 40.08,
      "right": true
     }
    },
@@ -175,6 +335,22 @@
      "size": 9,
      "cpu_s": 4.48,
      "right": false
+    },
+    "Own": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(add (foldl (lam a (lam b (sub (gcd a b) a))) 0 xs) (foldl (lam a (lam b (sub (gcd a b) a))) 0 xs))",
+     "size": 4,
+     "cpu_s": 5.2,
+     "right": false
+    },
+    "Sham": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(add (foldl (lam a (lam b (sub (gcd a b) a))) 0 xs) (foldl (lam a (lam b (sub (gcd a b) a))) 0 xs))",
+     "size": 9,
+     "cpu_s": 5.19,
+     "right": false
     }
    },
    "witness": "(foldl (lam a (lam b (sub (gcd 0 (gcd a b)) a))) 0 (map (lam x (sub (pow 0 x) (mul x 2))) xs))"
@@ -190,6 +366,22 @@
      "program": "(foldl (lam a (lam b (sub (gcd a b) a))) 1 (filter (lam x (lt 1 (div x 3))) xs))",
      "size": 13,
      "cpu_s": 40.02,
+     "right": true
+    },
+    "Own": {
+     "status": "HIT",
+     "phase": 2,
+     "program": "(foldl (lam a (lam b (sub (gcd a b) a))) 1 (filter (lam x (lt 1 (div x 3))) xs))",
+     "size": 5,
+     "cpu_s": 40.12,
+     "right": true
+    },
+    "Sham": {
+     "status": "HIT",
+     "phase": 2,
+     "program": "(foldl (lam a (lam b (sub (gcd a b) a))) 1 (filter (lam x (lt 1 (div x 3))) xs))",
+     "size": 13,
+     "cpu_s": 40.14,
      "right": true
     }
    },
@@ -215,6 +407,22 @@
      "size": 4,
      "cpu_s": 9.11,
      "right": true
+    },
+    "Own": {
+     "status": "HIT",
+     "phase": 1,
+     "program": "(mod (foldl (lam a (lam b (add (add b (gcd a b)) a))) 0 xs) (mul 3 3))",
+     "size": 4,
+     "cpu_s": 9.31,
+     "right": true
+    },
+    "Sham": {
+     "status": "CAP",
+     "phase": 2,
+     "program": null,
+     "size": null,
+     "cpu_s": 40.02,
+     "right": false
     }
    },
    "witness": "(mod (foldl (lam a (lam b (add (add b (gcd a b)) a))) 0 xs) (pow 3 2))"
@@ -239,6 +447,22 @@
      "size": 8,
      "cpu_s": 16.73,
      "right": true
+    },
+    "Own": {
+     "status": "HIT",
+     "phase": 2,
+     "program": "(sum (map (lam x (sub (pow 0 x) (add x x))) (map (lam x (mod x (mul 3 3))) xs)))",
+     "size": 11,
+     "cpu_s": 21.39,
+     "right": true
+    },
+    "Sham": {
+     "status": "CAP",
+     "phase": 3,
+     "program": null,
+     "size": null,
+     "cpu_s": 40.03,
+     "right": false
     }
    },
    "witness": "(sum (map (lam x (sub (pow 0 (mod x (pow 3 2))) (mul (mod x (pow 3 2)) 2))) xs))"
@@ -255,6 +479,22 @@
      "size": 13,
      "cpu_s": 40.36,
      "right": true
+    },
+    "Own": {
+     "status": "HIT",
+     "phase": 3,
+     "program": "(foldl (lam a (lam b (sub (pow 0 b) (add b b)))) 0 (scanl (lam a (lam b (sub (gcd a b) a))) 1 xs))",
+     "size": 13,
+     "cpu_s": 40.02,
+     "right": true
+    },
+    "Sham": {
+     "status": "CAP",
+     "phase": 3,
+     "program": null,
+     "size": null,
+     "cpu_s": 40.03,
+     "right": false
     }
    },
    "witness": "(sub (pow 0 (foldl (lam a (lam b (sub (gcd 0 (gcd a b)) a))) 1 xs)) (mul (foldl (lam a (lam b (sub (gcd 0 (gcd a b)) a))) 1 xs) 2))"

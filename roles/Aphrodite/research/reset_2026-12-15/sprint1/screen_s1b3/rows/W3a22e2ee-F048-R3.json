@@ -1,0 +1,21 @@
+{
+ "world": "W3a22e2ee",
+ "family_id": "W3a22e2ee-F048-R3",
+ "rung": "R3",
+ "witness": "(mod (foldl (lam a (lam b (gcd (sub (sub a b) b) 0))) 0 xs) (pow 3 2))",
+ "long": {
+  "status": "HIT",
+  "phase": 4,
+  "program": "(mod (gcd (foldl (lam a (lam b (add b (sub b (gcd a a))))) 0 xs) (foldl (lam a (lam b (add b (sub b (gcd a a))))) 0 xs)) (mul 3 3))",
+  "size": 15,
+  "cpu_s": 192.03,
+  "right": true
+ },
+ "steps": {
+  "maps": 15,
+  "scans": 11,
+  "outer_fold": 3,
+  "outer_agg": 3
+ },
+ "exhausted": []
+}

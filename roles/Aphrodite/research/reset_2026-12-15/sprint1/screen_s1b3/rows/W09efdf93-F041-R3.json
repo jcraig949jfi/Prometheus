@@ -1,0 +1,24 @@
+{
+ "world": "W09efdf93",
+ "family_id": "W09efdf93-F041-R3",
+ "rung": "R3",
+ "witness": "(sum (map (lam x (add 0 (mul (div (mod (add 1 x) (mul 3 3)) 3) (mod (add 1 x) (mul 3 3))))) xs))",
+ "long": {
+  "status": "HIT",
+  "phase": 4,
+  "program": "(foldl (lam a (lam b (add a (mul b (div b 3))))) 0 (map (lam x (mod (add x 1) (mul 3 3))) xs))",
+  "size": 17,
+  "cpu_s": 690.08,
+  "right": true
+ },
+ "steps": {
+  "maps": 7847,
+  "scans": 2747,
+  "outer_fold": 47,
+  "outer_agg": 28
+ },
+ "exhausted": [
+  "outer_agg",
+  "outer_fold"
+ ]
+}

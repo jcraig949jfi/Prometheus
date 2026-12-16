@@ -1,0 +1,24 @@
+{
+ "world": "W0321d83c",
+ "family_id": "W0321d83c-F028-R2",
+ "rung": "R2",
+ "witness": "(foldl (lam a (lam b (gcd (mul b b) (mul b a)))) 0 (scanl (lam a (lam b (gcd (mul b b) (mul b a)))) 0 xs))",
+ "long": {
+  "status": "HIT",
+  "phase": 4,
+  "program": "(foldl (lam a (lam b (mul (gcd a b) (gcd b b)))) 0 (scanl (lam a (lam b (mul b (gcd a b)))) 0 xs))",
+  "size": 17,
+  "cpu_s": 344.38,
+  "right": true
+ },
+ "steps": {
+  "maps": 642,
+  "scans": 369,
+  "outer_fold": 47,
+  "outer_agg": 28
+ },
+ "exhausted": [
+  "outer_agg",
+  "outer_fold"
+ ]
+}

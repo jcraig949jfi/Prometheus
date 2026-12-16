@@ -1,0 +1,24 @@
+{
+ "world": "W09efdf93",
+ "family_id": "W09efdf93-F039-R3",
+ "rung": "R3",
+ "witness": "(foldl (lam a (lam b (add (mul (mod (add 1 b) (mul 3 3)) a) (gcd 1 1)))) 1 xs)",
+ "long": {
+  "status": "CAP",
+  "phase": 4,
+  "program": null,
+  "size": null,
+  "cpu_s": 1500.05,
+  "right": false
+ },
+ "steps": {
+  "maps": 11070,
+  "scans": 5626,
+  "outer_fold": 62,
+  "outer_agg": 37
+ },
+ "exhausted": [
+  "outer_agg",
+  "outer_fold"
+ ]
+}

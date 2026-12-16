@@ -1,0 +1,23 @@
+{
+ "world": "W483b8c31",
+ "family_id": "W483b8c31-F044-R3",
+ "rung": "R3",
+ "witness": "(add 2 (mul (foldl (lam a (lam b (sub (gcd b a) (mul b b)))) 1 xs) (foldl (lam a (lam b (sub (gcd b a) (mul b b)))) 1 xs)))",
+ "long": {
+  "status": "HIT",
+  "phase": 4,
+  "program": "(add 2 (mul (foldl (lam a (lam b (sub (mul b b) (gcd a b)))) 1 xs) (foldl (lam a (lam b (sub (mul b b) (gcd a b)))) 1 xs)))",
+  "size": 13,
+  "cpu_s": 106.09,
+  "right": true
+ },
+ "steps": {
+  "maps": 95,
+  "scans": 66,
+  "outer_fold": 30,
+  "outer_agg": 27
+ },
+ "exhausted": [
+  "outer_agg"
+ ]
+}

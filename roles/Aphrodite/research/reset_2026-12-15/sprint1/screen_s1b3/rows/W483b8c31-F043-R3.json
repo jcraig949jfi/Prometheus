@@ -1,0 +1,24 @@
+{
+ "world": "W483b8c31",
+ "family_id": "W483b8c31-F043-R3",
+ "rung": "R3",
+ "witness": "(foldl (lam a (lam b (sub (gcd (div (div (add b b) 3) 3) a) (mul (div (div (add b b) 3) 3) (div (div (add b b) 3) 3))))) 1 xs)",
+ "long": {
+  "status": "CAP",
+  "phase": 4,
+  "program": null,
+  "size": null,
+  "cpu_s": 1500.06,
+  "right": false
+ },
+ "steps": {
+  "maps": 6266,
+  "scans": 4240,
+  "outer_fold": 48,
+  "outer_agg": 26
+ },
+ "exhausted": [
+  "outer_agg",
+  "outer_fold"
+ ]
+}

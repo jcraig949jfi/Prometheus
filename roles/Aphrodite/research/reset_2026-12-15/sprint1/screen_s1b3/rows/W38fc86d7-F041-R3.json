@@ -1,0 +1,24 @@
+{
+ "world": "W38fc86d7",
+ "family_id": "W38fc86d7-F041-R3",
+ "rung": "R3",
+ "witness": "(foldl (lam a (lam b (sub (sub a (gcd (mod (neg b) (pow 2 3)) a)) 2))) 1 xs)",
+ "long": {
+  "status": "HIT",
+  "phase": 4,
+  "program": "(foldl (lam a (lam b (sub a (add 2 (gcd a b))))) 1 (map (lam x (mod x (neg (pow 2 3)))) xs))",
+  "size": 16,
+  "cpu_s": 462.28,
+  "right": true
+ },
+ "steps": {
+  "maps": 1034,
+  "scans": 712,
+  "outer_fold": 44,
+  "outer_agg": 25
+ },
+ "exhausted": [
+  "outer_agg",
+  "outer_fold"
+ ]
+}

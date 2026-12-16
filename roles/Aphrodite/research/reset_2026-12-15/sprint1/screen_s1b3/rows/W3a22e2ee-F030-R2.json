@@ -1,0 +1,24 @@
+{
+ "world": "W3a22e2ee",
+ "family_id": "W3a22e2ee-F030-R2",
+ "rung": "R2",
+ "witness": "(sum (map (lam x (pow (gcd (pow (gcd x 2) (sub x 1)) 2) (sub (pow (gcd x 2) (sub x 1)) 1))) xs))",
+ "long": {
+  "status": "CAP",
+  "phase": 4,
+  "program": null,
+  "size": null,
+  "cpu_s": 1500.14,
+  "right": false
+ },
+ "steps": {
+  "maps": 1919,
+  "scans": 1422,
+  "outer_fold": 47,
+  "outer_agg": 26
+ },
+ "exhausted": [
+  "outer_agg",
+  "outer_fold"
+ ]
+}
