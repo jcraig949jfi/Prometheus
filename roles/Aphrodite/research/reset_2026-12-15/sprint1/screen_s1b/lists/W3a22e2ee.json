@@ -1,0 +1,1417 @@
+{
+ "world": "W3a22e2ee",
+ "n_tasks": 5,
+ "cpu_s": 16.9,
+ "solutions": {
+  "W3a22e2ee-F045-R3": [
+   [
+    10,
+    "(map (lam x (mod (pow (gcd x 2) (sub x 1)) (mul 3 3))) xs)"
+   ]
+  ],
+  "W3a22e2ee-F046-R3": [
+   [
+    12,
+    "(scanl (lam a (lam b (gcd 0 (sub a (add b b))))) 0 (filter (lam x (lt 1 (sub x 3))) xs))"
+   ],
+   [
+    12,
+    "(scanl (lam a (lam b (mul (pow (neg 1) (pow 1 a)) (sub a (add (gcd 0 b) (gcd 0 b)))))) 0 (filter (lam x (lt 1 (sub x 3))) xs))"
+   ],
+   [
+    12,
+    "(scanl (lam a (lam b (mul (pow (neg 1) (pow 1 a)) (sub a (add b b))))) 0 (filter (lam x (lt 1 (sub x 3))) xs))"
+   ]
+  ],
+  "W3a22e2ee-F049-R3": [
+   [
+    10,
+    "(scanl (lam a (lam b (mul (add a 3) (gcd 0 b)))) 0 (filter (lam x (lt 2 x)) xs))"
+   ]
+  ],
+  "W3a22e2ee-F051-R3": [
+   [
+    17,
+    "(scanl (lam a (lam b (if (lt (pow (neg 2) b) b) (gcd 0 (sub a 2)) (gcd 0 (sub a (pow (neg 2) b)))))) 0 xs)"
+   ],
+   [
+    17,
+    "(scanl (lam a (lam b (if (lt b (pow (neg 2) b)) (gcd 0 (sub a (pow (neg 2) b))) (gcd 0 (sub a 2))))) 0 xs)"
+   ]
+  ],
+  "W3a22e2ee-F054-R3": [
+   [
+    6,
+    "(scanl (lam a (lam b (mul (add a 3) (mod (mod b (mul 3 3)) (mul 3 3))))) 1 xs)"
+   ],
+   [
+    6,
+    "(scanl (lam a (lam b (mul (add a 3) (mod b (mul 3 3))))) 1 xs)"
+   ]
+  ]
+ },
+ "ranked": [
+  {
+   "score": 10,
+   "support": 1,
+   "type": "I",
+   "arity": 1,
+   "term": [
+    "mod",
+    [
+     "pow",
+     [
+      "gcd",
+      [
+       "var",
+       0
+      ],
+      [
+       "int",
+       2
+      ]
+     ],
+     [
+      "sub",
+      [
+       "var",
+       0
+      ],
+      [
+       "int",
+       1
+      ]
+     ]
+    ],
+    [
+     "mul",
+     [
+      "int",
+      3
+     ],
+     [
+      "int",
+      3
+     ]
+    ]
+   ],
+   "text": "(lam x (mod (pow (gcd x 2) (sub x 1)) (mul 3 3)))"
+  },
+  {
+   "score": 8,
+   "support": 2,
+   "type": "I",
+   "arity": 1,
+   "term": [
+    "mod",
+    [
+     "var",
+     0
+    ],
+    [
+     "mul",
+     [
+      "int",
+      3
+     ],
+     [
+      "int",
+      3
+     ]
+    ]
+   ],
+   "text": "(lam x (mod x (mul 3 3)))"
+  },
+  {
+   "score": 6,
+   "support": 3,
+   "type": "I",
+   "arity": 1,
+   "term": [
+    "gcd",
+    [
+     "int",
+     0
+    ],
+    [
+     "var",
+     0
+    ]
+   ],
+   "text": "(lam x (gcd 0 x))"
+  },
+  {
+   "score": 6,
+   "support": 1,
+   "type": "I",
+   "arity": 1,
+   "term": [
+    "add",
+    [
+     "gcd",
+     [
+      "int",
+      0
+     ],
+     [
+      "var",
+      0
+     ]
+    ],
+    [
+     "gcd",
+     [
+      "int",
+      0
+     ],
+     [
+      "var",
+      0
+     ]
+    ]
+   ],
+   "text": "(lam x (add (gcd 0 x) (gcd 0 x)))"
+  },
+  {
+   "score": 5,
+   "support": 1,
+   "type": "B",
+   "arity": 1,
+   "term": [
+    "lt",
+    [
+     "pow",
+     [
+      "neg",
+      [
+       "int",
+       2
+      ]
+     ],
+     [
+      "var",
+      0
+     ]
+    ],
+    [
+     "var",
+     0
+    ]
+   ],
+   "text": "(lam x (lt (pow (neg 2) x) x))"
+  },
+  {
+   "score": 5,
+   "support": 1,
+   "type": "B",
+   "arity": 1,
+   "term": [
+    "lt",
+    [
+     "var",
+     0
+    ],
+    [
+     "pow",
+     [
+      "neg",
+      [
+       "int",
+       2
+      ]
+     ],
+     [
+      "var",
+      0
+     ]
+    ]
+   ],
+   "text": "(lam x (lt x (pow (neg 2) x)))"
+  },
+  {
+   "score": 4,
+   "support": 1,
+   "type": "B",
+   "arity": 1,
+   "term": [
+    "lt",
+    [
+     "int",
+     1
+    ],
+    [
+     "sub",
+     [
+      "var",
+      0
+     ],
+     [
+      "int",
+      3
+     ]
+    ]
+   ],
+   "text": "(lam x (lt 1 (sub x 3)))"
+  },
+  {
+   "score": 9,
+   "support": 1,
+   "type": "I",
+   "arity": 2,
+   "term": [
+    "mul",
+    [
+     "pow",
+     [
+      "neg",
+      [
+       "int",
+       1
+      ]
+     ],
+     [
+      "pow",
+      [
+       "int",
+       1
+      ],
+      [
+       "var",
+       1
+      ]
+     ]
+    ],
+    [
+     "sub",
+     [
+      "var",
+      1
+     ],
+     [
+      "var",
+      0
+     ]
+    ]
+   ],
+   "text": "(lam a (lam b (mul (pow (neg 1) (pow 1 a)) (sub a b))))"
+  },
+  {
+   "score": 8,
+   "support": 2,
+   "type": "I",
+   "arity": 2,
+   "term": [
+    "gcd",
+    [
+     "int",
+     0
+    ],
+    [
+     "sub",
+     [
+      "var",
+      1
+     ],
+     [
+      "var",
+      0
+     ]
+    ]
+   ],
+   "text": "(lam a (lam b (gcd 0 (sub a b))))"
+  },
+  {
+   "score": 8,
+   "support": 2,
+   "type": "I",
+   "arity": 2,
+   "term": [
+    "mul",
+    [
+     "add",
+     [
+      "var",
+      1
+     ],
+     [
+      "int",
+      3
+     ]
+    ],
+    [
+     "var",
+     0
+    ]
+   ],
+   "text": "(lam a (lam b (mul (add a 3) b)))"
+  },
+  {
+   "score": 6,
+   "support": 1,
+   "type": "I",
+   "arity": 1,
+   "term": [
+    "pow",
+    [
+     "gcd",
+     [
+      "var",
+      0
+     ],
+     [
+      "int",
+      2
+     ]
+    ],
+    [
+     "sub",
+     [
+      "var",
+      0
+     ],
+     [
+      "int",
+      1
+     ]
+    ]
+   ],
+   "text": "(lam x (pow (gcd x 2) (sub x 1)))"
+  },
+  {
+   "score": 5,
+   "support": 1,
+   "type": "I",
+   "arity": 1,
+   "term": [
+    "pow",
+    [
+     "neg",
+     [
+      "int",
+      1
+     ]
+    ],
+    [
+     "pow",
+     [
+      "int",
+      1
+     ],
+     [
+      "var",
+      0
+     ]
+    ]
+   ],
+   "text": "(lam x (pow (neg 1) (pow 1 x)))"
+  },
+  {
+   "score": 4,
+   "support": 2,
+   "type": "I",
+   "arity": 1,
+   "term": [
+    "add",
+    [
+     "var",
+     0
+    ],
+    [
+     "int",
+     3
+    ]
+   ],
+   "text": "(lam x (add x 3))"
+  },
+  {
+   "score": 4,
+   "support": 1,
+   "type": "I",
+   "arity": 1,
+   "term": [
+    "gcd",
+    [
+     "int",
+     0
+    ],
+    [
+     "sub",
+     [
+      "var",
+      0
+     ],
+     [
+      "int",
+      2
+     ]
+    ]
+   ],
+   "text": "(lam x (gcd 0 (sub x 2)))"
+  },
+  {
+   "score": 3,
+   "support": 1,
+   "type": "I",
+   "arity": 1,
+   "term": [
+    "pow",
+    [
+     "neg",
+     [
+      "int",
+      1
+     ]
+    ],
+    [
+     "var",
+     0
+    ]
+   ],
+   "text": "(lam x (pow (neg 1) x))"
+  },
+  {
+   "score": 3,
+   "support": 1,
+   "type": "I",
+   "arity": 1,
+   "term": [
+    "pow",
+    [
+     "neg",
+     [
+      "int",
+      2
+     ]
+    ],
+    [
+     "var",
+     0
+    ]
+   ],
+   "text": "(lam x (pow (neg 2) x))"
+  },
+  {
+   "score": 2,
+   "support": 1,
+   "type": "I",
+   "arity": 1,
+   "term": [
+    "add",
+    [
+     "var",
+     0
+    ],
+    [
+     "var",
+     0
+    ]
+   ],
+   "text": "(lam x (add x x))"
+  },
+  {
+   "score": 2,
+   "support": 1,
+   "type": "I",
+   "arity": 1,
+   "term": [
+    "gcd",
+    [
+     "var",
+     0
+    ],
+    [
+     "int",
+     2
+    ]
+   ],
+   "text": "(lam x (gcd x 2))"
+  },
+  {
+   "score": 2,
+   "support": 1,
+   "type": "I",
+   "arity": 1,
+   "term": [
+    "pow",
+    [
+     "int",
+     1
+    ],
+    [
+     "var",
+     0
+    ]
+   ],
+   "text": "(lam x (pow 1 x))"
+  },
+  {
+   "score": 2,
+   "support": 1,
+   "type": "I",
+   "arity": 1,
+   "term": [
+    "sub",
+    [
+     "var",
+     0
+    ],
+    [
+     "int",
+     1
+    ]
+   ],
+   "text": "(lam x (sub x 1))"
+  },
+  {
+   "score": 2,
+   "support": 1,
+   "type": "I",
+   "arity": 1,
+   "term": [
+    "sub",
+    [
+     "var",
+     0
+    ],
+    [
+     "int",
+     2
+    ]
+   ],
+   "text": "(lam x (sub x 2))"
+  },
+  {
+   "score": 2,
+   "support": 1,
+   "type": "I",
+   "arity": 1,
+   "term": [
+    "sub",
+    [
+     "var",
+     0
+    ],
+    [
+     "int",
+     3
+    ]
+   ],
+   "text": "(lam x (sub x 3))"
+  },
+  {
+   "score": 2,
+   "support": 1,
+   "type": "B",
+   "arity": 1,
+   "term": [
+    "lt",
+    [
+     "int",
+     1
+    ],
+    [
+     "var",
+     0
+    ]
+   ],
+   "text": "(lam x (lt 1 x))"
+  },
+  {
+   "score": 2,
+   "support": 1,
+   "type": "B",
+   "arity": 1,
+   "term": [
+    "lt",
+    [
+     "int",
+     2
+    ],
+    [
+     "var",
+     0
+    ]
+   ],
+   "text": "(lam x (lt 2 x))"
+  },
+  {
+   "score": 19,
+   "support": 1,
+   "type": "I",
+   "arity": 2,
+   "term": [
+    "if",
+    [
+     "lt",
+     [
+      "pow",
+      [
+       "neg",
+       [
+        "int",
+        2
+       ]
+      ],
+      [
+       "var",
+       0
+      ]
+     ],
+     [
+      "var",
+      0
+     ]
+    ],
+    [
+     "gcd",
+     [
+      "int",
+      0
+     ],
+     [
+      "sub",
+      [
+       "var",
+       1
+      ],
+      [
+       "int",
+       2
+      ]
+     ]
+    ],
+    [
+     "gcd",
+     [
+      "int",
+      0
+     ],
+     [
+      "sub",
+      [
+       "var",
+       1
+      ],
+      [
+       "pow",
+       [
+        "neg",
+        [
+         "int",
+         2
+        ]
+       ],
+       [
+        "var",
+        0
+       ]
+      ]
+     ]
+    ]
+   ],
+   "text": "(lam a (lam b (if (lt (pow (neg 2) b) b) (gcd 0 (sub a 2)) (gcd 0 (sub a (pow (neg 2) b))))))"
+  },
+  {
+   "score": 15,
+   "support": 1,
+   "type": "I",
+   "arity": 2,
+   "term": [
+    "mul",
+    [
+     "pow",
+     [
+      "neg",
+      [
+       "int",
+       1
+      ]
+     ],
+     [
+      "pow",
+      [
+       "int",
+       1
+      ],
+      [
+       "var",
+       1
+      ]
+     ]
+    ],
+    [
+     "sub",
+     [
+      "var",
+      1
+     ],
+     [
+      "add",
+      [
+       "gcd",
+       [
+        "int",
+        0
+       ],
+       [
+        "var",
+        0
+       ]
+      ],
+      [
+       "gcd",
+       [
+        "int",
+        0
+       ],
+       [
+        "var",
+        0
+       ]
+      ]
+     ]
+    ]
+   ],
+   "text": "(lam a (lam b (mul (pow (neg 1) (pow 1 a)) (sub a (add (gcd 0 b) (gcd 0 b))))))"
+  },
+  {
+   "score": 11,
+   "support": 1,
+   "type": "I",
+   "arity": 2,
+   "term": [
+    "mul",
+    [
+     "pow",
+     [
+      "neg",
+      [
+       "int",
+       1
+      ]
+     ],
+     [
+      "pow",
+      [
+       "int",
+       1
+      ],
+      [
+       "var",
+       1
+      ]
+     ]
+    ],
+    [
+     "sub",
+     [
+      "var",
+      1
+     ],
+     [
+      "add",
+      [
+       "var",
+       0
+      ],
+      [
+       "var",
+       0
+      ]
+     ]
+    ]
+   ],
+   "text": "(lam a (lam b (mul (pow (neg 1) (pow 1 a)) (sub a (add b b)))))"
+  },
+  {
+   "score": 8,
+   "support": 1,
+   "type": "I",
+   "arity": 2,
+   "term": [
+    "mul",
+    [
+     "add",
+     [
+      "var",
+      1
+     ],
+     [
+      "int",
+      3
+     ]
+    ],
+    [
+     "mod",
+     [
+      "var",
+      0
+     ],
+     [
+      "mul",
+      [
+       "int",
+       3
+      ],
+      [
+       "int",
+       3
+      ]
+     ]
+    ]
+   ],
+   "text": "(lam a (lam b (mul (add a 3) (mod b (mul 3 3)))))"
+  },
+  {
+   "score": 6,
+   "support": 1,
+   "type": "I",
+   "arity": 2,
+   "term": [
+    "gcd",
+    [
+     "int",
+     0
+    ],
+    [
+     "sub",
+     [
+      "var",
+      1
+     ],
+     [
+      "add",
+      [
+       "var",
+       0
+      ],
+      [
+       "var",
+       0
+      ]
+     ]
+    ]
+   ],
+   "text": "(lam a (lam b (gcd 0 (sub a (add b b)))))"
+  },
+  {
+   "score": 6,
+   "support": 1,
+   "type": "I",
+   "arity": 2,
+   "term": [
+    "mul",
+    [
+     "add",
+     [
+      "var",
+      1
+     ],
+     [
+      "int",
+      3
+     ]
+    ],
+    [
+     "gcd",
+     [
+      "int",
+      0
+     ],
+     [
+      "var",
+      0
+     ]
+    ]
+   ],
+   "text": "(lam a (lam b (mul (add a 3) (gcd 0 b))))"
+  },
+  {
+   "score": 8,
+   "support": 1,
+   "type": "I",
+   "arity": 2,
+   "term": [
+    "sub",
+    [
+     "var",
+     1
+    ],
+    [
+     "add",
+     [
+      "gcd",
+      [
+       "int",
+       0
+      ],
+      [
+       "var",
+       0
+      ]
+     ],
+     [
+      "gcd",
+      [
+       "int",
+       0
+      ],
+      [
+       "var",
+       0
+      ]
+     ]
+    ]
+   ],
+   "text": "(lam a (lam b (sub a (add (gcd 0 b) (gcd 0 b)))))"
+  },
+  {
+   "score": 7,
+   "support": 1,
+   "type": "I",
+   "arity": 2,
+   "term": [
+    "gcd",
+    [
+     "int",
+     0
+    ],
+    [
+     "sub",
+     [
+      "var",
+      1
+     ],
+     [
+      "pow",
+      [
+       "neg",
+       [
+        "int",
+        2
+       ]
+      ],
+      [
+       "var",
+       0
+      ]
+     ]
+    ]
+   ],
+   "text": "(lam a (lam b (gcd 0 (sub a (pow (neg 2) b)))))"
+  },
+  {
+   "score": 6,
+   "support": 1,
+   "type": "I",
+   "arity": 2,
+   "term": [
+    "mul",
+    [
+     "var",
+     1
+    ],
+    [
+     "mod",
+     [
+      "var",
+      0
+     ],
+     [
+      "mul",
+      [
+       "int",
+       3
+      ],
+      [
+       "int",
+       3
+      ]
+     ]
+    ]
+   ],
+   "text": "(lam a (lam b (mul a (mod b (mul 3 3)))))"
+  },
+  {
+   "score": 5,
+   "support": 1,
+   "type": "I",
+   "arity": 2,
+   "term": [
+    "sub",
+    [
+     "var",
+     1
+    ],
+    [
+     "pow",
+     [
+      "neg",
+      [
+       "int",
+       2
+      ]
+     ],
+     [
+      "var",
+      0
+     ]
+    ]
+   ],
+   "text": "(lam a (lam b (sub a (pow (neg 2) b))))"
+  },
+  {
+   "score": 4,
+   "support": 2,
+   "type": "I",
+   "arity": 2,
+   "term": [
+    "sub",
+    [
+     "var",
+     1
+    ],
+    [
+     "var",
+     0
+    ]
+   ],
+   "text": "(lam a (lam b (sub a b)))"
+  },
+  {
+   "score": 4,
+   "support": 1,
+   "type": "I",
+   "arity": 2,
+   "term": [
+    "mul",
+    [
+     "var",
+     1
+    ],
+    [
+     "gcd",
+     [
+      "int",
+      0
+     ],
+     [
+      "var",
+      0
+     ]
+    ]
+   ],
+   "text": "(lam a (lam b (mul a (gcd 0 b))))"
+  },
+  {
+   "score": 4,
+   "support": 1,
+   "type": "I",
+   "arity": 2,
+   "term": [
+    "sub",
+    [
+     "var",
+     1
+    ],
+    [
+     "add",
+     [
+      "var",
+      0
+     ],
+     [
+      "var",
+      0
+     ]
+    ]
+   ],
+   "text": "(lam a (lam b (sub a (add b b))))"
+  }
+ ],
+ "partial": [
+  [
+   0.4898,
+   2,
+   "I",
+   [
+    "gcd",
+    [
+     "int",
+     0
+    ],
+    [
+     "sub",
+     [
+      "var",
+      1
+     ],
+     [
+      "pow",
+      [
+       "int",
+       2
+      ],
+      [
+       "var",
+       0
+      ]
+     ]
+    ]
+   ]
+  ],
+  [
+   0.4082,
+   2,
+   "I",
+   [
+    "sub",
+    [
+     "var",
+     1
+    ],
+    [
+     "mul",
+     [
+      "int",
+      2
+     ],
+     [
+      "pow",
+      [
+       "int",
+       1
+      ],
+      [
+       "var",
+       0
+      ]
+     ]
+    ]
+   ]
+  ],
+  [
+   0.4082,
+   2,
+   "I",
+   [
+    "sub",
+    [
+     "var",
+     1
+    ],
+    [
+     "mod",
+     [
+      "pow",
+      [
+       "int",
+       2
+      ],
+      [
+       "var",
+       0
+      ]
+     ],
+     [
+      "int",
+      3
+     ]
+    ]
+   ]
+  ],
+  [
+   0.3673,
+   2,
+   "I",
+   [
+    "sub",
+    [
+     "var",
+     1
+    ],
+    [
+     "mod",
+     [
+      "pow",
+      [
+       "int",
+       2
+      ],
+      [
+       "var",
+       0
+      ]
+     ],
+     [
+      "var",
+      0
+     ]
+    ]
+   ]
+  ],
+  [
+   0.3469,
+   2,
+   "I",
+   [
+    "if",
+    [
+     "lt",
+     [
+      "var",
+      1
+     ],
+     [
+      "var",
+      0
+     ]
+    ],
+    [
+     "int",
+     2
+    ],
+    [
+     "var",
+     1
+    ]
+   ]
+  ],
+  [
+   0.3469,
+   2,
+   "I",
+   [
+    "if",
+    [
+     "lt",
+     [
+      "var",
+      0
+     ],
+     [
+      "int",
+      0
+     ]
+    ],
+    [
+     "var",
+     1
+    ],
+    [
+     "int",
+     2
+    ]
+   ]
+  ],
+  [
+   0.3469,
+   2,
+   "I",
+   [
+    "if",
+    [
+     "lt",
+     [
+      "var",
+      0
+     ],
+     [
+      "int",
+      1
+     ]
+    ],
+    [
+     "var",
+     1
+    ],
+    [
+     "int",
+     2
+    ]
+   ]
+  ],
+  [
+   0.3469,
+   2,
+   "I",
+   [
+    "if",
+    [
+     "lt",
+     [
+      "var",
+      0
+     ],
+     [
+      "int",
+      2
+     ]
+    ],
+    [
+     "var",
+     1
+    ],
+    [
+     "int",
+     2
+    ]
+   ]
+  ],
+  [
+   0.3469,
+   2,
+   "I",
+   [
+    "if",
+    [
+     "lt",
+     [
+      "var",
+      0
+     ],
+     [
+      "int",
+      3
+     ]
+    ],
+    [
+     "var",
+     1
+    ],
+    [
+     "int",
+     2
+    ]
+   ]
+  ],
+  [
+   0.3469,
+   2,
+   "I",
+   [
+    "if",
+    [
+     "lt",
+     [
+      "int",
+      3
+     ],
+     [
+      "var",
+      0
+     ]
+    ],
+    [
+     "int",
+     2
+    ],
+    [
+     "var",
+     1
+    ]
+   ]
+  ]
+ ],
+ "partial_cpu_s": 2.5
+}

@@ -7,3 +7,4 @@
 - 2026-12-15 18:26 PST. S1a finished: 66/66, 2.04 core-h, verdict STARVED (screen_s1a/RESULT.md). Next: build S1b, the deduction yield check, with "solve R2, keep every cut" as an added comparison.
 - 2026-12-16. SCREEN_S1B_PLAN.md written before any deduction code existed. Rules built on the three S1a worlds; gate read on the other nine.
 - 2026-12-16. S1b code frozen after the three development worlds (top 10 recovers 2.67 of 5; one ranking change made there, first ranking gave 1.67). The nine gate worlds have not been run or read at this commit.
+- 2026-12-16. S1b gate run once: PASS, 3.22 of 5 against shams 0.22 and 0.02 (screen_s1b/RESULT.md). New threat: the fast bank may let the no-memory rival solve the later tasks too. Next: S1b2, rival ceiling, before S1c.

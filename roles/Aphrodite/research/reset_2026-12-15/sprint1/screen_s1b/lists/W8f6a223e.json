@@ -1,0 +1,460 @@
+{
+ "world": "W8f6a223e",
+ "n_tasks": 3,
+ "cpu_s": 2.4,
+ "solutions": {
+  "W8f6a223e-F020-R2": [],
+  "W8f6a223e-F027-R3": [
+   [
+    16,
+    "(scanl (lam a (lam b (mul (add b (gcd a b)) b))) 0 (filter (lam x (lt x (add 2 3))) xs))"
+   ],
+   [
+    16,
+    "(scanl (lam a (lam b (mul b (add b (gcd a b))))) 0 (filter (lam x (lt x (add 2 3))) xs))"
+   ]
+  ],
+  "W8f6a223e-F031-R3": [
+   [
+    16,
+    "(scanl (lam a (lam b (mul (add b (gcd a b)) b))) 1 (filter (lam x (lt x (add 3 3))) xs))"
+   ],
+   [
+    16,
+    "(scanl (lam a (lam b (mul b (add b (gcd a b))))) 1 (filter (lam x (lt x (add 3 3))) xs))"
+   ]
+  ]
+ },
+ "ranked": [
+  {
+   "score": 4,
+   "support": 1,
+   "type": "B",
+   "arity": 1,
+   "term": [
+    "lt",
+    [
+     "var",
+     0
+    ],
+    [
+     "add",
+     [
+      "int",
+      2
+     ],
+     [
+      "int",
+      3
+     ]
+    ]
+   ],
+   "text": "(lam x (lt x (add 2 3)))"
+  },
+  {
+   "score": 4,
+   "support": 1,
+   "type": "B",
+   "arity": 1,
+   "term": [
+    "lt",
+    [
+     "var",
+     0
+    ],
+    [
+     "add",
+     [
+      "int",
+      3
+     ],
+     [
+      "int",
+      3
+     ]
+    ]
+   ],
+   "text": "(lam x (lt x (add 3 3)))"
+  },
+  {
+   "score": 12,
+   "support": 2,
+   "type": "I",
+   "arity": 2,
+   "term": [
+    "mul",
+    [
+     "add",
+     [
+      "var",
+      0
+     ],
+     [
+      "gcd",
+      [
+       "var",
+       1
+      ],
+      [
+       "var",
+       0
+      ]
+     ]
+    ],
+    [
+     "var",
+     0
+    ]
+   ],
+   "text": "(lam a (lam b (mul (add b (gcd a b)) b)))"
+  },
+  {
+   "score": 8,
+   "support": 2,
+   "type": "I",
+   "arity": 2,
+   "term": [
+    "add",
+    [
+     "var",
+     0
+    ],
+    [
+     "gcd",
+     [
+      "var",
+      1
+     ],
+     [
+      "var",
+      0
+     ]
+    ]
+   ],
+   "text": "(lam a (lam b (add b (gcd a b))))"
+  },
+  {
+   "score": 4,
+   "support": 2,
+   "type": "I",
+   "arity": 2,
+   "term": [
+    "gcd",
+    [
+     "var",
+     1
+    ],
+    [
+     "var",
+     0
+    ]
+   ],
+   "text": "(lam a (lam b (gcd a b)))"
+  }
+ ],
+ "partial": [
+  [
+   0.2647,
+   1,
+   "I",
+   [
+    "mul",
+    [
+     "var",
+     0
+    ],
+    [
+     "pow",
+     [
+      "var",
+      0
+     ],
+     [
+      "int",
+      3
+     ]
+    ]
+   ]
+  ],
+  [
+   0.2647,
+   1,
+   "I",
+   [
+    "mul",
+    [
+     "var",
+     0
+    ],
+    [
+     "pow",
+     [
+      "var",
+      0
+     ],
+     [
+      "gcd",
+      [
+       "var",
+       0
+      ],
+      [
+       "int",
+       3
+      ]
+     ]
+    ]
+   ]
+  ],
+  [
+   0.2647,
+   1,
+   "I",
+   [
+    "div",
+    [
+     "pow",
+     [
+      "var",
+      0
+     ],
+     [
+      "add",
+      [
+       "int",
+       2
+      ],
+      [
+       "int",
+       3
+      ]
+     ]
+    ],
+    [
+     "var",
+     0
+    ]
+   ]
+  ],
+  [
+   0.1471,
+   1,
+   "I",
+   [
+    "mul",
+    [
+     "var",
+     0
+    ],
+    [
+     "gcd",
+     [
+      "int",
+      0
+     ],
+     [
+      "pow",
+      [
+       "var",
+       0
+      ],
+      [
+       "int",
+       3
+      ]
+     ]
+    ]
+   ]
+  ],
+  [
+   0.1471,
+   1,
+   "I",
+   [
+    "pow",
+    [
+     "var",
+     0
+    ],
+    [
+     "add",
+     [
+      "int",
+      3
+     ],
+     [
+      "mod",
+      [
+       "int",
+       1
+      ],
+      [
+       "var",
+       0
+      ]
+     ]
+    ]
+   ]
+  ],
+  [
+   0.1471,
+   1,
+   "I",
+   [
+    "pow",
+    [
+     "var",
+     0
+    ],
+    [
+     "add",
+     [
+      "int",
+      3
+     ],
+     [
+      "pow",
+      [
+       "int",
+       1
+      ],
+      [
+       "var",
+       0
+      ]
+     ]
+    ]
+   ]
+  ],
+  [
+   0.1471,
+   1,
+   "I",
+   [
+    "pow",
+    [
+     "var",
+     0
+    ],
+    [
+     "pow",
+     [
+      "int",
+      2
+     ],
+     [
+      "mod",
+      [
+       "int",
+       2
+      ],
+      [
+       "var",
+       0
+      ]
+     ]
+    ]
+   ]
+  ],
+  [
+   0.1471,
+   1,
+   "I",
+   [
+    "pow",
+    [
+     "var",
+     0
+    ],
+    [
+     "sub",
+     [
+      "int",
+      3
+     ],
+     [
+      "div",
+      [
+       "int",
+       2
+      ],
+      [
+       "neg",
+       [
+        "var",
+        0
+       ]
+      ]
+     ]
+    ]
+   ]
+  ],
+  [
+   0.1471,
+   1,
+   "I",
+   [
+    "pow",
+    [
+     "neg",
+     [
+      "var",
+      0
+     ]
+    ],
+    [
+     "add",
+     [
+      "int",
+      3
+     ],
+     [
+      "mod",
+      [
+       "var",
+       0
+      ],
+      [
+       "int",
+       2
+      ]
+     ]
+    ]
+   ]
+  ],
+  [
+   0.1471,
+   1,
+   "I",
+   [
+    "pow",
+    [
+     "neg",
+     [
+      "var",
+      0
+     ]
+    ],
+    [
+     "add",
+     [
+      "int",
+      3
+     ],
+     [
+      "pow",
+      [
+       "int",
+       1
+      ],
+      [
+       "var",
+       0
+      ]
+     ]
+    ]
+   ]
+  ]
+ ],
+ "partial_cpu_s": 0.0
+}

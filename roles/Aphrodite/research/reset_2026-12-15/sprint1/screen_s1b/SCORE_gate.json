@@ -1,0 +1,234 @@
+{
+ "summary": {
+  "set": "gate",
+  "worlds": 9,
+  "top10": 3.222,
+  "partial": 0.444,
+  "top60": 4.111,
+  "present_in_early": 4.556,
+  "sham_other_worlds": 0.222,
+  "sham_size_matched": 0.019,
+  "dev_solved": [
+   60,
+   63
+  ]
+ },
+ "worlds": {
+  "W0321d83c": {
+   "n_mech": 5,
+   "tasks": 6,
+   "dev_solved": 6,
+   "top10": [
+    "(lam x (mod x (mul 3 2)))",
+    "(lam x (lt (add 3 2) x))",
+    "(lam a (lam b (add (gcd b a) (mul b a))))"
+   ],
+   "top60": 4,
+   "partial": [
+    "(lam x (mod x (mul 3 2)))"
+   ],
+   "present_in_early": 5,
+   "mechanisms": [
+    "(lam x (mod x (mul 3 2)))",
+    "(lam x (mul (gcd x x) (add 2 3)))",
+    "(lam x (lt (add 3 2) x))",
+    "(lam a (lam b (gcd (mul b b) (mul b a))))",
+    "(lam a (lam b (add (gcd b a) (mul b a))))"
+   ],
+   "sham_other_worlds": 0.18181818181818182,
+   "sham_size_matched": 0.01,
+   "cpu_s": 28.3
+  },
+  "W09efdf93": {
+   "n_mech": 5,
+   "tasks": 8,
+   "dev_solved": 8,
+   "top10": [
+    "(lam x (mod (add 1 x) (mul 3 3)))",
+    "(lam a (lam b (add (mul b a) (gcd 1 1))))",
+    "(lam a (lam b (add (mul a (mul b 3)) b)))"
+   ],
+   "top60": 4,
+   "partial": [
+    "(lam x (lt (sub (gcd x 3) 0) x))"
+   ],
+   "present_in_early": 5,
+   "mechanisms": [
+    "(lam x (add 0 (mul (div x 3) x)))",
+    "(lam x (mod (add 1 x) (mul 3 3)))",
+    "(lam x (lt (sub (gcd x 3) 0) x))",
+    "(lam a (lam b (add (mul b a) (gcd 1 1))))",
+    "(lam a (lam b (add (mul a (mul b 3)) b)))"
+   ],
+   "sham_other_worlds": 0.5454545454545454,
+   "sham_size_matched": 0.0,
+   "cpu_s": 16.9
+  },
+  "W2bdef02f": {
+   "n_mech": 5,
+   "tasks": 7,
+   "dev_solved": 7,
+   "top10": [
+    "(lam x (mod x (pow 3 2)))",
+    "(lam x (lt (sub 3 x) (neg 2)))",
+    "(lam a (lam b (sub (gcd 0 (gcd a b)) a)))",
+    "(lam a (lam b (add (add b (gcd a b)) a)))"
+   ],
+   "top60": 4,
+   "partial": [],
+   "present_in_early": 5,
+   "mechanisms": [
+    "(lam x (mod x (pow 3 2)))",
+    "(lam x (sub (pow 0 x) (mul x 2)))",
+    "(lam x (lt (sub 3 x) (neg 2)))",
+    "(lam a (lam b (sub (gcd 0 (gcd a b)) a)))",
+    "(lam a (lam b (add (add b (gcd a b)) a)))"
+   ],
+   "sham_other_worlds": 0.18181818181818182,
+   "sham_size_matched": 0.01,
+   "cpu_s": 3.9
+  },
+  "W38fc86d7": {
+   "n_mech": 5,
+   "tasks": 8,
+   "dev_solved": 8,
+   "top10": [
+    "(lam x (sub x (div x (mul 2 2))))",
+    "(lam x (not (lt (sub x 2) 3)))",
+    "(lam a (lam b (sub (sub a (gcd b a)) 2)))",
+    "(lam a (lam b (div (sub (mul b 2) a) 2)))"
+   ],
+   "top60": 5,
+   "partial": [],
+   "present_in_early": 5,
+   "mechanisms": [
+    "(lam x (mod (neg x) (pow 2 3)))",
+    "(lam x (sub x (div x (mul 2 2))))",
+    "(lam x (not (lt (sub x 2) 3)))",
+    "(lam a (lam b (sub (sub a (gcd b a)) 2)))",
+    "(lam a (lam b (div (sub (mul b 2) a) 2)))"
+   ],
+   "sham_other_worlds": 0.2727272727272727,
+   "sham_size_matched": 0.03,
+   "cpu_s": 7.3
+  },
+  "W3a22e2ee": {
+   "n_mech": 5,
+   "tasks": 5,
+   "dev_solved": 5,
+   "top10": [
+    "(lam x (mod x (pow 3 2)))",
+    "(lam x (gt (add x x) (mul 3 3)))",
+    "(lam a (lam b (add (mul (add 2 a) b) b)))"
+   ],
+   "top60": 5,
+   "partial": [],
+   "present_in_early": 5,
+   "mechanisms": [
+    "(lam x (mod x (pow 3 2)))",
+    "(lam x (pow (gcd x 2) (sub x 1)))",
+    "(lam x (gt (add x x) (mul 3 3)))",
+    "(lam a (lam b (add (mul (add 2 a) b) b)))",
+    "(lam a (lam b (gcd (sub (sub a b) b) 0)))"
+   ],
+   "sham_other_worlds": 0.36363636363636365,
+   "sham_size_matched": 0.0,
+   "cpu_s": 16.9
+  },
+  "W480ffd54": {
+   "n_mech": 5,
+   "tasks": 7,
+   "dev_solved": 7,
+   "top10": [
+    "(lam x (sub 3 (div x (mul 3 3))))",
+    "(lam x (mod (mul x 1) (add 3 3)))",
+    "(lam x (not (lt (add 3 1) x)))",
+    "(lam a (lam b (add (mod a 2) (mul b b))))"
+   ],
+   "top60": 4,
+   "partial": [],
+   "present_in_early": 4,
+   "mechanisms": [
+    "(lam x (sub 3 (div x (mul 3 3))))",
+    "(lam x (mod (mul x 1) (add 3 3)))",
+    "(lam x (not (lt (add 3 1) x)))",
+    "(lam a (lam b (add (mod a 2) (mul b b))))",
+    "(lam a (lam b (mod b (mul 3 (add a 2)))))"
+   ],
+   "sham_other_worlds": 0.09090909090909091,
+   "sham_size_matched": 0.01,
+   "cpu_s": 12.7
+  },
+  "W483b8c31": {
+   "n_mech": 5,
+   "tasks": 12,
+   "dev_solved": 12,
+   "top10": [
+    "(lam x (add 2 (mul x x)))",
+    "(lam x (lt x (pow 2 3)))",
+    "(lam a (lam b (mul (sub b a) (mul 2 b))))"
+   ],
+   "top60": 5,
+   "partial": [
+    "(lam x (add 2 (mul x x)))"
+   ],
+   "present_in_early": 5,
+   "mechanisms": [
+    "(lam x (add 2 (mul x x)))",
+    "(lam x (div (div (add x x) 3) 3))",
+    "(lam x (lt x (pow 2 3)))",
+    "(lam a (lam b (sub (gcd b a) (mul b b))))",
+    "(lam a (lam b (mul (sub b a) (mul 2 b))))"
+   ],
+   "sham_other_worlds": 0.0,
+   "sham_size_matched": 0.05,
+   "cpu_s": 19.7
+  },
+  "W8f6a223e": {
+   "n_mech": 4,
+   "tasks": 3,
+   "dev_solved": 2,
+   "top10": [
+    "(lam x (not (lt (add 2 3) x)))",
+    "(lam a (lam b (mul b (add b (gcd b a)))))"
+   ],
+   "top60": 2,
+   "partial": [],
+   "present_in_early": 3,
+   "mechanisms": [
+    "(lam x (mul x (add (mod x 3) x)))",
+    "(lam x (not (lt (add 2 3) x)))",
+    "(lam a (lam b (gcd (add a b) 0)))",
+    "(lam a (lam b (mul b (add b (gcd b a)))))"
+   ],
+   "sham_other_worlds": 0.09090909090909091,
+   "sham_size_matched": 0.01,
+   "cpu_s": 2.4
+  },
+  "Wc025415a": {
+   "n_mech": 5,
+   "tasks": 7,
+   "dev_solved": 5,
+   "top10": [
+    "(lam x (div (add x x) 3))",
+    "(lam x (lt 3 (sub (add x 2) 3)))",
+    "(lam a (lam b (sub b (gcd b (mul a 3)))))"
+   ],
+   "top60": 4,
+   "partial": [
+    "(lam x (div (add x x) 3))"
+   ],
+   "present_in_early": 4,
+   "mechanisms": [
+    "(lam x (div x (gcd x (mul 2 3))))",
+    "(lam x (div (add x x) 3))",
+    "(lam x (lt 3 (sub (add x 2) 3)))",
+    "(lam a (lam b (sub b (gcd b (mul a 3)))))",
+    "(lam a (lam b (mul b (neg (gcd a b)))))"
+   ],
+   "sham_other_worlds": 0.2727272727272727,
+   "sham_size_matched": 0.05,
+   "cpu_s": 12.4
+  }
+ }
+}

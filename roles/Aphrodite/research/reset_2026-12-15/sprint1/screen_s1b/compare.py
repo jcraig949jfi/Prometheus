@@ -6,7 +6,9 @@ import run_s1b as R
 from run_s1b import C, D, F
 from tfs1.e3 import worlds as WD
 
-def cutset(p): return [c for k, b in R.lams(C.parse(p)) for c in D.pieces(k, b)]
+LISTY = {"xs", "lam", "map", "filter", "foldl", "scanl", "zipw", "len", "head", "last", "sum", "max", "min", "rev", "take", "drop"}
+def scalar(t): return t[0] not in LISTY and (t[0] in ("int", "var") or all(scalar(c) for c in t[1:]))
+def cutset(p): return [c for k, b in R.lams(C.parse(p)) if scalar(b) for c in D.pieces(k, b)]
 out = {}
 for w in R.ALL:
     if not (R.OUT / (w + ".json")).exists(): continue
