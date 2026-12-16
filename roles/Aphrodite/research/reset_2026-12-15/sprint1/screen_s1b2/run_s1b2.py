@@ -5,6 +5,7 @@ import later as L
 from later import C, D, HERE
 import run_s1b as R
 from tfs1.e3 import worlds as WD
+EVERY = "--every" in sys.argv                        # S1b3: memory arms on every task, not only where None failed
 kind = lambda k, t: "s" if k == 2 else "p" if R.ptype(t) == "B" else "f"
 
 def tasks(w):
@@ -28,7 +29,7 @@ def world(w, arms, cap=40.0, out="rows"):
         dev = [(i, o) for i, o in t["dev"]]; row = {"world": w, "family_id": t["family_id"], "rung": t["rung"], "arms": old.get(t["family_id"], {})}
         for arm in arms:
             if arm in row["arms"]: continue
-            if arm != "None" and row["arms"]["None"]["program"]: continue
+            if arm != "None" and row["arms"]["None"]["program"] and not EVERY: continue
             r = L.Solver(dev, libs.get(arm, ()), cap).solve()
             r["right"] = bool(r["program"] and WD.judge(r["program"], t)["qualified"]); row["arms"][arm] = r
         row["witness"] = t["witness"]; rows.append(row)
@@ -63,7 +64,7 @@ if __name__ == "__main__":
     else:
         ws = R.DEV if a[2] == "dev" else R.GATE
         def job(w):
-            p = subprocess.run([sys.executable, __file__, "world", w, a[4]], capture_output=True, text=True)
+            p = subprocess.run([sys.executable, __file__, "world", w, a[4]] + (["--every"] if EVERY else []), capture_output=True, text=True)
             print(w, "ERROR " + p.stderr[-1500:] if p.returncode else "ok", flush=True)
         with ThreadPoolExecutor(int(a[3])) as ex: list(ex.map(job, ws))
         report(a[2])

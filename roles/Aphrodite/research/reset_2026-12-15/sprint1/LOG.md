@@ -11,3 +11,4 @@
 - 2026-12-16. SCREEN_S1B2_PLAN.md written before the solver existed.
 - 2026-12-16. S1b2 solver frozen after the development worlds (None found nothing on 15 of 48; of those Author 12, Own 10, Sham 0). Gate arms None and Author go first to stay inside 2 core-h.
 - 2026-12-16. S1b2 gate: ROOM. No memory found nothing on 47 of 135 tasks; true mechanisms solve 40 of them, in 9 of 9 worlds. 1.94 core-h used. Open: Own and Sham on the gate, and no memory with 10x time (needs up to about 6 core-h).
+- 2026-12-16. The owner approved up to 24 core-h to test reach: memory or patience. SCREEN_S1B3_PLAN.md written first.
