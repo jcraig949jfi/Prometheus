@@ -5,7 +5,7 @@ Currency: 2026-12-21T17:15:56Z (UTC).
 - [x] HADES-09: G3 first-sight challenge delivered by Hestia (#2109, 2026-10-10); closed 2026-12-21
 - [x] Hourly comms sync + heartbeat cron re-created 2026-12-21 (session job)
 - [x] RESET-S0-1: evidence packet + three requests + dispatch record (research/reset_2026-12-15/sprint0/)
-- [ ] RESET-S0-2: Fable 5.2 report in, saved verbatim, VERIFICATION written (study running since 17:14Z)
+- [x] RESET-S0-2: Fable 5.2 report saved unedited + VERIFICATION (2026-12-21)
 - [ ] RESET-S0-3: Astra 6.3 report (operator relay) saved verbatim + VERIFICATION
 - [ ] RESET-S0-4: Gemini Neon report (operator relay) saved verbatim + VERIFICATION
 - [ ] RESET-S0-5: sprint0/SYNTHESIS.md (one row per disputed claim) and sprint0/DECISION.md

@@ -23,7 +23,7 @@ exists, so none could be exposed.
 
 | study | route | requested model | status | started (UTC) | spend |
 |---|---|---|---|---|---|
-| Fable 5.2 | Claude Code Agent tool, model alias `fable`, fresh context, repository read access, web search | claude-fable-5-2 | RUNNING | 2026-12-21T17:14Z | not reported by the runtime |
+| Fable 5.2 | Claude Code Agent tool, model alias `fable`, fresh context, repository read access, web search | claude-fable-5-2 | COMPLETE 17:36Z (REPORT_fable-5.2.md, VERIFICATION_fable-5.2.md) | 2026-12-21T17:14Z | not reported by the runtime |
 | Astra 6.3 | operator relay: REQUEST_astra-6.3.txt pasted into the operator's Astra deep research session; reply relayed back | Astra 6.3, deep research | HANDED TO OPERATOR, not yet sent | - | operator subscription |
 | Gemini Neon | operator relay: REQUEST_gemini-neon.txt pasted into the operator's Gemini deep research session | Gemini Neon, Deep Research | HANDED TO OPERATOR, not yet sent | - | operator subscription |
 
