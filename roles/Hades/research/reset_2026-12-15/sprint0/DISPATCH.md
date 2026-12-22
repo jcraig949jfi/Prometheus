@@ -25,7 +25,7 @@ exists, so none could be exposed.
 |---|---|---|---|---|---|
 | Fable 5.2 | Claude Code Agent tool, model alias `fable`, fresh context, repository read access, web search | claude-fable-5-2 | COMPLETE 17:36Z (REPORT_fable-5.2.md, VERIFICATION_fable-5.2.md) | 2026-12-21T17:14Z | not reported by the runtime |
 | Astra 6.3 | operator relay: REQUEST_astra-6.3.txt pasted into the operator's Astra deep research session; reply relayed back | Astra 6.3, deep research | HANDED TO OPERATOR 2026-12-22, reply not received | - | operator subscription |
-| Gemini Neon | operator relay: REQUEST_gemini-neon.txt pasted into Gemini by the operator; reply pasted into this session 2026-12-22T21:04Z | Gemini Neon, Deep Research | COMPLETE, model identity NOT CONFIRMED (REPORT_gemini-neon.md, VERIFICATION_gemini-neon.md) | 2026-12-22T20:15Z by the report | operator subscription |
+| Gemini Neon | operator relay: REQUEST_gemini-neon.txt pasted into Gemini by the operator; reply pasted into this session 2026-12-22T21:04Z | Gemini Neon; Deep Research requested, "Deeper Analysis" used (operator) | COMPLETE (REPORT_gemini-neon.md, VERIFICATION_gemini-neon.md) | 2026-12-22T20:15Z by the report | operator subscription |
 
 Why two studies go through the operator:
 - This seat has no programmatic route to Astra.

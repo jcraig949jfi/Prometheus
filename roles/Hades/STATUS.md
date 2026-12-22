@@ -12,7 +12,7 @@ what it asserts (CHALLENGED, first sight: Hestia #2109, 2026-10-10; conditions i
   win under binding caps on PW-D. D2 (shadow beats raw and counterfeit) is the claim to confirm;
   D1 is an instrument check.
 Sprint 0 progress: packet + 3 requests committed; Fable 5.2 and Gemini Neon reports saved and
-checked (Gemini's model identity not confirmed); Astra 6.3 request with the operator, reply not in.
+checked; Astra 6.3 request with the operator, reply not in.
 blocked items (the seat is not blocked): SYNTHESIS/DECISION wait on the three reports; any freeze
 or scored run waits on DECISION and a published sprint1/PREREG.md.
 PREREG_D is still a DRAFT. No evaluation seeds exist. No runs in flight, no resources held.

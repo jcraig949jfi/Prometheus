@@ -6,9 +6,10 @@ REPORT_gemini-neon.md was extracted from the session transcript by script, not r
 sha256 9d75d2c3889faf539b14a20956e4fc1bccc0f46e1547df63fc07f659b8b9b77a, 46,460 bytes.
 
 ## Identity and completeness
-- Identity is NOT CONFIRMED by the reply. It says "Gemini (exact runtime version string unavailable in context; seat
-  designation: Gemini Neon)", and "Gemini Neon" is a name our own request supplied. The operator has not yet said which
-  model and mode the app showed.
+- Identity: Gemini Neon, mode "Deeper Analysis", stated by the operator from the app (2026-12-22T21:13:11Z).
+  The reply itself does not confirm it. It says "Gemini (exact runtime version string unavailable in context; seat
+  designation: Gemini Neon)", and "Gemini Neon" is a name our own request supplied. The dispatch record had
+  asked for Deep Research mode; the mode used was "Deeper Analysis".
 - All ten requested sections are present, so it is counted as a complete reply.
 - Copying lost content: 40 object-replacement characters stand where inline formulas or bullets were, and the figures
   the text refers to are absent. Affected: parts of sections 4, 5, 6 (regime definitions) and 7 (the gate's symbols).
