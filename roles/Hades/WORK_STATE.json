@@ -3,44 +3,41 @@
   "seat": "Hades",
   "mwo_id": "MWO-0004",
   "mwo_commit": "25a486d4494ad56a1ccba2c3fcefa3f462609a14",
-  "updated_at_utc": "2026-12-21T17:15:56Z",
+  "updated_at_utc": "2026-12-22T21:06:55Z",
   "state": "ACTIVE",
   "instance": "m1-7c3a384f (SKULLPORT)",
   "branch": "hades/reset-2026-12-21",
   "base_sha": "63f647aabadb74c865bbdbcf1bc6fa6302eb41ae",
   "head_sha": "(this commit; see git log -1 -- roles/Hades/WORK_STATE.json)",
-  "model": "claude-fable-5-2",
+  "model": "claude-opus-5-6",
   "host": "SKULLPORT",
   "work_order": "MWO-0004 (ops/work_orders/CURRENT.md). Operator reset instruction 2026-12-15: roles/Hades/prompts/2026-12-15_reset_sprint_0/ (Sprint 0 then Sprint 1). Charter: roles/Hades/prompts/2026-10-07_charter/.",
   "current_objective": "Reset Sprint 0: three independent studies (Fable 5.2, Astra 6.3, Gemini Neon) on whether a compact failure-boundary memory prevents recurring errors under a binding byte budget and under environment change; then Sprint 1 (confirm D2, locate its failure boundary)",
-  "current_step": "Sprint 0 dispatch. Packet and three requests committed. Fable 5.2 study running since 2026-12-21T17:14Z. Astra 6.3 and Gemini Neon requests handed to the operator for relay; replies not in. No Sprint 1 design, code, freeze or run yet.",
-  "in_flight": [
-    "Fable 5.2 study (Agent tool, read-only, dev seeds only, <= 1 core-hour)"
-  ],
-  "progress": "E1 840/840 (ec65243fd), primary FAIL, CHALLENGED by Hestia #2109. E1b dev-1..8 on main. Reset Sprint 0: 1 of 3 studies dispatched, 2 handed to the operator.",
+  "current_step": "Sprint 0: Fable 5.2 and Gemini Neon reports saved verbatim and checked. Astra 6.3 request is with the operator; reply not in. No Sprint 1 design, code, freeze or run yet.",
+  "in_flight": [],
+  "progress": "E1 840/840 (ec65243fd), primary FAIL, CHALLENGED by Hestia #2109. E1b dev-1..8 on main. Reset Sprint 0: 2 of 3 studies saved and checked.",
   "finish_condition": "sprint0/SYNTHESIS.md + DECISION.md, then sprint1/PREREG.md, scored runs and sprint1/RESULT.md per the reset instruction",
-  "next_expected_milestone": "three study reports saved verbatim with VERIFICATION files",
-  "expected_next_artifact": "roles/Hades/research/reset_2026-12-15/sprint0/REPORT_fable-5.2.md",
+  "next_expected_milestone": "Astra 6.3 report saved verbatim with its VERIFICATION file",
+  "expected_next_artifact": "roles/Hades/research/reset_2026-12-15/sprint0/REPORT_astra-6.3.md",
   "threads": [],
   "campaigns": [],
   "experiments": [],
   "fabric_tasks": [],
   "running": [],
   "blocked": [
-    "SYNTHESIS/DECISION: wait on the Astra 6.3 and Gemini Neon replies (operator relay)"
+    "SYNTHESIS/DECISION: wait on the Astra 6.3 reply (operator relay)"
   ],
   "blocked_on": [
-    "operator relay of two study requests (sprint0/DISPATCH.md)"
+    "operator relay of the Astra 6.3 study (sprint0/DISPATCH.md)"
   ],
   "resource_status": "none held; chiasma test suite only (35 s) today",
-  "last_receipt": "roles/Hades/journal/2026-12-21.md",
-  "last_push_sha": "UNKNOWN (set on the seat's first state commit after the push)",
+  "last_receipt": "roles/Hades/journal/2026-12-22.md",
+  "last_push_sha": "81e33daf6",
   "last_push_utc": "UNKNOWN",
   "session_started_utc": "2026-12-21T17:05:31Z",
-  "next": "Save and verify the Fable report when it lands. When all three are in: SYNTHESIS.md, DECISION.md, then start Sprint 1 at once (sprint1/LOG.md first action; PREREG.md before any scored run). If interrupted: completed studies are the REPORT_* files in sprint0/; do not re-dispatch a study that has a REPORT file.",
+  "next": "Save and verify the Astra reply when it lands. Then SYNTHESIS.md, DECISION.md, then start Sprint 1 at once (sprint1/LOG.md first action; PREREG.md before any scored run). If interrupted: completed studies are the REPORT_* files in sprint0/; do not re-dispatch a study that has a REPORT file.",
   "next_actions": [
-    "RESET-S0-2 verify Fable report",
-    "RESET-S0-3/4 save and verify relayed Astra and Neon reports",
+    "RESET-S0-3 save and verify relayed Astra report",
     "RESET-S0-5 SYNTHESIS + DECISION",
     "RESET-S1 Sprint 1"
   ],
